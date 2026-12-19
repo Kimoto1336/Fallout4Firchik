@@ -100,8 +100,13 @@
   }
 
   window.F4_GET_STATIC_IMAGE = imageFor;
-  window.F4_LOAD_IMAGE_MANIFEST = loadImageManifest;
-  window.F4_IMAGE_MANIFEST_READY = loadImageManifest();
+  window.F4_IMAGE_MANIFEST_DATA = { assets: [] };
+  window.F4_LOAD_IMAGE_MANIFEST = () => typeof fetch === 'function'
+    ? loadImageManifest()
+    : Promise.resolve(imageManifest.entries);
+  window.F4_IMAGE_MANIFEST_READY = typeof fetch === 'function'
+    ? loadImageManifest()
+    : Promise.resolve(imageManifest.entries);
   window.filteredItems = (type) => {
     let items = [...state.db[type]];
     if (state.search) items = items.filter((item) => [translateName(type,item),item.name,item.idLabel || "",translateDlcItem(item),item.dlcName || "",item.description || ""].join(" ").toLocaleLowerCase("ru").includes(state.search));
