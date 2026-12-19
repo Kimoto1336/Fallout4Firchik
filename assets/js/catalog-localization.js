@@ -97,7 +97,8 @@
     if (!row) return null;
     const reference = row.reference_image_url ? [row.reference_image_url] : [];
     const local = row.local ? [row.local] : [];
-    const candidates = [...reference, ...local];
+    const localIsExactWebP = Boolean(local[0] && /\\.webp$/i.test(local[0]));
+    const candidates = localIsExactWebP ? [...local, ...reference] : [...reference, ...local];
     if (!candidates.length) return null;
     return {
       url: candidates[0],

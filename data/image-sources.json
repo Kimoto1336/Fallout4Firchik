@@ -26,19 +26,7 @@
       "width": 640,
       "height": 458,
       "bytes": 11896,
-      "source_used": "https://fallout-wiki.com/images/a/a7/Fallout4_44_pistol.png",
-      "reference_image_url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Coltdiag.jpg",
-      "reference_source_page": "https://commons.wikimedia.org/wiki/File:Coltdiag.jpg",
-      "reference_creator": "Mike Cumpston (Mcumpston)",
-      "reference_license": "Public domain — автор передал работу в общественное достояние worldwide",
-      "reference_note": "Разобранный револьвер Colt — открытый технический аналог для понимания конструкции; это не точная модель Fallout 4.",
-      "artwork_type": "reference_analogue",
-      "source_reference_pages": [
-        "https://commons.wikimedia.org/wiki/File:Coltdiag.jpg"
-      ],
-      "source_reference_urls": [
-        "https://upload.wikimedia.org/wikipedia/commons/3/35/Coltdiag.jpg"
-      ]
+      "source_used": "https://fallout-wiki.com/images/a/a7/Fallout4_44_pistol.png"
     },
     {
       "type": "weapons",

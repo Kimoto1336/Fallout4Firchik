@@ -221,7 +221,7 @@
       "questReward": true,
       "imageQuery": "Eddie's Peace Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
-      "questName": "Долгое время спустя",
+      "questName": "Long Time Coming",
       "command": "player.additem 00225AE9 [количество]",
       "questNameRu": "Долгое время спустя",
       "questOnly": true,
@@ -231,11 +231,7 @@
         "https://primagames.com/eguides/fallout-4-eguide/data/side-quests/detective-case-files-long-time-coming",
         "https://www.gamepressure.com/fallout4/long-time-coming/z28244"
       ],
-      "artworkReference": true,
-      "artworkReferenceNote": "Разобранный револьвер Colt — открытый технический аналог для понимания конструкции; это не точная модель Fallout 4.",
-      "artworkReferenceCreator": "Mike Cumpston (Mcumpston)",
-      "artworkReferenceLicense": "Public domain — автор передал работу в общественное достояние worldwide",
-      "artworkReferencePage": "https://commons.wikimedia.org/wiki/File:Coltdiag.jpg"
+      "questNameOriginal": "Long Time Coming"
     },
     {
       "id": "kellogg-s-pistol",
@@ -248,7 +244,7 @@
       "questReward": true,
       "imageQuery": "Kellogg's Pistol Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
-      "questName": "Воссоединение",
+      "questName": "Reunions",
       "command": "player.additem 00225AC1 [количество]",
       "questNameRu": "Воссоединение",
       "questOnly": true,
@@ -256,7 +252,8 @@
       "questCondition": "Доберись до Форт-Хагена, пройди комплекс и победи Келлога. Сразу после боя обыщи его тело — пистолет Келлога нужно забрать до ухода из локации.",
       "questSources": [
         "https://primagames.com/eguides/fallout-4-eguide/inv/unique-weapons"
-      ]
+      ],
+      "questNameOriginal": "Reunions"
     },
     {
       "id": "the-gainer",
@@ -318,7 +315,7 @@
       "questReward": true,
       "imageQuery": "Deliverer Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
-      "questName": "Тонкая работа",
+      "questName": "Tradecraft",
       "command": "player.additem 000DC8E7 [количество]",
       "questNameRu": "Тонкая работа",
       "questOnly": true,
@@ -326,7 +323,8 @@
       "questCondition": "Проникни в штаб-квартиру Подземки «Переключатель», восстанови данные и выполни задание. В финальной части обыщи тело погибшего агента, на которое укажет Дикон: там находится «Доставщик».",
       "questSources": [
         "https://www.gosunoob.com/fallout-4/best-unique-weapons-in-fo4/"
-      ]
+      ],
+      "questNameOriginal": "Tradecraft"
     },
     {
       "id": "classic-10mm-pistol",
@@ -482,7 +480,7 @@
       "questReward": true,
       "imageQuery": "The Last Minute Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
-      "questName": "Старые пушки",
+      "questName": "Old Guns",
       "command": "player.additem 0022B603 [количество]",
       "questNameRu": "Старые пушки",
       "questOnly": false,
@@ -490,7 +488,8 @@
       "questCondition": "Заверши «Старые пушки» и открой арсенал. «Последняя минута» не выдаётся автоматически в конце задания: после него Ронни продаёт винтовку в арсенале Замка.",
       "questSources": [
         "https://primagames.com/eguides/fallout-4-eguide/inv/unique-weapons"
-      ]
+      ],
+      "questNameOriginal": "Old Guns"
     },
     {
       "id": "handmade-rifle",
@@ -562,7 +561,7 @@
       "questReward": true,
       "imageQuery": "Reba II Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
-      "questName": "Помощь Барни Руку",
+      "questName": "Barney Rook / Big Game Hunt",
       "command": "player.additem 001ABC93 [количество]",
       "questNameRu": "Помощь Барни Руку",
       "questOnly": true,
@@ -570,7 +569,8 @@
       "questCondition": "Согласись помочь Барни и активируй пять защитных турелей в Салеме. Вернись к нему: после завершения поручения откроется доступ в оружейную комнату подвала. «Реба II» лежит внутри. Обычная «Реба» связана с самим Барни.",
       "questSources": [
         "https://primagames.com/eguides/fallout-4-eguide/map/zone-4-coastal-commonwealth/primary-locations/408-rook-family-house-salem-township"
-      ]
+      ],
+      "questNameOriginal": "Barney Rook / Big Game Hunt"
     },
     {
       "id": "tinker-tom-special",
@@ -736,7 +736,7 @@
       "questReward": true,
       "imageQuery": "Silver Submachine Gun Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
-      "questName": "Серебряный Плащ",
+      "questName": "The Silver Shroud",
       "command": "player.additem 001B28F7 [количество]",
       "questNameRu": "Серебряный Плащ",
       "questOnly": false,
@@ -746,7 +746,8 @@
         "https://www.gamepressure.com/fallout4/hubris-comics/z58337",
         "https://www.gamerguides.com/fallout-4/guide/walkthrough/exploring-north-east-of-diamond-city/curtain-call/fallout-4/pdf"
       ],
-      "itemNote": "Реквизитный пистолет-пулемёт в Hubris Comics; не является функциональным огнестрельным оружием."
+      "itemNote": "Реквизитный пистолет-пулемёт в Hubris Comics; не является функциональным огнестрельным оружием.",
+      "questNameOriginal": "The Silver Shroud"
     },
     {
       "id": "spray-n-pray",
@@ -955,7 +956,7 @@
       "questReward": true,
       "imageQuery": "Nuka-nuke Launcher Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
-      "questName": "Кэппи в стоге сена",
+      "questName": "Cappy in a Haystack",
       "dlcName": "Nuka-World",
       "dlcPrefix": "06",
       "dlcSuffix": "05178F",
@@ -968,7 +969,8 @@
       "questSources": [
         "https://primagames.com/eguides/fallout-4-eguide/dlc-nuka-world/nuka-world-side-quests/cappy-in-a-haystack",
         "https://www.neoseeker.com/fallout-4/walkthrough/Nuka_World_Items"
-      ]
+      ],
+      "questNameOriginal": "Cappy in a Haystack"
     },
     {
       "id": "flamer",
@@ -1060,7 +1062,7 @@
       "dlcPrefix": "03",
       "dlcSuffix": "04E752",
       "idWarning": "Стандартный Form ID для чистой установки со всеми официальными DLC: 0304E752. Если установлен Creation Club или моды, меняющие порядок плагинов, проверь точный код в игре: help \"Skipper's Last Stand\" 4.",
-      "questName": "Крушитель кораблей",
+      "questName": "Shipbreaker",
       "command": "player.additem 0304E752 [количество]",
       "questNameRu": "Крушитель кораблей",
       "questOnly": true,
@@ -1073,7 +1075,8 @@
       "artworkReferenceNote": "Чертёж ракеты Harpoon — открытый аналог длинного гарпунного снаряда; это не изображение гарпуномёта Fallout 4.",
       "artworkReferenceCreator": "Allocer",
       "artworkReferenceLicense": "CC BY-SA 3.0",
-      "artworkReferencePage": "https://commons.wikimedia.org/wiki/File:Harpoon_missile_profile_view_drawing.svg"
+      "artworkReferencePage": "https://commons.wikimedia.org/wiki/File:Harpoon_missile_profile_view_drawing.svg",
+      "questNameOriginal": "Shipbreaker"
     },
     {
       "id": "defender-s-harpoon-gun",
@@ -1146,7 +1149,7 @@
       "questReward": true,
       "imageQuery": "Ashmaker Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
-      "questName": "Большая копка",
+      "questName": "The Big Dig (если поддержать Fahrenheit)",
       "command": "player.additem 001F252E [количество]",
       "questNameRu": "Большая копка",
       "questOnly": true,
@@ -1154,7 +1157,8 @@
       "questCondition": "Пройди тоннели до финального конфликта Бобби и Фаренгейт. Чтобы получить «Испепелитель», поддержи Фаренгейт: убей Бобби и поговори с Фаренгейт после боя. При выборе Бобби оружие можно забрать с тела Фаренгейт.",
       "questSources": [
         "https://www.gosunoob.com/fallout-4/best-unique-weapons-in-fo4/"
-      ]
+      ],
+      "questNameOriginal": "The Big Dig (если поддержать Fahrenheit)"
     },
     {
       "id": "missile-launcher",
@@ -1218,7 +1222,7 @@
         "source": "https://eip.gg/fallout4/guides/weapons-guide/"
       },
       "ammoLinkId": "cannonball",
-      "questName": "Последний рейс «Конституции»",
+      "questName": "Last Voyage of the U.S.S. Constitution",
       "command": "player.additem 000FD11B [количество]",
       "questNameRu": "Последний рейс «Конституции»",
       "questOnly": true,
@@ -1227,7 +1231,8 @@
       "questSources": [
         "https://primagames.com/eguides/fallout-4-eguide/inv/unique-weapons",
         "https://www.gosunoob.com/fallout-4/best-unique-weapons-in-fo4/"
-      ]
+      ],
+      "questNameOriginal": "Last Voyage of the U.S.S. Constitution"
     },
     {
       "id": "institute-laser",
@@ -1344,7 +1349,7 @@
       "questReward": true,
       "imageQuery": "Righteous Authority Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
-      "questName": "К оружию",
+      "questName": "Call to Arms",
       "command": "player.additem 001A2A2E [количество]",
       "questNameRu": "К оружию",
       "questOnly": true,
@@ -1352,7 +1357,8 @@
       "questCondition": "Сопровождай Данса в ArcJet Systems, зачисти комплекс от синтов и помоги ему добраться до ракетного двигателя. После возвращения в полицейский участок Данс вручит «Праведного властелина».",
       "questSources": [
         "https://primagames.com/eguides/fallout-4-eguide/inv/unique-weapons"
-      ]
+      ],
+      "questNameOriginal": "Call to Arms"
     },
     {
       "id": "wazer-wifle",
@@ -1365,7 +1371,7 @@
       "questReward": true,
       "imageQuery": "Wazer Wifle Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
-      "questName": "Три поручения синта Шона после финала",
+      "questName": "Сюжетная линия / награда Шона",
       "command": "player.additem 00225965 [количество]",
       "questNameRu": "Три поручения синта Шона после финала",
       "questOnly": true,
@@ -1373,7 +1379,8 @@
       "questCondition": "Выполни три небольших поручения, которые синт-Шон выдаёт одно за другим. После третьего задания он наградит «Уазер-райфлом» с бесконечным магазином.",
       "questSources": [
         "https://www.gamerguides.com/fallout-4/guide/walkthrough/the-institute/the-nuclear-option"
-      ]
+      ],
+      "questNameOriginal": "Сюжетная линия / награда Шона"
     },
     {
       "id": "gatling-laser",
@@ -1409,7 +1416,7 @@
         "weight": 19,
         "source": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons"
       },
-      "questName": "Крушение дирижабля / Предвестник войны",
+      "questName": "Сюжетная развязка Братства Стали",
       "ammoLinkId": "fusion-core",
       "idWarning": "Для Final Judgment используется 00225ABE. Код 00075FE4 относится к Fusion Core, а не к этому оружию.",
       "command": "player.additem 00225ABE [количество]",
@@ -1419,7 +1426,8 @@
       "questCondition": "Во время финальной операции победи Старейшину Максона и обыщи его тело. «Последний приговор» не выдаётся как мирная награда и недоступен при прохождении финала за Братство Стали.",
       "questSources": [
         "https://primagames.com/eguides/fallout-4-eguide/inv/unique-weapons"
-      ]
+      ],
+      "questNameOriginal": "Сюжетная развязка Братства Стали"
     },
     {
       "id": "aeternus",
@@ -1432,7 +1440,7 @@
       "questReward": true,
       "imageQuery": "Aeternus Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
-      "questName": "Безнравственный бой",
+      "questName": "Amoral Combat",
       "dlcName": "Nuka-World",
       "dlcPrefix": "06",
       "dlcSuffix": "04EC35",
@@ -1450,7 +1458,8 @@
       "artworkReferenceNote": "Схема механизма пулемёта FN-MAG — аналог конструкции тяжёлого автоматического оружия, не чертёж лазерного гатлинга Fallout 4.",
       "artworkReferenceCreator": "KVDP",
       "artworkReferenceLicense": "Public domain — автор передал работу в общественное достояние worldwide",
-      "artworkReferencePage": "https://commons.wikimedia.org/wiki/File:GPMG_components.JPG"
+      "artworkReferencePage": "https://commons.wikimedia.org/wiki/File:GPMG_components.JPG",
+      "questNameOriginal": "Amoral Combat"
     },
     {
       "id": "plasma-gun",
@@ -1519,7 +1528,7 @@
       "dlcPrefix": null,
       "dlcSuffix": null,
       "idWarning": "Публичные списки дают нулевой суффикс 000000, который не подтверждён как Form ID уникальной пушки. Проверь точную запись в игре: help \"Hub's Alien Blaster\" 4.",
-      "questName": "Путешествие к звёздам",
+      "questName": "Trip to the Stars",
       "command": null,
       "questNameRu": "Путешествие к звёздам",
       "questOnly": true,
@@ -1528,7 +1537,8 @@
       "questSources": [
         "https://www.neoseeker.com/fallout-4/walkthrough/Nuka_World_Items",
         "https://primagames.com/eguides/fallout-4-eguide/dlc-nuka-world/nuka-world-side-quests/trip-to-the-stars"
-      ]
+      ],
+      "questNameOriginal": "Trip to the Stars"
     },
     {
       "id": "cryolator",
@@ -1558,7 +1568,7 @@
       "dlcPrefix": "06",
       "dlcSuffix": "007BC8",
       "idWarning": "Стандартный Form ID для чистой установки со всеми официальными DLC: 06007BC8. Если установлен Creation Club или моды, меняющие порядок плагинов, проверь точный код в игре: help \"Thirst Zapper\" 4.",
-      "questName": "Прокатись с ветерком",
+      "questName": "Taken for a Ride",
       "command": "player.additem 06007BC8 [количество]",
       "questNameRu": "Прокатись с ветерком",
       "questOnly": true,
@@ -1566,7 +1576,8 @@
       "questCondition": "Во время прохождения Гаuntlet, до финальной схватки с Колтером, найди «Жаждоутолитель» в зоне испытаний и подбери его. Это предмет, который нужно забрать по ходу задания, а не отдельная награда после финального диалога.",
       "questSources": [
         "https://www.neoseeker.com/fallout-4/walkthrough/Nuka_World_Armor_and_Weapons"
-      ]
+      ],
+      "questNameOriginal": "Taken for a Ride"
     },
     {
       "id": "salvaged-assaultron-head",
@@ -1626,7 +1637,7 @@
       "questReward": true,
       "imageQuery": "Lorenzo's Artifact Gun Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
-      "questName": "Тайна дома Кэботов",
+      "questName": "The Secret of Cabot House",
       "command": "player.additem 002266F7 [количество]",
       "questNameRu": "Тайна дома Кэботов",
       "questOnly": true,
@@ -1634,7 +1645,8 @@
       "questCondition": "В финале выбери сторону Джека и убей Лоренцо. После завершения вернись в дом Кэботов примерно через неделю игрового времени: Джек отдаст «Артефактную пушку». Если освободить Лоренцо и помочь ему, эту награду не получить.",
       "questSources": [
         "https://www.gamesradar.com/fallout-4-legendary-unique-weapons-armour-guide/"
-      ]
+      ],
+      "questNameOriginal": "The Secret of Cabot House"
     },
     {
       "id": "zeta-gun",
@@ -1829,7 +1841,7 @@
       "questReward": true,
       "imageQuery": "Homing Beacon Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
-      "questName": "Здесь водятся чудовища",
+      "questName": "Here There Be Monsters",
       "command": "player.additem 00065DEC [количество]",
       "questNameRu": "Здесь водятся чудовища",
       "questOnly": true,
@@ -1837,7 +1849,8 @@
       "questCondition": "Помоги капитану Чжао: добудь демпфирующую катушку в Saugus Ironworks и боеголовку на подлодке. Сначала установи катушку, затем боеголовку. За завершение Чжао выдаёт три маяка наведения.",
       "questSources": [
         "https://www.gamepressure.com/fallout4/here-there-be-monsters-the-shamrock-taphouse/z68329"
-      ]
+      ],
+      "questNameOriginal": "Here There Be Monsters"
     },
     {
       "id": "institute-em-pulse-grenade",
@@ -2181,7 +2194,7 @@
       "questReward": true,
       "imageQuery": "Zao's Sword Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
-      "questName": "Здесь водятся чудовища",
+      "questName": "Here There Be Monsters",
       "command": "player.additem 00147BE4 [количество]",
       "questNameRu": "Здесь водятся чудовища",
       "questOnly": false,
@@ -2189,7 +2202,8 @@
       "questCondition": "Во время разговора с капитаном Чжао пройди три последовательные проверки убеждения: лёгкую, среднюю и сложную. Только после успешных проверок Чжао отдаст меч. Задание можно выполнить и получить маяки без меча, если проверки провалены.",
       "questSources": [
         "https://www.gamepressure.com/fallout4/here-there-be-monsters-the-shamrock-taphouse/z68329"
-      ]
+      ],
+      "questNameOriginal": "Here There Be Monsters"
     },
     {
       "id": "combat-knife",
@@ -2215,7 +2229,7 @@
       "questReward": true,
       "imageQuery": "Pickman's Blade Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
-      "questName": "Подарок Пикмана",
+      "questName": "Pickman's Gift",
       "command": "player.additem 0022595F [количество]",
       "questNameRu": "Подарок Пикмана",
       "questOnly": false,
@@ -2223,7 +2237,8 @@
       "questCondition": "Проберись через галерею, найди Пикмана и открой его тайник. «Клинок Пикмана» лежит в сейфе/контейнере с подарком. Можно забрать его без формального завершения задания, если знаешь путь.",
       "questSources": [
         "https://primagames.com/eguides/fallout-4-eguide/inv/unique-weapons"
-      ]
+      ],
+      "questNameOriginal": "Pickman's Gift"
     },
     {
       "id": "disciples-blade",
@@ -2339,7 +2354,7 @@
       "questReward": true,
       "imageQuery": "Shem Drowne Sword Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
-      "questName": "Позолоченный кузнечик",
+      "questName": "The Gilded Grasshopper",
       "command": "player.additem 0000364A [количество]",
       "questNameRu": "Позолоченный кузнечик",
       "questOnly": false,
@@ -2347,7 +2362,8 @@
       "questCondition": "Найди фигуру кузнечика на крыше Faneuil Hall, прочитай записку и раскопай могилу Шема Драуна на кладбище Granary Burying Ground. Меч лежит в могиле; полное оформление задания не обязательно.",
       "questSources": [
         "https://www.neoseeker.com/fallout-4/faqs/1726293-a.html"
-      ]
+      ],
+      "questNameOriginal": "The Gilded Grasshopper"
     },
     {
       "id": "reckoning",
@@ -2442,7 +2458,7 @@
       "questReward": true,
       "imageQuery": "Cito's Shiny Slugger Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
-      "questName": "Сафари",
+      "questName": "Safari Adventure",
       "dlcName": "Nuka-World",
       "dlcPrefix": "06",
       "dlcSuffix": "04F084",
@@ -2454,7 +2470,8 @@
       "questCondition": "Уничтожь когтей смерти, угрожающих Цито и его семье, затем вернись и поговори с ним. Он вручит «Блестящую дубину Цито».",
       "questSources": [
         "https://fallout.wiki/wiki/Safari_Adventure"
-      ]
+      ],
+      "questNameOriginal": "Safari Adventure"
     },
     {
       "id": "fencebuster",
@@ -2587,7 +2604,7 @@
       "dlcPrefix": "03",
       "dlcSuffix": "034E7B",
       "idWarning": "Стандартный Form ID для чистой установки со всеми официальными DLC: 03034E7B. Если установлен Creation Club или моды, меняющие порядок плагинов, проверь точный код в игре: help \"Bloodletter\" 4.",
-      "questName": "Кровавый прилив",
+      "questName": "Blood Tide",
       "command": "player.additem 03034E7B [количество]",
       "questNameRu": "Кровавый прилив",
       "questOnly": true,
@@ -2596,7 +2613,8 @@
       "questSources": [
         "https://primagames.com/eguides/fallout-4-eguide/dlc-far-harbor/far-harbor-side-quests/blood-tide",
         "https://www.supercheats.com/fallout-4-far-harbor/walkthrough/blood-tide"
-      ]
+      ],
+      "questNameOriginal": "Blood Tide"
     },
     {
       "id": "the-fish-catcher",
@@ -2691,7 +2709,7 @@
       "questReward": true,
       "imageQuery": "Atom's Judgement Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
-      "questName": "Еретик",
+      "questName": "The Heretic",
       "dlcName": "Far Harbor",
       "dlcPrefix": "03",
       "dlcSuffix": "03A388",
@@ -2703,7 +2721,8 @@
       "questCondition": "Найди журнал Гвинет в заброшенной хижине, затем отправляйся в Разрушенную церковь. Убей её либо убеди покинуть остров/вернуться в Ядро. Вернись к Рихтеру и доложи — он наградит «Атомным правосудием».",
       "questSources": [
         "https://www.gamerguides.com/fallout-4/guide/dlc/far-harbor/what-atom-requires/"
-      ]
+      ],
+      "questNameOriginal": "The Heretic"
     },
     {
       "id": "swatter",
@@ -2768,7 +2787,7 @@
       "questReward": true,
       "imageQuery": "Deathclaw Gauntlet Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
-      "questName": "Дьявольский долг",
+      "questName": "Devil's Due",
       "command": "player.additem 000D8576 [количество]",
       "questNameRu": "Дьявольский долг",
       "questOnly": false,
@@ -2776,7 +2795,8 @@
       "questCondition": "Забери чистое яйцо когтя смерти в музее. До сдачи яйца Уэллингему в Даймонд-сити отправляйся к гнезду в Lynn Woods и оставь/помести яйцо туда. Перчатку можно подобрать в гнезде; сдача яйца Уэллингему открывает другую награду и лишает возможности получить эту перчатку этим способом.",
       "questSources": [
         "https://www.gamerguides.com/fallout-4/database/side-quests/secondary-quests/the-devils-due"
-      ]
+      ],
+      "questNameOriginal": "Devil's Due"
     },
     {
       "id": "knuckles",
@@ -2845,7 +2865,7 @@
       "dlc": true,
       "description": "Уникальная автоматическая Handmade Rifle с эффектом Furious: последовательные попадания по одной цели увеличивают урон.",
       "questReward": true,
-      "questName": "Амбициозный план",
+      "questName": "An Ambitious Plan",
       "imageQuery": "The Problem Solver Fallout 4 Nuka World",
       "sourceUrl": "https://www.gamerguides.com/fallout-4/database/weapons/rifles/the-problem-solver",
       "stats": {
@@ -2872,7 +2892,8 @@
       "questSources": [
         "https://www.neoseeker.com/fallout-4/walkthrough/Nuka_World_Items",
         "https://www.gamerguides.com/fallout-4/database/weapons/rifles/the-problem-solver"
-      ]
+      ],
+      "questNameOriginal": "An Ambitious Plan"
     }
   ],
   "armor": [
@@ -4662,7 +4683,7 @@
       "dlcPrefix": "03",
       "dlcSuffix": "0247C5",
       "idWarning": "Стандартный Form ID для чистой установки со всеми официальными DLC: 030247C5. Если установлен Creation Club или моды, меняющие порядок плагинов, проверь точный код в игре: help \"Inquisitor's Cowl\" 4.",
-      "questName": "Охота на ведьму",
+      "questName": "Witch Hunt",
       "command": "player.additem 030247C5 [количество]",
       "questNameRu": "Охота на ведьму",
       "questOnly": true,
@@ -4670,7 +4691,8 @@
       "questCondition": "Найди следы Гвинет, исследуй её укрытие и выполни поручение Тектуса. Вернись к нему и доложи — он вручит «Клобук инквизитора».",
       "questSources": [
         "https://www.gamerguides.com/fallout-4/guide/dlc/far-harbor/what-atom-requires/"
-      ]
+      ],
+      "questNameOriginal": "Witch Hunt"
     },
     {
       "id": "lobster-trap-helmet",
@@ -4721,7 +4743,7 @@
       "dlcPrefix": "01",
       "dlcSuffix": "008BC3",
       "idWarning": "Стандартный Form ID для чистой установки со всеми официальными DLC: 01008BC3. Если установлен Creation Club или моды, меняющие порядок плагинов, проверь точный код в игре: help \"Mechanist's Helmet\" 4.",
-      "questName": "Восстановление порядка",
+      "questName": "Restoring Order",
       "command": "player.additem 01008BC3 [количество]",
       "questNameRu": "Восстановление порядка",
       "questOnly": true,
@@ -4729,7 +4751,8 @@
       "questCondition": "В финале победы над Механистом можно убить её и снять шлем с тела либо пощадить её. При мирном исходе поговори с ней после сцены — она отдаст шлем и броню.",
       "questSources": [
         "https://www.carls-fallout-4-guide.com/automatron/restoring-order-mechanist-options.php"
-      ]
+      ],
+      "questNameOriginal": "Restoring Order"
     },
     {
       "id": "pack-beanie-and-crow-mask",
@@ -6355,7 +6378,7 @@
       "dlc": true,
       "description": "Уникальный костюм Механиста. Получается после завершения сюжетной линии Automatron.",
       "questReward": true,
-      "questName": "Восстановление порядка",
+      "questName": "Restoring Order",
       "specialEffect": "Снижает получаемый урон от роботов на 15%.",
       "imageQuery": "Mechanist's Armor Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/automatron",
@@ -6371,7 +6394,8 @@
       "questCondition": "В финале убей Механиста и сними костюм с её тела или пощади её и поговори после боя — она вручит костюм. Если пощадить, броня и шлем выдаются без убийства.",
       "questSources": [
         "https://www.carls-fallout-4-guide.com/automatron/restoring-order-mechanist-options.php"
-      ]
+      ],
+      "questNameOriginal": "Restoring Order"
     },
     {
       "id": "acadia-shield",
@@ -6380,7 +6404,7 @@
       "dlc": true,
       "description": "Уникальная нагрудная броня А́кадии. Награда за сохранение секрета Димы в Far Harbor.",
       "questReward": true,
-      "questName": "Такова жизнь",
+      "questName": "The Way Life Should Be",
       "imageQuery": "Acadia's Shield Fallout 4",
       "sourceUrl": "https://gameranx.com/features/id/55286/article/fallout-4-dlc-item-console-codes-weapons-armor-cheats/",
       "stats": {
@@ -6400,7 +6424,8 @@
       "questCondition": "Чтобы получить «Щит Акадии», согласись сохранить секрет Димы и поддержать его план. Дима выдаёт щит как награду за завершение «Такова жизнь». Если раскрыть секрет Фар-Харбору или отказаться помогать Диме, награды не будет.",
       "questSources": [
         "https://gameranx.com/features/id/53967/article/fallout-4-far-harbor-all-new-apparel-armor-locations-guide/"
-      ]
+      ],
+      "questNameOriginal": "The Way Life Should Be"
     },
     {
       "id": "atoms-bulwark",
@@ -6424,7 +6449,8 @@
       "questCondition": "Заверши план мирной замены Тектуса и вернись в Ядро после обращения нового конфессора к общине. Поговори с Верховным конфессором Тектусом/его преемником — «Оплот Атома» выдаётся за «Реформацию», а не за «Очищение земли».",
       "questSources": [
         "https://gameranx.com/features/id/53967/article/fallout-4-far-harbor-all-new-apparel-armor-locations-guide/"
-      ]
+      ],
+      "questNameOriginal": "Reformation"
     },
     {
       "id": "captains-hat",
@@ -6433,7 +6459,7 @@
       "dlc": true,
       "description": "Фуражка капитана, награда за задание Rite of Passage.",
       "questReward": true,
-      "questName": "Обряд посвящения",
+      "questName": "Rite of Passage",
       "imageQuery": "The Captain's Hat Fallout 4",
       "sourceUrl": "https://www.gamerguides.com/fallout-4/database/add-on-quests/far-harbor/rite-of-passage",
       "dlcName": "Far Harbor",
@@ -6448,7 +6474,8 @@
       "questCondition": "Отправляйся на Emmet's Causeway, бросай сырое мясо в воду, победи две волны болотников и королеву болотников. Вернись к Тедди и поговори с ним на церемонии — получишь «Кепку капитана».",
       "questSources": [
         "https://primagames.com/eguides/fallout-4-eguide/dlc-far-harbor/far-harbor-side-quests/rite-of-passage"
-      ]
+      ],
+      "questNameOriginal": "Rite of Passage"
     },
     {
       "id": "rescue-diver-suit",
@@ -6457,7 +6484,7 @@
       "dlc": true,
       "description": "Костюм для подводного исследования. Награда за задание The Changing Tide.",
       "questReward": true,
-      "questName": "Перемена течения",
+      "questName": "The Changing Tide",
       "specialEffect": "Позволяет дышать под водой.",
       "imageQuery": "Rescue Diver Suit Fallout 4",
       "sourceUrl": "https://www.gamerguides.com/fallout-4/database/add-on-quests/far-harbor/the-changing-tide",
@@ -6473,7 +6500,8 @@
       "questCondition": "Выполни поручения цепочки, включая зачистку Echo Lake Lumber, и вернись к Капитану Эйвери после урегулирования вопроса с поселением. Она выдаст костюм спасателя-ныряльщика, позволяющий дышать под водой.",
       "questSources": [
         "https://www.gamerguides.com/fallout-4/guide/dlc/far-harbor/rite-of-passage/rayburn-point"
-      ]
+      ],
+      "questNameOriginal": "The Changing Tide"
     },
     {
       "id": "marine-armor-chest-piece",
@@ -6482,7 +6510,7 @@
       "dlc": true,
       "description": "Нагрудная часть комплекта Marine Armor из Far Harbor. Базовый Form ID общий для нескольких вариантов комплекта.",
       "questReward": true,
-      "questName": "Лучше не вспоминать — тайники морской брони",
+      "questName": "Best Left Forgotten — Marine Armor Shipments",
       "imageQuery": "Marine Armor Chest Piece Fallout 4 Far Harbor",
       "sourceUrl": "https://www.gamepur.com/guides/how-to-get-the-marine-armor-set-in-fallout-4",
       "dlcName": "Far Harbor",
@@ -6497,7 +6525,8 @@
       "questCondition": "После пятого воспоминания появляется поручение о тайниках морской брони. Нагрудник находится в подводном грузовом контейнере юго-западнее Rayburn Point. Открой контейнер и забери часть комплекта.",
       "questSources": [
         "https://gameranx.com/features/id/54690/article/fallout-4-far-harbor-best-gear-guide-assault-marine-locations/"
-      ]
+      ],
+      "questNameOriginal": "Best Left Forgotten — Marine Armor Shipments"
     },
     {
       "id": "marine-armor-left-arm",
@@ -6506,7 +6535,7 @@
       "dlc": true,
       "description": "Левая рука комплекта Marine Armor из Far Harbor. Вариант брони зависит от найденного груза.",
       "questReward": true,
-      "questName": "Лучше не вспоминать — тайники морской брони",
+      "questName": "Best Left Forgotten — Marine Armor Shipments",
       "imageQuery": "Marine Armor Left Arm Fallout 4 Far Harbor",
       "sourceUrl": "https://www.gamepur.com/guides/how-to-get-the-marine-armor-set-in-fallout-4",
       "dlcName": "Far Harbor",
@@ -6521,7 +6550,8 @@
       "questCondition": "После пятого воспоминания появляется поручение о тайниках морской брони. Левая рука находится в затонувшем корабле восточнее Harbor Grand Hotel; контейнер под водой нужно открыть самостоятельно.",
       "questSources": [
         "https://gameranx.com/features/id/54690/article/fallout-4-far-harbor-best-gear-guide-assault-marine-locations/"
-      ]
+      ],
+      "questNameOriginal": "Best Left Forgotten — Marine Armor Shipments"
     },
     {
       "id": "marine-armor-right-arm",
@@ -6530,7 +6560,7 @@
       "dlc": true,
       "description": "Правая рука комплекта Marine Armor из Far Harbor. Вариант брони зависит от найденного груза.",
       "questReward": true,
-      "questName": "Лучше не вспоминать — тайники морской брони",
+      "questName": "Best Left Forgotten — Marine Armor Shipments",
       "imageQuery": "Marine Armor Right Arm Fallout 4 Far Harbor",
       "sourceUrl": "https://www.gamepur.com/guides/how-to-get-the-marine-armor-set-in-fallout-4",
       "dlcName": "Far Harbor",
@@ -6545,7 +6575,8 @@
       "questCondition": "После пятого воспоминания появляется поручение о тайниках морской брони. Правая рука находится в том же затонувшем корабле восточнее Harbor Grand Hotel, что и левая.",
       "questSources": [
         "https://gameranx.com/features/id/54690/article/fallout-4-far-harbor-best-gear-guide-assault-marine-locations/"
-      ]
+      ],
+      "questNameOriginal": "Best Left Forgotten — Marine Armor Shipments"
     },
     {
       "id": "marine-armor-left-leg",
@@ -6554,7 +6585,7 @@
       "dlc": true,
       "description": "Левая нога комплекта Marine Armor из Far Harbor. Вариант брони зависит от найденного груза.",
       "questReward": true,
-      "questName": "Лучше не вспоминать — тайники морской брони",
+      "questName": "Best Left Forgotten — Marine Armor Shipments",
       "imageQuery": "Marine Armor Left Leg Fallout 4 Far Harbor",
       "sourceUrl": "https://www.gamepur.com/guides/how-to-get-the-marine-armor-set-in-fallout-4",
       "dlcName": "Far Harbor",
@@ -6569,7 +6600,8 @@
       "questCondition": "После пятого воспоминания появляется поручение о тайниках морской брони. Левая нога находится в контейнере на затонувшем буксире западнее Haddock Cove.",
       "questSources": [
         "https://gameranx.com/features/id/54690/article/fallout-4-far-harbor-best-gear-guide-assault-marine-locations/"
-      ]
+      ],
+      "questNameOriginal": "Best Left Forgotten — Marine Armor Shipments"
     },
     {
       "id": "marine-armor-right-leg",
@@ -6578,7 +6610,7 @@
       "dlc": true,
       "description": "Правая нога комплекта Marine Armor из Far Harbor. Вариант брони зависит от найденного груза.",
       "questReward": true,
-      "questName": "Лучше не вспоминать — тайники морской брони",
+      "questName": "Best Left Forgotten — Marine Armor Shipments",
       "imageQuery": "Marine Armor Right Leg Fallout 4 Far Harbor",
       "sourceUrl": "https://www.gamepur.com/guides/how-to-get-the-marine-armor-set-in-fallout-4",
       "dlcName": "Far Harbor",
@@ -6593,7 +6625,8 @@
       "questCondition": "После пятого воспоминания появляется поручение о тайниках морской брони. Правая нога находится в том же контейнере на затонувшем буксире западнее Haddock Cove, что и левая.",
       "questSources": [
         "https://gameranx.com/features/id/54690/article/fallout-4-far-harbor-best-gear-guide-assault-marine-locations/"
-      ]
+      ],
+      "questNameOriginal": "Best Left Forgotten — Marine Armor Shipments"
     },
     {
       "id": "marine-wetsuit",
@@ -6618,7 +6651,7 @@
       "dlc": true,
       "description": "Одеяние Детей Атома. Выдаётся после ритуала вступления в их общину.",
       "questReward": true,
-      "questName": "Видения в тумане",
+      "questName": "Visions in the Fog",
       "imageQuery": "Robes of Atom's Devoted Fallout 4",
       "sourceUrl": "https://mmo4ever.com/fallout4/quests/visions-in-the-fog/",
       "dlcName": "Far Harbor",
@@ -6633,7 +6666,8 @@
       "questCondition": "Выпей воду из Источника Атома, следуй за видением до святилища, найди пароль «MOTHER», открой терминалом клетку и возьми икону. Вернись к Рихтеру, покажи икону и согласись вступить в общину — получишь «Одеяния преданного Атома».",
       "questSources": [
         "https://mmo4ever.com/fallout4/quests/visions-in-the-fog/"
-      ]
+      ],
+      "questNameOriginal": "Visions in the Fog"
     },
     {
       "id": "vault-88-jumpsuit",
@@ -6659,7 +6693,7 @@
       "dlc": false,
       "description": "Костюм Серебряного Плаща, используемый в одноимённой цепочке заданий.",
       "questReward": true,
-      "questName": "Серебряный Плащ",
+      "questName": "The Silver Shroud",
       "imageQuery": "Silver Shroud Costume Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/clothing",
       "command": "player.additem 0014E58B [количество]",
@@ -6669,7 +6703,8 @@
       "questCondition": "Костюм лежит на манекене на верхнем этаже Hubris Comics, в студийной зоне. Его можно подобрать до начала и без завершения задания; квест лишь добавляет особые реплики и дальнейшие улучшения костюма.",
       "questSources": [
         "https://www.gamepressure.com/fallout4/hubris-comics/z58337"
-      ]
+      ],
+      "questNameOriginal": "The Silver Shroud"
     },
     {
       "id": "silver-shroud-hat",
@@ -6679,7 +6714,7 @@
       "dlc": false,
       "description": "Шляпа Серебряного Плаща для тематического комплекта из задания.",
       "questReward": true,
-      "questName": "Серебряный Плащ",
+      "questName": "The Silver Shroud",
       "imageQuery": "Silver Shroud Hat Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/clothing",
       "command": "player.additem 0014E58E [количество]",
@@ -6689,7 +6724,8 @@
       "questCondition": "Шляпа лежит на манекене рядом с костюмом на верхнем этаже Hubris Comics. Её можно забрать независимо от завершения цепочки «Серебряный Плащ».",
       "questSources": [
         "https://www.gamepressure.com/fallout4/hubris-comics/z58337"
-      ]
+      ],
+      "questNameOriginal": "The Silver Shroud"
     }
   ],
   "ammo": [
