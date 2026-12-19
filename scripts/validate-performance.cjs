@@ -88,4 +88,19 @@ assert.ok(scale.includes('window.localStorage.setItem(KEY'), 'display scale pref
 assert.ok(scale.includes('const MIN = 0.90') && scale.includes('const MAX = 1.30'), 'display scale must have safe minimum and maximum bounds');
 assert.ok(readability.includes('zoom: var(--ui-scale, 1.05)'), 'whole interface must follow the selected display scale');
 
+const guideData = JSON.parse(read('data/guide-data.json'));
+const guideScript = read('assets/js/guide-catalogs.js');
+assert.ok(guideData.collectibles.length === 159, 'guide data must include 20 bobbleheads and 139 collectible journal/book/holotape entries');
+assert.ok(guideData.collectibles.filter(item => item.type === 'bobblehead').length === 20, 'all 20 bobbleheads must be represented');
+assert.ok(guideData.collectibles.filter(item => ['magazine','book','holotape'].includes(item.type)).length === 139, 'all 139 magazine, book and holotape records must be represented');
+assert.ok(guideData.companions.length === 17, 'companion catalog must include 17 profiles including DLC and custom Automatron');
+assert.ok(guideData.collectibles.every(item => item.name && item.location && item.access && item.map && item.source && (item.bonus || item.effect)), 'every collectible must have Russian-facing name, location, access, bonus and map information');
+assert.ok(guideData.collectibles.every(item => !item.itemId || /^[0-9A-F]{8}$/.test(item.itemId) || /^XX[0-9A-F]{6}$/.test(item.itemId)), 'collectible item codes must be full Form IDs or explicit DLC load-order placeholders');
+assert.ok(guideData.companions.every(item => item.name && item.location && item.access && item.likes?.length && item.dislikes?.length && item.affinity && item.perk && item.quest && item.map), 'every companion must have location, preferences, affinity, perk, quest and map');
+assert.ok(guideScript.includes('F4_RENDER_GUIDE_CATALOG') && guideScript.includes('collectibleDetail') && guideScript.includes('companionDetail'), 'new guide catalogs must render searchable list and full detail pages');
+assert.ok(html.includes('data-nav="collectibles"') && html.includes('data-nav="companions"'), 'new guide catalogs must be included in the main navigation');
+assert.ok(html.includes('assets/js/guide-catalogs.js'), 'guide catalog renderer must be included in the page');
+assert.ok(app.includes('GUIDE_DATA_URL') && app.includes("state.route.page === 'collectibles'"), 'app router must load guide data and route to new sections');
+
+
 console.log('PERFORMANCE_SMOKE_OK: shared data fetches, lazy source register, incremental catalog, debounced search, single-gate image loading, localization fallback, bounded database startup, show-all catalog, quest acquisition guides, regional map detail previews and interactive map filters, persistent display scaling and explicit weapon class mapping');
