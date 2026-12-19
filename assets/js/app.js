@@ -352,13 +352,13 @@ function renderDetail(type, id) {
   const questTag = item.questReward ? `<span class="item-flag">* КВЕСТОВЫЙ ПРЕДМЕТ</span>` : '';
   const description = item.description || 'Подробное описание для этой записи пока не добавлено.';
   const noStats = type !== 'ammo' && !statRows.length;
-  const imageName = item.imageQuery || item.name;
+  const imageName = item.name;
 
   app.innerHTML = `
     <div class="page-wrap">
       <div class="detail-topline"><a class="back-link" href="#${type}"><span>←</span> НАЗАД К СПИСКУ</a><span class="detail-kicker">${escapeHtml(type.toUpperCase())} / ${escapeHtml(dlcLabel(item))}</span></div>
       <div class="detail-layout">
-        <div class="detail-visual" data-image-name="${escapeHtml(imageName)}" data-image-type="${type}">
+        <div class="detail-visual" data-local-image-name="${escapeHtml(item.name)}" data-local-image-type="${type}" data-local-image-alt="${escapeHtml(item.name)}">
           <span class="detail-visual-label">ARCHIVE PREVIEW / ${escapeHtml(item.idLabel)}</span>
           <span class="art-fallback" aria-hidden="true">${iconFor(type)}</span>
           <span class="detail-visual-corner">COMMONWEALTH · 2287</span>
@@ -430,7 +430,7 @@ function createImageElement(src, alt, className) {
 function observeImages(root) {
   if (!root) return;
   if (state.imageObserver) state.imageObserver.disconnect();
-  const targets = root.querySelectorAll('[data-image-name]');
+  const targets = root.querySelectorAll('[data-local-image-name], [data-image-name]');
   if (!targets.length) return;
   if ('IntersectionObserver' in window) {
     state.imageObserver = new IntersectionObserver((entries, observer) => {
@@ -448,25 +448,34 @@ function observeImages(root) {
 }
 
 async function loadImageInto(container) {
-  const searchName = container.dataset.imageName;
-  const type = container.dataset.imageType || 'weapons';
-  if (!searchName || container.dataset.imageLoaded === 'yes') return;
+  const name = container.dataset.localImageName || container.dataset.imageName;
+  const type = container.dataset.localImageType || container.dataset.imageType || 'weapons';
+  if (!name || container.dataset.imageLoaded === 'yes') return;
   container.dataset.imageLoaded = 'yes';
-  const result = await getWikiImage(searchName, type);
+  const result = await getWikiImage(name, type);
   if (!result || !container.isConnected) return;
   const isDetail = container.classList.contains('detail-visual');
-  const img = createImageElement(result.url, container.dataset.imageAlt || searchName, isDetail ? 'detail-image' : '');
-  img.addEventListener('load', () => container.classList.add('has-image'), { once: true });
-  container.appendChild(img);
-  // Подпись даёт источник изображения и открывает страницу файла в вики.
-  if (isDetail) {
-    const link = document.createElement('a');
-    link.href = result.pageUrl;
-    link.target = '_blank';
-    link.rel = 'noopener noreferrer';
-    link.className = 'detail-visual-corner';
-    link.textContent = 'FALLOUT WIKI ↗';
-    container.querySelector('.detail-visual-corner')?.replaceWith(link);
+  const candidates = (result.candidates || [result.url]).filter(Boolean);
+  for (const src of candidates) {
+    const img = createImageElement(src, container.dataset.localImageAlt || container.dataset.imageAlt || name, isDetail ? 'detail-image' : '');
+    container.appendChild(img);
+    try {
+      await img.decode();
+      if (!img.naturalWidth || !img.naturalHeight) throw new Error('Image has empty dimensions');
+      container.classList.add('has-image');
+      if (isDetail && result.pageUrl) {
+        const link = document.createElement('a');
+        link.href = result.pageUrl;
+        link.target = '_blank';
+        link.rel = 'noopener noreferrer';
+        link.className = 'detail-visual-corner';
+        link.textContent = 'ИСТОЧНИК ИЗОБРАЖЕНИЯ ↗';
+        container.querySelector('.detail-visual-corner')?.replaceWith(link);
+      }
+      return;
+    } catch (error) {
+      img.remove();
+    }
   }
 }
 
