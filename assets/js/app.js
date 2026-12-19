@@ -1,6 +1,6 @@
 'use strict';
 
-const DATA_URL = './data/db.json.gz';
+const DATA_URL = './data/db.json';
 const WIKI_API = 'https://fallout.wiki/api.php';
 const PAGE_SIZE = 24;
 
@@ -136,6 +136,7 @@ function commandHelp(item) {
 }
 
 function dlcLabel(item) {
+  if (window.F4_TRANSLATE_DLC_ITEM) return window.F4_TRANSLATE_DLC_ITEM(item);
   if (item.contentType) return item.contentType;
   return item.dlcName || (item.dlc ? 'DLC' : 'BASE GAME');
 }
@@ -506,14 +507,8 @@ async function init() {
   try {
     const response = await fetch(DATA_URL, { cache: 'no-store' });
     if (!response.ok) throw new Error(`Не удалось загрузить базу: ${response.status}`);
-    if (!('DecompressionStream' in window)) {
-      throw new Error('Браузер не поддерживает распаковку gzip. Открой сайт в актуальной версии Chrome, Firefox, Edge или Safari.');
-    }
-    // Сжатая JSON-база уменьшает объём загрузки; GitHub Pages отдаёт .gz как обычный файл.
-    const compressed = await response.arrayBuffer();
-    const decompressedStream = new Blob([compressed]).stream().pipeThrough(new DecompressionStream('gzip'));
-    const jsonText = await new Response(decompressedStream).text();
-    state.db = JSON.parse(jsonText);
+    // Загружаем обычный JSON: не требуем gzip API и не зависим от MIME-настроек хостинга.
+    state.db = await response.json();
     if (!state.db || !Array.isArray(state.db.weapons) || !Array.isArray(state.db.armor) || !Array.isArray(state.db.ammo)) {
       throw new Error('Структура data/db.json повреждена.');
     }
