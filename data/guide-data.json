@@ -4548,10 +4548,12 @@
       "region": "commonwealth",
       "map": {
         "region": "commonwealth",
+        "x": 60,
+        "y": 55,
         "label": "Боевая зона",
-        "pin": false,
-        "precision": "без координат",
-        "note": "Место находки указано в описании. Точная метка на схематичной карте для этой точки не подтверждена."
+        "pin": true,
+        "precision": "приблизительная",
+        "note": "Ориентировочная отметка района; точное положение персонажа внутри здания не обозначается."
       },
       "source": "https://www.carls-fallout-4-guide.com/companions/perks-likes-dislikes.php"
     },
@@ -4654,10 +4656,12 @@
       "region": "commonwealth",
       "map": {
         "region": "commonwealth",
+        "x": 43,
+        "y": 50,
         "label": "Полицейский участок Кембриджа",
-        "pin": false,
-        "precision": "без координат",
-        "note": "Место находки указано в описании. Точная метка на схематичной карте для этой точки не подтверждена."
+        "pin": true,
+        "precision": "приблизительная",
+        "note": "Ориентировочная отметка района; точное положение персонажа внутри здания не обозначается."
       },
       "source": "https://www.carls-fallout-4-guide.com/companions/perks-likes-dislikes.php"
     },
@@ -4689,10 +4693,12 @@
       "region": "commonwealth",
       "map": {
         "region": "commonwealth",
-        "label": "Штаб-квартира Подземки",
-        "pin": false,
-        "precision": "без координат",
-        "note": "Место находки указано в описании. Точная метка на схематичной карте для этой точки не подтверждена."
+        "x": 57,
+        "y": 53,
+        "label": "Старая северная церковь",
+        "pin": true,
+        "precision": "приблизительная",
+        "note": "Ориентировочная отметка района; точное положение персонажа внутри здания не обозначается."
       },
       "source": "https://www.carls-fallout-4-guide.com/companions/perks-likes-dislikes.php"
     },
