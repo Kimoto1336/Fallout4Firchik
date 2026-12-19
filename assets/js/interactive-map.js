@@ -13,6 +13,7 @@
   const displayName = (type, item) => (window.displayName && window.displayName(type, item))
     || (window.F4_TRANSLATE_NAME && window.F4_TRANSLATE_NAME(type, item))
     || item.name;
+  const requiresQuestProgress = (item) => Boolean(item.questReward || (item.questName && item.questOnly !== false));
 
   window.F4_RENDER_INTERACTIVE_MAP = (db, initialRegion) => {
     const root = document.getElementById('app');
@@ -70,8 +71,8 @@
         const map = item.locationMap;
         if (map.region !== filters.region) return false;
         if (filters.type !== 'all' && type !== filters.type) return false;
-        if (filters.acquisition === 'quest' && !(item.questName || item.questReward)) return false;
-        if (filters.acquisition === 'world' && ((item.questName || item.questReward) || map.pin === false)) return false;
+        if (filters.acquisition === 'quest' && !requiresQuestProgress(item)) return false;
+        if (filters.acquisition === 'world' && (requiresQuestProgress(item) || map.pin === false)) return false;
         if (filters.acquisition === 'dynamic' && map.pin !== false) return false;
         if (query) {
           const haystack = [item.name, displayName(type, item), item.description, item.questName, item.questNameRu, map.label, map.note, regionNames[map.region]].join(' ').toLocaleLowerCase('ru');
@@ -131,7 +132,7 @@
       resultsCount.textContent = items.length + ' / ' + regionTotal;
       resultsList.innerHTML = items.length ? items.map(({ type, item }) => {
         const map = item.locationMap;
-        const badge = map.pin === false ? 'ДИНАМИЧЕСКАЯ ТОЧКА' : (item.questName || item.questReward ? 'ЗАДАНИЕ / НАГРАДА' : 'НАХОДКА В МИРЕ');
+        const badge = map.pin === false ? 'ДИНАМИЧЕСКАЯ ТОЧКА' : (item.questName && item.questOnly === false ? 'ЗАДАНИЕ НЕ ОБЯЗАТЕЛЬНО' : (requiresQuestProgress(item) ? 'ЗАДАНИЕ / НАГРАДА' : 'НАХОДКА В МИРЕ'));
         const typeLabel = type === 'weapons' ? 'ОРУЖИЕ' : 'БРОНЯ';
         return '<a class="map-result-link" href="#' + type + '/' + encodeURIComponent(item.id) + '"><span class="map-result-title">' + escapeMapHtml(displayName(type, item)) + '</span><span class="map-result-meta"><span>' + typeLabel + '</span><span>' + escapeMapHtml(map.label || regionNames[map.region]) + '</span><span>' + badge + '</span></span></a>';
       }).join('') : '<div class="map-result-empty">Ничего не найдено. Сбрось фильтры или измени запрос.</div>';
