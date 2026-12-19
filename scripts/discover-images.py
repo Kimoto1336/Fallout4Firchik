@@ -204,7 +204,7 @@ session = requests.Session()
 session.headers.update({"User-Agent": USER_AGENT, "Accept": "application/json"})
 
 def norm(value: str) -> str:
-    value = re.sub(r"([a-z])([A-Z])", r"\\1 \\2", str(value or ""))
+    value = re.sub(r"([a-z])([A-Z])", r"\1 \2", str(value or ""))
     value = unicodedata.normalize("NFKD", value)
     value = "".join(ch for ch in value if not unicodedata.combining(ch))
     value = value.lower().replace("&", " and ")
@@ -275,7 +275,7 @@ def main() -> int:
         choices=[]
         aliases=ALIASES.get(row.get("name"),[])
         for title,info in files.items():
-            stem=re.sub(r"\\.[^.]+$","",title.split(":",1)[-1])
+            stem=re.sub(r"\.[^.]+$","",title.split(":",1)[-1])
             stem_norm=norm(stem)
             best=score_name(row["name"],stem)
             alias_hit=False
@@ -297,7 +297,7 @@ def main() -> int:
             counts["matched"]+=1
         else:
             counts["no-match"]+=1
-    MANIFEST.write_text(json.dumps(data,ensure_ascii=False,indent=2)+"\\n",encoding="utf-8")
+    MANIFEST.write_text(json.dumps(data,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print(f"WIKI_DISCOVERY matched={counts['matched']} unmatched={counts['no-match']} existing={counts['existing']}",flush=True)
     for kind in CATEGORIES:
         pending=[row["name"] for row in data["assets"] if row["type"]==kind and not row.get("local") and not row.get("sources")]
