@@ -41,6 +41,7 @@ GitHub Actions скачивает изображения из манифеста
 - `assets/js/card-image-fix.js` — размещение изображения в области иллюстрации карточки.
 - `assets/js/catalog-localization.js` — слой русских названий и загрузка манифеста локальных изображений.
 - `data/image-sources.json` — источники, локальные WebP-пути и метаданные картинок.
+- `scripts/discover-images.py` — поиск совпадающих изображений в медиакатегориях Fallout Wiki по английским названиям предметов.
 - `scripts/download-images.py` — скачивание и конвертация изображений в WebP (640 px, качество 78).
 - `scripts/verify-webp.py` — проверка локальных файлов WebP.
 - `assets/css/readability.css` — увеличенные размеры текста.
@@ -110,6 +111,8 @@ node scripts/validate-localization.cjs
 - [Gamer Guides — Cryo Cell icon](https://www.gamerguides.com/fallout-4/database/ammo/ammo/cryo-cell)
 - [Fallout Wiki — Disciples Metal Armor](https://fallout.wiki/wiki/Disciples_Metal_Armor)
 - [Fallout Wiki — Disciples Spiked Armor](https://fallout.wiki/wiki/Disciples_Spiked_Armor)
+- [Archives de Vault-Tec — Fallout 4 weapon artwork category (119 files)](https://fallout-wiki.com/Catégorie:Image_d'arme_de_Fallout_4)
+- [Archives de Vault-Tec — Fallout 4 armor and clothing artwork category (179 files)](https://fallout-wiki.com/Catégorie:Image_d'armure_et_vêtement_de_Fallout_4)
 - [Gamer Guides — Fallout 4 Fusion Core icon](https://www.gamerguides.com/fallout-4/database/ammo/ammo/fusion-core)
 - [Gamer Guides — Fallout 4 Mini Nuke icon](https://www.gamerguides.com/fallout-4/database/ammo/ammo/mini-nuke)
 - [GS11 — Raider Armor](https://gs11.ru/fallout-4/bronja-i-odezhda/rejderskaja-bronja)
