@@ -621,7 +621,7 @@ def separate_restricted_sources(rows: list[dict]) -> int:
 
         preserve_refs = [url for url in restricted if "gamerguides.com" in url.lower()]
         if preserve_refs:
-            row["source_reference_urls"] = sorted(set((row.get("source_reference_urls") or []) + preserve_refs))
+            row["source_reference_urls"] = sorted(set([url for url in (row.get("source_reference_urls") or []) if "gamersdecide.com" not in url.lower()] + preserve_refs))
         old_page = row.get("source_page")
         if old_page and "gamerguides.com" in old_page.lower():
             row["source_reference_pages"] = sorted(set((row.get("source_reference_pages") or []) + [old_page]))
@@ -633,7 +633,7 @@ def separate_restricted_sources(rows: list[dict]) -> int:
             for url in restricted if "gamersdecide.com" in url.lower()
         ]))
 
-        row["sources"] = [url for url in old_sources if "gamerguides.com" not in url.lower()]
+        row["sources"] = [url for url in old_sources if not any(domain in url.lower() for domain in ("gamerguides.com", "gamersdecide.com"))]
         old_local = row.get("local")
         if old_local and old_local.startswith("./assets/images/"):
             try:

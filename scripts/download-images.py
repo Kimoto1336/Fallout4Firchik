@@ -38,8 +38,9 @@ def import_one(row: dict) -> tuple[dict, str]:
     # Gamer Guides terms (updated 2026-07-05) prohibit systematic downloading/republication without written permission.
     prohibited = [url for url in sources if any(domain in url.lower() for domain in ("gamerguides.com", "gamersdecide.com"))]
     if prohibited:
-        row["source_reference_urls"] = sorted(set((row.get("source_reference_urls") or []) + prohibited))
-        sources = [url for url in sources if "gamerguides.com" not in url.lower()]
+        preserved = [url for url in prohibited if "gamerguides.com" in url.lower()]
+        row["source_reference_urls"] = sorted(set([url for url in (row.get("source_reference_urls") or []) if "gamersdecide.com" not in url.lower()] + preserved))
+        sources = [url for url in sources if not any(domain in url.lower() for domain in ("gamerguides.com", "gamersdecide.com"))]
         row["sources"] = sources
         old_local = row.get("local")
         if old_local and old_local.startswith("./assets/images/"):
