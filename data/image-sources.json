@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "description": "One row per Fallout 4 catalog record. Importer mirrors image sources into local WebP files.",
   "assets": [
     {
@@ -3187,5 +3187,6 @@
       "source_page": "https://steamcommunity.com/sharedfiles/filedetails/?id=555234708",
       "local": null
     }
-  ]
+  ],
+  "import_requested_at": "2026-12-19T11:50:00Z"
 }
