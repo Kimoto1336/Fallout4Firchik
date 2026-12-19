@@ -145,11 +145,17 @@
       "type": "weapons",
       "name": "Assault Rifle",
       "sources": [
-        "https://images.fallout.wiki/thumb/7/78/AssaultrifleFO4.png/1200px-AssaultrifleFO4.png"
+        "https://fallout-wiki.com/thumb.php?f=Fusil_d%27assaut_fo4.png&width=960"
       ],
-      "source_page": "https://fallout.wiki/wiki/Assault_Rifle_(Fallout_4)",
-      "local": null,
-      "download_error": "HTTPError: 403 Client Error: Forbidden for url: https://images.fallout.wiki/thumb/7/78/AssaultrifleFO4.png/1200px-AssaultrifleFO4.png"
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fusil_d%27assaut_fo4.png",
+      "local": "./assets/images/weapons/assault-rifle.webp",
+      "source_file": "Fichier:Fusil d'assaut fo4.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'arme de Fallout 4",
+      "width": 640,
+      "height": 267,
+      "bytes": 14410,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=Fusil_d%27assaut_fo4.png&width=960"
     },
     {
       "type": "weapons",
@@ -487,11 +493,17 @@
       "type": "weapons",
       "name": "Le Fusil Terribles",
       "sources": [
-        "https://img.eso-ui.com/thumb/5/58/Fallout_4_Le_Fusil_Terribles.webp/640px-Fallout_4_Le_Fusil_Terribles.webp"
+        "https://fallout-wiki.com/thumb.php?f=Combat_shotgun_fo4.png&width=960"
       ],
-      "source_page": "https://wiki.eso-ui.com/index.php/Fallout_4:Le_Fusil_Terribles",
-      "local": null,
-      "download_error": "HTTPError: 404 Client Error: Not Found for url: https://img.eso-ui.com/thumb/5/58/Fallout_4_Le_Fusil_Terribles.webp/640px-Fallout_4_Le_Fusil_Terribles.webp"
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Combat_shotgun_fo4.png",
+      "local": "./assets/images/weapons/le-fusil-terribles.webp",
+      "source_file": "Fichier:Combat shotgun fo4.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'arme de Fallout 4",
+      "width": 640,
+      "height": 161,
+      "bytes": 12312,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=Combat_shotgun_fo4.png&width=960"
     },
     {
       "type": "weapons",
@@ -856,9 +868,18 @@
     {
       "type": "weapons",
       "name": "Good Intentions",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/weapon",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/thumb.php?f=Fusiel_laser_Fo4.png&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fusiel_laser_Fo4.png",
+      "local": "./assets/images/weapons/good-intentions.webp",
+      "source_file": "Fichier:Fusiel laser Fo4.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'arme de Fallout 4",
+      "width": 640,
+      "height": 231,
+      "bytes": 24596,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=Fusiel_laser_Fo4.png&width=960"
     },
     {
       "type": "weapons",
@@ -970,21 +991,33 @@
       "type": "weapons",
       "name": "Experiment 18-A",
       "sources": [
-        "https://images.fallout.wiki/2/21/Fallout4_plasma_pistol.png"
+        "https://fallout-wiki.com/images/c/c1/Pistol_plasma_fo4.png"
       ],
-      "source_page": "https://fallout.wiki/wiki/Plasma_Gun_(Fallout_4)",
-      "local": null,
-      "download_error": "HTTPError: 403 Client Error: Forbidden for url: https://images.fallout.wiki/2/21/Fallout4_plasma_pistol.png"
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Pistol_plasma_fo4.png",
+      "local": "./assets/images/weapons/experiment-18-a.webp",
+      "source_file": "Fichier:Pistol plasma fo4.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'arme de Fallout 4",
+      "width": 640,
+      "height": 445,
+      "bytes": 27792,
+      "source_used": "https://fallout-wiki.com/images/c/c1/Pistol_plasma_fo4.png"
     },
     {
       "type": "weapons",
       "name": "Sentinel's Plasmacaster",
       "sources": [
-        "https://images.fallout.wiki/2/21/Fallout4_plasma_pistol.png"
+        "https://fallout-wiki.com/images/c/c1/Pistol_plasma_fo4.png"
       ],
-      "source_page": "https://fallout.wiki/wiki/Plasma_Gun_(Fallout_4)",
-      "local": null,
-      "download_error": "HTTPError: 403 Client Error: Forbidden for url: https://images.fallout.wiki/2/21/Fallout4_plasma_pistol.png"
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Pistol_plasma_fo4.png",
+      "local": "./assets/images/weapons/sentinel-s-plasmacaster.webp",
+      "source_file": "Fichier:Pistol plasma fo4.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'arme de Fallout 4",
+      "width": 640,
+      "height": 445,
+      "bytes": 27792,
+      "source_used": "https://fallout-wiki.com/images/c/c1/Pistol_plasma_fo4.png"
     },
     {
       "type": "weapons",
@@ -1081,21 +1114,33 @@
       "type": "weapons",
       "name": "Lorenzo's Artifact Gun",
       "sources": [
-        "https://images.fallout.wiki/f/f2/Gamma_gun_%28Fallout_4%29.png"
+        "https://fallout-wiki.com/thumb.php?f=Fallout4_Gamma_gun_.png&width=960"
       ],
-      "source_page": "https://fallout.wiki/wiki/Gamma_Gun_(Fallout_4)",
-      "local": null,
-      "download_error": "HTTPError: 403 Client Error: Forbidden for url: https://images.fallout.wiki/f/f2/Gamma_gun_%28Fallout_4%29.png"
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fallout4_Gamma_gun_.png",
+      "local": "./assets/images/weapons/lorenzo-s-artifact-gun.webp",
+      "source_file": "Fichier:Fallout4 Gamma gun .png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'arme de Fallout 4",
+      "width": 640,
+      "height": 518,
+      "bytes": 42326,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=Fallout4_Gamma_gun_.png&width=960"
     },
     {
       "type": "weapons",
       "name": "Zeta Gun",
       "sources": [
-        "https://images.fallout.wiki/f/f2/Gamma_gun_%28Fallout_4%29.png"
+        "https://fallout-wiki.com/thumb.php?f=Fallout4_Gamma_gun_.png&width=960"
       ],
-      "source_page": "https://fallout.wiki/wiki/Gamma_Gun_(Fallout_4)",
-      "local": null,
-      "download_error": "HTTPError: 403 Client Error: Forbidden for url: https://images.fallout.wiki/f/f2/Gamma_gun_%28Fallout_4%29.png"
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fallout4_Gamma_gun_.png",
+      "local": "./assets/images/weapons/zeta-gun.webp",
+      "source_file": "Fichier:Fallout4 Gamma gun .png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'arme de Fallout 4",
+      "width": 640,
+      "height": 518,
+      "bytes": 42326,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=Fallout4_Gamma_gun_.png&width=960"
     },
     {
       "type": "weapons",
@@ -1178,9 +1223,18 @@
     {
       "type": "weapons",
       "name": "Hallucigen Gas Grenade",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/weapon",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/6/61/HalluciGen_gas_grenade.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:HalluciGen_gas_grenade.png",
+      "local": "./assets/images/weapons/hallucigen-gas-grenade.webp",
+      "source_file": "Fichier:HalluciGen gas grenade.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'arme de Fallout 4",
+      "width": 564,
+      "height": 564,
+      "bytes": 11202,
+      "source_used": "https://fallout-wiki.com/images/6/61/HalluciGen_gas_grenade.png"
     },
     {
       "type": "weapons",
@@ -1270,16 +1324,34 @@
     {
       "type": "weapons",
       "name": "Nuka Cherry Grenade",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/weapon",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/f/f2/Fo4_Nuka_grenade.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_Nuka_grenade.png",
+      "local": "./assets/images/weapons/nuka-cherry-grenade.webp",
+      "source_file": "Fichier:Fo4 Nuka grenade.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'arme de Fallout 4",
+      "width": 640,
+      "height": 640,
+      "bytes": 25676,
+      "source_used": "https://fallout-wiki.com/images/f/f2/Fo4_Nuka_grenade.png"
     },
     {
       "type": "weapons",
       "name": "Nuka Quantum Grenade",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/weapon",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/f/f2/Fo4_Nuka_grenade.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_Nuka_grenade.png",
+      "local": "./assets/images/weapons/nuka-quantum-grenade.webp",
+      "source_file": "Fichier:Fo4 Nuka grenade.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'arme de Fallout 4",
+      "width": 640,
+      "height": 640,
+      "bytes": 25676,
+      "source_used": "https://fallout-wiki.com/images/f/f2/Fo4_Nuka_grenade.png"
     },
     {
       "type": "weapons",
@@ -1529,16 +1601,34 @@
     {
       "type": "weapons",
       "name": "Sword of Wonders",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/weapon",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/thumb.php?f=Chinese_officer_sword_%28FO4%29.png&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Chinese_officer_sword_%28FO4%29.png",
+      "local": "./assets/images/weapons/sword-of-wonders.webp",
+      "source_file": "Fichier:Chinese officer sword (FO4).png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'arme de Fallout 4",
+      "width": 640,
+      "height": 199,
+      "bytes": 8362,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=Chinese_officer_sword_%28FO4%29.png&width=960"
     },
     {
       "type": "weapons",
       "name": "Zao's Sword",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/weapon",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/thumb.php?f=Chinese_officer_sword_%28FO4%29.png&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Chinese_officer_sword_%28FO4%29.png",
+      "local": "./assets/images/weapons/zao-s-sword.webp",
+      "source_file": "Fichier:Chinese officer sword (FO4).png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'arme de Fallout 4",
+      "width": 640,
+      "height": 199,
+      "bytes": 8362,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=Chinese_officer_sword_%28FO4%29.png&width=960"
     },
     {
       "type": "weapons",
@@ -1559,23 +1649,50 @@
     {
       "type": "weapons",
       "name": "Pickman's Blade",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/weapon",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/thumb.php?f=Fallout4_Combat_knife.png&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fallout4_Combat_knife.png",
+      "local": "./assets/images/weapons/pickman-s-blade.webp",
+      "source_file": "Fichier:Fallout4 Combat knife.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'arme de Fallout 4",
+      "width": 640,
+      "height": 225,
+      "bytes": 8328,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=Fallout4_Combat_knife.png&width=960"
     },
     {
       "type": "weapons",
       "name": "Disciples Blade",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/weapon",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/e/ea/Eventreur.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Eventreur.png",
+      "local": "./assets/images/weapons/disciples-blade.webp",
+      "source_file": "Fichier:Eventreur.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'arme de Fallout 4",
+      "width": 640,
+      "height": 230,
+      "bytes": 27008,
+      "source_used": "https://fallout-wiki.com/images/e/ea/Eventreur.png"
     },
     {
       "type": "weapons",
       "name": "Throatslicer",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/weapon",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/e/ea/Eventreur.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Eventreur.png",
+      "local": "./assets/images/weapons/throatslicer.webp",
+      "source_file": "Fichier:Eventreur.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'arme de Fallout 4",
+      "width": 640,
+      "height": 230,
+      "bytes": 27008,
+      "source_used": "https://fallout-wiki.com/images/e/ea/Eventreur.png"
     },
     {
       "type": "weapons",
@@ -1742,16 +1859,34 @@
     {
       "type": "weapons",
       "name": "Cito's Shiny Slugger",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/weapon",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/thumb.php?f=Batte_de_baseball_fo4.png&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Batte_de_baseball_fo4.png",
+      "local": "./assets/images/weapons/cito-s-shiny-slugger.webp",
+      "source_file": "Fichier:Batte de baseball fo4.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'arme de Fallout 4",
+      "width": 640,
+      "height": 160,
+      "bytes": 8160,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=Batte_de_baseball_fo4.png&width=960"
     },
     {
       "type": "weapons",
       "name": "Fencebuster",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/weapon",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/thumb.php?f=Batte_de_baseball_fo4.png&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Batte_de_baseball_fo4.png",
+      "local": "./assets/images/weapons/fencebuster.webp",
+      "source_file": "Fichier:Batte de baseball fo4.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'arme de Fallout 4",
+      "width": 640,
+      "height": 160,
+      "bytes": 8160,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=Batte_de_baseball_fo4.png&width=960"
     },
     {
       "type": "weapons",
@@ -1785,9 +1920,18 @@
     {
       "type": "weapons",
       "name": "Commie Whacker",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/weapon",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/thumb.php?f=Board.png&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Board.png",
+      "local": "./assets/images/weapons/commie-whacker.webp",
+      "source_file": "Fichier:Board.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'arme de Fallout 4",
+      "width": 640,
+      "height": 137,
+      "bytes": 5780,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=Board.png&width=960"
     },
     {
       "type": "weapons",
@@ -1824,9 +1968,18 @@
     {
       "type": "weapons",
       "name": "Big Jim",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/weapon",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/thumb.php?f=Fallout4_Pipe_wrench.png&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fallout4_Pipe_wrench.png",
+      "local": "./assets/images/weapons/big-jim.webp",
+      "source_file": "Fichier:Fallout4 Pipe wrench.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'arme de Fallout 4",
+      "width": 640,
+      "height": 201,
+      "bytes": 13764,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=Fallout4_Pipe_wrench.png&width=960"
     },
     {
       "type": "weapons",
@@ -1847,16 +2000,34 @@
     {
       "type": "weapons",
       "name": "Bloodletter",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/weapon",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/thumb.php?f=Pole_hook.png&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Pole_hook.png",
+      "local": "./assets/images/weapons/bloodletter.webp",
+      "source_file": "Fichier:Pole hook.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'arme de Fallout 4",
+      "width": 640,
+      "height": 563,
+      "bytes": 11330,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=Pole_hook.png&width=960"
     },
     {
       "type": "weapons",
       "name": "The Fish Catcher",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/weapon",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/thumb.php?f=Pole_hook.png&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Pole_hook.png",
+      "local": "./assets/images/weapons/the-fish-catcher.webp",
+      "source_file": "Fichier:Pole hook.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'arme de Fallout 4",
+      "width": 640,
+      "height": 563,
+      "bytes": 11330,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=Pole_hook.png&width=960"
     },
     {
       "type": "weapons",
@@ -1941,9 +2112,18 @@
     {
       "type": "weapons",
       "name": "Atom's Judgement",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/weapon",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/thumb.php?f=Atoms_Judgement.png&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Atoms_Judgement.png",
+      "local": "./assets/images/weapons/atom-s-judgement.webp",
+      "source_file": "Fichier:Atoms Judgement.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'arme de Fallout 4",
+      "width": 640,
+      "height": 449,
+      "bytes": 25202,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=Atoms_Judgement.png&width=960"
     },
     {
       "type": "weapons",
@@ -2054,9 +2234,18 @@
     {
       "type": "weapons",
       "name": "Butcher's Hook",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/weapon",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/thumb.php?f=Meat_hook.png&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Meat_hook.png",
+      "local": "./assets/images/weapons/butcher-s-hook.webp",
+      "source_file": "Fichier:Meat hook.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'arme de Fallout 4",
+      "width": 640,
+      "height": 358,
+      "bytes": 18298,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=Meat_hook.png&width=960"
     },
     {
       "type": "weapons",
@@ -2109,30 +2298,66 @@
     {
       "type": "armor",
       "name": "Raider Left Arm",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/thumb.php?f=FO4-nate-raider.jpg&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:FO4-nate-raider.jpg",
+      "local": "./assets/images/armor/raider-left-arm.webp",
+      "source_file": "Fichier:FO4-nate-raider.jpg",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 640,
+      "height": 360,
+      "bytes": 60682,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=FO4-nate-raider.jpg&width=960"
     },
     {
       "type": "armor",
       "name": "Raider Right Arm",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/thumb.php?f=FO4-nate-raider.jpg&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:FO4-nate-raider.jpg",
+      "local": "./assets/images/armor/raider-right-arm.webp",
+      "source_file": "Fichier:FO4-nate-raider.jpg",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 640,
+      "height": 360,
+      "bytes": 60682,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=FO4-nate-raider.jpg&width=960"
     },
     {
       "type": "armor",
       "name": "Raider Left Leg",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/thumb.php?f=FO4-nate-raider.jpg&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:FO4-nate-raider.jpg",
+      "local": "./assets/images/armor/raider-left-leg.webp",
+      "source_file": "Fichier:FO4-nate-raider.jpg",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 640,
+      "height": 360,
+      "bytes": 60682,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=FO4-nate-raider.jpg&width=960"
     },
     {
       "type": "armor",
       "name": "Raider Right Leg",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/thumb.php?f=FO4-nate-raider.jpg&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:FO4-nate-raider.jpg",
+      "local": "./assets/images/armor/raider-right-leg.webp",
+      "source_file": "Fichier:FO4-nate-raider.jpg",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 640,
+      "height": 360,
+      "bytes": 60682,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=FO4-nate-raider.jpg&width=960"
     },
     {
       "type": "armor",
@@ -2153,30 +2378,66 @@
     {
       "type": "armor",
       "name": "Leather Left Arm",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/thumb.php?f=FO4-nate-leather.jpg&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:FO4-nate-leather.jpg",
+      "local": "./assets/images/armor/leather-left-arm.webp",
+      "source_file": "Fichier:FO4-nate-leather.jpg",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 640,
+      "height": 360,
+      "bytes": 58972,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=FO4-nate-leather.jpg&width=960"
     },
     {
       "type": "armor",
       "name": "Leather Right Arm",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/thumb.php?f=FO4-nate-leather.jpg&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:FO4-nate-leather.jpg",
+      "local": "./assets/images/armor/leather-right-arm.webp",
+      "source_file": "Fichier:FO4-nate-leather.jpg",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 640,
+      "height": 360,
+      "bytes": 58972,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=FO4-nate-leather.jpg&width=960"
     },
     {
       "type": "armor",
       "name": "Leather Left Leg",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/thumb.php?f=FO4-nate-leather.jpg&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:FO4-nate-leather.jpg",
+      "local": "./assets/images/armor/leather-left-leg.webp",
+      "source_file": "Fichier:FO4-nate-leather.jpg",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 640,
+      "height": 360,
+      "bytes": 58972,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=FO4-nate-leather.jpg&width=960"
     },
     {
       "type": "armor",
       "name": "Leather Right Leg",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/thumb.php?f=FO4-nate-leather.jpg&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:FO4-nate-leather.jpg",
+      "local": "./assets/images/armor/leather-right-leg.webp",
+      "source_file": "Fichier:FO4-nate-leather.jpg",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 640,
+      "height": 360,
+      "bytes": 58972,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=FO4-nate-leather.jpg&width=960"
     },
     {
       "type": "armor",
@@ -2197,30 +2458,66 @@
     {
       "type": "armor",
       "name": "Metal Left Arm",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/thumb.php?f=FO4-nate-metal.jpg&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:FO4-nate-metal.jpg",
+      "local": "./assets/images/armor/metal-left-arm.webp",
+      "source_file": "Fichier:FO4-nate-metal.jpg",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 640,
+      "height": 360,
+      "bytes": 59794,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=FO4-nate-metal.jpg&width=960"
     },
     {
       "type": "armor",
       "name": "Metal Right Arm",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/thumb.php?f=FO4-nate-metal.jpg&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:FO4-nate-metal.jpg",
+      "local": "./assets/images/armor/metal-right-arm.webp",
+      "source_file": "Fichier:FO4-nate-metal.jpg",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 640,
+      "height": 360,
+      "bytes": 59794,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=FO4-nate-metal.jpg&width=960"
     },
     {
       "type": "armor",
       "name": "Metal Left Leg",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/thumb.php?f=FO4-nate-metal.jpg&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:FO4-nate-metal.jpg",
+      "local": "./assets/images/armor/metal-left-leg.webp",
+      "source_file": "Fichier:FO4-nate-metal.jpg",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 640,
+      "height": 360,
+      "bytes": 59794,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=FO4-nate-metal.jpg&width=960"
     },
     {
       "type": "armor",
       "name": "Metal Right Leg",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/thumb.php?f=FO4-nate-metal.jpg&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:FO4-nate-metal.jpg",
+      "local": "./assets/images/armor/metal-right-leg.webp",
+      "source_file": "Fichier:FO4-nate-metal.jpg",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 640,
+      "height": 360,
+      "bytes": 59794,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=FO4-nate-metal.jpg&width=960"
     },
     {
       "type": "armor",
@@ -2241,30 +2538,66 @@
     {
       "type": "armor",
       "name": "Combat Armor Left Arm",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/thumb.php?f=FO4-nate-combat.jpg&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:FO4-nate-combat.jpg",
+      "local": "./assets/images/armor/combat-armor-left-arm.webp",
+      "source_file": "Fichier:FO4-nate-combat.jpg",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 640,
+      "height": 360,
+      "bytes": 58644,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=FO4-nate-combat.jpg&width=960"
     },
     {
       "type": "armor",
       "name": "Combat Armor Right Arm",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/thumb.php?f=FO4-nate-combat.jpg&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:FO4-nate-combat.jpg",
+      "local": "./assets/images/armor/combat-armor-right-arm.webp",
+      "source_file": "Fichier:FO4-nate-combat.jpg",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 640,
+      "height": 360,
+      "bytes": 58644,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=FO4-nate-combat.jpg&width=960"
     },
     {
       "type": "armor",
       "name": "Combat Armor Left Leg",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/thumb.php?f=FO4-nate-combat.jpg&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:FO4-nate-combat.jpg",
+      "local": "./assets/images/armor/combat-armor-left-leg.webp",
+      "source_file": "Fichier:FO4-nate-combat.jpg",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 640,
+      "height": 360,
+      "bytes": 58644,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=FO4-nate-combat.jpg&width=960"
     },
     {
       "type": "armor",
       "name": "Combat Armor Right Leg",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/thumb.php?f=FO4-nate-combat.jpg&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:FO4-nate-combat.jpg",
+      "local": "./assets/images/armor/combat-armor-right-leg.webp",
+      "source_file": "Fichier:FO4-nate-combat.jpg",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 640,
+      "height": 360,
+      "bytes": 58644,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=FO4-nate-combat.jpg&width=960"
     },
     {
       "type": "armor",
@@ -2285,30 +2618,66 @@
     {
       "type": "armor",
       "name": "Synth Left Arm",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/thumb.php?f=FO4-nate-synth.jpg&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:FO4-nate-synth.jpg",
+      "local": "./assets/images/armor/synth-left-arm.webp",
+      "source_file": "Fichier:FO4-nate-synth.jpg",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 640,
+      "height": 360,
+      "bytes": 59080,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=FO4-nate-synth.jpg&width=960"
     },
     {
       "type": "armor",
       "name": "Synth Right Arm",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/thumb.php?f=FO4-nate-synth.jpg&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:FO4-nate-synth.jpg",
+      "local": "./assets/images/armor/synth-right-arm.webp",
+      "source_file": "Fichier:FO4-nate-synth.jpg",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 640,
+      "height": 360,
+      "bytes": 59080,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=FO4-nate-synth.jpg&width=960"
     },
     {
       "type": "armor",
       "name": "Synth Left Leg",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/thumb.php?f=FO4-nate-synth.jpg&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:FO4-nate-synth.jpg",
+      "local": "./assets/images/armor/synth-left-leg.webp",
+      "source_file": "Fichier:FO4-nate-synth.jpg",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 640,
+      "height": 360,
+      "bytes": 59080,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=FO4-nate-synth.jpg&width=960"
     },
     {
       "type": "armor",
       "name": "Synth Right Leg",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/thumb.php?f=FO4-nate-synth.jpg&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:FO4-nate-synth.jpg",
+      "local": "./assets/images/armor/synth-right-leg.webp",
+      "source_file": "Fichier:FO4-nate-synth.jpg",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 640,
+      "height": 360,
+      "bytes": 59080,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=FO4-nate-synth.jpg&width=960"
     },
     {
       "type": "armor",
@@ -2345,9 +2714,18 @@
     {
       "type": "armor",
       "name": "DC Guard Umpire's Pads",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/thumb.php?f=FO4-nate-dc-full.jpg&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:FO4-nate-dc-full.jpg",
+      "local": "./assets/images/armor/dc-guard-umpire-s-pads.webp",
+      "source_file": "Fichier:FO4-nate-dc-full.jpg",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 640,
+      "height": 360,
+      "bytes": 43890,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=FO4-nate-dc-full.jpg&width=960"
     },
     {
       "type": "armor",
@@ -2384,16 +2762,34 @@
     {
       "type": "armor",
       "name": "DC Guard Left Shoulder",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/thumb.php?f=FO4-nate-dc-shoulder.jpg&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:FO4-nate-dc-shoulder.jpg",
+      "local": "./assets/images/armor/dc-guard-left-shoulder.webp",
+      "source_file": "Fichier:FO4-nate-dc-shoulder.jpg",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 640,
+      "height": 360,
+      "bytes": 44066,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=FO4-nate-dc-shoulder.jpg&width=960"
     },
     {
       "type": "armor",
       "name": "DC Guard Right Shoulder",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/thumb.php?f=FO4-nate-dc-shoulder.jpg&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:FO4-nate-dc-shoulder.jpg",
+      "local": "./assets/images/armor/dc-guard-right-shoulder.webp",
+      "source_file": "Fichier:FO4-nate-dc-shoulder.jpg",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 640,
+      "height": 360,
+      "bytes": 44066,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=FO4-nate-dc-shoulder.jpg&width=960"
     },
     {
       "type": "armor",
@@ -2510,72 +2906,162 @@
     {
       "type": "armor",
       "name": "Robot Chest Piece",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/thumb.php?f=Robot_armor3.png&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Robot_armor3.png",
+      "local": "./assets/images/armor/robot-chest-piece.webp",
+      "source_file": "Fichier:Robot armor3.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 640,
+      "height": 360,
+      "bytes": 52808,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=Robot_armor3.png&width=960"
     },
     {
       "type": "armor",
       "name": "Robot Left Arm",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/thumb.php?f=Robot_armor3.png&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Robot_armor3.png",
+      "local": "./assets/images/armor/robot-left-arm.webp",
+      "source_file": "Fichier:Robot armor3.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 640,
+      "height": 360,
+      "bytes": 52808,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=Robot_armor3.png&width=960"
     },
     {
       "type": "armor",
       "name": "Robot Right Arm",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/thumb.php?f=Robot_armor3.png&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Robot_armor3.png",
+      "local": "./assets/images/armor/robot-right-arm.webp",
+      "source_file": "Fichier:Robot armor3.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 640,
+      "height": 360,
+      "bytes": 52808,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=Robot_armor3.png&width=960"
     },
     {
       "type": "armor",
       "name": "Robot Left Leg",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/thumb.php?f=Robot_armor3.png&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Robot_armor3.png",
+      "local": "./assets/images/armor/robot-left-leg.webp",
+      "source_file": "Fichier:Robot armor3.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 640,
+      "height": 360,
+      "bytes": 52808,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=Robot_armor3.png&width=960"
     },
     {
       "type": "armor",
       "name": "Robot Right Leg",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/thumb.php?f=Robot_armor3.png&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Robot_armor3.png",
+      "local": "./assets/images/armor/robot-right-leg.webp",
+      "source_file": "Fichier:Robot armor3.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 640,
+      "height": 360,
+      "bytes": 52808,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=Robot_armor3.png&width=960"
     },
     {
       "type": "armor",
       "name": "Trapper Chest Piece",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/4/4a/Trapper_Armor.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Trapper_Armor.png",
+      "local": "./assets/images/armor/trapper-chest-piece.webp",
+      "source_file": "Fichier:Trapper Armor.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 503,
+      "height": 640,
+      "bytes": 65464,
+      "source_used": "https://fallout-wiki.com/images/4/4a/Trapper_Armor.png"
     },
     {
       "type": "armor",
       "name": "Trapper Left Arm",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/4/4a/Trapper_Armor.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Trapper_Armor.png",
+      "local": "./assets/images/armor/trapper-left-arm.webp",
+      "source_file": "Fichier:Trapper Armor.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 503,
+      "height": 640,
+      "bytes": 65464,
+      "source_used": "https://fallout-wiki.com/images/4/4a/Trapper_Armor.png"
     },
     {
       "type": "armor",
       "name": "Trapper Right Arm",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/4/4a/Trapper_Armor.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Trapper_Armor.png",
+      "local": "./assets/images/armor/trapper-right-arm.webp",
+      "source_file": "Fichier:Trapper Armor.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 503,
+      "height": 640,
+      "bytes": 65464,
+      "source_used": "https://fallout-wiki.com/images/4/4a/Trapper_Armor.png"
     },
     {
       "type": "armor",
       "name": "Trapper Left Leg",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/4/4a/Trapper_Armor.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Trapper_Armor.png",
+      "local": "./assets/images/armor/trapper-left-leg.webp",
+      "source_file": "Fichier:Trapper Armor.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 503,
+      "height": 640,
+      "bytes": 65464,
+      "source_used": "https://fallout-wiki.com/images/4/4a/Trapper_Armor.png"
     },
     {
       "type": "armor",
       "name": "Trapper Right Leg",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/4/4a/Trapper_Armor.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Trapper_Armor.png",
+      "local": "./assets/images/armor/trapper-right-leg.webp",
+      "source_file": "Fichier:Trapper Armor.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 503,
+      "height": 640,
+      "bytes": 65464,
+      "source_used": "https://fallout-wiki.com/images/4/4a/Trapper_Armor.png"
     },
     {
       "type": "armor",
@@ -2603,9 +3089,18 @@
     {
       "type": "armor",
       "name": "Disciples Metal Chest Piece",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/6/6f/Fo4DisciplesMetalArmor_wHelmTornShJeans.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fo4DisciplesMetalArmor_wHelmTornShJeans.png",
+      "local": "./assets/images/armor/disciples-metal-chest-piece.webp",
+      "source_file": "Fichier:Fo4DisciplesMetalArmor wHelmTornShJeans.png",
+      "source_match_score": 0.802,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 446,
+      "height": 640,
+      "bytes": 39822,
+      "source_used": "https://fallout-wiki.com/images/6/6f/Fo4DisciplesMetalArmor_wHelmTornShJeans.png"
     },
     {
       "type": "armor",
@@ -2626,114 +3121,258 @@
     {
       "type": "armor",
       "name": "Disciples Metal Left Arm",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/6/6f/Fo4DisciplesMetalArmor_wHelmTornShJeans.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fo4DisciplesMetalArmor_wHelmTornShJeans.png",
+      "local": "./assets/images/armor/disciples-metal-left-arm.webp",
+      "source_file": "Fichier:Fo4DisciplesMetalArmor wHelmTornShJeans.png",
+      "source_match_score": 0.802,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 446,
+      "height": 640,
+      "bytes": 39822,
+      "source_used": "https://fallout-wiki.com/images/6/6f/Fo4DisciplesMetalArmor_wHelmTornShJeans.png"
     },
     {
       "type": "armor",
       "name": "Disciples Metal Right Arm",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/6/6f/Fo4DisciplesMetalArmor_wHelmTornShJeans.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fo4DisciplesMetalArmor_wHelmTornShJeans.png",
+      "local": "./assets/images/armor/disciples-metal-right-arm.webp",
+      "source_file": "Fichier:Fo4DisciplesMetalArmor wHelmTornShJeans.png",
+      "source_match_score": 0.802,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 446,
+      "height": 640,
+      "bytes": 39822,
+      "source_used": "https://fallout-wiki.com/images/6/6f/Fo4DisciplesMetalArmor_wHelmTornShJeans.png"
     },
     {
       "type": "armor",
       "name": "Disciples Spiked Left Arm",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/5/5c/Fo4DisciplesSpikedArmor_wTornShJeans.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fo4DisciplesSpikedArmor_wTornShJeans.png",
+      "local": "./assets/images/armor/disciples-spiked-left-arm.webp",
+      "source_file": "Fichier:Fo4DisciplesSpikedArmor wTornShJeans.png",
+      "source_match_score": 0.777,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 446,
+      "height": 640,
+      "bytes": 39878,
+      "source_used": "https://fallout-wiki.com/images/5/5c/Fo4DisciplesSpikedArmor_wTornShJeans.png"
     },
     {
       "type": "armor",
       "name": "Disciples Spiked Right Arm",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/5/5c/Fo4DisciplesSpikedArmor_wTornShJeans.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fo4DisciplesSpikedArmor_wTornShJeans.png",
+      "local": "./assets/images/armor/disciples-spiked-right-arm.webp",
+      "source_file": "Fichier:Fo4DisciplesSpikedArmor wTornShJeans.png",
+      "source_match_score": 0.777,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 446,
+      "height": 640,
+      "bytes": 39878,
+      "source_used": "https://fallout-wiki.com/images/5/5c/Fo4DisciplesSpikedArmor_wTornShJeans.png"
     },
     {
       "type": "armor",
       "name": "Disciples Strapped Left Arm",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/2/2c/FO4_Armure_sangl%C3%A9e_des_Disciples.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:FO4_Armure_sangl%C3%A9e_des_Disciples.png",
+      "local": "./assets/images/armor/disciples-strapped-left-arm.webp",
+      "source_file": "Fichier:FO4 Armure sanglée des Disciples.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 446,
+      "height": 640,
+      "bytes": 41322,
+      "source_used": "https://fallout-wiki.com/images/2/2c/FO4_Armure_sangl%C3%A9e_des_Disciples.png"
     },
     {
       "type": "armor",
       "name": "Disciples Strapped Right Arm",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/2/2c/FO4_Armure_sangl%C3%A9e_des_Disciples.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:FO4_Armure_sangl%C3%A9e_des_Disciples.png",
+      "local": "./assets/images/armor/disciples-strapped-right-arm.webp",
+      "source_file": "Fichier:FO4 Armure sanglée des Disciples.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 446,
+      "height": 640,
+      "bytes": 41322,
+      "source_used": "https://fallout-wiki.com/images/2/2c/FO4_Armure_sangl%C3%A9e_des_Disciples.png"
     },
     {
       "type": "armor",
       "name": "Disciples Wrapped Left Arm",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/0/07/Fo4DisciplesWrappedArmor_wCowlTornShJeans.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fo4DisciplesWrappedArmor_wCowlTornShJeans.png",
+      "local": "./assets/images/armor/disciples-wrapped-left-arm.webp",
+      "source_file": "Fichier:Fo4DisciplesWrappedArmor wCowlTornShJeans.png",
+      "source_match_score": 0.802,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 446,
+      "height": 640,
+      "bytes": 38230,
+      "source_used": "https://fallout-wiki.com/images/0/07/Fo4DisciplesWrappedArmor_wCowlTornShJeans.png"
     },
     {
       "type": "armor",
       "name": "Disciples Wrapped Right Arm",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/0/07/Fo4DisciplesWrappedArmor_wCowlTornShJeans.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fo4DisciplesWrappedArmor_wCowlTornShJeans.png",
+      "local": "./assets/images/armor/disciples-wrapped-right-arm.webp",
+      "source_file": "Fichier:Fo4DisciplesWrappedArmor wCowlTornShJeans.png",
+      "source_match_score": 0.802,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 446,
+      "height": 640,
+      "bytes": 38230,
+      "source_used": "https://fallout-wiki.com/images/0/07/Fo4DisciplesWrappedArmor_wCowlTornShJeans.png"
     },
     {
       "type": "armor",
       "name": "Disciples Metal Left Leg",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/6/6f/Fo4DisciplesMetalArmor_wHelmTornShJeans.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fo4DisciplesMetalArmor_wHelmTornShJeans.png",
+      "local": "./assets/images/armor/disciples-metal-left-leg.webp",
+      "source_file": "Fichier:Fo4DisciplesMetalArmor wHelmTornShJeans.png",
+      "source_match_score": 0.802,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 446,
+      "height": 640,
+      "bytes": 39822,
+      "source_used": "https://fallout-wiki.com/images/6/6f/Fo4DisciplesMetalArmor_wHelmTornShJeans.png"
     },
     {
       "type": "armor",
       "name": "Disciples Metal Right Leg",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/6/6f/Fo4DisciplesMetalArmor_wHelmTornShJeans.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fo4DisciplesMetalArmor_wHelmTornShJeans.png",
+      "local": "./assets/images/armor/disciples-metal-right-leg.webp",
+      "source_file": "Fichier:Fo4DisciplesMetalArmor wHelmTornShJeans.png",
+      "source_match_score": 0.802,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 446,
+      "height": 640,
+      "bytes": 39822,
+      "source_used": "https://fallout-wiki.com/images/6/6f/Fo4DisciplesMetalArmor_wHelmTornShJeans.png"
     },
     {
       "type": "armor",
       "name": "Disciples Spiked Left Leg",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/5/5c/Fo4DisciplesSpikedArmor_wTornShJeans.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fo4DisciplesSpikedArmor_wTornShJeans.png",
+      "local": "./assets/images/armor/disciples-spiked-left-leg.webp",
+      "source_file": "Fichier:Fo4DisciplesSpikedArmor wTornShJeans.png",
+      "source_match_score": 0.777,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 446,
+      "height": 640,
+      "bytes": 39878,
+      "source_used": "https://fallout-wiki.com/images/5/5c/Fo4DisciplesSpikedArmor_wTornShJeans.png"
     },
     {
       "type": "armor",
       "name": "Disciples Spiked Right Leg",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/5/5c/Fo4DisciplesSpikedArmor_wTornShJeans.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fo4DisciplesSpikedArmor_wTornShJeans.png",
+      "local": "./assets/images/armor/disciples-spiked-right-leg.webp",
+      "source_file": "Fichier:Fo4DisciplesSpikedArmor wTornShJeans.png",
+      "source_match_score": 0.777,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 446,
+      "height": 640,
+      "bytes": 39878,
+      "source_used": "https://fallout-wiki.com/images/5/5c/Fo4DisciplesSpikedArmor_wTornShJeans.png"
     },
     {
       "type": "armor",
       "name": "Disciples Strapped Left Leg",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/2/2c/FO4_Armure_sangl%C3%A9e_des_Disciples.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:FO4_Armure_sangl%C3%A9e_des_Disciples.png",
+      "local": "./assets/images/armor/disciples-strapped-left-leg.webp",
+      "source_file": "Fichier:FO4 Armure sanglée des Disciples.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 446,
+      "height": 640,
+      "bytes": 41322,
+      "source_used": "https://fallout-wiki.com/images/2/2c/FO4_Armure_sangl%C3%A9e_des_Disciples.png"
     },
     {
       "type": "armor",
       "name": "Disciples Strapped Right Leg",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/2/2c/FO4_Armure_sangl%C3%A9e_des_Disciples.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:FO4_Armure_sangl%C3%A9e_des_Disciples.png",
+      "local": "./assets/images/armor/disciples-strapped-right-leg.webp",
+      "source_file": "Fichier:FO4 Armure sanglée des Disciples.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 446,
+      "height": 640,
+      "bytes": 41322,
+      "source_used": "https://fallout-wiki.com/images/2/2c/FO4_Armure_sangl%C3%A9e_des_Disciples.png"
     },
     {
       "type": "armor",
       "name": "Disciples Wrapped Left Leg",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/0/07/Fo4DisciplesWrappedArmor_wCowlTornShJeans.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fo4DisciplesWrappedArmor_wCowlTornShJeans.png",
+      "local": "./assets/images/armor/disciples-wrapped-left-leg.webp",
+      "source_file": "Fichier:Fo4DisciplesWrappedArmor wCowlTornShJeans.png",
+      "source_match_score": 0.802,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 446,
+      "height": 640,
+      "bytes": 38230,
+      "source_used": "https://fallout-wiki.com/images/0/07/Fo4DisciplesWrappedArmor_wCowlTornShJeans.png"
     },
     {
       "type": "armor",
       "name": "Disciples Wrapped Right Leg",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/0/07/Fo4DisciplesWrappedArmor_wCowlTornShJeans.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fo4DisciplesWrappedArmor_wCowlTornShJeans.png",
+      "local": "./assets/images/armor/disciples-wrapped-right-leg.webp",
+      "source_file": "Fichier:Fo4DisciplesWrappedArmor wCowlTornShJeans.png",
+      "source_match_score": 0.802,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 446,
+      "height": 640,
+      "bytes": 38230,
+      "source_used": "https://fallout-wiki.com/images/0/07/Fo4DisciplesWrappedArmor_wCowlTornShJeans.png"
     },
     {
       "type": "armor",
@@ -3494,9 +4133,18 @@
     {
       "type": "armor",
       "name": "Raider Power Helm",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/thumb.php?f=FO4-nate-raider.jpg&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:FO4-nate-raider.jpg",
+      "local": "./assets/images/armor/raider-power-helm.webp",
+      "source_file": "Fichier:FO4-nate-raider.jpg",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 640,
+      "height": 360,
+      "bytes": 60682,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=FO4-nate-raider.jpg&width=960"
     },
     {
       "type": "armor",
@@ -3547,9 +4195,18 @@
     {
       "type": "armor",
       "name": "Raider Power Chest Piece",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/thumb.php?f=FO4-nate-raider.jpg&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:FO4-nate-raider.jpg",
+      "local": "./assets/images/armor/raider-power-chest-piece.webp",
+      "source_file": "Fichier:FO4-nate-raider.jpg",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 640,
+      "height": 360,
+      "bytes": 60682,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=FO4-nate-raider.jpg&width=960"
     },
     {
       "type": "armor",
@@ -3600,16 +4257,34 @@
     {
       "type": "armor",
       "name": "Raider Power Left Arm",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/thumb.php?f=FO4-nate-raider.jpg&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:FO4-nate-raider.jpg",
+      "local": "./assets/images/armor/raider-power-left-arm.webp",
+      "source_file": "Fichier:FO4-nate-raider.jpg",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 640,
+      "height": 360,
+      "bytes": 60682,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=FO4-nate-raider.jpg&width=960"
     },
     {
       "type": "armor",
       "name": "Raider Power Right Arm",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/thumb.php?f=FO4-nate-raider.jpg&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:FO4-nate-raider.jpg",
+      "local": "./assets/images/armor/raider-power-right-arm.webp",
+      "source_file": "Fichier:FO4-nate-raider.jpg",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 640,
+      "height": 360,
+      "bytes": 60682,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=FO4-nate-raider.jpg&width=960"
     },
     {
       "type": "armor",
@@ -3706,9 +4381,18 @@
     {
       "type": "armor",
       "name": "Raider Power Left Leg",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/thumb.php?f=FO4-nate-raider.jpg&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:FO4-nate-raider.jpg",
+      "local": "./assets/images/armor/raider-power-left-leg.webp",
+      "source_file": "Fichier:FO4-nate-raider.jpg",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 640,
+      "height": 360,
+      "bytes": 60682,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=FO4-nate-raider.jpg&width=960"
     },
     {
       "type": "armor",
@@ -3759,9 +4443,18 @@
     {
       "type": "armor",
       "name": "Raider Power Right Leg",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/thumb.php?f=FO4-nate-raider.jpg&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:FO4-nate-raider.jpg",
+      "local": "./assets/images/armor/raider-power-right-leg.webp",
+      "source_file": "Fichier:FO4-nate-raider.jpg",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 640,
+      "height": 360,
+      "bytes": 60682,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=FO4-nate-raider.jpg&width=960"
     },
     {
       "type": "armor",
@@ -3812,23 +4505,50 @@
     {
       "type": "armor",
       "name": "Tesla T-60 Torso",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/a/ab/Armure_assist%C3%A9e_T-60_%28Fallout_4%29.jpg"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Armure_assist%C3%A9e_T-60_%28Fallout_4%29.jpg",
+      "local": "./assets/images/armor/tesla-t-60-torso.webp",
+      "source_file": "Fichier:Armure assistée T-60 (Fallout 4).jpg",
+      "source_match_score": 0.85,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 640,
+      "height": 549,
+      "bytes": 34884,
+      "source_used": "https://fallout-wiki.com/images/a/ab/Armure_assist%C3%A9e_T-60_%28Fallout_4%29.jpg"
     },
     {
       "type": "armor",
       "name": "Tesla T-60 Left Arm",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/a/ab/Armure_assist%C3%A9e_T-60_%28Fallout_4%29.jpg"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Armure_assist%C3%A9e_T-60_%28Fallout_4%29.jpg",
+      "local": "./assets/images/armor/tesla-t-60-left-arm.webp",
+      "source_file": "Fichier:Armure assistée T-60 (Fallout 4).jpg",
+      "source_match_score": 0.85,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 640,
+      "height": 549,
+      "bytes": 34884,
+      "source_used": "https://fallout-wiki.com/images/a/ab/Armure_assist%C3%A9e_T-60_%28Fallout_4%29.jpg"
     },
     {
       "type": "armor",
       "name": "Tesla T-60 Right Arm",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/a/ab/Armure_assist%C3%A9e_T-60_%28Fallout_4%29.jpg"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Armure_assist%C3%A9e_T-60_%28Fallout_4%29.jpg",
+      "local": "./assets/images/armor/tesla-t-60-right-arm.webp",
+      "source_file": "Fichier:Armure assistée T-60 (Fallout 4).jpg",
+      "source_match_score": 0.85,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 640,
+      "height": 549,
+      "bytes": 34884,
+      "source_used": "https://fallout-wiki.com/images/a/ab/Armure_assist%C3%A9e_T-60_%28Fallout_4%29.jpg"
     },
     {
       "type": "armor",
@@ -4428,30 +5148,66 @@
     {
       "type": "armor",
       "name": "Marine Armor Left Arm",
-      "sources": [],
-      "source_page": "https://www.gamepur.com/guides/how-to-get-the-marine-armor-set-in-fallout-4",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/0/09/Fo4_Assault_marine_Armor.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_Assault_marine_Armor.png",
+      "local": "./assets/images/armor/marine-armor-left-arm.webp",
+      "source_file": "Fichier:Fo4 Assault marine Armor.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 433,
+      "height": 640,
+      "bytes": 47228,
+      "source_used": "https://fallout-wiki.com/images/0/09/Fo4_Assault_marine_Armor.png"
     },
     {
       "type": "armor",
       "name": "Marine Armor Right Arm",
-      "sources": [],
-      "source_page": "https://www.gamepur.com/guides/how-to-get-the-marine-armor-set-in-fallout-4",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/0/09/Fo4_Assault_marine_Armor.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_Assault_marine_Armor.png",
+      "local": "./assets/images/armor/marine-armor-right-arm.webp",
+      "source_file": "Fichier:Fo4 Assault marine Armor.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 433,
+      "height": 640,
+      "bytes": 47228,
+      "source_used": "https://fallout-wiki.com/images/0/09/Fo4_Assault_marine_Armor.png"
     },
     {
       "type": "armor",
       "name": "Marine Armor Left Leg",
-      "sources": [],
-      "source_page": "https://www.gamepur.com/guides/how-to-get-the-marine-armor-set-in-fallout-4",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/0/09/Fo4_Assault_marine_Armor.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_Assault_marine_Armor.png",
+      "local": "./assets/images/armor/marine-armor-left-leg.webp",
+      "source_file": "Fichier:Fo4 Assault marine Armor.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 433,
+      "height": 640,
+      "bytes": 47228,
+      "source_used": "https://fallout-wiki.com/images/0/09/Fo4_Assault_marine_Armor.png"
     },
     {
       "type": "armor",
       "name": "Marine Armor Right Leg",
-      "sources": [],
-      "source_page": "https://www.gamepur.com/guides/how-to-get-the-marine-armor-set-in-fallout-4",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/0/09/Fo4_Assault_marine_Armor.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_Assault_marine_Armor.png",
+      "local": "./assets/images/armor/marine-armor-right-leg.webp",
+      "source_file": "Fichier:Fo4 Assault marine Armor.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 433,
+      "height": 640,
+      "bytes": 47228,
+      "source_used": "https://fallout-wiki.com/images/0/09/Fo4_Assault_marine_Armor.png"
     },
     {
       "type": "armor",
