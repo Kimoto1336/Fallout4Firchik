@@ -715,3 +715,281 @@ button { color: inherit; }
 @media(prefers-reduced-motion:reduce) {
   .interactive-map-scene { will-change:auto; }
 }
+
+
+/* Russian collectible and companion guide catalogs */
+.guide-page { --guide-gold:#d9bb7d; }
+.guide-toolbar { grid-template-columns:minmax(220px,1.7fr) minmax(150px,.7fr) minmax(170px,.8fr) auto; }
+.guide-quick-filters { display:flex; flex-wrap:wrap; gap:7px; margin:0 0 15px; }
+.guide-quick {
+  min-height:34px;
+  padding:0 12px;
+  border:1px solid var(--line);
+  border-radius:5px;
+  background:rgba(255,255,255,.025);
+  color:#b7bdad;
+  font:500 9px var(--mono);
+  cursor:pointer;
+}
+.guide-quick:hover,.guide-quick.active {
+  border-color:rgba(213,173,105,.48);
+  background:var(--amber-soft);
+  color:#ead09a;
+}
+.guide-grid {
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:13px;
+  align-items:stretch;
+}
+.guide-card {
+  display:grid;
+  grid-template-columns:104px minmax(0,1fr);
+  min-width:0;
+  min-height:162px;
+  overflow:hidden;
+  border:1px solid var(--line);
+  border-radius:8px;
+  background:linear-gradient(135deg,rgba(31,43,34,.92),rgba(15,23,19,.92));
+  transition:border-color .16s ease,transform .16s ease,background .16s ease;
+}
+.guide-card:hover {
+  border-color:rgba(213,173,105,.48);
+  background:linear-gradient(135deg,rgba(43,55,42,.96),rgba(17,26,21,.96));
+  transform:translateY(-2px);
+}
+.guide-card-art {
+  position:relative;
+  display:grid;
+  place-items:center;
+  min-height:100%;
+  overflow:hidden;
+  border-right:1px solid rgba(194,190,151,.12);
+  background:
+    radial-gradient(circle at 50% 37%,rgba(213,173,105,.14),transparent 55%),
+    repeating-linear-gradient(0deg,rgba(220,209,165,.035) 0 1px,transparent 1px 12px),
+    rgba(8,15,11,.56);
+  color:#d4b77c;
+}
+.guide-card-art svg { width:76px; height:76px; filter:drop-shadow(0 3px 10px rgba(213,173,105,.12)); }
+.guide-card-art span {
+  position:absolute;
+  left:6px;
+  right:6px;
+  bottom:7px;
+  color:rgba(212,196,154,.7);
+  font:500 7px var(--mono);
+  letter-spacing:.04em;
+  text-align:center;
+  overflow-wrap:anywhere;
+}
+.guide-icon-bobblehead { color:#d7bd88; }
+.guide-icon-magazine { color:#a8c1a0; }
+.guide-icon-book { color:#dbc58e; }
+.guide-icon-holotape { color:#8fb8b0; }
+.guide-icon-human { color:#d9c18f; }
+.guide-icon-ghoul { color:#b9c49b; }
+.guide-icon-synth { color:#9ec4ba; }
+.guide-icon-robot { color:#a4b5a0; }
+.guide-icon-dog { color:#c99f73; }
+.guide-icon-supermutant { color:#b0bd8d; }
+.guide-card-body { display:flex; flex-direction:column; min-width:0; padding:12px 13px 10px; }
+.guide-card-kicker {
+  color:var(--quiet);
+  font:500 8px/1.5 var(--mono);
+  letter-spacing:.055em;
+  text-transform:uppercase;
+}
+.guide-card-body h3 {
+  margin:5px 0 6px;
+  color:#e4dfcb;
+  font-size:13px;
+  line-height:1.45;
+  font-weight:700;
+  overflow-wrap:anywhere;
+}
+.guide-card-body p {
+  display:-webkit-box;
+  margin:0 0 9px;
+  overflow:hidden;
+  color:#b9bdaa;
+  font-size:10px;
+  line-height:1.55;
+  -webkit-line-clamp:3;
+  -webkit-box-orient:vertical;
+}
+.guide-card-location {
+  display:flex;
+  align-items:flex-start;
+  gap:6px;
+  margin-top:auto;
+  color:#d5bd89;
+  font-size:9px;
+  line-height:1.45;
+}
+.guide-card-location span { flex:0 0 auto; color:#d8a66c; }
+.guide-card-footer {
+  display:flex;
+  justify-content:space-between;
+  gap:8px;
+  margin-top:10px;
+  padding-top:7px;
+  border-top:1px solid rgba(194,190,151,.1);
+  color:var(--quiet);
+  font:500 7px/1.4 var(--mono);
+  letter-spacing:.04em;
+}
+.guide-card-footer span:last-child { color:#d4bd8b; white-space:nowrap; }
+.guide-detail-layout { grid-template-columns:minmax(180px,.68fr) minmax(0,1.32fr); }
+.guide-detail-visual {
+  position:relative;
+  display:grid;
+  place-items:center;
+  min-height:330px;
+  overflow:hidden;
+  border:1px solid var(--line);
+  border-radius:8px;
+  background:
+    radial-gradient(circle at 50% 42%,rgba(213,173,105,.18),transparent 58%),
+    repeating-linear-gradient(0deg,rgba(220,209,165,.04) 0 1px,transparent 1px 14px),
+    linear-gradient(145deg,#1b2a20,#0d1712);
+  color:#d8bd86;
+}
+.guide-detail-visual svg { width:62%; max-width:220px; height:auto; filter:drop-shadow(0 5px 20px rgba(213,173,105,.14)); }
+.guide-detail-stamp {
+  position:absolute;
+  left:12px;
+  right:12px;
+  bottom:12px;
+  color:rgba(214,199,159,.66);
+  font:500 9px var(--mono);
+  letter-spacing:.12em;
+  text-align:center;
+}
+.guide-fact-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; margin:14px 0; }
+.guide-fact {
+  min-width:0;
+  padding:10px 12px;
+  border:1px solid var(--line);
+  border-radius:5px;
+  background:rgba(255,255,255,.02);
+}
+.guide-fact span { display:block; margin-bottom:4px; color:var(--quiet); font:500 8px var(--mono); letter-spacing:.1em; }
+.guide-fact strong { display:block; color:#e0d9c3; font-size:11px; line-height:1.5; overflow-wrap:anywhere; }
+.guide-large-effect {
+  margin:0;
+  color:#e5ca92;
+  font-size:15px;
+  font-weight:700;
+  line-height:1.65;
+}
+.guide-section-subtitle { margin:0 0 7px; color:#e5d7b8; font-size:14px; }
+.guide-access {
+  margin-top:12px;
+  padding:10px 12px;
+  border-left:2px solid rgba(213,173,105,.54);
+  background:rgba(213,173,105,.055);
+}
+.guide-access strong { color:#e4c78c; font:600 8px var(--mono); letter-spacing:.1em; }
+.guide-access p { margin:5px 0 0; color:#c2c1af; font-size:11px; line-height:1.7; }
+.guide-detail-map { margin-top:16px; }
+.guide-map-viewport {
+  position:relative;
+  width:100%;
+  aspect-ratio:10 / 7;
+  overflow:hidden;
+  background:#10201c;
+}
+.guide-map-viewport img {
+  position:absolute;
+  top:0;
+  left:0;
+  display:block;
+  width:100%;
+  height:300%;
+  max-width:none;
+  object-fit:fill;
+  transform:translateY(var(--guide-map-offset,0));
+  pointer-events:none;
+}
+.guide-map-marker {
+  position:absolute;
+  left:var(--guide-x);
+  top:var(--guide-y);
+  z-index:3;
+  display:grid;
+  place-items:center;
+  width:32px;
+  height:32px;
+  transform:translate(-50%,-50%);
+  border:2px solid #f6dfae;
+  border-radius:50% 50% 50% 4px;
+  rotate:-45deg;
+  background:rgba(172,67,47,.96);
+  box-shadow:0 0 0 5px rgba(213,173,105,.2),0 4px 14px rgba(0,0,0,.5);
+}
+.guide-map-marker span { width:8px; height:8px; border-radius:50%; background:#fff1ca; rotate:45deg; }
+.guide-map-no-pin {
+  position:absolute;
+  top:50%;
+  left:50%;
+  z-index:3;
+  padding:8px 11px;
+  transform:translate(-50%,-50%);
+  border:1px dashed rgba(213,173,105,.5);
+  border-radius:4px;
+  background:rgba(11,20,17,.9);
+  color:#e1c48b;
+  font:500 8px var(--mono);
+  text-align:center;
+}
+.guide-map-compass {
+  position:absolute;
+  top:10px;
+  right:10px;
+  z-index:4;
+  padding:5px 7px;
+  border:1px solid rgba(213,173,105,.25);
+  border-radius:3px;
+  background:rgba(11,20,17,.8);
+  color:#d3c29a;
+  font:500 9px var(--mono);
+}
+.guide-map-caption { padding:12px 14px 14px; }
+.guide-map-caption strong { color:#e4d6b6; font-size:12px; }
+.guide-map-caption p { margin:5px 0 8px; color:#aeb6a6; font-size:10px; line-height:1.65; }
+.guide-like-columns { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; padding:13px 14px; }
+.guide-like-columns h3 {
+  margin:0 0 8px;
+  color:#d9c18e;
+  font:600 9px var(--mono);
+  letter-spacing:.09em;
+}
+.guide-like-columns ul { margin:0; padding-left:17px; color:#bbc1b1; font-size:11px; line-height:1.7; }
+.guide-like-columns li+li { margin-top:4px; }
+.guide-like-columns li::marker { color:#d3ae75; }
+.guide-affinity-note { padding:0 14px 13px; }
+@media(max-width:1150px) {
+  .guide-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .guide-toolbar { grid-template-columns:minmax(200px,1fr) minmax(140px,.65fr) minmax(160px,.75fr); }
+}
+@media(max-width:850px) {
+  .guide-detail-layout { grid-template-columns:1fr; }
+  .guide-detail-visual { min-height:220px; }
+  .guide-detail-visual svg { width:140px; }
+}
+@media(max-width:650px) {
+  .guide-grid { grid-template-columns:1fr; gap:9px; }
+  .guide-card { grid-template-columns:86px minmax(0,1fr); min-height:144px; }
+  .guide-card-art svg { width:64px; height:64px; }
+  .guide-card-body { padding:10px 11px 9px; }
+  .guide-card-body h3 { font-size:12px; }
+  .guide-card-body p { font-size:10px; }
+  .guide-toolbar { grid-template-columns:1fr 1fr; }
+  .guide-toolbar .search-box { grid-column:1 / -1; }
+  .guide-quick { flex:1 1 auto; }
+  .guide-fact-grid { grid-template-columns:1fr 1fr; }
+  .guide-like-columns { grid-template-columns:1fr; }
+  .guide-map-viewport { aspect-ratio:10 / 7; }
+  .guide-detail-visual { min-height:190px; }
+}
