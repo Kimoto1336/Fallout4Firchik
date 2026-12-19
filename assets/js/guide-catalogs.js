@@ -63,7 +63,8 @@
 
   const commandPanel = (item) => {
     if (!item.command) {
-      return '<section class="data-panel"><div class="panel-heading"><span>КОНСОЛЬ / ПОЛУЧИТЬ ПРЕДМЕТ</span><span>ПК</span></div><div class="command-panel"><p class="command-help">Подтверждённый Form ID для этой записи не указан. Не подставляй случайный код. В консоли ПК можно проверить название командой:</p><div class="command-row"><code class="command-code">help "' + escapeHtml(item.name) + '" 4</code><button class="copy-button" type="button" data-copy=' + JSON.stringify('help "' + item.name + '" 4') + '>КОПИРОВАТЬ</button></div><p class="command-help">' + escapeHtml(item.commandNote || 'Для контента Creation Club и модулей код может зависеть от установленного набора плагинов.') + '</p></div></section>';
+      const lookup = 'help "' + item.name + '" 4';
+      return '<section class="data-panel"><div class="panel-heading"><span>КОНСОЛЬ / ПОЛУЧИТЬ ПРЕДМЕТ</span><span>ПК</span></div><div class="command-panel"><p class="command-help">Подтверждённый Form ID для этой записи не указан. Не подставляй случайный код. В консоли ПК можно проверить название командой:</p><div class="command-row"><code class="command-code">' + escapeHtml(lookup) + '</code><button class="copy-button" type="button" data-copy="' + escapeHtml(lookup) + '">КОПИРОВАТЬ</button></div><p class="command-help">' + escapeHtml(item.commandNote || 'Для контента дополнительных модулей код может зависеть от установленного набора плагинов.') + '</p></div></section>';
     }
     return '<section class="data-panel"><div class="panel-heading"><span>КОНСОЛЬ / ПОЛУЧИТЬ ПРЕДМЕТ</span><span>ПК</span></div><div class="command-panel"><div class="command-row"><code class="command-code">' + escapeHtml(item.command) + '</code><button class="copy-button" type="button" data-copy="' + escapeHtml(item.command) + '">КОПИРОВАТЬ</button></div><p class="command-help">' + escapeHtml(item.commandNote || 'Команда работает на ПК. Перед применением создай отдельное сохранение.') + '</p></div></section>';
   };
@@ -110,7 +111,7 @@
 
   const collectibleCard = (item) => {
     const typeLabel = sourceNames[item.type] || 'Коллекция';
-    const commandStatus = item.command ? (item.itemId && item.itemId.startsWith('XX') ? 'КОД DLC · НУЖЕН ИНДЕКС' : 'КОД ПОДТВЕРЖДЁН') : 'КОД НЕ ПОДТВЕРЖДЁН';
+    const commandStatus = item.command ? (item.itemId && item.itemId.startsWith('XX') ? 'КОД ДОПОЛНЕНИЯ · НУЖЕН ИНДЕКС' : 'КОД ПОДТВЕРЖДЁН') : 'КОД НЕ ПОДТВЕРЖДЁН';
     return '<a class="guide-card" href="#collectibles/' + encodeURIComponent(item.id) + '">' +
       '<div class="guide-card-art guide-icon-' + escapeHtml(item.imageKey || item.type) + '">' + iconMarkup(item.imageKey || item.type) + '<span>' + escapeHtml(item.idLabel || item.type.toLocaleUpperCase('ru')) + '</span></div>' +
       '<div class="guide-card-body"><div class="guide-card-kicker">' + escapeHtml(typeLabel) + ' · ' + escapeHtml(item.category || '') + '</div>' +
@@ -138,7 +139,9 @@
     const kindOptions = isCollectibles
       ? ['<option value="all">Все виды коллекции</option>','<option value="bobblehead">Пупсы</option>','<option value="magazine">Журналы и комиксы</option>','<option value="book">Книги</option>','<option value="holotape">Голозаписи и игры</option>'].join('')
       : ['<option value="all">Все типы компаньонов</option>','<option value="human">Люди</option>','<option value="ghoul">Гули</option>','<option value="synth">Синты</option>','<option value="robot">Роботы</option>','<option value="dog">Псы</option>','<option value="supermutant">Супермутанты</option>'].join('');
-    const dlcOptions = ['<option value="all">Все игры и дополнения</option>', ...[...new Set(records.map(x => x.addon || x.dlc || 'Базовая игра'))].sort((a,b)=>a.localeCompare(b,'ru')).map(x=>'<option value="'+escapeHtml(x)+'">'+escapeHtml(x)+'</option>')].join('');
+    const addonLabels = { base:'Базовая игра', farharbor:'Фар-Харбор', nukaworld:'Нука-Уорлд', creation:'Дополнительный контент / Юбилейное издание' };
+    const addonLabel = (value) => addonLabels[value] || value || 'Базовая игра';
+    const dlcOptions = ['<option value="all">Все игры и дополнения</option>', ...[...new Set(records.map(x => x.addon || x.dlc || 'Базовая игра'))].sort((a,b)=>addonLabel(a).localeCompare(addonLabel(b),'ru')).map(x=>'<option value="'+escapeHtml(x)+'">'+escapeHtml(addonLabel(x))+'</option>')].join('');
     appRoot.innerHTML =
       '<div class="page-wrap guide-page">' +
       '<div class="page-heading"><div><div class="eyebrow">АРХИВ / ' + (isCollectibles ? '06' : '07') + '</div><h1>' + title + '</h1><p>' + intro + '</p></div><div class="heading-meta"><strong>' + records.length + '</strong><span>·</span><span>' + (isCollectibles ? 'КОЛЛЕКЦИОННЫХ ЗАПИСЕЙ' : 'ПРОФИЛЕЙ') + '</span></div></div><div class="rule"></div>' +
@@ -148,7 +151,7 @@
       '<div class="guide-quick-filters" id="guide-quick-filters">' +
       (isCollectibles ? '<button class="guide-quick active" type="button" data-quick="all">Все записи</button><button class="guide-quick" type="button" data-quick="bobblehead">Пупсы · 20</button><button class="guide-quick" type="button" data-quick="magazine">Журналы и комиксы</button><button class="guide-quick" type="button" data-quick="holotape">Игры для Пип-Боя</button>' : '<button class="guide-quick active" type="button" data-quick="all">Все компаньоны</button><button class="guide-quick" type="button" data-quick="human">Люди</button><button class="guide-quick" type="button" data-quick="robot">Роботы</button><button class="guide-quick" type="button" data-quick="synth">Синты</button>') +
       '</div><div class="guide-grid" id="guide-grid" aria-live="polite"></div><div class="more-row" id="guide-more"></div>' +
-      (isCollectibles ? '<div class="note-strip"><span class="note-symbol">i</span><div>В текущем справочнике 20 пупсов и 139 коллекционных записей: 121 журнал/книга базовой игры, голозапись «Красная угроза», пять выпусков «Альманаха островитянина», пять «Мусорщик!» и семь выпусков контента Creation / Anniversary. DLC-код с XX требует замены на индекс плагина из порядка загрузки.</div></div>' : '<div class="note-strip"><span class="note-symbol">i</span><div>Близость растёт от одобряемых действий и диалогов. Персонажи без стандартной шкалы отношений явно отмечены в карточке; перки Данса и некоторых других спутников могут зависеть от сюжетных условий.</div></div>') +
+      (isCollectibles ? '<div class="note-strip"><span class="note-symbol">i</span><div>В текущем справочнике 20 пупсов и 139 коллекционных записей: 121 журнал/книга базовой игры, голозапись «Красная угроза», пять выпусков «Альманаха островитянина», пять «Мусорщик!» и семь выпусков контента дополнительного контента / юбилейного издания. DLC-код с XX требует замены на индекс плагина из порядка загрузки.</div></div>' : '<div class="note-strip"><span class="note-symbol">i</span><div>Близость растёт от одобряемых действий и диалогов. Персонажи без стандартной шкалы отношений явно отмечены в карточке; перки Данса и некоторых других спутников могут зависеть от сюжетных условий.</div></div>') +
       '</div>';
 
     const search = appRoot.querySelector('#guide-search');
