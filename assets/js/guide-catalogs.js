@@ -56,7 +56,7 @@
       '<div class="panel-heading"><span>КАРТА МЕСТА НАХОЖДЕНИЯ</span><span>' + region.toLocaleUpperCase('ru') + '</span></div>' +
       '<div class="guide-map-viewport"><img src="./assets/maps/wasteland-regions.svg" alt="Схема региона ' + escapeHtml(region) + '" style="--guide-map-offset:' + offset + '">' + marker + '<span class="guide-map-compass" aria-hidden="true">N ↑</span></div>' +
       '<div class="guide-map-caption"><strong>' + escapeHtml(map.label || map.location || title) + '</strong>' +
-      '<p>' + (hasPin ? 'Метка показывает примерный район поиска.' : 'Место указано текстом; координата для точной метки не подтверждена.') + ' Схема авторская и не заменяет внутриигровую карту.</p>' +
+      '<p>' + (hasPin ? (map.precision === 'приблизительная' ? 'Ориентировочная метка района. ' + escapeHtml(map.note || 'Точное положение внутри здания не обозначается.') : 'Метка показывает примерный район поиска.') : 'Место указано текстом; координата для метки не подтверждена.') + ' Схема авторская и не заменяет внутриигровую карту.</p>' +
       '<a class="inline-link" href="#map/' + map.region + '">Открыть интерактивную карту региона ↗</a></div>' +
       '</section>';
   };
