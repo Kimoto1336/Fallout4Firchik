@@ -272,6 +272,98 @@ def image_info(titles: list[str]) -> dict[str,dict]:
                 }
     return output
 
+PAGE_API_ENDPOINTS = ["https://fallout.wiki/api.php", "https://wiki.eso-ui.com/api.php"]
+PAGE_ALIASES = {
+    "T-51 Helm":"T-51 Power Armor (Fallout 4)",
+    "T-51 Chest Piece":"T-51 Power Armor (Fallout 4)",
+    "T-51 Left Arm":"T-51 Power Armor (Fallout 4)",
+    "T-51 Right Arm":"T-51 Power Armor (Fallout 4)",
+    "T-51 Left Leg":"T-51 Power Armor (Fallout 4)",
+    "T-51 Right Leg":"T-51 Power Armor (Fallout 4)",
+    "X-01 Helm":"X-01 Power Armor (Fallout 4)",
+    "X-01 Torso":"X-01 Power Armor (Fallout 4)",
+    "X-01 Left Arm":"X-01 Power Armor (Fallout 4)",
+    "X-01 Right Arm":"X-01 Power Armor (Fallout 4)",
+    "X-01 Left Leg":"X-01 Power Armor (Fallout 4)",
+    "X-01 Right Leg":"X-01 Power Armor (Fallout 4)",
+    "Raider Power Helm":"Raider Power Armor (Fallout 4)",
+    "Raider Power Chest Piece":"Raider Power Armor (Fallout 4)",
+    "Raider Power Left Arm":"Raider Power Armor (Fallout 4)",
+    "Raider Power Right Arm":"Raider Power Armor (Fallout 4)",
+    "Raider Power Left Leg":"Raider Power Armor (Fallout 4)",
+    "Raider Power Right Leg":"Raider Power Armor (Fallout 4)",
+    "The Striker":"The Striker (Fallout 4)",
+    "Thirst Zapper":"Thirst Zapper (Nuka-World)",
+    "Tessa's Fist":"Tessa's Fist (Fallout 4)",
+    "Vengeance":"Vengeance (Fallout 4)",
+    "Lorenzo's Artifact Gun":"Lorenzo's Artifact Gun (Fallout 4)",
+    "Zeta Gun":"Zeta Gun (Fallout 4)",
+    "Atom's Bulwark":"Atom's Bulwark (Far Harbor)",
+    "Acadia's Shield":"Acadia's Shield (Far Harbor)",
+    "Shock Collar":"Shock Collar (Fallout 4)",
+    "Robes of Atom's Devoted":"Robes of Atom's Devoted (Far Harbor)",
+    "Mechanist's Armor":"Mechanist's Armor (Automatron)",
+    "Vault 88 Jumpsuit":"Vault 88 Jumpsuit (Vault-Tec Workshop)",
+    "Vault 81 Jumpsuit":"Vault 81 Jumpsuit (Fallout 4)"
+}
+
+def discover_page_thumbnails(rows: list[dict]) -> int:
+    title_rows: dict[str, list[dict]] = {}
+    for row in rows:
+        if row.get("local"):
+            continue
+        name = row.get("name","")
+        variants = [PAGE_ALIASES[name]] if name in PAGE_ALIASES else []
+        variants.extend([name + " (Fallout 4)", name])
+        for title in dict.fromkeys(variants):
+            title_rows.setdefault(norm(title), []).append(row)
+    query_titles = list(dict.fromkeys(
+        [PAGE_ALIASES[row["name"]] for row in rows if not row.get("local") and row["name"] in PAGE_ALIASES] +
+        [row["name"] + " (Fallout 4)" for row in rows if not row.get("local")] +
+        [row["name"] for row in rows if not row.get("local")]
+    ))
+    discovered = 0
+    for offset in range(0, len(query_titles), 35):
+        batch = query_titles[offset:offset+35]
+        payload = None
+        used_endpoint = None
+        for endpoint in PAGE_API_ENDPOINTS:
+            try:
+                response = session.get(endpoint, params={
+                    "action":"query","format":"json","prop":"pageimages",
+                    "piprop":"thumbnail","pithumbsize":640,"titles":"|".join(batch)
+                }, timeout=(5, 12))
+                response.raise_for_status()
+                candidate = response.json()
+                if "query" in candidate:
+                    payload = candidate
+                    used_endpoint = endpoint
+                    break
+            except Exception as error:
+                print(f"PAGEIMAGE_API_WARNING {endpoint}: {type(error).__name__}: {error}", flush=True)
+        if not payload:
+            continue
+        for page in payload.get("query",{}).get("pages",{}).values():
+            thumbnail = page.get("thumbnail") or {}
+            url = thumbnail.get("source")
+            if not url or not url.startswith("https://"):
+                continue
+            targets = title_rows.get(norm(page.get("title","")), [])
+            if not targets:
+                continue
+            page_url = used_endpoint.rsplit("/api.php",1)[0] + "/wiki/" + quote(page.get("title","").replace(" ","_"),safe="()_-:")
+            for row in targets:
+                current = row.get("sources") or []
+                if url not in current:
+                    row["sources"] = current + [url]
+                    row["source_page"] = page_url
+                    row["source_file"] = page.get("pageimage") or page.get("title")
+                    row["source_category"] = "MediaWiki page thumbnail"
+                    row["source_match_score"] = 1.0
+                    discovered += 1
+    print(f"PAGEIMAGE_DISCOVERY matched={discovered}", flush=True)
+    return discovered
+
 def score_name(name: str, filename: str) -> float:
     a=set(norm(name).split()); b=set(norm(filename).split())
     if not a or not b: return 0.0
@@ -368,6 +460,7 @@ def main() -> int:
         except Exception as error:
             print(f"MEDIA_CATEGORY_ERROR {kind}: {type(error).__name__}: {error}",flush=True)
             candidates[kind]={}
+    page_matches=discover_page_thumbnails(data.get("assets",[]))
     counts={"matched":0,"no-match":0,"existing":0}
     for row in data.get("assets",[]):
         kind=row.get("type")
