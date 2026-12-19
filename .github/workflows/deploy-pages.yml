@@ -37,6 +37,7 @@ jobs:
       - name: Validate project data and scripts
         run: |
           python -m json.tool data/db.json > /dev/null
+          python -m json.tool data/guide-data.json > /dev/null
           python -m json.tool data/image-sources.json > /dev/null
           python -m pip install --disable-pip-version-check Pillow requests
           python scripts/verify-webp.py
@@ -50,6 +51,7 @@ jobs:
           node --check assets/js/quality-fixes.js
           node --check assets/js/card-image-fix.js
           node --check assets/js/interactive-map.js
+          node --check assets/js/guide-catalogs.js
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
@@ -59,7 +61,7 @@ jobs:
           mkdir -p dist/assets dist/data
           cp index.html dist/
           cp -R assets/. dist/assets/
-          cp data/db.json data/image-sources.json dist/data/
+          cp data/db.json data/image-sources.json data/guide-data.json dist/data/
           touch dist/.nojekyll
           test -s dist/index.html
           test -s dist/assets/js/app.js
@@ -68,10 +70,12 @@ jobs:
           test -s dist/assets/js/quality-fixes.js
           test -s dist/assets/js/card-image-fix.js
           test -s dist/assets/js/interactive-map.js
+          test -s dist/assets/js/guide-catalogs.js
           test -s dist/assets/js/catalog-localization.js
           test -s dist/assets/js/source-footer.js
           test -s dist/assets/css/readability.css
           test -s dist/data/db.json
+          test -s dist/data/guide-data.json
           test -s dist/data/image-sources.json
           test -d dist/assets/images
 
