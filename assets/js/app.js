@@ -1,7 +1,6 @@
 'use strict';
 
 const DATA_URL = './data/db.json';
-const WIKI_API = 'https://fallout.wiki/api.php';
 const PAGE_SIZE = 24;
 
 const state = {
@@ -405,31 +404,15 @@ function render() {
   window.scrollTo({ top: 0, behavior: 'auto' });
 }
 
-async function getWikiImage(searchName) {
-  if (state.imageCache.has(searchName)) return state.imageCache.get(searchName);
-  const promise = (async () => {
-    const url = new URL(WIKI_API);
-    url.searchParams.set('action', 'query');
-    url.searchParams.set('generator', 'search');
-    url.searchParams.set('gsrsearch', `${searchName} Fallout 4`);
-    url.searchParams.set('gsrnamespace', '6');
-    url.searchParams.set('gsrlimit', '1');
-    url.searchParams.set('prop', 'imageinfo');
-    url.searchParams.set('iiprop', 'url');
-    url.searchParams.set('iiurlwidth', '480');
-    url.searchParams.set('format', 'json');
-    url.searchParams.set('origin', '*');
-    const response = await fetch(url.toString(), { cache: 'no-store', mode: 'cors' });
-    if (!response.ok) throw new Error(`Image service: ${response.status}`);
-    const payload = await response.json();
-    const page = payload?.query?.pages ? Object.values(payload.query.pages)[0] : null;
-    const info = page?.imageinfo?.[0];
-    if (!info?.thumburl && !info?.url) throw new Error('No matching image');
-    return { url: info.thumburl || info.url, pageUrl: `https://fallout.wiki/wiki/${encodeURIComponent((page.title || '').replaceAll(' ', '_'))}` };
-  })();
-  state.imageCache.set(searchName, promise);
-  try { return await promise; }
-  catch (error) { state.imageCache.delete(searchName); return null; }
+async function getWikiImage(searchName, type = 'weapons') {
+  const normalized = String(searchName || '').replace(/\\s+Fallout 4$/i, '').trim();
+  const cacheKey = `${type}:${normalized}`;
+  if (state.imageCache.has(cacheKey)) return state.imageCache.get(cacheKey);
+  const result = typeof window.F4_GET_STATIC_IMAGE === 'function'
+    ? window.F4_GET_STATIC_IMAGE(type, normalized)
+    : null;
+  state.imageCache.set(cacheKey, Promise.resolve(result));
+  return result;
 }
 
 function createImageElement(src, alt, className) {
@@ -466,12 +449,13 @@ function observeImages(root) {
 
 async function loadImageInto(container) {
   const searchName = container.dataset.imageName;
+  const type = container.dataset.imageType || 'weapons';
   if (!searchName || container.dataset.imageLoaded === 'yes') return;
   container.dataset.imageLoaded = 'yes';
-  const result = await getWikiImage(searchName);
+  const result = await getWikiImage(searchName, type);
   if (!result || !container.isConnected) return;
   const isDetail = container.classList.contains('detail-visual');
-  const img = createImageElement(result.url, searchName, isDetail ? 'detail-image' : '');
+  const img = createImageElement(result.url, container.dataset.imageAlt || searchName, isDetail ? 'detail-image' : '');
   img.addEventListener('load', () => container.classList.add('has-image'), { once: true });
   container.appendChild(img);
   // Подпись даёт источник изображения и открывает страницу файла в вики.
