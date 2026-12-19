@@ -56,7 +56,7 @@
     return `
       <a class="item-card" href="#${type}/${encodeURIComponent(item.id)}" aria-label="Открыть ${escapeHtml(title)}">
         <div class="item-art" data-local-image-name="${escapeHtml(item.name)}" data-local-image-type="${type}" data-local-image-alt="${escapeHtml(title)}">
-          <span class="art-code">${escapeHtml(code)}</span>
+          <span class="art-code">${escapeHtml(code)}</span>${item.artworkReference ? '<span class="art-code" style="top:auto;right:8px;bottom:8px;left:auto;color:#d4b36b">ВИЗУАЛЬНЫЙ АНАЛОГ</span>' : ''}
           <span class="art-fallback" aria-hidden="true">${window.iconFor(type)}</span>
         </div>
         <div class="item-card-body">
@@ -102,7 +102,11 @@
           link.target = '_blank';
           link.rel = 'noopener noreferrer';
           link.className = 'detail-visual-corner';
-          link.textContent = 'ИСТОЧНИК ИЗОБРАЖЕНИЯ ↗';
+          const usingReference = Boolean(result.referenceUrl && src === result.referenceUrl);
+          link.textContent = usingReference
+            ? `АНАЛОГ · ${result.referenceCreator} · ${result.referenceLicense} ↗`
+            : 'ИСТОЧНИК ИЗОБРАЖЕНИЯ ↗';
+          link.title = usingReference ? result.referenceNote : 'Страница источника изображения';
           container.querySelector('.detail-visual-corner')?.replaceWith(link);
         }
         return;
@@ -150,8 +154,14 @@
       const core = state.db.ammo.find((ammo) => ammo.id === item.requiresAmmoId);
       if (core) relationship = `<div class="command-help">Питание силовой брони: <a class="inline-link" href="#ammo/${encodeURIComponent(core.id)}">${escapeHtml(ru('ammo', core))} · ${escapeHtml(core.idLabel)} ↗</a></div>`;
     }
-    const flag = item.questReward ? '<span class="item-flag">* КВЕСТОВЫЙ ПРЕДМЕТ</span>' : '';
+    const flag = item.questReward
+      ? (item.questOnly === false
+        ? '<span class="item-flag">* СВЯЗАНО С ЗАДАНИЕМ</span>'
+        : '<span class="item-flag">* КВЕСТОВЫЙ СПОСОБ</span>')
+      : '';
     const description = item.description || 'Подробное описание для этой записи пока не добавлено.';
+    const questGuide = item.questName ? `<section class="data-panel"><div class="panel-heading"><span>КАК ПОЛУЧИТЬ</span><span>${item.questOnly === false ? 'ЗАДАНИЕ НЕ ОБЯЗАТЕЛЬНО' : 'КВЕСТОВЫЙ СПОСОБ'}</span></div><div class="command-panel"><p class="command-help"><strong>Задание:</strong> ${escapeHtml(item.questNameRu || quest(item.questName))}</p><p class="command-help"><strong>Как открыть:</strong> ${escapeHtml(item.questStart || 'Начни задание у указанного персонажа или по маркеру журнала.')}</p><p class="command-help"><strong>Условие получения:</strong> ${escapeHtml(item.questCondition || 'Выполни связанный этап и проверь указанное место или награду.')}</p>${(item.questSources || []).length ? `<p class="command-help"><strong>Источники:</strong> ${item.questSources.map((url,index) => `<a class="inline-link" href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer">источник ${index+1} ↗</a>`).join(' · ')}</p>` : ''}</div></section>` : '';
+    const artworkNotice = item.artworkReference ? `<div class="note-strip"><span class="note-symbol">i</span><div>${escapeHtml(item.artworkReferenceNote || 'Иллюстрация-аналог, не точная модель Fallout 4.')} Автор: ${escapeHtml(item.artworkReferenceCreator || '')}. Лицензия: ${escapeHtml(item.artworkReferenceLicense || '')}. <a class="inline-link" href="${escapeHtml(item.artworkReferencePage || '#')}" target="_blank" rel="noopener noreferrer">страница файла ↗</a></div></div>` : '';
     const noStats = type !== 'ammo' && !rows.length;
     const title = ru(type, item);
     app.innerHTML = `
@@ -165,7 +175,9 @@
           </div>
           <div class="detail-info">
             <div class="detail-title-row"><h1>${escapeHtml(title)}</h1>${flag}</div>
-            <p class="detail-description">${escapeHtml(description)}${item.specialEffect ? `<br><br><strong>Особенность:</strong> ${escapeHtml(item.specialEffect)}.` : ''}${item.questName ? `<br><br><strong>Связанное задание:</strong> ${escapeHtml(quest(item.questName))}.` : ''}</p>
+            <p class="detail-description">${escapeHtml(description)}${item.itemNote ? `<br><br><strong>Примечание:</strong> ${escapeHtml(item.itemNote)}` : ''}${item.specialEffect ? `<br><br><strong>Особенность:</strong> ${escapeHtml(item.specialEffect)}.` : ''}${item.questName ? `<br><br><strong>Связанное задание:</strong> ${escapeHtml(item.questNameRu || quest(item.questName))}.` : ''}</p>
+            ${artworkNotice}
+            ${questGuide}
             <section class="data-panel">
               <div class="panel-heading"><span>ХАРАКТЕРИСТИКИ</span><span>${rows.length ? 'БАЗОВЫЕ ДАННЫЕ' : 'НЕТ ПРОВЕРЕННЫХ ЧИСЕЛ'}</span></div>
               ${rows.length ? `<div class="stats-grid">${rows.map(([labelText,value]) => `<div class="stat"><div class="stat-label">${escapeHtml(labelText)}</div><div class="stat-value">${escapeHtml(value)}</div></div>`).join('')}</div>` : '<div class="command-panel"><div class="command-help">Для этой записи числовые характеристики в текущей версии архива не подтверждены. Значения не подставляются автоматически, чтобы не показывать выдуманные цифры.</div></div>'}

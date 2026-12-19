@@ -18,10 +18,17 @@ assert.ok(ruNames.includes(".catch((error) =>"), 'gzip localization failure must
 assert.ok(refinements.includes(".catch((error) =>"), 'translation refinement errors must be handled');
 assert.ok(quality.includes('Promise.race([localization, fallback])'), 'render must continue after the optional localization timeout');
 assert.ok(!app.includes("cache: 'no-store'"), 'database must not bypass browser cache');
-assert.ok(app.includes('state.visibleCount + PAGE_SIZE'), 'load-more must append one page at a time');
-assert.ok(!app.includes('showAll'), 'catalog must not render every result in one click');
+assert.ok(app.includes('id="show-all"'), 'catalog must expose a show-all button');
+assert.ok(app.includes('state.visibleCount = filtered.length'), 'show-all must reveal every filtered result');
+assert.ok(!app.includes('show-more'), 'incremental load-more button must be removed');
 assert.ok(app.includes('setTimeout(() => updateCatalog(type), 85)'), 'search updates must be debounced');
 assert.ok(localization.includes('window.F4_IMAGE_MANIFEST_DATA = data'), 'manifest data must be shared');
+assert.ok(localization.includes('row.reference_image_url'), 'open image analogues must be supported');
+assert.ok(quality.includes('АНАЛОГ'), 'open image analogues must be credited in the UI');
+const db = JSON.parse(read('data/db.json'));
+const questItems = [...db.weapons, ...db.armor].filter(item => item.questReward || item.questName);
+assert.ok(questItems.length === 41, 'all quest-related weapon/armor records must be represented');
+assert.ok(questItems.every(item => item.questNameRu && item.questStart && item.questCondition && item.questSources?.length), 'every quest record must have Russian quest and acquisition guidance');
 assert.ok(localization.includes('window.F4_LOAD_IMAGE_MANIFEST = () => typeof fetch'), 'manifest loader must be shared and environment-safe');
 assert.ok(localization.includes('window.F4_IMAGE_MANIFEST_READY = typeof fetch'), 'browser manifest preload must start once');
 assert.ok(quality.includes("image.loading = 'eager'"), 'IntersectionObserver must be the only lazy gate');
@@ -30,4 +37,4 @@ assert.ok(footer.includes('window.F4_DB_READY'), 'source register must reuse the
 assert.ok(footer.includes('window.F4_LOAD_IMAGE_MANIFEST'), 'source register must reuse the image manifest promise');
 assert.ok(!footer.includes('\n  run();\n})();'), 'source register must not render on initial load');
 assert.ok(html.includes('class="sources-details"'), 'source register disclosure must be present');
-console.log('PERFORMANCE_SMOKE_OK: shared data fetches, lazy source register, incremental catalog, debounced search, single-gate image loading, localization fallback and bounded database startup');
+console.log('PERFORMANCE_SMOKE_OK: shared data fetches, lazy source register, incremental catalog, debounced search, single-gate image loading, localization fallback, bounded database startup, show-all catalog and quest acquisition guides');

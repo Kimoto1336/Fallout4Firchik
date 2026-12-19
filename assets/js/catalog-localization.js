@@ -70,7 +70,7 @@
   window.displayName = (type,item) => translateName(type,item);
   window.dlcLabel = translateDlcItem;
 
-  const imageManifest = { url: './data/image-sources.json?v=20261219.3', promise: null, entries: new Map() };
+  const imageManifest = { url: './data/image-sources.json?v=20261219.4', promise: null, entries: new Map() };
   async function loadImageManifest() {
     if (!imageManifest.promise) {
       imageManifest.promise = fetch(imageManifest.url, { cache: 'force-cache' })
@@ -95,8 +95,20 @@
   function imageFor(type, name) {
     const row = imageManifest.entries.get(type + ':' + name);
     if (!row) return null;
+    const reference = row.reference_image_url ? [row.reference_image_url] : [];
     const local = row.local ? [row.local] : [];
-    return local.length ? { url: local[0], candidates: local, pageUrl: row.source_page || '' } : null;
+    const candidates = [...reference, ...local];
+    if (!candidates.length) return null;
+    return {
+      url: candidates[0],
+      candidates,
+      pageUrl: row.reference_source_page || row.source_page || '',
+      referenceUrl: row.reference_image_url || '',
+      referenceCreator: row.reference_creator || '',
+      referenceLicense: row.reference_license || '',
+      referenceNote: row.reference_note || '',
+      isReferenceAnalogue: Boolean(row.reference_image_url)
+    };
   }
 
   window.F4_GET_STATIC_IMAGE = imageFor;

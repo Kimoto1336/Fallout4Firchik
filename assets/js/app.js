@@ -1,6 +1,6 @@
 'use strict';
 
-const DATA_URL = './data/db.json';
+const DATA_URL = './data/db.json?v=20261219.4';
 const PAGE_SIZE = 24;
 
 const state = {
@@ -274,8 +274,7 @@ function cardTemplate(type, item) {
 
 function updateCatalog(type) {
   const filtered = filteredItems(type);
-  const limit = Math.min(state.visibleCount, filtered.length);
-  const visible = filtered.slice(0, limit);
+  const visible = filtered.slice(0, Math.min(state.visibleCount, filtered.length));
   const grid = document.getElementById('item-grid');
   const count = document.getElementById('result-count');
   const more = document.getElementById('more-row');
@@ -284,9 +283,14 @@ function updateCatalog(type) {
   count.innerHTML = `ПОКАЗАНО <strong>${visible.length}</strong> / ${filtered.length}`;
   grid.innerHTML = visible.length ? visible.map((item) => cardTemplate(type, item)).join('') : `
     <div class="empty-state"><div><strong>Ничего не найдено</strong><span>Измени запрос или сбрось выбранную категорию.</span></div></div>`;
-  more.innerHTML = filtered.length > visible.length ? `<button class="button" id="show-more">Показать ещё ${Math.min(PAGE_SIZE, filtered.length-visible.length)} <span>↓</span></button>` : '';
-  const moreButton = document.getElementById('show-more');
-  if (moreButton) moreButton.addEventListener('click', () => { state.visibleCount = Math.min(filtered.length, state.visibleCount + PAGE_SIZE); updateCatalog(type); });
+  more.innerHTML = filtered.length > visible.length
+    ? `<button class="button" id="show-all">Показать всё <span>↓</span></button>`
+    : '';
+  const showAllButton = document.getElementById('show-all');
+  if (showAllButton) showAllButton.addEventListener('click', () => {
+    state.visibleCount = filtered.length;
+    updateCatalog(type);
+  });
   observeImages(grid);
 }
 
