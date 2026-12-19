@@ -60,7 +60,7 @@
     if (type === "armor") return armorExact[name] || (externalNames.armor && externalNames.armor[name]) || armorName(name);
     return name;
   }
-  const dlcNames = {"BASE GAME":"Основная игра","Base Game":"Основная игра","DLC":"Дополнение","Automatron":"Automatron","Wasteland Workshop":"Wasteland Workshop","Far Harbor":"Far Harbor","Contraptions Workshop":"Contraptions Workshop","Vault-Tec Workshop":"Vault-Tec Workshop","Nuka-World":"Nuka-World","Creation Club":"Creation Club"};
+  const dlcNames = {"BASE GAME":"Основная игра","Base Game":"Основная игра","DLC":"Дополнение","Automatron":"Автоматрон","Wasteland Workshop":"Мастерская Пустоши","Far Harbor":"Фар-Харбор","Contraptions Workshop":"Мастерская изобретений","Vault-Tec Workshop":"Мастерская «Волт-Тек»","Nuka-World":"Ядер-Мир","Creation Club":"Creation Club"};
   function translateDlc(value) { return dlcNames[value] || (externalNames.dlc && externalNames.dlc[value]) || value || "Основная игра"; }
   function translateDlcItem(item) { return translateDlc(item.contentType || item.dlcName || (item.dlc ? "DLC" : "BASE GAME")); }
 
