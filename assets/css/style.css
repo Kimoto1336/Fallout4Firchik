@@ -530,7 +530,7 @@ button { color: inherit; }
   width:100%;
   aspect-ratio:10 / 7;
   min-height:260px;
-  max-height:620px;
+  max-height:none;
   overflow:hidden;
   background:#10201c;
   cursor:grab;
