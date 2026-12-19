@@ -227,7 +227,8 @@ session = requests.Session()
 session.headers.update({"User-Agent": USER_AGENT, "Accept": "application/json"})
 
 def norm(value: str) -> str:
-    value = re.sub(r"([a-z])([A-Z])", r"\1 \2", str(value or ""))
+    value = re.sub(r"^(?:fallout\\s*4|fo4)[\\s_-]*", "", str(value or ""), flags=re.I)
+    value = re.sub(r"([a-z])([A-Z])", r"\1 \2", value)
     value = unicodedata.normalize("NFKD", value)
     value = "".join(ch for ch in value if not unicodedata.combining(ch))
     value = value.lower().replace("&", " and ")
