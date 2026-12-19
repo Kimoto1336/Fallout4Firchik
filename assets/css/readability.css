@@ -61,3 +61,12 @@ body { font-size: 16px; line-height: 1.7; }
 .detail-visual > .detail-visual-label,
 .detail-visual > .detail-visual-corner { position: relative; z-index: 2; }
 .detail-visual > .art-fallback { position: absolute; z-index: 0; inset: 0; display: grid; place-items: center; }
+
+
+/* Keep category fallback visible until the local WebP is fully decoded. */
+.item-art > .art-fallback,
+.detail-visual > .art-fallback { visibility: visible; opacity: 1; transition: opacity .12s ease; }
+.item-art.has-image > .art-fallback,
+.detail-visual.has-image > .art-fallback { visibility: hidden; opacity: 0; }
+.item-art > img,
+.detail-visual > img { background: transparent; object-fit: contain; }
