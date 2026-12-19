@@ -29,3 +29,35 @@ body { font-size: 16px; line-height: 1.7; }
   .item-card-meta, .item-card-code, .art-code { font-size: 10px; }
 }
 @media (max-width: 380px) { .item-card-title { font-size: 13px; } }
+
+
+/* Static artwork: contain the full game render and preserve a visible fallback on failures. */
+.item-art { position: relative; overflow: hidden; isolation: isolate; }
+.item-art > img {
+  position: absolute;
+  inset: 8px;
+  z-index: 1;
+  display: block;
+  width: calc(100% - 16px);
+  height: calc(100% - 16px);
+  max-width: none;
+  object-fit: contain;
+  object-position: center;
+  background: transparent;
+}
+.item-art > .art-code { position: relative; z-index: 2; }
+.item-art > .art-fallback { position: absolute; z-index: 0; inset: 0; display: grid; place-items: center; }
+.item-art.has-image > .art-fallback { visibility: hidden; }
+.detail-visual { position: relative; overflow: hidden; }
+.detail-visual > .detail-image {
+  position: absolute;
+  inset: 7%;
+  display: block;
+  width: 86%;
+  height: 86%;
+  object-fit: contain;
+  object-position: center;
+}
+.detail-visual > .detail-visual-label,
+.detail-visual > .detail-visual-corner { position: relative; z-index: 2; }
+.detail-visual > .art-fallback { position: absolute; z-index: 0; inset: 0; display: grid; place-items: center; }
