@@ -115,14 +115,13 @@
     return { url: image.thumburl || image.url, pageUrl: `https://fallout.wiki/wiki/${encodeURIComponent(title.replaceAll(' ', '_'))}` };
   };
 
-  window.getWikiImage = (searchName) => {
-    if (state.imageCache.has(searchName)) return state.imageCache.get(searchName);
-    const promise = (async () => {
-      try { const exact = await imageFromItemPage(searchName); if (exact) return exact; } catch (error) { /* try the second source */ }
-      try { return await imageFromExactFile(searchName); } catch (error) { return null; }
-    })();
-    state.imageCache.set(searchName, promise);
-    return promise;
+  window.getWikiImage = (searchName, type = 'weapons') => {
+    const normalized = String(searchName || '').replace(/\\s+Fallout 4$/i, '').trim();
+    return Promise.resolve(
+      typeof window.F4_GET_STATIC_IMAGE === 'function'
+        ? window.F4_GET_STATIC_IMAGE(type, normalized)
+        : null
+    );
   };
 
   window.loadImageInto = async (container) => {
