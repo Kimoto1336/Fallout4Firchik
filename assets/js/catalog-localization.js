@@ -127,21 +127,26 @@
       "Plasma Cartridge":["https://www.gamerguides.com/assets/media/15/67390/plasma_cartridge_icon-852ca7b6.png","https://www.gamerguides.com/fallout-4/database/ammo/ammo/plasma-cartridge"],
       "Missile":["https://fallout-wiki.com/images/3/3c/Fo4_Missile.png","https://fallout-wiki.com/Missile_(Fallout_4)"],
       "Gamma Round":["https://images.fallout.wiki/1/13/Gamma_round.png","https://fallout.wiki/wiki/Gamma_Round_(Fallout_4)"],
-      "2mm EC":["https://images.fallout.wiki/0/07/Fo4_2mm_EC.png","https://fallout.wiki/wiki/2mm_Electromagnetic_Cartridge_(Fallout_4)"],
-      "5mm":["https://images.fallout.wiki/7/74/Fo4_5mm_round.png","https://fallout.wiki/wiki/5mm_Round_(Fallout_4)"]
+      "2mm EC":["https://www.gamerguides.com/assets/media/15/67376/2mm_electromagnetic_cartridge_icon-fdd82a2e.png","https://www.gamerguides.com/fallout-4/database/ammo/ammo/2mm-electromagnetic-cartridge"],
+      "5mm":["https://images.fallout.wiki/7/74/Fo4_5mm_round.png","https://fallout.wiki/wiki/5mm_Round_(Fallout_4)"],
+      "5.56mm":["https://www.gamerguides.com/assets/media/15/67377/556_round_icon-64863dec.png","https://www.gamerguides.com/fallout-4/database/ammo/ammo/5-56-round"],
+      ".50 Caliber":["https://www.gamerguides.com/assets/media/15/67374/50_caliber_icon-f0bcd3a2.png","https://www.gamerguides.com/fallout-4/database/ammo/ammo/50-caliber"],
+      "Cryo Cell":["https://www.gamerguides.com/assets/media/15/67383/cryo_cell_icon-cc62b0bf.png","https://www.gamerguides.com/fallout-4/database/ammo/ammo/cryo-cell"],
+      "Flamer Fuel":["https://www.gamerguides.com/assets/media/crop768/15/67384/flamer_fuel_icon-bbedfe6f.png","https://www.gamerguides.com/fallout-4/database/ammo/ammo/flamer-fuel"]
     }
   };
   function imageFor(type,name) {
     let row = images[type] && images[type][name];
     if (!row && type === "armor") {
-      if (/^Raider\s/i.test(name)) row = images.armor.raider;
+      if (/^Raider Power/i.test(name)) row = images.armor.power;
+      else if (/^Raider\s/i.test(name)) row = images.armor.raider;
       else if (/^Disciples.*Spiked/i.test(name)) row = images.armor.disciplesSpiked;
       else if (/^Disciples/i.test(name)) row = images.armor.disciples;
       else if (/^Trapper/i.test(name)) row = images.armor.trapper;
       else if (/^Combat Armor/i.test(name)) row = images.armor.combat;
       else if (/^Leather/i.test(name)) row = images.armor.leather;
       else if (/^Marine Armor/i.test(name) || name === "Marine Wetsuit") row = images.armor.marine;
-      else if (/^Raider Power/i.test(name) || /\b(T-45|T-51|T-60|X-01)\b/i.test(name)) row = /\bT-60\b/i.test(name) ? images.armor.t60 : images.armor.power;
+      else if (/\b(T-45|T-51|T-60|X-01)\b/i.test(name)) row = /\bT-60\b/i.test(name) ? images.armor.t60 : images.armor.power;
     }
     if (!row && type === "weapons") {
       if (/^(Minigun|Ashmaker)/i.test(name)) row = images.weapons["Minigun"];
