@@ -1,0 +1,31 @@
+/* More comfortable reading sizes; the Vault-Tec terminal palette stays unchanged. */
+body { font-size: 16px; line-height: 1.7; }
+.nav-link { font-size: 14px; }
+.page-heading p, .hero p { font-size: 14.5px; line-height: 1.85; }
+.section-title { font-size: 15px; }
+.category-card h3, .cheat-card h3 { font-size: 14px; }
+.category-card p, .cheat-card p { font-size: 13px; line-height: 1.8; }
+.note-strip { font-size: 13px; line-height: 1.8; }
+.search-input, .filter-select { font-size: 13.5px; }
+.item-card-title { font-size: 14px; line-height: 1.55; }
+.item-card-meta { font-size: 11px; line-height: 1.55; }
+.item-card-code, .art-code { font-size: 10.5px; line-height: 1.55; }
+.art-fallback { width: 66px; height: 66px; border: 0; border-radius: 0; color: rgba(213,173,105,.92); background: transparent; }
+.art-fallback svg { display: block; width: 100%; height: 100%; filter: drop-shadow(0 2px 9px rgba(213,173,105,.16)); }
+.item-art.has-image .art-fallback, .detail-visual.has-image .art-fallback { visibility: hidden; }
+.item-art:not(.has-image) .art-fallback, .detail-visual:not(.has-image) .art-fallback { visibility: visible; }
+.detail-visual .art-fallback { width: 140px; height: 140px; }
+.detail-description { font-size: 14.5px; line-height: 1.9; }
+.command-help { font-size: 12px; line-height: 1.85; }
+.panel-heading { font-size: 11px; }
+.stat-label { font-size: 12px; }
+.stat-value { font-size: 17px; }
+.source-line, .detail-kicker, .back-link, .item-flag, .detail-visual-label, .detail-visual-corner { font-size: 11px; }
+@media (max-width: 650px) {
+  body { font-size: 15.5px; }
+  .item-card-title { font-size: 13.5px; }
+  .detail-description { font-size: 14px; }
+  .page-heading p, .hero p { font-size: 14px; }
+  .item-card-meta, .item-card-code, .art-code { font-size: 10px; }
+}
+@media (max-width: 380px) { .item-card-title { font-size: 13px; } }
