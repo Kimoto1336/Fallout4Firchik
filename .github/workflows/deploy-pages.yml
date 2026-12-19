@@ -27,7 +27,7 @@ jobs:
       - name: Validate project data
         run: |
           python -m json.tool data/db.json > /dev/null
-          python -m gzip -t data/db.json.gz
+          gzip -t data/db.json.gz
           node --check assets/js/app.js
 
       - name: Configure GitHub Pages
