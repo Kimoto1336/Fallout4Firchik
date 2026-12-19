@@ -126,6 +126,7 @@
     const stats = item.stats || {};
     const rows = [];
     if (type === 'weapons') {
+      rows.push(['Класс оружия', categoryLabel(type, item)]);
       if (stats.damage != null) rows.push(['Базовый урон', stats.damage]);
       if (stats.fireRate != null) rows.push(['Скорострельность', stats.fireRate]);
       if (stats.magazine != null) rows.push(['Магазин', stats.magazine]);
@@ -175,7 +176,7 @@
           </div>
           <div class="detail-info">
             <div class="detail-title-row"><h1>${escapeHtml(title)}</h1>${flag}</div>
-            <p class="detail-description">${escapeHtml(description)}${item.itemNote ? `<br><br><strong>Примечание:</strong> ${escapeHtml(item.itemNote)}` : ''}${item.specialEffect ? `<br><br><strong>Особенность:</strong> ${escapeHtml(item.specialEffect)}.` : ''}${item.questName ? `<br><br><strong>Связанное задание:</strong> ${escapeHtml(item.questNameRu || quest(item.questName))}.` : ''}</p>
+            <p class="detail-description">${escapeHtml(description)}${item.itemNote ? `<br><br><strong>Примечание:</strong> ${escapeHtml(item.itemNote)}` : ''}${item.weaponClassNote ? `<br><br><strong>О классе:</strong> ${escapeHtml(item.weaponClassNote)}` : ''}${item.specialEffect ? `<br><br><strong>Особенность:</strong> ${escapeHtml(item.specialEffect)}.` : ''}${item.questName ? `<br><br><strong>Связанное задание:</strong> ${escapeHtml(item.questNameRu || quest(item.questName))}.` : ''}</p>
             ${artworkNotice}
             ${questGuide}
             <section class="data-panel">

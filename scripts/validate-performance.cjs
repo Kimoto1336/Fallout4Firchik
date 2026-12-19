@@ -31,6 +31,24 @@ const db = JSON.parse(read('data/db.json'));
 const questItems = [...db.weapons, ...db.armor].filter(item => item.questReward || item.questName);
 assert.ok(questItems.length === 41, 'all quest-related weapon/armor records must be represented');
 assert.ok(questItems.every(item => item.questNameRu && item.questStart && item.questCondition && item.questSources?.length), 'every quest record must have Russian quest and acquisition guidance');
+const weaponClasses = {
+  pistol: 'Пистолеты', rifle: 'Винтовки', smg: 'Пистолеты-пулемёты',
+  shotgun: 'Дробовики', heavy: 'Тяжёлое оружие',
+  melee_one: 'Одноручное ближнее оружие', melee_two: 'Двуручное ближнее оружие',
+  unarmed: 'Безоружное оружие', grenade: 'Гранаты и маяки', mine: 'Мины и ловушки'
+};
+assert.ok(db.weapons.length === 159, 'the expected weapon catalog size must be maintained');
+assert.ok(db.weapons.every(item => Object.hasOwn(weaponClasses, item.weaponClass)), 'every weapon must have one explicit known weapon class');
+assert.ok(app.includes('WEAPON_CLASS_LABELS[item.weaponClass]'), 'catalog category labels must use explicit weapon classes, not name substring regexes');
+const byWeaponName = new Map(db.weapons.map(item => [item.name, item]));
+for (const name of ['Pipe Bolt-action','Pipe Gun','Pipe Revolver','Institute Laser','Laser Gun','Plasma Gun']) {
+  assert.ok(byWeaponName.get(name).weaponClass === 'rifle' && byWeaponName.get(name).weaponClassNote, name + ' must use its default rifle class and explain configurable grip/stock variants');
+}
+for (const name of ['The Striker','Cryolator','Fat Man','Nuka-nuke Launcher']) assert.ok(byWeaponName.get(name).weaponClass === 'heavy', name + ' must be classified as a heavy gun');
+for (const name of ['Thirst Zapper','Gamma Gun','Alien Blaster Pistol','Acid Soaker']) assert.ok(byWeaponName.get(name).weaponClass === 'pistol', name + ' must be classified as a pistol');
+for (const name of ['Combat Shotgun','Justice','Le Fusil Terribles','Double-barrel Shotgun']) assert.ok(byWeaponName.get(name).weaponClass === 'shotgun', name + ' must be classified as a shotgun');
+for (const name of ['Bear Trap','Caltrops','Bottlecap Mine','Nuke Mine']) assert.ok(byWeaponName.get(name).weaponClass === 'mine', name + ' must be classified as a mine/trap');
+
 const questByName = new Map(questItems.map(item => [item.name, item]));
 assert.ok(questByName.get('The Last Minute').questOnly, 'The Last Minute requires the Old Guns vendor unlock');
 assert.ok(questByName.get("Zao's Sword").questOnly, "Zao's Sword requires the quest speech checks");
@@ -50,4 +68,4 @@ assert.ok(scale.includes('window.localStorage.setItem(KEY'), 'display scale pref
 assert.ok(scale.includes('const MIN = 0.90') && scale.includes('const MAX = 1.30'), 'display scale must have safe minimum and maximum bounds');
 assert.ok(readability.includes('zoom: var(--ui-scale, 1.05)'), 'whole interface must follow the selected display scale');
 
-console.log('PERFORMANCE_SMOKE_OK: shared data fetches, lazy source register, incremental catalog, debounced search, single-gate image loading, localization fallback, bounded database startup, show-all catalog, quest acquisition guides and persistent display scaling');
+console.log('PERFORMANCE_SMOKE_OK: shared data fetches, lazy source register, incremental catalog, debounced search, single-gate image loading, localization fallback, bounded database startup, show-all catalog, quest acquisition guides, persistent display scaling and explicit weapon class mapping');

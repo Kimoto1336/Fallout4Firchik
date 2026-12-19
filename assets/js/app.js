@@ -24,7 +24,7 @@ const mobileMenuButton = document.getElementById('mobile-menu-button');
 
 const PAGE_INFO = {
   cheats: { title: 'Чит-коды', intro: 'Команды консоли для управления персонажем, миром и объектами. Нажми на команду, чтобы скопировать её.' },
-  weapons: { title: 'Оружие', intro: 'Огнестрельное, энергетическое, тяжёлое и холодное оружие Пустоши. Отмеченные звёздочкой предметы связаны с заданиями.' },
+  weapons: { title: 'Оружие', intro: 'Пистолеты, винтовки, дробовики, тяжёлое оружие, гранаты, мины и разные классы ближнего боя. Категории указаны по базовому типу предмета; модификации некоторых платформ могут менять его класс.' },
   armor: { title: 'Броня', intro: 'Комплекты, отдельные детали, силовая броня и экипировка. Для силовой брони есть ссылка на ядерный блок.' },
   ammo: { title: 'Боеприпасы', intro: 'Патроны, энергетические элементы, взрывчатые боеприпасы и топливо с командами для получения.' },
 };
@@ -95,14 +95,22 @@ function iconFor(type) {
   return ({ weapons: '⌁', armor: '◈', ammo: '▤' })[type] || '✳';
 }
 
+const WEAPON_CLASS_LABELS = {
+  "pistol": "Пистолеты",
+  "rifle": "Винтовки",
+  "smg": "Пистолеты-пулемёты",
+  "shotgun": "Дробовики",
+  "heavy": "Тяжёлое оружие",
+  "melee_one": "Одноручное ближнее оружие",
+  "melee_two": "Двуручное ближнее оружие",
+  "unarmed": "Безоружное оружие",
+  "grenade": "Гранаты и маяки",
+  "mine": "Мины и ловушки"
+};
+
 function categoryLabel(type, item) {
   if (type === 'weapons') {
-    const name = item.name.toLowerCase();
-    if (/grenade|mine|beacon|flare|trap|caltrop/.test(name)) return 'Гранаты / мины';
-    if (/sword|blade|axe|knife|machete|hook|bat|pipe|sledge|glove|fist|wrench|cue|cane|swatter|iron|board|whacker|rolling pin|knuckle|pole/.test(name)) return 'Ближний бой';
-    if (/laser|plasma|gamma|alien|cryo|tesla|zapper|blaster|assault.*head/.test(name)) return 'Энергетическое';
-    if (/fat man|minigun|missile|flamer|harpoon|junk jet|broadsider|gatling|launcher/.test(name)) return 'Тяжёлое оружие';
-    return 'Огнестрельное';
+    return WEAPON_CLASS_LABELS[item.weaponClass] || 'Не классифицировано';
   }
   if (type === 'armor') {
     if (/power|t-45|t-51|t-60|x-01|tessa|vengeance/i.test(item.name)) return 'Силовая броня';
