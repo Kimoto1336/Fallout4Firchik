@@ -516,7 +516,7 @@ async function init() {
   } catch (error) {
     app.innerHTML = `
       <div class="page-wrap">
-        <div class="empty-state"><div><strong>Не удалось загрузить архив</strong><span>${escapeHtml(error.message)}<br>Убедись, что сайт открыт через локальный веб-сервер или GitHub Pages, а файл data/db.json.gz находится в репозитории.</span></div></div>
+        <div class="empty-state"><div><strong>Не удалось загрузить архив</strong><span>${escapeHtml(error.message)}<br>Убедись, что сайт открыт через локальный веб-сервер или GitHub Pages, а файл data/db.json находится в репозитории.</span></div></div>
       </div>`;
   }
 }
