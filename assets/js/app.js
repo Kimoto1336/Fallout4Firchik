@@ -1,6 +1,7 @@
 'use strict';
 
-const DATA_URL = './data/db.json?v=20261219.9';
+const DATA_URL = './data/db.json?v=20261219.10';
+const GUIDE_DATA_URL = './data/guide-data.json?v=20261219.1';
 const PAGE_SIZE = 24;
 
 const state = {
@@ -38,7 +39,7 @@ function escapeHtml(value) {
 function getRoute() {
   const raw = (window.location.hash || '#home').slice(1).split('/').filter(Boolean);
   const page = raw[0] || 'home';
-  const supported = ['home', 'cheats', 'map', 'weapons', 'armor', 'ammo'];
+  const supported = ['home', 'cheats', 'map', 'weapons', 'armor', 'ammo', 'collectibles', 'companions'];
   if (!supported.includes(page)) return { page: 'home', itemId: null };
   return { page, itemId: raw[1] || null };
 }
@@ -56,6 +57,10 @@ function updateNavigation() {
     document.getElementById('ammo-count').textContent = state.db.ammo.length;
     const mapCount = document.getElementById('map-count');
     if (mapCount) mapCount.textContent = [...state.db.weapons, ...state.db.armor].filter((item) => item.locationMap).length;
+    const collectiblesCount = document.getElementById('collectibles-count');
+    if (collectiblesCount) collectiblesCount.textContent = (state.db.collectibles || []).length;
+    const companionsCount = document.getElementById('companions-count');
+    if (companionsCount) companionsCount.textContent = (state.db.companions || []).length;
   }
 }
 
@@ -169,7 +174,7 @@ function headerBlock(eyebrow, title, description, countText = '') {
 }
 
 function renderHome() {
-  const count = state.db.weapons.length + state.db.armor.length + state.db.ammo.length;
+  const count = state.db.weapons.length + state.db.armor.length + state.db.ammo.length + (state.db.collectibles || []).length + (state.db.companions || []).length;
   const officialDlc = (state.db.meta.officialDlc || []).map((dlc) => `<span class=\"dlc-chip\"><b>${escapeHtml(dlc.prefix)}</b>${escapeHtml(dlc.name)}</span>`).join('');
   app.innerHTML = `
     <div class="page-wrap">
@@ -177,7 +182,7 @@ function renderHome() {
         <div class="hero-copy">
           <div class="hero-kicker">ПОЛЕВОЙ СПРАВОЧНИК · СОСТОЯНИЕ: АКТИВЕН</div>
           <h1>Добро пожаловать<br>в <em>Содружество.</em></h1>
-          <p>Твоя компактная база Fallout 4. Консольные команды, оружие, броня и боеприпасы — без лишнего шума и бесконечных меню.</p>
+          <p>Твой русскоязычный справочник Fallout 4: оружие, броня, коллекционные находки, компаньоны, карты и консольные команды.</p>
           <div class="hero-actions">
             <a class="button button-primary" href="#weapons">Открыть каталог оружия <span>↗</span></a>
             <a class="button" href="#cheats">Команды консоли <span>⌘</span></a>
@@ -194,7 +199,9 @@ function renderHome() {
         <a class="category-card" href="#cheats"><span class="cat-count">23 CMD</span><span class="cat-icon">⌘</span><h3>Чит-коды</h3><p>Команды и консольные функции</p></a>
         <a class="category-card" href="#weapons"><span class="cat-count">${state.db.weapons.length} ITEMS</span><span class="cat-icon">⌁</span><h3>Оружие</h3><p>Стволы, энергетика и ближний бой</p></a>
         <a class="category-card" href="#armor"><span class="cat-count">${state.db.armor.length} ITEMS</span><span class="cat-icon">◈</span><h3>Броня</h3><p>Защита, одежда и силовые рамы</p></a>
-        <a class="category-card" href="#ammo"><span class="cat-count">${state.db.ammo.length} ITEMS</span><span class="cat-icon">▤</span><h3>Боеприпасы</h3><p>Патроны, топливо и ядерные блоки</p></a>
+        <a class="category-card" href="#ammo"><span class="cat-count">${state.db.ammo.length} ПРЕДМ.</span><span class="cat-icon">▤</span><h3>Боеприпасы</h3><p>Патроны, топливо и ядерные блоки</p></a>
+        <a class="category-card" href="#collectibles"><span class="cat-count">${(state.db.collectibles || []).length} НАХОДОК</span><span class="cat-icon">✦</span><h3>Коллекция</h3><p>Пупсы, журналы, комиксы и игры для Пип-Боя</p></a>
+        <a class="category-card" href="#companions"><span class="cat-count">${(state.db.companions || []).length} СПУТНИКОВ</span><span class="cat-icon">♙</span><h3>Компаньоны</h3><p>Места встречи, предпочтения, отношения и задания</p></a>
       </div>
 
       <div class="section-row"><h2 class="section-title">ОФИЦИАЛЬНЫЕ ДОПОЛНЕНИЯ</h2><span class="section-aside">6 / 6 В БАЗЕ</span></div>
@@ -422,6 +429,9 @@ function render() {
   } else if (state.route.page === 'map') {
     if (typeof window.F4_RENDER_INTERACTIVE_MAP === 'function') window.F4_RENDER_INTERACTIVE_MAP(state.db, state.route.itemId);
     else app.innerHTML = '<div class="page-wrap"><div class="empty-state"><div><strong>Карта не загрузилась</strong><span>Обнови страницу или открой каталог.</span></div></div></div>';
+  } else if (state.route.page === 'collectibles' || state.route.page === 'companions') {
+    if (typeof window.F4_RENDER_GUIDE_CATALOG === 'function') window.F4_RENDER_GUIDE_CATALOG(state.db, state.route.page, state.route.itemId);
+    else app.innerHTML = '<div class="page-wrap"><div class="empty-state"><div><strong>Раздел справочника не загрузился</strong><span>Обнови страницу.</span></div></div></div>';
   } else {
     renderCatalog(state.route.page);
   }
@@ -527,12 +537,19 @@ async function fetchDatabase() {
   const load = async () => {
     const options = { cache: 'default' };
     if (controller) options.signal = controller.signal;
-    const response = await fetch(DATA_URL, options);
-    if (!response.ok) throw new Error(`Не удалось загрузить базу: ${response.status}`);
-    const database = await response.json();
+    const [response, guideResponse] = await Promise.all([fetch(DATA_URL, options), fetch(GUIDE_DATA_URL, options)]);
+    if (!response.ok) throw new Error(`Не удалось загрузить основную базу: ${response.status}`);
+    if (!guideResponse.ok) throw new Error(`Не удалось загрузить справочники: ${guideResponse.status}`);
+    const [database, guideData] = await Promise.all([response.json(), guideResponse.json()]);
     if (!database || !Array.isArray(database.weapons) || !Array.isArray(database.armor) || !Array.isArray(database.ammo)) {
       throw new Error('Структура data/db.json повреждена.');
     }
+    if (!guideData || !Array.isArray(guideData.collectibles) || !Array.isArray(guideData.companions)) {
+      throw new Error('Структура data/guide-data.json повреждена.');
+    }
+    database.collectibles = guideData.collectibles;
+    database.companions = guideData.companions;
+    database.guideSources = guideData.sources || [];
     return database;
   };
   try {
