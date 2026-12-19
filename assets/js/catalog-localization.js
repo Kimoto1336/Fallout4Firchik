@@ -23,7 +23,7 @@
     "Child Uniform":"Детская форма","Kid's Baseball Cap":"Детская бейсболка","Kid's Dress":"Детское платье","Kid's Pajamas":"Детская пижама","Kid's Shirt and Jeans":"Детская рубашка и джинсы","Nat's Dress":"Платье Нэт","Street Urchin Rags":"Лохмотья уличного беспризорника","Squire's Uniform":"Форма оруженосца","Vault 81 Jumpsuit":"Комбинезон Убежища 81","Mechanist's Armor":"Броня Механиста","Acadia's Shield":"Щит Акадии","Atom's Bulwark":"Оплот Атома","The Captain's Hat":"Шляпа Капитана","Rescue Diver Suit":"Костюм водолаза-спасателя","Marine Wetsuit":"Гидрокостюм морской пехоты","Robes of Atom's Devoted":"Одеяния преданных Атома","Vault 88 Jumpsuit":"Комбинезон Убежища 88","Silver Shroud Costume":"Костюм Серебряного Плаща","Silver Shroud Hat":"Шляпа Серебряного Плаща"
   };
   const parts = [
-    [/^left arm$/i,"левая рука"],[/^right arm$/i,"правая рука"],[/^left leg$/i,"левая нога"],[/^right leg$/i,"правая нога"],
+    [/^heavy left arm$/i,"тяжёлая левая рука"],[/^heavy right arm$/i,"тяжёлая правая рука"],[/^heavy left leg$/i,"тяжёлая левая нога"],[/^heavy right leg$/i,"тяжёлая правая нога"],[/^metal left arm$/i,"металлическая левая рука"],[/^metal right arm$/i,"металлическая правая рука"],[/^spiked left arm$/i,"левая рука с шипами"],[/^spiked right arm$/i,"правая рука с шипами"],[/^strapped left arm$/i,"левая рука с ремнями"],[/^strapped right arm$/i,"правая рука с ремнями"],[/^wrapped left arm$/i,"обмотанная левая рука"],[/^wrapped right arm$/i,"обмотанная правая рука"],[/^metal left leg$/i,"металлическая левая нога"],[/^metal right leg$/i,"металлическая правая нога"],[/^spiked left leg$/i,"левая нога с шипами"],[/^spiked right leg$/i,"правая нога с шипами"],[/^strapped left leg$/i,"левая нога с ремнями"],[/^strapped right leg$/i,"правая нога с ремнями"],[/^wrapped left leg$/i,"обмотанная левая нога"],[/^wrapped right leg$/i,"обмотанная правая нога"],[/^left arm$/i,"левая рука"],[/^right arm$/i,"правая рука"],[/^left leg$/i,"левая нога"],[/^right leg$/i,"правая нога"],
     [/^left armband$/i,"повязка на левой руке"],[/^right armband$/i,"повязка на правой руке"],[/^left bracer$/i,"наруч на левой руке"],[/^right bracer$/i,"наруч на правой руке"],
     [/^heavy left bracer$/i,"тяжёлый наруч на левой руке"],[/^heavy right bracer$/i,"тяжёлый наруч на правой руке"],[/^heavy left leg guard$/i,"тяжёлая защита левой ноги"],[/^heavy right leg guard$/i,"тяжёлая защита правой ноги"],
     [/^left shoulder$/i,"левый наплечник"],[/^right shoulder$/i,"правый наплечник"],[/^left forearm$/i,"левый наруч"],[/^right forearm$/i,"правый наруч"],
@@ -123,7 +123,7 @@
       else if (/^Raider Power/i.test(name) || /\b(T-45|T-51|T-60|X-01)\b/i.test(name)) row = /\bT-60\b/i.test(name) ? images.armor.t60 : images.armor.power;
     }
     if (!row && type === "weapons") {
-      if (/^(Minigun|Ashmaker)/i.test(name)) row = images.weapons.Min igun;
+      if (/^(Minigun|Ashmaker)/i.test(name)) row = images.weapons["Minigun"];
       else if (/^(Fat Man|Big Boy|Nuka-nuke Launcher)/i.test(name)) row = images.weapons["Fat Man"];
       else if (/^(Combat Rifle|Overseer's Guardian)/i.test(name)) row = images.weapons["Combat Rifle"];
       else if (/^(Handmade Rifle|The Problem Solver)/i.test(name)) row = images.weapons["Handmade Rifle"];
