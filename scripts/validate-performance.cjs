@@ -41,6 +41,10 @@ assert.ok(html.includes('data-nav="map"') && html.includes('assets/js/interactiv
 assert.ok(app.includes("'map'") && app.includes('F4_RENDER_INTERACTIVE_MAP'), 'router must open the interactive map page');
 assert.ok(interactiveMap.includes('data-map-region') && interactiveMap.includes('data-map-cluster') && interactiveMap.includes('map-acquisition'), 'map must support region tabs, grouped markers, and acquisition filters');
 assert.ok(interactiveMap.includes("href=\"#' + type + '/'") && interactiveMap.includes('map-results-list'), 'map results must link directly to catalog item detail pages');
+assert.ok(interactiveMap.includes('map-zoom-in') && interactiveMap.includes('map-zoom-out') && interactiveMap.includes('map-view-reset'), 'interactive map must expose accessible zoom and reset controls');
+assert.ok(interactiveMap.includes('pointermove') && interactiveMap.includes("addEventListener('wheel'"), 'interactive map must support pointer panning and wheel zoom');
+assert.ok(interactiveMap.includes('data-map-focus'), 'map result rows must be able to focus their location marker');
+assert.ok(mapCss.includes('.interactive-map-scene') && mapCss.includes('aspect-ratio:10 / 7'), 'interactive map must preserve the regional artwork aspect ratio while zooming');
 
 assert.ok(mapCss.includes('.location-map-marker') && mapCss.includes('.location-map-viewport'), 'regional maps must be styled responsively');
 
