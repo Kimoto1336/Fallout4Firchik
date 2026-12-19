@@ -1,6 +1,6 @@
 'use strict';
 
-const DATA_URL = './data/db.json?v=20261219.4';
+const DATA_URL = './data/db.json?v=20261219.5';
 const PAGE_SIZE = 24;
 
 const state = {
