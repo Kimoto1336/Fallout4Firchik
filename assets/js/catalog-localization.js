@@ -101,10 +101,12 @@
   window.F4_IMAGE_MANIFEST_READY = Promise.resolve(new Map());
   window.F4_GET_STATIC_IMAGE = imageFor;
   const beginManifestLoad = () => { window.F4_IMAGE_MANIFEST_READY = loadImageManifest(); };
-  if (document.readyState === 'loading') {
-    window.addEventListener('DOMContentLoaded', beginManifestLoad, { once: true });
-  } else {
-    beginManifestLoad();
+  if (typeof document !== 'undefined') {
+    if (document.readyState === 'loading') {
+      window.addEventListener('DOMContentLoaded', beginManifestLoad, { once: true });
+    } else {
+      beginManifestLoad();
+    }
   }
   window.filteredItems = (type) => {
     let items = [...state.db[type]];
