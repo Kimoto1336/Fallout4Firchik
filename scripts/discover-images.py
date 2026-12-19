@@ -1,0 +1,308 @@
+#!/usr/bin/env python3
+"""Discover exact Fallout 4 item artwork from Fallout Wiki media categories."""
+from __future__ import annotations
+import json, re, sys, time, unicodedata
+from pathlib import Path
+from urllib.parse import quote
+import requests
+
+ROOT = Path(__file__).resolve().parents[1]
+MANIFEST = ROOT / "data" / "image-sources.json"
+API = "https://fallout-wiki.com/api.php"
+USER_AGENT = "Fallout4Firchik-ArtworkIndexer/1.0 (public fan catalog)"
+CATEGORIES = {
+    "weapons": "Catégorie:Image d'arme de Fallout 4",
+    "armor": "Catégorie:Image d'armure et vêtement de Fallout 4"
+}
+JUNK_TOKENS = {"fallout", "fallout4", "fo4", "image", "default", "icon", "fallout4", "nw", "fh", "fallout4nw", "fallout4fh"}
+ALIASES = {
+    "Classic 10mm Pistol": ["10mm pistol"],
+    "Flare Gun": ["flare gun"],
+    "Western Revolver": ["western pistol"],
+    "Lucky Eddy": ["44 pistol"],
+    "Old Reliable": ["old reliable"],
+    "Lever-action Rifle": ["lever action rifle"],
+    "Radium Rifle": ["radium rifle"],
+    "Kiloton Radium Rifle": ["radium rifle"],
+    "Radical Conversion": ["radium rifle"],
+    "The Last Minute": ["the last minute"],
+    "Syringer": ["syringer"],
+    "Pipe Gun": ["pistol pipe", "rifle pipe"],
+    "Pipe Bolt-action": ["rifle pipe"],
+    "Pipe Revolver": ["pipe revolver"],
+    "Virgil's Rifle": ["virgils rifle"],
+    "Survivor's Special": ["survivors special"],
+    "Prototype Up77 \"Limitless Potential\"": ["fusiel laser", "laser pistol"],
+    "Righteous Authority": ["fusiel laser", "laser pistol"],
+    "Wazer Wifle": ["fusiel laser", "laser pistol"],
+    "Final Judgment": ["gatling laser"],
+    "Acid Soaker": ["acidsoaker"],
+    "Molotov Cocktail": ["molotov cocktail"],
+    "Nuka Grenade": ["nuka grenade"],
+    "Artillery Smoke Grenade": ["artillery smoke grenade"],
+    "Institute EM Pulse Grenade": ["institute pulse grenade"],
+    "Bleeding Bear Trap": ["bleeding bear trap"],
+    "Baseball Bat": ["batte de baseball"],
+    "2076 World Series Baseball Bat": ["batte de baseball"],
+    "Grognak's Axe": ["grognaks axe"],
+    "Kremvh's Tooth": ["kremvh tooth"],
+    "Railway Rifle": ["railway rifle"],
+    "Harpoon Gun": ["harpoon gun"],
+    "Assaultron Blade": ["automatron assaultron blade"],
+    "Shem Drowne Sword": ["shem drowne sword"],
+    "Revolutionary Sword": ["revolutionary sword"],
+    "Combat Rifle": ["combat rifle"],
+    "Combat Shotgun": ["combat shotgun"],
+    "Double-barrel Shotgun": ["double barrel shotgun"],
+    "Submachine Gun": ["submachine gun"],
+    "Laser Musket": ["laser musket"],
+    "Laser Gun": ["pistol laser", "fusiel laser"],
+    "Institute Laser": ["pistolet laser institut", "institute rifle"],
+    "Plasma Gun": ["pistol plasma", "plasma thrower"],
+    "Fat Man": ["fatman"],
+    "Mini Nuke": ["mini nuke"],
+    "Kellogg's Pistol": ["kelloggs pistol"],
+    "Eddie's Peace": ["eddies peace"],
+    ".44 Pistol": ["44 pistol"],
+    "The Gainer": ["the gainer"],
+    "Wastelander's Friend": ["wastelanders friend"],
+    "Deliverer": ["thedeliver"],
+    "Overseer's Guardian": ["overseers guardian"],
+    "Handmade Rifle": ["handmade rifle"],
+    "The Problem Solver": ["the problem solver"],
+    "Nuka-nuke Launcher": ["nuka nuke launcher"],
+    "Salvaged Assaultron Head": ["salvaged assaultron head"],
+    "Tinker Tom Special": ["tinker tom special"],
+    "Reba II": ["rebaii"],
+    "Reba": ["hunting rifle"],
+    "Hunting Rifle": ["hunting rifle"],
+    "Missile Launcher": ["lance missiles"],
+    "Gatling Laser": ["gatling laser"],
+    "Minigun": ["minigun"],
+    "Junk Jet": ["junk jet"],
+    "Gamma Gun": ["gamma gun"],
+    "Tesla Rifle": ["tesla rifle"],
+    "Cryolator": ["cryolator"],
+    "Power Fist": ["power fist"],
+    "Deathclaw Gauntlet": ["deathclaw gauntlet"],
+    "Machete": ["machete"],
+    "Mr. Handy Buzz Blade": ["mr handy buzz blade"],
+    "Super Sledge": ["super sledge"],
+    "Sledgehammer": ["sledgehammer"],
+    "Walking Cane": ["walking cane"],
+    "Rolling Pin": ["rolling pin"],
+    "Switchblade": ["switchblade"],
+    "Meat Hook": ["meat hook"],
+    "Pool Cue": ["pool cue"],
+    "Knuckles": ["knuckles"],
+    "Tire Iron": ["tire iron"],
+    "Board": ["board"],
+    "Pipe Wrench": ["pipe wrench"],
+    "Lead Pipe": ["lead pipe"],
+    "Security Baton": ["security baton"],
+    "Baseball Grenade": ["baseball grenade"],
+    "Fragmentation Grenade": ["fragmentation grenade"],
+    "Cryogenic Grenade": ["cryogenic grenade"],
+    "Plasma Grenade": ["plasma grenade"],
+    "Pulse Grenade": ["pulse grenade"],
+    "Hallucigen Gas Grenade": ["hallucigen gas grenade"],
+    "Nuke Mine": ["nuke mine"],
+    "Cryo Mine": ["cryo mine"],
+    "Fragmentation Mine": ["fragmentation mine"],
+    "Pulse Mine": ["pulse mine"],
+    "Bottlecap Mine": ["bottlecap mine"],
+    "Caltrops": ["caltrops"],
+    "Poisoned Caltrops": ["poisoned caltrops"],
+    "Bear Trap": ["bear trap"],
+    "Dog Helmet": ["dog helmet"],
+    "Heavy Dog Armor": ["heavy dog armor"],
+    "Light Dog Armor": ["light dog armor"],
+    "Dog Collar": ["dog collar"],
+    "Chain Dog Collar": ["chained dog collar"],
+    "Double Dog Collar": ["double dog collar"],
+    "Reinforced Dog Collar": ["reinforced dog collar"],
+    "Spiked Dog Collar": ["spiked dog collar"],
+    "Shock Collar": ["shock collar"],
+    "Spiked Muzzle": ["spiked muzzle"],
+    "Assault Gas Mask": ["assault gas mask"],
+    "Assault Marine Armor Helmet": ["assault marine armor helmet"],
+    "Assaultron Helmet": ["assaultron helmet"],
+    "Brotherhood of Steel Hood": ["brotherhood of steel hood"],
+    "Brown Flight Helmet": ["brown flight helmet"],
+    "Disciples Banded Helmet": ["disciples banded helmet"],
+    "Disciples Bladed Helmet": ["disciples bladed helmet"],
+    "Disciples Cowl": ["disciples cowl"],
+    "Disciples Head Covering": ["disciples head covering"],
+    "Eyebot Helmet": ["eyebot helmet"],
+    "Flight Helmet": ["flight helmet"],
+    "Gas Mask": ["gas mask"],
+    "Gas Mask with Goggles": ["gas mask with goggles"],
+    "Green Hood": ["green hood"],
+    "Inquisitor's Cowl": ["inquisitors cowl"],
+    "Lobster Trap Helmet": ["lobster trap helmet"],
+    "Marine Tactical Helmet": ["marine tactical helmet"],
+    "Mechanist's Helmet": ["mechanists helmet"],
+    "Pack Beanie and Crow Mask": ["pack beanie and crow mask"],
+    "Red Flight Helmet": ["red flight helmet"],
+    "Sack Hood": ["sack hood"],
+    "Sack Hood with Hoses": ["sack hood with hoses"],
+    "Sack Hood with Straps": ["sack hood with straps"],
+    "Sentry Bot Helmet": ["sentry bot helmet"],
+    "Spacesuit Costume Helmet": ["spacesuit costume helmet"],
+    "Silver Shroud Hat": ["silver shroud hat"],
+    "Super Mutant Aviator Cap": ["super mutant aviator cap"],
+    "Super Mutant Bladed Helmet": ["super mutant bladed helmet"],
+    "Super Mutant Cage Helmet": ["super mutant cage helmet"],
+    "Super Mutant Helmet": ["super mutant helmet"],
+    "Super Mutant Chains": ["super mutant chains"],
+    "Super Mutant Chest Harness": ["super mutant chest harness"],
+    "Super Mutant Cowl Armor": ["super mutant cowl armor"],
+    "Super Mutant Heavy Armor": ["super mutant heavy armor"],
+    "Super Mutant Light Body Armor": ["super mutant light body armor"],
+    "Super Mutant Arm Guards": ["super mutant arm guards"],
+    "Super Mutant Bracers": ["super mutant bracers"],
+    "Super Mutant Heavy Gauntlets": ["super mutant heavy gauntlets"],
+    "Super Mutant Leg Armor": ["super mutant leg armor"],
+    "Super Mutant Leg Guards": ["super mutant leg guards"],
+    "Marine Armor Chest Piece": ["marine armor"],
+    "Marine Wetsuit": ["fo4 assault marine armor"],
+    "Marine Tactical Helmet": ["marine tactical helmet"],
+    "Vault-Tec Security Helmet": ["vault tec security helmet"],
+    "Vault-Tec Security Helmet (Dirty)": ["vault tec security helmet"],
+    "Vault-Tec Security Armor (Vault 111 Clean)": ["vault sec 111 clean"],
+    "Vault-Tec Security Armor (Vault 111 Dirty)": ["vault sec 111"],
+    "Vault 81 Security Armor (Dirty)": ["vault sec 81"],
+    "Covenant Security Armor": ["nate covenant"],
+    "DC Guard Helm": ["nate dc full"],
+    "DC Guard Heavy Helmet": ["nate dc full"],
+    "DC Guard Left Arm Armor": ["nate dc shoulder"],
+    "DC Guard Right Arm Armor": ["nate dc shoulder"],
+    "DC Guard Left Forearm": ["nate dc wrist"],
+    "DC Guard Right Forearm": ["nate dc wrist"],
+    "Pack Moose Helmet": ["moose helmet"],
+    "Pack Moose Helmet (Nuka-World)": ["moose helmet"],
+    "Pack Buffalo Helmet": ["pack buffalo helmet"],
+    "Pack Elephant Helmet": ["pack elephant helmet"],
+    "Pack Beanie and Crow Mask": ["pack beanie and crow mask"],
+    "Pack Armor": ["pack armor"],
+    "Operators Chest Piece": ["operators armor full"],
+    "Operators Heavy Chest Piece": ["operators heavy full"],
+    "Disciples Metal Chest Piece": ["disciples metal armor"],
+    "Disciples Spiked Helmet": ["disciples bladed helmet"],
+    "Disciples Strapped Chest Piece": ["armure sanglee disciples"],
+    "Raider Chest Piece": ["nate raider"],
+    "Leather Chest Piece": ["nate leather"],
+    "Metal Chest Piece": ["nate metal"],
+    "Combat Armor Chest Piece": ["nate combat"],
+    "Synth Chest Piece": ["nate synth"],
+    "Robot Chest Piece": ["robot armor"],
+    "Trapper Chest Piece": ["fo4 trappers armor"],
+    "T-45 Chest Piece": ["armure assistee t 45d"],
+    "T-60 Chest Piece": ["armure assistee t 60"],
+}
+session = requests.Session()
+session.headers.update({"User-Agent": USER_AGENT, "Accept": "application/json"})
+
+def norm(value: str) -> str:
+    value = re.sub(r"([a-z])([A-Z])", r"\\1 \\2", str(value or ""))
+    value = unicodedata.normalize("NFKD", value)
+    value = "".join(ch for ch in value if not unicodedata.combining(ch))
+    value = value.lower().replace("&", " and ")
+    value = re.sub(r"[^a-z0-9]+", " ", value)
+    return " ".join(token for token in value.split() if token not in JUNK_TOKENS)
+
+def get_json(params: dict) -> dict:
+    response = session.get(API, params={"action":"query","format":"json",**params}, timeout=(6, 20))
+    response.raise_for_status()
+    payload = response.json()
+    if "error" in payload: raise RuntimeError(payload["error"])
+    return payload
+
+def category_files(category: str) -> list[str]:
+    result=[]; cont={}
+    while True:
+        payload=get_json({"list":"categorymembers","cmtitle":category,"cmnamespace":6,"cmlimit":500,**cont})
+        result.extend(row["title"] for row in payload.get("query",{}).get("categorymembers",[]))
+        next_cont=payload.get("continue")
+        if not next_cont: break
+        cont=next_cont
+    return result
+
+def image_info(titles: list[str]) -> dict[str,dict]:
+    output={}
+    for offset in range(0,len(titles),40):
+        batch=titles[offset:offset+40]
+        payload=get_json({
+            "prop":"imageinfo","titles":"|".join(batch),"iiprop":"url|size|mime",
+            "iiurlwidth":960
+        })
+        for page in payload.get("query",{}).get("pages",{}).values():
+            info=(page.get("imageinfo") or [{}])[0]
+            url=info.get("thumburl") or info.get("url")
+            if url and (info.get("mime","").startswith("image/")):
+                output[page.get("title","")]={
+                    "url":url,"mime":info.get("mime"),
+                    "width":info.get("thumbwidth") or info.get("width"),
+                    "height":info.get("thumbheight") or info.get("height"),
+                    "page":"https://fallout-wiki.com/index.php?title="+quote(page.get("title","").replace(" ","_"),safe=":")
+                }
+    return output
+
+def score_name(name: str, filename: str) -> float:
+    a=set(norm(name).split()); b=set(norm(filename).split())
+    if not a or not b: return 0.0
+    overlap=len(a&b)
+    return overlap/max(1,len(a|b))*0.75 + overlap/max(1,len(a))*0.25
+
+def main() -> int:
+    data=json.loads(MANIFEST.read_text(encoding="utf-8"))
+    candidates={}
+    for kind,category in CATEGORIES.items():
+        try:
+            titles=category_files(category)
+            print(f"MEDIA_CATEGORY {kind}: {len(titles)} files from {category}",flush=True)
+            candidates[kind]=image_info(titles)
+        except Exception as error:
+            print(f"MEDIA_CATEGORY_ERROR {kind}: {type(error).__name__}: {error}",flush=True)
+            candidates[kind]={}
+    counts={"matched":0,"no-match":0,"existing":0}
+    for row in data.get("assets",[]):
+        kind=row.get("type")
+        if kind not in candidates or row.get("local") or row.get("sources"):
+            counts["existing"]+=1
+            continue
+        files=candidates[kind]
+        choices=[]
+        aliases=ALIASES.get(row.get("name"),[])
+        for title,info in files.items():
+            stem=re.sub(r"\\.[^.]+$","",title.split(":",1)[-1])
+            stem_norm=norm(stem)
+            best=score_name(row["name"],stem)
+            alias_hit=False
+            for alias in aliases:
+                alias_score=score_name(alias,stem)
+                if alias_score>best:
+                    best=alias_score
+                    alias_hit=True
+            if best>=0.74:
+                choices.append((best,title,info,alias_hit))
+        choices.sort(key=lambda x:(x[0],x[3]),reverse=True)
+        if choices:
+            best,title,info,alias_hit=choices[0]
+            row["sources"]=[info["url"]]
+            row["source_page"]=info["page"]
+            row["source_file"]=title
+            row["source_match_score"]=round(best,3)
+            row["source_category"]=CATEGORIES[kind]
+            counts["matched"]+=1
+        else:
+            counts["no-match"]+=1
+    MANIFEST.write_text(json.dumps(data,ensure_ascii=False,indent=2)+"\\n",encoding="utf-8")
+    print(f"WIKI_DISCOVERY matched={counts['matched']} unmatched={counts['no-match']} existing={counts['existing']}",flush=True)
+    for kind in CATEGORIES:
+        pending=[row["name"] for row in data["assets"] if row["type"]==kind and not row.get("local") and not row.get("sources")]
+        print(f"UNMATCHED_{kind} ({len(pending)}): "+", ".join(pending[:70]),flush=True)
+    return 0
+
+if __name__=="__main__":
+    raise SystemExit(main())
