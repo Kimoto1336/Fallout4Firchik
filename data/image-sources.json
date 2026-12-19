@@ -595,9 +595,18 @@
     {
       "type": "weapons",
       "name": "The Striker",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/weapon",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/thumb.php?f=Fatman_fo4.png&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fatman_fo4.png",
+      "local": "./assets/images/weapons/the-striker.webp",
+      "source_file": "Fichier:Fatman fo4.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'arme de Fallout 4",
+      "width": 640,
+      "height": 273,
+      "bytes": 22468,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=Fatman_fo4.png&width=960"
     },
     {
       "type": "weapons",
@@ -1061,9 +1070,18 @@
     {
       "type": "weapons",
       "name": "Thirst Zapper",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/weapon",
-      "local": null
+      "sources": [
+        "https://www.gamerguides.com/assets/media/15/44640/thirst_zapper-fe0d8395.png"
+      ],
+      "source_page": "https://www.gamerguides.com/fallout-4/database/weapons/pistols/thirst-zapper",
+      "local": "./assets/images/weapons/thirst-zapper.webp",
+      "source_file": "curated direct item artwork",
+      "source_category": "curated item-specific source",
+      "source_match_score": 1.0,
+      "width": 640,
+      "height": 640,
+      "bytes": 17514,
+      "source_used": "https://www.gamerguides.com/assets/media/15/44640/thirst_zapper-fe0d8395.png"
     },
     {
       "type": "weapons",
@@ -1209,16 +1227,34 @@
     {
       "type": "weapons",
       "name": "Fragmentation Grenade MIRV",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/weapon",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/5/51/Fragmentation_grenade_%28Fallout_4%29.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fragmentation_grenade_%28Fallout_4%29.png",
+      "local": "./assets/images/weapons/fragmentation-grenade-mirv.webp",
+      "source_file": "Fichier:Fragmentation grenade (Fallout 4).png",
+      "source_match_score": 0.75,
+      "source_category": "Catégorie:Image d'arme de Fallout 4",
+      "width": 551,
+      "height": 574,
+      "bytes": 11588,
+      "source_used": "https://fallout-wiki.com/images/5/51/Fragmentation_grenade_%28Fallout_4%29.png"
     },
     {
       "type": "weapons",
       "name": "Smart Fragmentation Grenade",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/weapon",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/5/51/Fragmentation_grenade_%28Fallout_4%29.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fragmentation_grenade_%28Fallout_4%29.png",
+      "local": "./assets/images/weapons/smart-fragmentation-grenade.webp",
+      "source_file": "Fichier:Fragmentation grenade (Fallout 4).png",
+      "source_match_score": 0.75,
+      "source_category": "Catégorie:Image d'arme de Fallout 4",
+      "width": 551,
+      "height": 574,
+      "bytes": 11588,
+      "source_used": "https://fallout-wiki.com/images/5/51/Fragmentation_grenade_%28Fallout_4%29.png"
     },
     {
       "type": "weapons",
@@ -1500,23 +1536,50 @@
     {
       "type": "weapons",
       "name": "Institute Beacon",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/weapon",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/b/b1/Homing_Beacon.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Homing_Beacon.png",
+      "local": "./assets/images/weapons/institute-beacon.webp",
+      "source_file": "Fichier:Homing Beacon.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'arme de Fallout 4",
+      "width": 640,
+      "height": 624,
+      "bytes": 8232,
+      "source_used": "https://fallout-wiki.com/images/b/b1/Homing_Beacon.png"
     },
     {
       "type": "weapons",
       "name": "Synth Relay Grenade",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/weapon",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/b/b1/Homing_Beacon.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Homing_Beacon.png",
+      "local": "./assets/images/weapons/synth-relay-grenade.webp",
+      "source_file": "Fichier:Homing Beacon.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'arme de Fallout 4",
+      "width": 640,
+      "height": 624,
+      "bytes": 8232,
+      "source_used": "https://fallout-wiki.com/images/b/b1/Homing_Beacon.png"
     },
     {
       "type": "weapons",
       "name": "Vertibird Signal Grenade",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/weapon",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/b/b1/Homing_Beacon.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Homing_Beacon.png",
+      "local": "./assets/images/weapons/vertibird-signal-grenade.webp",
+      "source_file": "Fichier:Homing Beacon.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'arme de Fallout 4",
+      "width": 640,
+      "height": 624,
+      "bytes": 8232,
+      "source_used": "https://fallout-wiki.com/images/b/b1/Homing_Beacon.png"
     },
     {
       "type": "weapons",
@@ -3921,9 +3984,18 @@
     {
       "type": "armor",
       "name": "Assaultron Helmet",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/d/d0/Assaultron_helmet2.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Assaultron_helmet2.png",
+      "local": "./assets/images/armor/assaultron-helmet.webp",
+      "source_file": "Fichier:Assaultron helmet2.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 608,
+      "height": 640,
+      "bytes": 23772,
+      "source_used": "https://fallout-wiki.com/images/d/d0/Assaultron_helmet2.png"
     },
     {
       "type": "armor",
@@ -4552,9 +4624,18 @@
     {
       "type": "armor",
       "name": "T-51 Helm",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://www.gamersdecide.com/sites/default/files/authors/u163954/5_t-51powerarmor.jpg"
+      ],
+      "source_page": "https://www.gamersdecide.com/articles/fallout-4-best-power-armors",
+      "local": "./assets/images/armor/t-51-helm.webp",
+      "source_file": "curated direct item artwork",
+      "source_category": "curated item-specific source",
+      "source_match_score": 1.0,
+      "width": 640,
+      "height": 523,
+      "bytes": 37714,
+      "source_used": "https://www.gamersdecide.com/sites/default/files/authors/u163954/5_t-51powerarmor.jpg"
     },
     {
       "type": "armor",
@@ -4575,9 +4656,18 @@
     {
       "type": "armor",
       "name": "X-01 Helm",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://www.gamersdecide.com/sites/default/files/styles/responsive_image_512xauto/public/authors/u175279/x01_white_institute_paint.jpg?itok=6l5UkUw_"
+      ],
+      "source_page": "https://www.gamersdecide.com/articles/fallout-4-best-armors",
+      "local": "./assets/images/armor/x-01-helm.webp",
+      "source_file": "curated direct item artwork",
+      "source_category": "curated item-specific source",
+      "source_match_score": 1.0,
+      "width": 512,
+      "height": 320,
+      "bytes": 19460,
+      "source_used": "https://www.gamersdecide.com/sites/default/files/styles/responsive_image_512xauto/public/authors/u175279/x01_white_institute_paint.jpg?itok=6l5UkUw_"
     },
     {
       "type": "armor",
@@ -4614,9 +4704,18 @@
     {
       "type": "armor",
       "name": "T-51 Chest Piece",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://www.gamersdecide.com/sites/default/files/authors/u163954/5_t-51powerarmor.jpg"
+      ],
+      "source_page": "https://www.gamersdecide.com/articles/fallout-4-best-power-armors",
+      "local": "./assets/images/armor/t-51-chest-piece.webp",
+      "source_file": "curated direct item artwork",
+      "source_category": "curated item-specific source",
+      "source_match_score": 1.0,
+      "width": 640,
+      "height": 523,
+      "bytes": 37714,
+      "source_used": "https://www.gamersdecide.com/sites/default/files/authors/u163954/5_t-51powerarmor.jpg"
     },
     {
       "type": "armor",
@@ -4637,9 +4736,18 @@
     {
       "type": "armor",
       "name": "X-01 Torso",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://www.gamersdecide.com/sites/default/files/styles/responsive_image_512xauto/public/authors/u175279/x01_white_institute_paint.jpg?itok=6l5UkUw_"
+      ],
+      "source_page": "https://www.gamersdecide.com/articles/fallout-4-best-armors",
+      "local": "./assets/images/armor/x-01-torso.webp",
+      "source_file": "curated direct item artwork",
+      "source_category": "curated item-specific source",
+      "source_match_score": 1.0,
+      "width": 512,
+      "height": 320,
+      "bytes": 19460,
+      "source_used": "https://www.gamersdecide.com/sites/default/files/styles/responsive_image_512xauto/public/authors/u175279/x01_white_institute_paint.jpg?itok=6l5UkUw_"
     },
     {
       "type": "armor",
@@ -4692,9 +4800,18 @@
     {
       "type": "armor",
       "name": "T-51 Left Arm",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://www.gamersdecide.com/sites/default/files/authors/u163954/5_t-51powerarmor.jpg"
+      ],
+      "source_page": "https://www.gamersdecide.com/articles/fallout-4-best-power-armors",
+      "local": "./assets/images/armor/t-51-left-arm.webp",
+      "source_file": "curated direct item artwork",
+      "source_category": "curated item-specific source",
+      "source_match_score": 1.0,
+      "width": 640,
+      "height": 523,
+      "bytes": 37714,
+      "source_used": "https://www.gamersdecide.com/sites/default/files/authors/u163954/5_t-51powerarmor.jpg"
     },
     {
       "type": "armor",
@@ -4715,9 +4832,18 @@
     {
       "type": "armor",
       "name": "X-01 Left Arm",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://www.gamersdecide.com/sites/default/files/styles/responsive_image_512xauto/public/authors/u175279/x01_white_institute_paint.jpg?itok=6l5UkUw_"
+      ],
+      "source_page": "https://www.gamersdecide.com/articles/fallout-4-best-armors",
+      "local": "./assets/images/armor/x-01-left-arm.webp",
+      "source_file": "curated direct item artwork",
+      "source_category": "curated item-specific source",
+      "source_match_score": 1.0,
+      "width": 512,
+      "height": 320,
+      "bytes": 19460,
+      "source_used": "https://www.gamersdecide.com/sites/default/files/styles/responsive_image_512xauto/public/authors/u175279/x01_white_institute_paint.jpg?itok=6l5UkUw_"
     },
     {
       "type": "armor",
@@ -4738,9 +4864,18 @@
     {
       "type": "armor",
       "name": "T-51 Right Arm",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://www.gamersdecide.com/sites/default/files/authors/u163954/5_t-51powerarmor.jpg"
+      ],
+      "source_page": "https://www.gamersdecide.com/articles/fallout-4-best-power-armors",
+      "local": "./assets/images/armor/t-51-right-arm.webp",
+      "source_file": "curated direct item artwork",
+      "source_category": "curated item-specific source",
+      "source_match_score": 1.0,
+      "width": 640,
+      "height": 523,
+      "bytes": 37714,
+      "source_used": "https://www.gamersdecide.com/sites/default/files/authors/u163954/5_t-51powerarmor.jpg"
     },
     {
       "type": "armor",
@@ -4761,9 +4896,18 @@
     {
       "type": "armor",
       "name": "X-01 Right Arm",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://www.gamersdecide.com/sites/default/files/styles/responsive_image_512xauto/public/authors/u175279/x01_white_institute_paint.jpg?itok=6l5UkUw_"
+      ],
+      "source_page": "https://www.gamersdecide.com/articles/fallout-4-best-armors",
+      "local": "./assets/images/armor/x-01-right-arm.webp",
+      "source_file": "curated direct item artwork",
+      "source_category": "curated item-specific source",
+      "source_match_score": 1.0,
+      "width": 512,
+      "height": 320,
+      "bytes": 19460,
+      "source_used": "https://www.gamersdecide.com/sites/default/files/styles/responsive_image_512xauto/public/authors/u175279/x01_white_institute_paint.jpg?itok=6l5UkUw_"
     },
     {
       "type": "armor",
@@ -4800,9 +4944,18 @@
     {
       "type": "armor",
       "name": "T-51 Left Leg",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://www.gamersdecide.com/sites/default/files/authors/u163954/5_t-51powerarmor.jpg"
+      ],
+      "source_page": "https://www.gamersdecide.com/articles/fallout-4-best-power-armors",
+      "local": "./assets/images/armor/t-51-left-leg.webp",
+      "source_file": "curated direct item artwork",
+      "source_category": "curated item-specific source",
+      "source_match_score": 1.0,
+      "width": 640,
+      "height": 523,
+      "bytes": 37714,
+      "source_used": "https://www.gamersdecide.com/sites/default/files/authors/u163954/5_t-51powerarmor.jpg"
     },
     {
       "type": "armor",
@@ -4823,9 +4976,18 @@
     {
       "type": "armor",
       "name": "X-01 Left Leg",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://www.gamersdecide.com/sites/default/files/styles/responsive_image_512xauto/public/authors/u175279/x01_white_institute_paint.jpg?itok=6l5UkUw_"
+      ],
+      "source_page": "https://www.gamersdecide.com/articles/fallout-4-best-armors",
+      "local": "./assets/images/armor/x-01-left-leg.webp",
+      "source_file": "curated direct item artwork",
+      "source_category": "curated item-specific source",
+      "source_match_score": 1.0,
+      "width": 512,
+      "height": 320,
+      "bytes": 19460,
+      "source_used": "https://www.gamersdecide.com/sites/default/files/styles/responsive_image_512xauto/public/authors/u175279/x01_white_institute_paint.jpg?itok=6l5UkUw_"
     },
     {
       "type": "armor",
@@ -4862,9 +5024,18 @@
     {
       "type": "armor",
       "name": "T-51 Right Leg",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://www.gamersdecide.com/sites/default/files/authors/u163954/5_t-51powerarmor.jpg"
+      ],
+      "source_page": "https://www.gamersdecide.com/articles/fallout-4-best-power-armors",
+      "local": "./assets/images/armor/t-51-right-leg.webp",
+      "source_file": "curated direct item artwork",
+      "source_category": "curated item-specific source",
+      "source_match_score": 1.0,
+      "width": 640,
+      "height": 523,
+      "bytes": 37714,
+      "source_used": "https://www.gamersdecide.com/sites/default/files/authors/u163954/5_t-51powerarmor.jpg"
     },
     {
       "type": "armor",
@@ -4885,9 +5056,18 @@
     {
       "type": "armor",
       "name": "X-01 Right Leg",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://www.gamersdecide.com/sites/default/files/styles/responsive_image_512xauto/public/authors/u175279/x01_white_institute_paint.jpg?itok=6l5UkUw_"
+      ],
+      "source_page": "https://www.gamersdecide.com/articles/fallout-4-best-armors",
+      "local": "./assets/images/armor/x-01-right-leg.webp",
+      "source_file": "curated direct item artwork",
+      "source_category": "curated item-specific source",
+      "source_match_score": 1.0,
+      "width": 512,
+      "height": 320,
+      "bytes": 19460,
+      "source_used": "https://www.gamersdecide.com/sites/default/files/styles/responsive_image_512xauto/public/authors/u175279/x01_white_institute_paint.jpg?itok=6l5UkUw_"
     },
     {
       "type": "armor",
@@ -4940,16 +5120,34 @@
     {
       "type": "armor",
       "name": "Tessa's Fist",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/thumb.php?f=FO4-nate-raider.jpg&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:FO4-nate-raider.jpg",
+      "local": "./assets/images/armor/tessa-s-fist.webp",
+      "source_file": "Fichier:FO4-nate-raider.jpg",
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "source_match_score": 1.0,
+      "width": 640,
+      "height": 360,
+      "bytes": 60682,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=FO4-nate-raider.jpg&width=960"
     },
     {
       "type": "armor",
       "name": "Vengeance",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/a/ab/Armure_assist%C3%A9e_T-60_%28Fallout_4%29.jpg"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Armure_assist%C3%A9e_T-60_%28Fallout_4%29.jpg",
+      "local": "./assets/images/armor/vengeance.webp",
+      "source_file": "Fichier:Armure assistée T-60 (Fallout 4).jpg",
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "source_match_score": 0.85,
+      "width": 640,
+      "height": 549,
+      "bytes": 34884,
+      "source_used": "https://fallout-wiki.com/images/a/ab/Armure_assist%C3%A9e_T-60_%28Fallout_4%29.jpg"
     },
     {
       "type": "armor",
@@ -5208,9 +5406,18 @@
     {
       "type": "armor",
       "name": "Super Mutant Chains",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/e/e3/Super_mutant_chest_harness.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Super_mutant_chest_harness.png",
+      "local": "./assets/images/armor/super-mutant-chains.webp",
+      "source_file": "Fichier:Super mutant chest harness.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 640,
+      "height": 580,
+      "bytes": 27354,
+      "source_used": "https://fallout-wiki.com/images/e/e3/Super_mutant_chest_harness.png"
     },
     {
       "type": "armor",
@@ -5414,9 +5621,18 @@
     {
       "type": "armor",
       "name": "Super Mutant Bearskin Outfit",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/2/28/Super_mutant_heavy_armor.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Super_mutant_heavy_armor.png",
+      "local": "./assets/images/armor/super-mutant-bearskin-outfit.webp",
+      "source_file": "Fichier:Super mutant heavy armor.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 567,
+      "height": 545,
+      "bytes": 25710,
+      "source_used": "https://fallout-wiki.com/images/2/28/Super_mutant_heavy_armor.png"
     },
     {
       "type": "armor",
@@ -5484,9 +5700,18 @@
     {
       "type": "armor",
       "name": "Mechanist's Armor",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/automatron",
-      "local": null
+      "sources": [
+        "https://www.pngkey.com/png/detail/784-7849409_mechanists-armor-mechanist-fallout-4.png"
+      ],
+      "source_page": "https://www.pngkey.com/detail/u2t4r5t4a9u2e6u2_mechanists-armor-mechanist-fallout-4/",
+      "local": "./assets/images/armor/mechanist-s-armor.webp",
+      "source_file": "curated direct item artwork",
+      "source_category": "curated item-specific source",
+      "source_match_score": 1.0,
+      "width": 458,
+      "height": 640,
+      "bytes": 13434,
+      "source_used": "https://www.pngkey.com/png/detail/784-7849409_mechanists-armor-mechanist-fallout-4.png"
     },
     {
       "type": "armor",
@@ -5512,9 +5737,18 @@
     {
       "type": "armor",
       "name": "Rescue Diver Suit",
-      "sources": [],
-      "source_page": "https://www.gamerguides.com/fallout-4/database/add-on-quests/far-harbor/the-changing-tide",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/0/09/Fo4_Assault_marine_Armor.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_Assault_marine_Armor.png",
+      "local": "./assets/images/armor/rescue-diver-suit.webp",
+      "source_file": "Fichier:Fo4 Assault marine Armor.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 433,
+      "height": 640,
+      "bytes": 47228,
+      "source_used": "https://fallout-wiki.com/images/0/09/Fo4_Assault_marine_Armor.png"
     },
     {
       "type": "armor",
@@ -5887,11 +6121,15 @@
       "type": "ammo",
       "name": "Gamma Round",
       "sources": [
+        "https://fallout-wiki.com/images/5/5d/Gamma_round.png",
         "https://images.fallout.wiki/1/13/Gamma_round.png"
       ],
-      "source_page": "https://fallout.wiki/wiki/Gamma_Round_(Fallout_4)",
+      "source_page": "https://fallout.huijiwiki.com/wiki/弹药（辐射4）",
       "local": null,
-      "download_error": "HTTPError: 403 Client Error: Forbidden for url: https://images.fallout.wiki/1/13/Gamma_round.png"
+      "download_error": "HTTPError: 403 Client Error: Forbidden for url: https://images.fallout.wiki/1/13/Gamma_round.png",
+      "source_file": "curated direct item artwork",
+      "source_category": "curated item-specific source",
+      "source_match_score": 1.0
     },
     {
       "type": "ammo",
