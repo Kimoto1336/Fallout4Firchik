@@ -10,7 +10,8 @@ const state = {
   category: 'all',
   dlc: 'all',
   sort: 'name',
-  showAll: false,
+  visibleCount: PAGE_SIZE,
+  searchTimer: null,
   imageCache: new Map(),
   imageObserver: null,
   toastTimer: null,
@@ -200,7 +201,7 @@ function renderCatalog(type) {
   state.category = 'all';
   state.dlc = 'all';
   state.sort = 'name';
-  state.showAll = false;
+  state.visibleCount = PAGE_SIZE;
   const info = PAGE_INFO[type];
   const records = state.db[type];
   const categories = [...new Set(records.map((item) => categoryLabel(type, item)))].sort((a,b) => a.localeCompare(b, 'ru'));
@@ -228,10 +229,15 @@ function renderCatalog(type) {
   const filter = document.getElementById('catalog-filter');
   const dlcFilter = document.getElementById('catalog-dlc-filter');
   const sort = document.getElementById('catalog-sort');
-  search.addEventListener('input', () => { state.search = search.value.trim().toLocaleLowerCase('ru'); state.showAll = false; updateCatalog(type); });
-  filter.addEventListener('change', () => { state.category = filter.value; state.showAll = false; updateCatalog(type); });
-  dlcFilter.addEventListener('change', () => { state.dlc = dlcFilter.value; state.showAll = false; updateCatalog(type); });
-  sort.addEventListener('change', () => { state.sort = sort.value; state.showAll = false; updateCatalog(type); });
+  search.addEventListener('input', () => {
+    state.search = search.value.trim().toLocaleLowerCase('ru');
+    state.visibleCount = PAGE_SIZE;
+    window.clearTimeout(state.searchTimer);
+    state.searchTimer = window.setTimeout(() => updateCatalog(type), 85);
+  });
+  filter.addEventListener('change', () => { state.category = filter.value; state.visibleCount = PAGE_SIZE; updateCatalog(type); });
+  dlcFilter.addEventListener('change', () => { state.dlc = dlcFilter.value; state.visibleCount = PAGE_SIZE; updateCatalog(type); });
+  sort.addEventListener('change', () => { state.sort = sort.value; state.visibleCount = PAGE_SIZE; updateCatalog(type); });
   updateCatalog(type);
 }
 
@@ -268,7 +274,7 @@ function cardTemplate(type, item) {
 
 function updateCatalog(type) {
   const filtered = filteredItems(type);
-  const limit = state.showAll ? filtered.length : PAGE_SIZE;
+  const limit = Math.min(state.visibleCount, filtered.length);
   const visible = filtered.slice(0, limit);
   const grid = document.getElementById('item-grid');
   const count = document.getElementById('result-count');
@@ -280,7 +286,7 @@ function updateCatalog(type) {
     <div class="empty-state"><div><strong>Ничего не найдено</strong><span>Измени запрос или сбрось выбранную категорию.</span></div></div>`;
   more.innerHTML = filtered.length > visible.length ? `<button class="button" id="show-more">Показать ещё ${Math.min(PAGE_SIZE, filtered.length-visible.length)} <span>↓</span></button>` : '';
   const moreButton = document.getElementById('show-more');
-  if (moreButton) moreButton.addEventListener('click', () => { state.showAll = true; updateCatalog(type); });
+  if (moreButton) moreButton.addEventListener('click', () => { state.visibleCount = Math.min(filtered.length, state.visibleCount + PAGE_SIZE); updateCatalog(type); });
   observeImages(grid);
 }
 
@@ -387,6 +393,8 @@ function renderDetail(type, id) {
 }
 
 function render() {
+  if (state.searchTimer) { window.clearTimeout(state.searchTimer); state.searchTimer = null; }
+  if (state.imageObserver) { state.imageObserver.disconnect(); state.imageObserver = null; }
   state.route = getRoute();
   closeMobileMenu();
   updateNavigation();
@@ -420,7 +428,7 @@ function createImageElement(src, alt, className) {
   img.src = src;
   img.alt = alt;
   img.className = className;
-  img.loading = 'lazy';
+  img.loading = 'eager';
   img.decoding = 'async';
   img.referrerPolicy = 'no-referrer';
   img.addEventListener('error', () => img.remove(), { once: true });
@@ -440,7 +448,7 @@ function observeImages(root) {
           loadImageInto(entry.target);
         }
       });
-    }, { rootMargin: '150px 0px' });
+    }, { rootMargin: '360px 0px' });
     targets.forEach((element) => state.imageObserver.observe(element));
   } else {
     targets.forEach(loadImageInto);
@@ -496,15 +504,21 @@ mobileMenuButton.addEventListener('click', () => {
 
 document.querySelectorAll('[data-nav]').forEach((link) => link.addEventListener('click', closeMobileMenu));
 
+async function fetchDatabase() {
+  const response = await fetch(DATA_URL, { cache: 'default' });
+  if (!response.ok) throw new Error(`Не удалось загрузить базу: ${response.status}`);
+  const database = await response.json();
+  if (!database || !Array.isArray(database.weapons) || !Array.isArray(database.armor) || !Array.isArray(database.ammo)) {
+    throw new Error('Структура data/db.json повреждена.');
+  }
+  return database;
+}
+
+window.F4_DB_READY = window.F4_DB_READY || fetchDatabase();
+
 async function init() {
   try {
-    const response = await fetch(DATA_URL, { cache: 'no-store' });
-    if (!response.ok) throw new Error(`Не удалось загрузить базу: ${response.status}`);
-    // Загружаем обычный JSON: не требуем gzip API и не зависим от MIME-настроек хостинга.
-    state.db = await response.json();
-    if (!state.db || !Array.isArray(state.db.weapons) || !Array.isArray(state.db.armor) || !Array.isArray(state.db.ammo)) {
-      throw new Error('Структура data/db.json повреждена.');
-    }
+    state.db = await window.F4_DB_READY;
     render();
   } catch (error) {
     app.innerHTML = `

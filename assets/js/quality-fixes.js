@@ -68,8 +68,9 @@
   };
 
   window.getWikiImage = async (searchName, type = 'weapons') => {
-    await window.F4_IMAGE_MANIFEST_READY;
-    const normalized = String(searchName || '').replace(/\\s+Fallout 4$/i, '').trim();
+    if (typeof window.F4_LOAD_IMAGE_MANIFEST === 'function') await window.F4_LOAD_IMAGE_MANIFEST();
+    else if (window.F4_IMAGE_MANIFEST_READY) await window.F4_IMAGE_MANIFEST_READY;
+    const normalized = String(searchName || '').replace(/\s+Fallout 4$/i, '').trim();
     return typeof window.F4_GET_STATIC_IMAGE === 'function'
       ? window.F4_GET_STATIC_IMAGE(type, normalized)
       : null;
@@ -88,7 +89,7 @@
       image.src = src;
       image.alt = container.dataset.localImageAlt || container.dataset.imageAlt || name;
       image.className = detail ? 'detail-image' : '';
-      image.loading = 'lazy';
+      image.loading = 'eager';
       image.decoding = 'async';
       container.appendChild(image);
       try {

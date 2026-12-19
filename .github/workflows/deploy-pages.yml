@@ -39,6 +39,7 @@ jobs:
           python scripts/verify-webp.py
           node --check assets/js/catalog-localization.js
           node --check assets/js/source-footer.js
+          node scripts/validate-performance.cjs
           node scripts/validate-localization.cjs
           node --check assets/js/app.js
           node --check assets/js/ru-names.js

@@ -1,26 +1,26 @@
-/* Build the expandable source register from the catalog and artwork manifest. */
+/* Lazy source register. It reuses app data promises and does no work until expanded. */
 (() => {
   'use strict';
-
   const root = document.getElementById('sources-list');
   const countNode = document.getElementById('source-count');
-  if (!root || !countNode) return;
+  const details = document.querySelector('.sources-details');
+  if (!root || !countNode || !details) return;
+  let state = 'idle';
+  countNode.textContent = '(откроется по запросу)';
 
   const validUrl = (value) => {
     if (typeof value !== 'string' || !value.trim()) return '';
     try {
       const url = new URL(value, window.location.href);
       return url.protocol === 'https:' || url.protocol === 'http:' ? url.href : '';
-    } catch (_) {
-      return '';
-    }
+    } catch (_) { return ''; }
   };
-
   const hostOf = (value) => {
-    try { return new URL(value).hostname.replace(/^www\./, ''); }
-    catch (_) { return 'внешний источник'; }
+    try {
+      const host = new URL(value).hostname;
+      return host.startsWith('www.') ? host.slice(4) : host;
+    } catch (_) { return 'внешний источник'; }
   };
-
   const addLink = (list, url, label, meta) => {
     const href = validUrl(url);
     if (!href) return;
@@ -39,7 +39,6 @@
     }
     list.appendChild(li);
   };
-
   const section = (title, entries) => {
     const box = document.createElement('section');
     box.className = 'sources-section';
@@ -57,15 +56,34 @@
     return box;
   };
 
-  const run = async () => {
-    try {
-      const [dbResponse, manifestResponse] = await Promise.all([
-        fetch('./data/db.json', { cache: 'no-store' }),
-        fetch('./data/image-sources.json', { cache: 'no-store' })
-      ]);
-      if (!dbResponse.ok || !manifestResponse.ok) throw new Error('Не удалось загрузить реестр');
-      const [db, manifest] = await Promise.all([dbResponse.json(), manifestResponse.json()]);
+  const getData = async () => {
+    const dbPromise = window.F4_DB_READY || fetch('./data/db.json', { cache: 'default' }).then(response => {
+      if (!response.ok) throw new Error('Database HTTP ' + response.status);
+      return response.json();
+    });
+    let manifestPromise;
+    if (typeof window.F4_LOAD_IMAGE_MANIFEST === 'function') {
+      manifestPromise = window.F4_LOAD_IMAGE_MANIFEST().then(() => window.F4_IMAGE_MANIFEST_DATA);
+    } else if (window.F4_IMAGE_MANIFEST_READY) {
+      manifestPromise = window.F4_IMAGE_MANIFEST_READY.then(() => window.F4_IMAGE_MANIFEST_DATA);
+    } else {
+      manifestPromise = fetch('./data/image-sources.json', { cache: 'default' }).then(response => {
+        if (!response.ok) throw new Error('Image manifest HTTP ' + response.status);
+        return response.json();
+      });
+    }
+    const [db, manifest] = await Promise.all([dbPromise, manifestPromise]);
+    if (!db || !manifest) throw new Error('Реестр источников пока недоступен');
+    return { db, manifest };
+  };
 
+  const run = async () => {
+    if (state === 'loading' || state === 'loaded') return;
+    state = 'loading';
+    countNode.textContent = '(загружается…)';
+    root.textContent = 'Загружаю реестр источников…';
+    try {
+      const { db, manifest } = await getData();
       const information = new Map();
       for (const source of [...(db.sources || []), ...((db.meta && db.meta.officialDlc) || [])]) {
         const url = validUrl(source.url);
@@ -85,7 +103,6 @@
         if (!store.has(href)) store.set(href, { url: href, names: new Set() });
         if (name) store.get(href).names.add(name);
       };
-
       for (const asset of manifest.assets || []) {
         const name = asset.name || 'Предмет каталога';
         remember(pages, asset.source_page, name);
@@ -95,81 +112,66 @@
         for (const referenceUrl of asset.source_reference_urls || []) remember(files, referenceUrl, name);
       }
 
+      const withoutProtocol = (url) => url.split('://').slice(1).join('://') || url;
       const groupedPages = new Map();
       for (const entry of pages.values()) {
         const host = hostOf(entry.url);
         if (!groupedPages.has(host)) groupedPages.set(host, []);
+        let label = withoutProtocol(entry.url);
+        while (label.endsWith('/')) label = label.slice(0, -1);
         groupedPages.get(host).push({
           url: entry.url,
-          label: entry.url.replace(/^https?:\/\//, '').replace(/\/$/, ''),
+          label,
           meta: entry.names.size ? Array.from(entry.names).slice(0, 8).join(', ') + (entry.names.size > 8 ? '…' : '') : ''
         });
       }
-
       const groupedFiles = new Map();
       for (const entry of files.values()) {
         const host = hostOf(entry.url);
         if (!groupedFiles.has(host)) groupedFiles.set(host, []);
         groupedFiles.get(host).push({
           url: entry.url,
-          label: entry.url.replace(/^https?:\/\//, '').split('?')[0].split('/').pop() || host,
+          label: entry.url.split('?')[0].split('/').pop() || host,
           meta: entry.names.size ? Array.from(entry.names).slice(0, 6).join(', ') : ''
         });
       }
 
       const fragment = document.createDocumentFragment();
       fragment.appendChild(section('Справочные материалы и базы данных', Array.from(information.values()).sort((a,b) => a.label.localeCompare(b.label, 'ru'))));
-
-      const pageSection = document.createElement('section');
-      pageSection.className = 'sources-section';
-      const pageHeading = document.createElement('h3');
-      pageHeading.textContent = 'Страницы источников изображений';
-      pageSection.appendChild(pageHeading);
-      for (const [host, entries] of Array.from(groupedPages.entries()).sort((a,b) => a[0].localeCompare(b[0]))) {
-        const sub = document.createElement('div');
-        sub.className = 'source-host-group';
-        const subTitle = document.createElement('strong');
-        subTitle.textContent = host + ' · ' + entries.length;
-        sub.appendChild(subTitle);
-        const list = document.createElement('ul');
-        entries.sort((a,b) => a.label.localeCompare(b.label));
-        for (const entry of entries) addLink(list, entry.url, entry.label, entry.meta);
-        sub.appendChild(list);
-        pageSection.appendChild(sub);
-      }
-      fragment.appendChild(pageSection);
-
-      const fileSection = document.createElement('section');
-      fileSection.className = 'sources-section';
-      const fileHeading = document.createElement('h3');
-      fileHeading.textContent = 'Прямые ссылки на исходные изображения';
-      fileSection.appendChild(fileHeading);
-      for (const [host, entries] of Array.from(groupedFiles.entries()).sort((a,b) => a[0].localeCompare(b[0]))) {
-        const sub = document.createElement('div');
-        sub.className = 'source-host-group';
-        const subTitle = document.createElement('strong');
-        subTitle.textContent = host + ' · ' + entries.length;
-        sub.appendChild(subTitle);
-        const list = document.createElement('ul');
-        entries.sort((a,b) => a.label.localeCompare(b.label));
-        for (const entry of entries) addLink(list, entry.url, entry.label, entry.meta);
-        sub.appendChild(list);
-        fileSection.appendChild(sub);
-      }
-      fragment.appendChild(fileSection);
-
+      const makeGroupedSection = (title, groups) => {
+        const box = document.createElement('section');
+        box.className = 'sources-section';
+        const heading = document.createElement('h3');
+        heading.textContent = title;
+        box.appendChild(heading);
+        for (const [host, entries] of Array.from(groups.entries()).sort((a,b) => a[0].localeCompare(b[0]))) {
+          const sub = document.createElement('div');
+          sub.className = 'source-host-group';
+          const subTitle = document.createElement('strong');
+          subTitle.textContent = host + ' · ' + entries.length;
+          sub.appendChild(subTitle);
+          const list = document.createElement('ul');
+          entries.sort((a,b) => a.label.localeCompare(b.label));
+          for (const entry of entries) addLink(list, entry.url, entry.label, entry.meta);
+          sub.appendChild(list);
+          box.appendChild(sub);
+        }
+        return box;
+      };
+      fragment.appendChild(makeGroupedSection('Страницы источников изображений', groupedPages));
+      fragment.appendChild(makeGroupedSection('Прямые ссылки на исходные изображения', groupedFiles));
       root.replaceChildren(fragment);
-      const uniqueCount = information.size + pages.size + files.size;
-      countNode.textContent = '(' + uniqueCount + ' ссылок)';
+      countNode.textContent = '(' + (information.size + pages.size + files.size) + ' ссылок)';
+      state = 'loaded';
     } catch (error) {
       root.replaceChildren();
       const message = document.createElement('p');
       message.className = 'sources-loading';
-      message.textContent = 'Не удалось загрузить список источников. Все записи находятся в data/db.json и data/image-sources.json.';
+      message.textContent = 'Не удалось загрузить список источников. Попробуй открыть раздел ещё раз.';
       root.appendChild(message);
       countNode.textContent = '(реестр недоступен)';
+      state = 'idle';
     }
   };
-
-  run();
+  details.addEventListener('toggle', () => { if (details.open) run(); });
 })();
