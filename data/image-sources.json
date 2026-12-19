@@ -251,21 +251,35 @@
       "type": "weapons",
       "name": "Hunting Rifle",
       "sources": [
+        "https://www.gamerguides.com/assets/media/15/40941/hunting_rifle_icon-5b3ae706.png",
         "https://images.fallout.wiki/thumb/a/a2/Standard_hunting_rifle_fo4.png/1200px-Standard_hunting_rifle_fo4.png"
       ],
-      "source_page": "https://fallout.wiki/wiki/Hunting_Rifle_(Fallout_4)",
-      "local": null,
-      "download_error": "HTTPError: 403 Client Error: Forbidden for url: https://images.fallout.wiki/thumb/a/a2/Standard_hunting_rifle_fo4.png/1200px-Standard_hunting_rifle_fo4.png"
+      "source_page": "https://www.gamerguides.com/fallout-4/database/weapons/rifles/hunting-rifle",
+      "local": "./assets/images/weapons/hunting-rifle.webp",
+      "source_file": "curated direct item artwork",
+      "source_category": "curated item-specific source",
+      "source_match_score": 1.0,
+      "width": 640,
+      "height": 640,
+      "bytes": 6838,
+      "source_used": "https://www.gamerguides.com/assets/media/15/40941/hunting_rifle_icon-5b3ae706.png"
     },
     {
       "type": "weapons",
       "name": "Reba",
       "sources": [
+        "https://www.gamerguides.com/assets/media/15/40941/hunting_rifle_icon-5b3ae706.png",
         "https://images.fallout.wiki/thumb/a/a2/Standard_hunting_rifle_fo4.png/1200px-Standard_hunting_rifle_fo4.png"
       ],
-      "source_page": "https://fallout.wiki/wiki/Hunting_Rifle_(Fallout_4)",
-      "local": null,
-      "download_error": "HTTPError: 403 Client Error: Forbidden for url: https://images.fallout.wiki/thumb/a/a2/Standard_hunting_rifle_fo4.png/1200px-Standard_hunting_rifle_fo4.png"
+      "source_page": "https://www.gamerguides.com/fallout-4/database/weapons/rifles/hunting-rifle",
+      "local": "./assets/images/weapons/reba.webp",
+      "source_file": "curated direct item artwork",
+      "source_category": "curated item-specific source",
+      "source_match_score": 1.0,
+      "width": 640,
+      "height": 640,
+      "bytes": 6838,
+      "source_used": "https://www.gamerguides.com/assets/media/15/40941/hunting_rifle_icon-5b3ae706.png"
     },
     {
       "type": "weapons",
@@ -628,21 +642,35 @@
       "type": "weapons",
       "name": "Flamer",
       "sources": [
+        "https://www.gamerguides.com/assets/media/15/68074/sergeant_ash-85f0eaa6.png",
         "https://images.fallout.wiki/thumb/8/8d/Flamer_%28Fallout_4%29.png/1200px-Flamer_%28Fallout_4%29.png"
       ],
-      "source_page": "https://fallout.wiki/wiki/Flamer_(Fallout_4)",
-      "local": null,
-      "download_error": "HTTPError: 403 Client Error: Forbidden for url: https://images.fallout.wiki/thumb/8/8d/Flamer_%28Fallout_4%29.png/1200px-Flamer_%28Fallout_4%29.png"
+      "source_page": "https://www.gamerguides.com/fallout-4/database/weapons/heavy-guns/flamer",
+      "local": "./assets/images/weapons/flamer.webp",
+      "source_file": "curated direct item artwork",
+      "source_category": "curated item-specific source",
+      "source_match_score": 1.0,
+      "width": 640,
+      "height": 640,
+      "bytes": 25834,
+      "source_used": "https://www.gamerguides.com/assets/media/15/68074/sergeant_ash-85f0eaa6.png"
     },
     {
       "type": "weapons",
       "name": "Sergeant Ash",
       "sources": [
+        "https://www.gamerguides.com/assets/media/15/68074/sergeant_ash-85f0eaa6.png",
         "https://images.fallout.wiki/thumb/8/8d/Flamer_%28Fallout_4%29.png/1200px-Flamer_%28Fallout_4%29.png"
       ],
-      "source_page": "https://fallout.wiki/wiki/Flamer_(Fallout_4)",
-      "local": null,
-      "download_error": "HTTPError: 403 Client Error: Forbidden for url: https://images.fallout.wiki/thumb/8/8d/Flamer_%28Fallout_4%29.png/1200px-Flamer_%28Fallout_4%29.png"
+      "source_page": "https://www.gamerguides.com/fallout-4/database/weapons/heavy-guns/flamer",
+      "local": "./assets/images/weapons/sergeant-ash.webp",
+      "source_file": "curated direct item artwork",
+      "source_category": "curated item-specific source",
+      "source_match_score": 1.0,
+      "width": 640,
+      "height": 640,
+      "bytes": 25834,
+      "source_used": "https://www.gamerguides.com/assets/media/15/68074/sergeant_ash-85f0eaa6.png"
     },
     {
       "type": "weapons",
@@ -1853,16 +1881,34 @@
     {
       "type": "weapons",
       "name": "Reckoning",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/weapon",
-      "local": null
+      "sources": [
+        "https://www.gamerguides.com/assets/media/15/85035/ripper_icon-6a832c66.png"
+      ],
+      "source_page": "https://www.gamerguides.com/fallout-4/database/weapons/melee/ripper",
+      "local": "./assets/images/weapons/reckoning.webp",
+      "source_file": "curated direct item artwork",
+      "source_category": "curated item-specific source",
+      "source_match_score": 1.0,
+      "width": 640,
+      "height": 640,
+      "bytes": 21132,
+      "source_used": "https://www.gamerguides.com/assets/media/15/85035/ripper_icon-6a832c66.png"
     },
     {
       "type": "weapons",
       "name": "The Harvester",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/weapon",
-      "local": null
+      "sources": [
+        "https://www.gamerguides.com/assets/media/15/44644/the_harvester-3c8f7cf4.png"
+      ],
+      "source_page": "https://www.gamerguides.com/fallout-4/database/weapons/melee/the-harvester",
+      "local": "./assets/images/weapons/the-harvester.webp",
+      "source_file": "curated direct item artwork",
+      "source_category": "curated item-specific source",
+      "source_match_score": 1.0,
+      "width": 640,
+      "height": 640,
+      "bytes": 21060,
+      "source_used": "https://www.gamerguides.com/assets/media/15/44644/the_harvester-3c8f7cf4.png"
     },
     {
       "type": "weapons",
@@ -5175,9 +5221,18 @@
     {
       "type": "armor",
       "name": "Shock Collar",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/6/6d/ShockCollar-NukaWorld.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:ShockCollar-NukaWorld.png",
+      "local": "./assets/images/armor/shock-collar.webp",
+      "source_file": "File:ShockCollar-NukaWorld.png",
+      "source_category": "Fallout Wiki ammo media file",
+      "source_match_score": 1.0,
+      "width": 290,
+      "height": 209,
+      "bytes": 8810,
+      "source_used": "https://fallout-wiki.com/images/6/6d/ShockCollar-NukaWorld.png"
     },
     {
       "type": "armor",
@@ -5716,9 +5771,18 @@
     {
       "type": "armor",
       "name": "Acadia's Shield",
-      "sources": [],
-      "source_page": "https://gameranx.com/features/id/55286/article/fallout-4-dlc-item-console-codes-weapons-armor-cheats/",
-      "local": null
+      "sources": [
+        "https://www.gamerguides.com/assets/media/15/85050/acadias_shield_icon-e5ea6762.png"
+      ],
+      "source_page": "https://www.gamerguides.com/fallout-4/database/armor/chestpiece/acadias-shield",
+      "local": "./assets/images/armor/acadia-s-shield.webp",
+      "source_file": "curated direct item artwork",
+      "source_category": "curated item-specific source",
+      "source_match_score": 1.0,
+      "width": 640,
+      "height": 640,
+      "bytes": 19382,
+      "source_used": "https://www.gamerguides.com/assets/media/15/85050/acadias_shield_icon-e5ea6762.png"
     },
     {
       "type": "armor",
@@ -5730,9 +5794,18 @@
     {
       "type": "armor",
       "name": "The Captain's Hat",
-      "sources": [],
-      "source_page": "https://www.gamerguides.com/fallout-4/database/add-on-quests/far-harbor/rite-of-passage",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/9/90/Sea_captains_hat.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Sea_captains_hat.png",
+      "local": "./assets/images/armor/the-captain-s-hat.webp",
+      "source_file": "File:Sea captains hat.png",
+      "source_category": "Fallout Wiki ammo media file",
+      "source_match_score": 1.0,
+      "width": 640,
+      "height": 446,
+      "bytes": 19214,
+      "source_used": "https://fallout-wiki.com/images/9/90/Sea_captains_hat.png"
     },
     {
       "type": "armor",
@@ -5849,16 +5922,31 @@
     {
       "type": "armor",
       "name": "Robes of Atom's Devoted",
-      "sources": [],
-      "source_page": "https://mmo4ever.com/fallout4/quests/visions-in-the-fog/",
-      "local": null
+      "sources": [
+        "https://www.pngkit.com/png/full/230-2308035_the-vault-fallout-wiki-robes-of-atoms-devoted.png"
+      ],
+      "source_page": "https://www.pngkit.com/bigpic/u2w7r5r5r5r5a9r5/",
+      "local": null,
+      "source_file": "curated direct item artwork",
+      "source_category": "curated item-specific source",
+      "source_match_score": 1.0,
+      "download_error": "ChunkedEncodingError: ('Connection broken: IncompleteRead(8129 bytes read, 63 more expected)', IncompleteRead(8129 bytes read, 63 more expected))"
     },
     {
       "type": "armor",
       "name": "Vault 88 Jumpsuit",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/vault-tec-workshop",
-      "local": null
+      "sources": [
+        "https://andraste.info/g/fallout_4/img/61-dlc-vault_tec_workshop-04-outfit-02-vault_88_jumpsuit.jpg"
+      ],
+      "source_page": "https://andraste.info/g/fallout_4/61-dlc-vault_tec_workshop-04-outfit-02-vault_88_jumpsuit.html",
+      "local": "./assets/images/armor/vault-88-jumpsuit.webp",
+      "source_file": "curated direct item artwork",
+      "source_category": "curated item-specific source",
+      "source_match_score": 1.0,
+      "width": 640,
+      "height": 347,
+      "bytes": 45908,
+      "source_used": "https://andraste.info/g/fallout_4/img/61-dlc-vault_tec_workshop-04-outfit-02-vault_88_jumpsuit.jpg"
     },
     {
       "type": "armor",
@@ -5895,9 +5983,18 @@
     {
       "type": "ammo",
       "name": "40mm Fragmentation Grenade",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/ammunition",
-      "local": null
+      "sources": [
+        "https://www.gamerguides.com/assets/media/15/67513/40mm_frag_grenade_icon-5f94e4b0.png"
+      ],
+      "source_page": "https://www.gamerguides.com/fallout-4/database/ammo/ammo/40mm-frag-grenade",
+      "local": "./assets/images/ammo/40mm-fragmentation-grenade.webp",
+      "source_file": "curated direct item artwork",
+      "source_category": "curated item-specific source",
+      "source_match_score": 1.0,
+      "width": 640,
+      "height": 640,
+      "bytes": 10924,
+      "source_used": "https://www.gamerguides.com/assets/media/15/67513/40mm_frag_grenade_icon-5f94e4b0.png"
     },
     {
       "type": "ammo",
@@ -5981,11 +6078,18 @@
       "type": "ammo",
       "name": "5mm",
       "sources": [
+        "https://www.gamerguides.com/assets/media/15/67378/5mm_round_icon-7ac2559a.png",
         "https://images.fallout.wiki/7/74/Fo4_5mm_round.png"
       ],
-      "source_page": "https://fallout.wiki/wiki/5mm_Round_(Fallout_4)",
-      "local": null,
-      "download_error": "HTTPError: 403 Client Error: Forbidden for url: https://images.fallout.wiki/7/74/Fo4_5mm_round.png"
+      "source_page": "https://www.gamerguides.com/fallout-4/database/ammo/ammo/5mm-round",
+      "local": "./assets/images/ammo/5mm.webp",
+      "source_file": "curated direct item artwork",
+      "source_category": "curated item-specific source",
+      "source_match_score": 1.0,
+      "width": 640,
+      "height": 640,
+      "bytes": 17796,
+      "source_used": "https://www.gamerguides.com/assets/media/15/67378/5mm_round_icon-7ac2559a.png"
     },
     {
       "type": "ammo",
@@ -6121,15 +6225,19 @@
       "type": "ammo",
       "name": "Gamma Round",
       "sources": [
+        "https://www.gamerguides.com/assets/media/15/67387/gamma_round_icon-66035ec2.png",
         "https://fallout-wiki.com/images/5/5d/Gamma_round.png",
         "https://images.fallout.wiki/1/13/Gamma_round.png"
       ],
-      "source_page": "https://fallout.huijiwiki.com/wiki/弹药（辐射4）",
-      "local": null,
-      "download_error": "HTTPError: 403 Client Error: Forbidden for url: https://images.fallout.wiki/1/13/Gamma_round.png",
+      "source_page": "https://www.gamerguides.com/fallout-4/database/ammo/ammo/gamma-round",
+      "local": "./assets/images/ammo/gamma-round.webp",
       "source_file": "curated direct item artwork",
       "source_category": "curated item-specific source",
-      "source_match_score": 1.0
+      "source_match_score": 1.0,
+      "width": 640,
+      "height": 640,
+      "bytes": 22690,
+      "source_used": "https://www.gamerguides.com/assets/media/15/67387/gamma_round_icon-66035ec2.png"
     },
     {
       "type": "ammo",
@@ -6220,9 +6328,18 @@
     {
       "type": "ammo",
       "name": "Modified Bowling Ball",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/ammunition",
-      "local": null
+      "sources": [
+        "https://www.gamerguides.com/assets/media/15/65656/modified_bowling_ball_icon-900a44c6.png"
+      ],
+      "source_page": "https://www.gamerguides.com/fallout-4/database/ammo/ammo/modified-bowling-ball",
+      "local": "./assets/images/ammo/modified-bowling-ball.webp",
+      "source_file": "curated direct item artwork",
+      "source_category": "curated item-specific source",
+      "source_match_score": 1.0,
+      "width": 640,
+      "height": 640,
+      "bytes": 19114,
+      "source_used": "https://www.gamerguides.com/assets/media/15/65656/modified_bowling_ball_icon-900a44c6.png"
     },
     {
       "type": "ammo",
