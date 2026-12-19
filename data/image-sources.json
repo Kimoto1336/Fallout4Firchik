@@ -4896,22 +4896,16 @@
     {
       "type": "armor",
       "name": "T-51 Helm",
-      "sources": [
-        "https://www.gamersdecide.com/sites/default/files/authors/u163954/5_t-51powerarmor.jpg"
-      ],
+      "sources": [],
       "source_page": null,
-      "local": "./assets/images/armor/t-51-helm.webp",
+      "local": null,
       "source_excluded_domains": [
         "www.gamersdecide.com"
       ],
       "reuse_status": "excluded_by_source_terms",
       "source_reference_urls": [
         "https://www.gamersdecide.com/sites/default/files/authors/u163954/5_t-51powerarmor.jpg"
-      ],
-      "width": 640,
-      "height": 523,
-      "bytes": 37714,
-      "source_used": "https://www.gamersdecide.com/sites/default/files/authors/u163954/5_t-51powerarmor.jpg"
+      ]
     },
     {
       "type": "armor",
@@ -4932,22 +4926,16 @@
     {
       "type": "armor",
       "name": "X-01 Helm",
-      "sources": [
-        "https://www.gamersdecide.com/sites/default/files/styles/responsive_image_512xauto/public/authors/u175279/x01_white_institute_paint.jpg?itok=6l5UkUw_"
-      ],
+      "sources": [],
       "source_page": null,
-      "local": "./assets/images/armor/x-01-helm.webp",
+      "local": null,
       "source_excluded_domains": [
         "www.gamersdecide.com"
       ],
       "reuse_status": "excluded_by_source_terms",
       "source_reference_urls": [
         "https://www.gamersdecide.com/sites/default/files/styles/responsive_image_512xauto/public/authors/u175279/x01_white_institute_paint.jpg?itok=6l5UkUw_"
-      ],
-      "width": 512,
-      "height": 320,
-      "bytes": 19460,
-      "source_used": "https://www.gamersdecide.com/sites/default/files/styles/responsive_image_512xauto/public/authors/u175279/x01_white_institute_paint.jpg?itok=6l5UkUw_"
+      ]
     },
     {
       "type": "armor",
@@ -4984,22 +4972,16 @@
     {
       "type": "armor",
       "name": "T-51 Chest Piece",
-      "sources": [
-        "https://www.gamersdecide.com/sites/default/files/authors/u163954/5_t-51powerarmor.jpg"
-      ],
+      "sources": [],
       "source_page": null,
-      "local": "./assets/images/armor/t-51-chest-piece.webp",
+      "local": null,
       "source_excluded_domains": [
         "www.gamersdecide.com"
       ],
       "reuse_status": "excluded_by_source_terms",
       "source_reference_urls": [
         "https://www.gamersdecide.com/sites/default/files/authors/u163954/5_t-51powerarmor.jpg"
-      ],
-      "width": 640,
-      "height": 523,
-      "bytes": 37714,
-      "source_used": "https://www.gamersdecide.com/sites/default/files/authors/u163954/5_t-51powerarmor.jpg"
+      ]
     },
     {
       "type": "armor",
@@ -5020,22 +5002,16 @@
     {
       "type": "armor",
       "name": "X-01 Torso",
-      "sources": [
-        "https://www.gamersdecide.com/sites/default/files/styles/responsive_image_512xauto/public/authors/u175279/x01_white_institute_paint.jpg?itok=6l5UkUw_"
-      ],
+      "sources": [],
       "source_page": null,
-      "local": "./assets/images/armor/x-01-torso.webp",
+      "local": null,
       "source_excluded_domains": [
         "www.gamersdecide.com"
       ],
       "reuse_status": "excluded_by_source_terms",
       "source_reference_urls": [
         "https://www.gamersdecide.com/sites/default/files/styles/responsive_image_512xauto/public/authors/u175279/x01_white_institute_paint.jpg?itok=6l5UkUw_"
-      ],
-      "width": 512,
-      "height": 320,
-      "bytes": 19460,
-      "source_used": "https://www.gamersdecide.com/sites/default/files/styles/responsive_image_512xauto/public/authors/u175279/x01_white_institute_paint.jpg?itok=6l5UkUw_"
+      ]
     },
     {
       "type": "armor",
@@ -5088,22 +5064,16 @@
     {
       "type": "armor",
       "name": "T-51 Left Arm",
-      "sources": [
-        "https://www.gamersdecide.com/sites/default/files/authors/u163954/5_t-51powerarmor.jpg"
-      ],
+      "sources": [],
       "source_page": null,
-      "local": "./assets/images/armor/t-51-left-arm.webp",
+      "local": null,
       "source_excluded_domains": [
         "www.gamersdecide.com"
       ],
       "reuse_status": "excluded_by_source_terms",
       "source_reference_urls": [
         "https://www.gamersdecide.com/sites/default/files/authors/u163954/5_t-51powerarmor.jpg"
-      ],
-      "width": 640,
-      "height": 523,
-      "bytes": 37714,
-      "source_used": "https://www.gamersdecide.com/sites/default/files/authors/u163954/5_t-51powerarmor.jpg"
+      ]
     },
     {
       "type": "armor",
@@ -5124,22 +5094,16 @@
     {
       "type": "armor",
       "name": "X-01 Left Arm",
-      "sources": [
-        "https://www.gamersdecide.com/sites/default/files/styles/responsive_image_512xauto/public/authors/u175279/x01_white_institute_paint.jpg?itok=6l5UkUw_"
-      ],
+      "sources": [],
       "source_page": null,
-      "local": "./assets/images/armor/x-01-left-arm.webp",
+      "local": null,
       "source_excluded_domains": [
         "www.gamersdecide.com"
       ],
       "reuse_status": "excluded_by_source_terms",
       "source_reference_urls": [
         "https://www.gamersdecide.com/sites/default/files/styles/responsive_image_512xauto/public/authors/u175279/x01_white_institute_paint.jpg?itok=6l5UkUw_"
-      ],
-      "width": 512,
-      "height": 320,
-      "bytes": 19460,
-      "source_used": "https://www.gamersdecide.com/sites/default/files/styles/responsive_image_512xauto/public/authors/u175279/x01_white_institute_paint.jpg?itok=6l5UkUw_"
+      ]
     },
     {
       "type": "armor",
@@ -5160,22 +5124,16 @@
     {
       "type": "armor",
       "name": "T-51 Right Arm",
-      "sources": [
-        "https://www.gamersdecide.com/sites/default/files/authors/u163954/5_t-51powerarmor.jpg"
-      ],
+      "sources": [],
       "source_page": null,
-      "local": "./assets/images/armor/t-51-right-arm.webp",
+      "local": null,
       "source_excluded_domains": [
         "www.gamersdecide.com"
       ],
       "reuse_status": "excluded_by_source_terms",
       "source_reference_urls": [
         "https://www.gamersdecide.com/sites/default/files/authors/u163954/5_t-51powerarmor.jpg"
-      ],
-      "width": 640,
-      "height": 523,
-      "bytes": 37714,
-      "source_used": "https://www.gamersdecide.com/sites/default/files/authors/u163954/5_t-51powerarmor.jpg"
+      ]
     },
     {
       "type": "armor",
@@ -5196,22 +5154,16 @@
     {
       "type": "armor",
       "name": "X-01 Right Arm",
-      "sources": [
-        "https://www.gamersdecide.com/sites/default/files/styles/responsive_image_512xauto/public/authors/u175279/x01_white_institute_paint.jpg?itok=6l5UkUw_"
-      ],
+      "sources": [],
       "source_page": null,
-      "local": "./assets/images/armor/x-01-right-arm.webp",
+      "local": null,
       "source_excluded_domains": [
         "www.gamersdecide.com"
       ],
       "reuse_status": "excluded_by_source_terms",
       "source_reference_urls": [
         "https://www.gamersdecide.com/sites/default/files/styles/responsive_image_512xauto/public/authors/u175279/x01_white_institute_paint.jpg?itok=6l5UkUw_"
-      ],
-      "width": 512,
-      "height": 320,
-      "bytes": 19460,
-      "source_used": "https://www.gamersdecide.com/sites/default/files/styles/responsive_image_512xauto/public/authors/u175279/x01_white_institute_paint.jpg?itok=6l5UkUw_"
+      ]
     },
     {
       "type": "armor",
@@ -5248,22 +5200,16 @@
     {
       "type": "armor",
       "name": "T-51 Left Leg",
-      "sources": [
-        "https://www.gamersdecide.com/sites/default/files/authors/u163954/5_t-51powerarmor.jpg"
-      ],
+      "sources": [],
       "source_page": null,
-      "local": "./assets/images/armor/t-51-left-leg.webp",
+      "local": null,
       "source_excluded_domains": [
         "www.gamersdecide.com"
       ],
       "reuse_status": "excluded_by_source_terms",
       "source_reference_urls": [
         "https://www.gamersdecide.com/sites/default/files/authors/u163954/5_t-51powerarmor.jpg"
-      ],
-      "width": 640,
-      "height": 523,
-      "bytes": 37714,
-      "source_used": "https://www.gamersdecide.com/sites/default/files/authors/u163954/5_t-51powerarmor.jpg"
+      ]
     },
     {
       "type": "armor",
@@ -5284,22 +5230,16 @@
     {
       "type": "armor",
       "name": "X-01 Left Leg",
-      "sources": [
-        "https://www.gamersdecide.com/sites/default/files/styles/responsive_image_512xauto/public/authors/u175279/x01_white_institute_paint.jpg?itok=6l5UkUw_"
-      ],
+      "sources": [],
       "source_page": null,
-      "local": "./assets/images/armor/x-01-left-leg.webp",
+      "local": null,
       "source_excluded_domains": [
         "www.gamersdecide.com"
       ],
       "reuse_status": "excluded_by_source_terms",
       "source_reference_urls": [
         "https://www.gamersdecide.com/sites/default/files/styles/responsive_image_512xauto/public/authors/u175279/x01_white_institute_paint.jpg?itok=6l5UkUw_"
-      ],
-      "width": 512,
-      "height": 320,
-      "bytes": 19460,
-      "source_used": "https://www.gamersdecide.com/sites/default/files/styles/responsive_image_512xauto/public/authors/u175279/x01_white_institute_paint.jpg?itok=6l5UkUw_"
+      ]
     },
     {
       "type": "armor",
@@ -5336,22 +5276,16 @@
     {
       "type": "armor",
       "name": "T-51 Right Leg",
-      "sources": [
-        "https://www.gamersdecide.com/sites/default/files/authors/u163954/5_t-51powerarmor.jpg"
-      ],
+      "sources": [],
       "source_page": null,
-      "local": "./assets/images/armor/t-51-right-leg.webp",
+      "local": null,
       "source_excluded_domains": [
         "www.gamersdecide.com"
       ],
       "reuse_status": "excluded_by_source_terms",
       "source_reference_urls": [
         "https://www.gamersdecide.com/sites/default/files/authors/u163954/5_t-51powerarmor.jpg"
-      ],
-      "width": 640,
-      "height": 523,
-      "bytes": 37714,
-      "source_used": "https://www.gamersdecide.com/sites/default/files/authors/u163954/5_t-51powerarmor.jpg"
+      ]
     },
     {
       "type": "armor",
@@ -5372,22 +5306,16 @@
     {
       "type": "armor",
       "name": "X-01 Right Leg",
-      "sources": [
-        "https://www.gamersdecide.com/sites/default/files/styles/responsive_image_512xauto/public/authors/u175279/x01_white_institute_paint.jpg?itok=6l5UkUw_"
-      ],
+      "sources": [],
       "source_page": null,
-      "local": "./assets/images/armor/x-01-right-leg.webp",
+      "local": null,
       "source_excluded_domains": [
         "www.gamersdecide.com"
       ],
       "reuse_status": "excluded_by_source_terms",
       "source_reference_urls": [
         "https://www.gamersdecide.com/sites/default/files/styles/responsive_image_512xauto/public/authors/u175279/x01_white_institute_paint.jpg?itok=6l5UkUw_"
-      ],
-      "width": 512,
-      "height": 320,
-      "bytes": 19460,
-      "source_used": "https://www.gamersdecide.com/sites/default/files/styles/responsive_image_512xauto/public/authors/u175279/x01_white_institute_paint.jpg?itok=6l5UkUw_"
+      ]
     },
     {
       "type": "armor",
