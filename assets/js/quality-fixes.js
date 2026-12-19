@@ -54,8 +54,8 @@
     const code = item.idLabel || 'ID уточняется';
     const title = ru(type, item);
     return `
-      <a class="item-card" href="#${type}/${encodeURIComponent(item.id)}" data-image-name="${escapeHtml(item.name)}" data-image-alt="${escapeHtml(title)}" data-image-type="${type}" aria-label="Открыть ${escapeHtml(title)}">
-        <div class="item-art">
+      <a class="item-card" href="#${type}/${encodeURIComponent(item.id)}" aria-label="Открыть ${escapeHtml(title)}">
+        <div class="item-art" data-local-image-name="${escapeHtml(item.name)}" data-local-image-type="${type}" data-local-image-alt="${escapeHtml(title)}">
           <span class="art-code">${escapeHtml(code)}</span>
           <span class="art-fallback" aria-hidden="true">${window.iconFor(type)}</span>
         </div>
@@ -67,39 +67,47 @@
       </a>`;
   };
 
-  window.getWikiImage = (searchName, type = 'weapons') => {
-    const normalized = String(searchName || '').replace(/\s+Fallout 4$/i, '').trim();
-    return Promise.resolve(
-      typeof window.F4_GET_STATIC_IMAGE === 'function'
-        ? window.F4_GET_STATIC_IMAGE(type, normalized)
-        : null
-    );
+  window.getWikiImage = async (searchName, type = 'weapons') => {
+    await window.F4_IMAGE_MANIFEST_READY;
+    const normalized = String(searchName || '').replace(/\\s+Fallout 4$/i, '').trim();
+    return typeof window.F4_GET_STATIC_IMAGE === 'function'
+      ? window.F4_GET_STATIC_IMAGE(type, normalized)
+      : null;
   };
 
   window.loadImageInto = async (container) => {
-    const searchName = container.dataset.imageName;
-    if (!searchName || container.dataset.imageLoaded === 'yes') return;
+    const name = container.dataset.localImageName || container.dataset.imageName;
+    const type = container.dataset.localImageType || container.dataset.imageType || 'weapons';
+    if (!name || container.dataset.imageLoaded === 'yes') return;
     container.dataset.imageLoaded = 'yes';
-    const result = await window.getWikiImage(searchName, container.dataset.imageType || 'weapons');
+    const result = await window.getWikiImage(name, type);
     if (!result || !container.isConnected) return;
     const detail = container.classList.contains('detail-visual');
-    const image = document.createElement('img');
-    image.src = result.url;
-    image.alt = container.dataset.imageAlt || searchName;
-    image.className = detail ? 'detail-image' : '';
-    image.loading = 'lazy';
-    image.decoding = 'async';
-    image.addEventListener('load', () => container.classList.add('has-image'), { once: true });
-    image.addEventListener('error', () => image.remove(), { once: true });
-    container.appendChild(image);
-    if (detail) {
-      const link = document.createElement('a');
-      link.href = result.pageUrl;
-      link.target = '_blank';
-      link.rel = 'noopener noreferrer';
-      link.className = 'detail-visual-corner';
-      link.textContent = 'ИСТОЧНИК ИЗОБРАЖЕНИЯ ↗';
-      container.querySelector('.detail-visual-corner')?.replaceWith(link);
+    for (const src of (result.candidates || [result.url]).filter(Boolean)) {
+      const image = document.createElement('img');
+      image.src = src;
+      image.alt = container.dataset.localImageAlt || container.dataset.imageAlt || name;
+      image.className = detail ? 'detail-image' : '';
+      image.loading = 'lazy';
+      image.decoding = 'async';
+      container.appendChild(image);
+      try {
+        await image.decode();
+        if (!image.naturalWidth || !image.naturalHeight) throw new Error('Empty image');
+        container.classList.add('has-image');
+        if (detail && result.pageUrl) {
+          const link = document.createElement('a');
+          link.href = result.pageUrl;
+          link.target = '_blank';
+          link.rel = 'noopener noreferrer';
+          link.className = 'detail-visual-corner';
+          link.textContent = 'ИСТОЧНИК ИЗОБРАЖЕНИЯ ↗';
+          container.querySelector('.detail-visual-corner')?.replaceWith(link);
+        }
+        return;
+      } catch (error) {
+        image.remove();
+      }
     }
   };
 
@@ -149,7 +157,7 @@
       <div class="page-wrap">
         <div class="detail-topline"><a class="back-link" href="#${type}"><span>←</span> НАЗАД К СПИСКУ</a><span class="detail-kicker">${escapeHtml(({weapons:'ОРУЖИЕ',armor:'БРОНЯ',ammo:'БОЕПРИПАСЫ'})[type])} / ${escapeHtml(window.dlcLabel(item))}</span></div>
         <div class="detail-layout">
-          <div class="detail-visual" data-image-name="${escapeHtml(item.name)}" data-image-alt="${escapeHtml(title)}" data-image-type="${type}">
+          <div class="detail-visual" data-local-image-name="${escapeHtml(item.name)}" data-local-image-alt="${escapeHtml(title)}" data-local-image-type="${type}">
             <span class="detail-visual-label">ПРЕДМЕТ / ${escapeHtml(item.idLabel)}</span>
             <span class="art-fallback" aria-hidden="true">${window.iconFor(type)}</span>
             <span class="detail-visual-corner">СОДРУЖЕСТВО · 2287</span>
