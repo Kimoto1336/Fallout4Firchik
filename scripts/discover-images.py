@@ -277,6 +277,85 @@ def score_name(name: str, filename: str) -> float:
     overlap=len(a&b)
     return overlap/max(1,len(a|b))*0.75 + overlap/max(1,len(a))*0.25
 
+def aliases_for_row(row: dict) -> list[str]:
+    name=row.get("name","")
+    aliases=list(ALIASES.get(name,[]))
+    if row.get("type") != "armor":
+        weapon_aliases = {
+            "Assault Rifle":["fusil d'assaut fo4"],
+            "Hunting Rifle":["hunting rifle fo4"],
+            "Reba":["hunting rifle fo4"],
+            "Le Fusil Terribles":["combat shotgun fo4"],
+            "Good Intentions":["fusiel laser fo4"],
+            "Experiment 18-A":["pistol plasma fo4"],
+            "Sentinel's Plasmacaster":["fusil sniper plasma fo4","pistol plasma fo4"],
+            "Lorenzo's Artifact Gun":["gamma gun fo4"],
+            "Zeta Gun":["gamma gun fo4"],
+            "Hallucigen Gas Grenade":["halluci gen gas grenade"],
+            "Nuka Cherry Grenade":["nuka grenade"],
+            "Nuka Quantum Grenade":["nuka grenade"],
+            "Atom's Judgement":["atoms judgement"],
+            "Sword of Wonders":["chinese officer sword"],
+            "Zao's Sword":["chinese officer sword"],
+            "Pickman's Blade":["combat knife"],
+            "Disciples Blade":["eventreur"],
+            "Throatslicer":["eventreur"],
+            "Reckoning":["ripper"],
+            "The Harvester":["ripper"],
+            "Cito's Shiny Slugger":["batte de baseball fo4"],
+            "Fencebuster":["batte de baseball fo4"],
+            "Commie Whacker":["board"],
+            "Big Jim":["pipe wrench"],
+            "Bloodletter":["pole hook"],
+            "The Fish Catcher":["pole hook"],
+            "Butcher's Hook":["meat hook"]
+        }
+        aliases.extend(weapon_aliases.get(name,[]))
+        return aliases
+
+    lower=name.lower()
+    # Full-set renders are intentionally used as family illustrations for modular armour slots.
+    families = [
+        (r"^raider\s", "nate heavy raider" if "heavy" in lower else ("nate sturdy raider" if "sturdy" in lower else "nate raider")),
+        (r"^leather\s", "nate heavy leather" if "heavy" in lower else ("nate sturdy leather" if "sturdy" in lower else "nate leather")),
+        (r"^metal\s", "nate heavy metal" if "heavy" in lower else ("nate sturdy metal" if "sturdy" in lower else "nate metal")),
+        (r"^combat armor\s", "nate heavy combat" if "heavy" in lower else ("nate sturdy combat" if "sturdy" in lower else "nate combat")),
+        (r"^synth\s", "nate heavy synth" if "heavy" in lower else ("nate sturdy synth" if "sturdy" in lower else "nate synth")),
+    ]
+    for pattern,target in families:
+        if re.search(pattern,lower):
+            aliases.insert(0,target)
+            return aliases
+    if lower.startswith("dc guard"):
+        if "shoulder" in lower: aliases.insert(0,"nate dc shoulder")
+        elif "forearm" in lower: aliases.insert(0,"nate dc wrist")
+        else: aliases.insert(0,"nate dc full")
+    elif lower.startswith("robot "):
+        aliases.insert(0,"heavy robot armor1" if "heavy" in lower else "robot armor3")
+    elif lower.startswith("trapper "):
+        aliases.insert(0,"trapper armor")
+    elif lower.startswith("disciples "):
+        if "hood" in lower: aliases.insert(0,"fo4 disciples hood")
+        elif "spiked" in lower: aliases.insert(0,"fo4 disciples spiked armor w torn sh jeans")
+        elif "wrapped" in lower: aliases.insert(0,"fo4 disciples wrapped armor w cowl torn sh jeans")
+        elif "strapped" in lower: aliases.insert(0,"fo4 armure sanglée des disciples")
+        else: aliases.insert(0,"fo4 disciples metal armor w helm torn sh jeans")
+    elif lower.startswith("operators "):
+        aliases.insert(0,"fo4 operators heavy full" if "heavy" in lower else "fo4 operators armor full")
+    elif lower.startswith("pack "):
+        if "buffalo" in lower: aliases.insert(0,"pack buffalo helmet")
+        elif "elephant" in lower: aliases.insert(0,"pack elephant helmet")
+        elif "beanie" in lower or "crow" in lower: aliases.insert(0,"pack beanie and crow mask")
+        elif "heavy" in lower or "stuffed" in lower: aliases.insert(0,"fo4 pack heavy armor w helm")
+        else: aliases.insert(0,"fo4 pack armor w helm")
+    elif "t-45" in lower:
+        aliases.insert(0,"armure assistee t 45d")
+    elif "t-60" in lower:
+        aliases.insert(0,"armure assistee t 60")
+    elif "marine armor" in lower or "marine wetsuit" in lower:
+        aliases.insert(0,"fo4 assault marine armor")
+    return aliases
+
 def main() -> int:
     data=json.loads(MANIFEST.read_text(encoding="utf-8"))
     candidates={}
@@ -296,7 +375,7 @@ def main() -> int:
             continue
         files=candidates[kind]
         choices=[]
-        aliases=ALIASES.get(row.get("name"),[])
+        aliases=aliases_for_row(row)
         for title,info in files.items():
             stem=re.sub(r"\.[^.]+$","",title.split(":",1)[-1])
             stem_norm=norm(stem)
