@@ -35,6 +35,9 @@ jobs:
       - name: Install image tools
         run: python -m pip install --disable-pip-version-check Pillow requests
 
+      - name: Validate importer Python syntax
+        run: python -m py_compile scripts/discover-images.py scripts/download-images.py scripts/verify-webp.py
+
       - name: Discover matching Fallout Wiki artwork
         run: timeout 90s python scripts/discover-images.py
 
