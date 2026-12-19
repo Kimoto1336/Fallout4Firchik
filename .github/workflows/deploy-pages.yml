@@ -27,7 +27,13 @@ jobs:
       - name: Validate project data and scripts
         run: |
           python -m json.tool data/db.json > /dev/null
+          python -m json.tool data/image-sources.json > /dev/null
+          python -m pip install --disable-pip-version-check Pillow requests
+          python scripts/download-images.py
+          python scripts/verify-webp.py
           node --check assets/js/catalog-localization.js
+          node --check assets/js/app.js
+          node --check assets/js/quality-fixes.js
           node scripts/validate-localization.cjs
           node --check assets/js/app.js
           node --check assets/js/ru-names.js
@@ -54,6 +60,8 @@ jobs:
           test -s dist/assets/js/catalog-localization.js
           test -s dist/assets/css/readability.css
           test -s dist/data/db.json
+          test -s dist/data/image-sources.json
+          test -d dist/assets/images
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v4
