@@ -27,6 +27,8 @@ assert.ok(app.includes('setTimeout(() => updateCatalog(type), 85)'), 'search upd
 assert.ok(localization.includes('window.F4_IMAGE_MANIFEST_DATA = data'), 'manifest data must be shared');
 assert.ok(localization.includes('row.reference_image_url'), 'open image analogues must be supported');
 assert.ok(quality.includes('АНАЛОГ'), 'open image analogues must be credited in the UI');
+
+const db = JSON.parse(read('data/db.json'));
 const mapCss = read('assets/css/style.css');
 assert.ok(fs.existsSync('assets/maps/wasteland-regions.svg') && read('assets/maps/wasteland-regions.svg').includes('viewBox="0 0 1000 2100"'), 'regional map SVG must be present and contain all three regions');
 const mappedItems = [...db.weapons, ...db.armor].filter(item => item.locationMap);
@@ -36,7 +38,6 @@ assert.ok(mappedItems.every(item => item.locationMap.pin === false || (Number.is
 assert.ok(quality.includes('renderLocationMap(item.locationMap)') && quality.includes('locationMapGuide'), 'detail pages must render location maps');
 assert.ok(mapCss.includes('.location-map-marker') && mapCss.includes('.location-map-viewport'), 'regional maps must be styled responsively');
 
-const db = JSON.parse(read('data/db.json'));
 const questItems = [...db.weapons, ...db.armor].filter(item => item.questReward || item.questName);
 assert.ok(questItems.length === 41, 'all quest-related weapon/armor records must be represented');
 assert.ok(questItems.every(item => item.questNameRu && item.questStart && item.questCondition && item.questSources?.length), 'every quest record must have Russian quest and acquisition guidance');
