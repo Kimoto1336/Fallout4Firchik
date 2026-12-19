@@ -305,6 +305,40 @@ PAGE_ALIASES = {
     "Mechanist's Armor":"Mechanist's Armor (Automatron)",
     "Vault 88 Jumpsuit":"Vault 88 Jumpsuit (Vault-Tec Workshop)",
     "Vault 81 Jumpsuit":"Vault 81 Jumpsuit (Fallout 4)"
+    # French Fallout Wiki ammunition article titles for lead-image discovery.
+    ".308 Round":"Cartouche .308 (Fallout 4)",
+    ".38 Round":"Cartouche .38 (Fallout 4)",
+    ".44 Round":"Cartouche .44 (Fallout 4)",
+    ".45 Round":"Cartouche .45 (Fallout 4)",
+    ".45-70":"Calibre .45-70 (Fallout 4)",
+    ".50 Caliber":"Calibre .50 (Fallout 4)",
+    "5mm":"Cartouche 5 mm (Fallout 4)",
+    "5.56mm":"Cartouche 5.56 mm (Fallout 4)",
+    "7.62mm":"Cartouche 7.62 (Fallout 4)",
+    "10mm":"Cartouche 10 mm (Fallout 4)",
+    "Shotgun Shell":"Calibre 12 (Fallout 4)",
+    "2mm EC":"CE 2 mm (Fallout 4)",
+    "Mini Nuke":"Mini-bombe (Fallout 4)",
+    "Missile":"Missile (Fallout 4)",
+    "Plasma Cartridge":"Cartouche au plasma (Fallout 4)",
+    "Fusion Cell":"Cellule à fusion (Fallout 4)",
+    "Gamma Round":"Cartouche Gamma (Fallout 4)",
+    "Cryo Cell":"Cellule cryogénique",
+    "Flamer Fuel":"Carburant de lance-flammes (Fallout 4)",
+    "Flare":"Fusée éclairante (Fallout 4)",
+    "Railway Spike":"Clou de rail (Fallout 4)",
+    "Harpoon":"Harpon (Far Harbor)",
+    "Alien Blaster Round":"Munition de laser alien (Fallout 4)",
+    "Fusion Core":"Réacteur à fusion (Fallout 4)",
+    "Syringer Ammo":"Seringue (Fallout 4)",
+    "Hunting Rifle":"Hunting Rifle (Fallout 4)",
+    "Reba":"Hunting Rifle (Fallout 4)",
+    "Flamer":"Flamer (Fallout 4)",
+    "Sergeant Ash":"Flamer (Fallout 4)",
+    "Thirst Zapper":"Thirst Zapper (Nuka-World)",
+    "The Harvester":"The Harvester (Fallout 4)",
+    "Reckoning":"Ripper (Fallout 4)",
+
 }
 
 DIRECT_SOURCES = {
@@ -370,6 +404,9 @@ def add_manual_sources(rows: list[dict]) -> int:
             continue
         item_key=(row.get("type"),row.get("name"))
         direct=DIRECT_SOURCES.get(item_key)
+        if direct and "gamerguides.com" in direct.get("url", "").lower():
+            print(f"MANUAL_SOURCE_SKIPPED_TERMS {row.get('type')}:{row.get('name')}", flush=True)
+            direct = None
         if direct:
             current=row.get("sources") or []
             row["sources"]=[direct["url"]]+[url for url in current if url != direct["url"]]

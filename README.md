@@ -136,6 +136,7 @@ node scripts/validate-localization.cjs
 - [Nukes & Dragons — оружие](https://nukesdragons.com/fallout-4/db/weapons)
 - [Nukes & Dragons — броня](https://nukesdragons.com/fallout-4/db/armor)
 - [Nukes & Dragons — боеприпасы](https://nukesdragons.com/fallout-4/db/ammo)
+- [Archives de Vault-Tec — боеприпасы Fallout 4](https://fallout-wiki.com/Catégorie:Munition_de_Fallout_4)
 - [Archives de Vault-Tec — лицензии файлов](https://fallout-wiki.com/MediaWiki:Licenses)
 - [Gamer Guides — условия использования](https://www.gamerguides.com/terms)
 - [Nexus Mods — Spherikal, Icon Library - Weapons](https://www.nexusmods.com/fallout4/mods/22824) (отдельный ресурс иконок оружия; CC BY-NC 4.0, требуется атрибуция автора)

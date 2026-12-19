@@ -35,6 +35,14 @@ def client() -> requests.Session:
 
 def import_one(row: dict) -> tuple[dict, str]:
     sources = row.get("sources") or []
+    # Gamer Guides terms (updated 2026-07-05) prohibit systematic downloading/republication without written permission.
+    prohibited = [url for url in sources if "gamerguides.com" in url.lower()]
+    if prohibited:
+        row["source_reference_urls"] = sorted(set((row.get("source_reference_urls") or []) + prohibited))
+        sources = [url for url in sources if "gamerguides.com" not in url.lower()]
+        row["sources"] = sources
+        row["local"] = None
+        row["reuse_status"] = "reference_only_terms"
     if not sources:
         row["local"] = None
         return row, "no-source"
