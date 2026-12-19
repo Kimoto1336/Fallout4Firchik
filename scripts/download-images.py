@@ -34,6 +34,13 @@ def client() -> requests.Session:
     return thread_state.session
 
 def import_one(row: dict) -> tuple[dict, str]:
+    # Preserve original local schematics; they are not remote files to re-import.
+    local_path = row.get("local") or ""
+    if row.get("artwork_type") == "original_vector" and local_path.endswith(".svg"):
+        target_svg = ROOT / local_path[2:] if local_path.startswith("./") else None
+        if target_svg and target_svg.is_file() and target_svg.stat().st_size > 80:
+            return row, "cached"
+        row["local"] = None
     sources = row.get("sources") or []
     # Gamer Guides terms (updated 2026-07-05) prohibit systematic downloading/republication without written permission.
     prohibited = [url for url in sources if any(domain in url.lower() for domain in ("gamerguides.com", "gamersdecide.com"))]

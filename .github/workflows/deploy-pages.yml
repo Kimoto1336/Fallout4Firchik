@@ -31,6 +31,9 @@ jobs:
           key: fallout4-webp-assets-v2
           restore-keys: fallout4-webp-assets-v2
 
+      - name: Generate original schematic illustrations
+        run: python scripts/generate-schematic-images.py
+
       - name: Validate project data and scripts
         run: |
           python -m json.tool data/db.json > /dev/null

@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
-"""Verify the image manifest exactly matches the catalog and every local path is a valid WebP."""
+"""Verify catalog coverage and local WebP/SVG artwork."""
 import json, sys
 from pathlib import Path
+from xml.etree import ElementTree as ET
 from PIL import Image
 ROOT=Path(__file__).resolve().parents[1]
 db=json.loads((ROOT/"data/db.json").read_text(encoding="utf-8"))
@@ -16,30 +17,39 @@ if len(keys)!=len(set(keys)): errors.append("Duplicate type/name rows in image m
 for kind in expected:
     db_names={item["name"] for item in db[kind]}
     manifest_names={row["name"] for row in rows if row.get("type")==kind}
-    if db_names!=manifest_names:
-        errors.append(f"{kind}: missing={sorted(db_names-manifest_names)[:12]}, extra={sorted(manifest_names-db_names)[:12]}")
-valid=remote=0
+    if db_names!=manifest_names: errors.append(f"{kind}: missing={sorted(db_names-manifest_names)[:12]}, extra={sorted(manifest_names-db_names)[:12]}")
+webp=svg=remote=0
 for row in rows:
     rel=row.get("local")
     if not rel:
         if row.get("sources"): remote+=1
+        errors.append(f"{row['type']}:{row['name']}: no local illustration")
         continue
-    if not rel.startswith("./assets/images/") or not rel.endswith(".webp"):
-        errors.append(f"{row['type']}:{row['name']}: invalid path {rel}")
+    if not rel.startswith("./assets/images/"):
+        errors.append(f"{row['type']}:{row['name']}: invalid local path {rel}")
         continue
     path=ROOT/rel[2:]
     try:
-        with Image.open(path) as image: image.verify()
-        with Image.open(path) as image:
-            image.load()
-            if image.format!="WEBP" or image.width<1 or image.height<1: raise ValueError("invalid WebP image")
-        valid+=1
-    except Exception as exc:
-        errors.append(f"{row['type']}:{row['name']}: {exc}")
-print(f"LOCAL_WEBP valid={valid}; source-unresolved={remote}; manifest-records={len(rows)}")
+        if rel.endswith(".webp"):
+            with Image.open(path) as im: im.verify()
+            with Image.open(path) as im:
+                im.load()
+                if im.format!="WEBP" or im.width<1 or im.height<1: raise ValueError("invalid WebP")
+            webp+=1
+        elif rel.endswith(".svg"):
+            root=ET.parse(path).getroot()
+            if root.tag.split("}")[-1]!="svg": raise ValueError("root is not svg")
+            if row.get("artwork_type")!="original_vector": raise ValueError("missing original_vector metadata")
+            for element in root.iter():
+                tag=element.tag.split("}")[-1].lower()
+                if tag in {"script","foreignobject","iframe","object","embed"}: raise ValueError("unsafe SVG element: "+tag)
+                for key,value in element.attrib.items():
+                    if key.lower().endswith("href") and (value.startswith("http:") or value.startswith("https:") or value.startswith("//")): raise ValueError("external SVG reference")
+            svg+=1
+        else: raise ValueError("unsupported artwork format")
+    except Exception as exc: errors.append(f"{row['type']}:{row['name']}: {exc}")
+print(f"LOCAL_ARTWORK webp={webp}; original_svg={svg}; total={webp+svg}; source-unresolved={remote}; manifest-records={len(rows)}")
 if errors:
-    print("\n".join(errors[:60]),file=sys.stderr)
+    print("\\n".join(errors[:60]),file=sys.stderr)
     sys.exit(1)
-if valid==0:
-    print("No local WebP files are available.",file=sys.stderr)
-    sys.exit(1)
+if webp+svg != len(rows): sys.exit("Not every record has a local illustration")
