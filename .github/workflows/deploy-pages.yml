@@ -39,8 +39,6 @@ jobs:
           python scripts/download-images.py
           python scripts/verify-webp.py
           node --check assets/js/catalog-localization.js
-          node --check assets/js/app.js
-          node --check assets/js/quality-fixes.js
           node scripts/validate-localization.cjs
           node --check assets/js/app.js
           node --check assets/js/ru-names.js
@@ -56,7 +54,7 @@ jobs:
           mkdir -p dist/assets dist/data
           cp index.html dist/
           cp -R assets/. dist/assets/
-          cp data/db.json dist/data/
+          cp data/db.json data/image-sources.json dist/data/
           touch dist/.nojekyll
           test -s dist/index.html
           test -s dist/assets/js/app.js
