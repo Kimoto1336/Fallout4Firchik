@@ -4899,11 +4899,15 @@
       "sources": [
         "https://www.gamersdecide.com/sites/default/files/authors/u163954/5_t-51powerarmor.jpg"
       ],
-      "source_page": "https://www.gamersdecide.com/articles/fallout-4-best-power-armors",
+      "source_page": null,
       "local": "./assets/images/armor/t-51-helm.webp",
-      "source_file": "curated direct item artwork",
-      "source_category": "curated item-specific source",
-      "source_match_score": 1.0,
+      "source_excluded_domains": [
+        "www.gamersdecide.com"
+      ],
+      "reuse_status": "excluded_by_source_terms",
+      "source_reference_urls": [
+        "https://www.gamersdecide.com/sites/default/files/authors/u163954/5_t-51powerarmor.jpg"
+      ],
       "width": 640,
       "height": 523,
       "bytes": 37714,
@@ -4931,11 +4935,15 @@
       "sources": [
         "https://www.gamersdecide.com/sites/default/files/styles/responsive_image_512xauto/public/authors/u175279/x01_white_institute_paint.jpg?itok=6l5UkUw_"
       ],
-      "source_page": "https://www.gamersdecide.com/articles/fallout-4-best-armors",
+      "source_page": null,
       "local": "./assets/images/armor/x-01-helm.webp",
-      "source_file": "curated direct item artwork",
-      "source_category": "curated item-specific source",
-      "source_match_score": 1.0,
+      "source_excluded_domains": [
+        "www.gamersdecide.com"
+      ],
+      "reuse_status": "excluded_by_source_terms",
+      "source_reference_urls": [
+        "https://www.gamersdecide.com/sites/default/files/styles/responsive_image_512xauto/public/authors/u175279/x01_white_institute_paint.jpg?itok=6l5UkUw_"
+      ],
       "width": 512,
       "height": 320,
       "bytes": 19460,
@@ -4979,11 +4987,15 @@
       "sources": [
         "https://www.gamersdecide.com/sites/default/files/authors/u163954/5_t-51powerarmor.jpg"
       ],
-      "source_page": "https://www.gamersdecide.com/articles/fallout-4-best-power-armors",
+      "source_page": null,
       "local": "./assets/images/armor/t-51-chest-piece.webp",
-      "source_file": "curated direct item artwork",
-      "source_category": "curated item-specific source",
-      "source_match_score": 1.0,
+      "source_excluded_domains": [
+        "www.gamersdecide.com"
+      ],
+      "reuse_status": "excluded_by_source_terms",
+      "source_reference_urls": [
+        "https://www.gamersdecide.com/sites/default/files/authors/u163954/5_t-51powerarmor.jpg"
+      ],
       "width": 640,
       "height": 523,
       "bytes": 37714,
@@ -5011,11 +5023,15 @@
       "sources": [
         "https://www.gamersdecide.com/sites/default/files/styles/responsive_image_512xauto/public/authors/u175279/x01_white_institute_paint.jpg?itok=6l5UkUw_"
       ],
-      "source_page": "https://www.gamersdecide.com/articles/fallout-4-best-armors",
+      "source_page": null,
       "local": "./assets/images/armor/x-01-torso.webp",
-      "source_file": "curated direct item artwork",
-      "source_category": "curated item-specific source",
-      "source_match_score": 1.0,
+      "source_excluded_domains": [
+        "www.gamersdecide.com"
+      ],
+      "reuse_status": "excluded_by_source_terms",
+      "source_reference_urls": [
+        "https://www.gamersdecide.com/sites/default/files/styles/responsive_image_512xauto/public/authors/u175279/x01_white_institute_paint.jpg?itok=6l5UkUw_"
+      ],
       "width": 512,
       "height": 320,
       "bytes": 19460,
@@ -5075,11 +5091,15 @@
       "sources": [
         "https://www.gamersdecide.com/sites/default/files/authors/u163954/5_t-51powerarmor.jpg"
       ],
-      "source_page": "https://www.gamersdecide.com/articles/fallout-4-best-power-armors",
+      "source_page": null,
       "local": "./assets/images/armor/t-51-left-arm.webp",
-      "source_file": "curated direct item artwork",
-      "source_category": "curated item-specific source",
-      "source_match_score": 1.0,
+      "source_excluded_domains": [
+        "www.gamersdecide.com"
+      ],
+      "reuse_status": "excluded_by_source_terms",
+      "source_reference_urls": [
+        "https://www.gamersdecide.com/sites/default/files/authors/u163954/5_t-51powerarmor.jpg"
+      ],
       "width": 640,
       "height": 523,
       "bytes": 37714,
@@ -5107,11 +5127,15 @@
       "sources": [
         "https://www.gamersdecide.com/sites/default/files/styles/responsive_image_512xauto/public/authors/u175279/x01_white_institute_paint.jpg?itok=6l5UkUw_"
       ],
-      "source_page": "https://www.gamersdecide.com/articles/fallout-4-best-armors",
+      "source_page": null,
       "local": "./assets/images/armor/x-01-left-arm.webp",
-      "source_file": "curated direct item artwork",
-      "source_category": "curated item-specific source",
-      "source_match_score": 1.0,
+      "source_excluded_domains": [
+        "www.gamersdecide.com"
+      ],
+      "reuse_status": "excluded_by_source_terms",
+      "source_reference_urls": [
+        "https://www.gamersdecide.com/sites/default/files/styles/responsive_image_512xauto/public/authors/u175279/x01_white_institute_paint.jpg?itok=6l5UkUw_"
+      ],
       "width": 512,
       "height": 320,
       "bytes": 19460,
@@ -5139,11 +5163,15 @@
       "sources": [
         "https://www.gamersdecide.com/sites/default/files/authors/u163954/5_t-51powerarmor.jpg"
       ],
-      "source_page": "https://www.gamersdecide.com/articles/fallout-4-best-power-armors",
+      "source_page": null,
       "local": "./assets/images/armor/t-51-right-arm.webp",
-      "source_file": "curated direct item artwork",
-      "source_category": "curated item-specific source",
-      "source_match_score": 1.0,
+      "source_excluded_domains": [
+        "www.gamersdecide.com"
+      ],
+      "reuse_status": "excluded_by_source_terms",
+      "source_reference_urls": [
+        "https://www.gamersdecide.com/sites/default/files/authors/u163954/5_t-51powerarmor.jpg"
+      ],
       "width": 640,
       "height": 523,
       "bytes": 37714,
@@ -5171,11 +5199,15 @@
       "sources": [
         "https://www.gamersdecide.com/sites/default/files/styles/responsive_image_512xauto/public/authors/u175279/x01_white_institute_paint.jpg?itok=6l5UkUw_"
       ],
-      "source_page": "https://www.gamersdecide.com/articles/fallout-4-best-armors",
+      "source_page": null,
       "local": "./assets/images/armor/x-01-right-arm.webp",
-      "source_file": "curated direct item artwork",
-      "source_category": "curated item-specific source",
-      "source_match_score": 1.0,
+      "source_excluded_domains": [
+        "www.gamersdecide.com"
+      ],
+      "reuse_status": "excluded_by_source_terms",
+      "source_reference_urls": [
+        "https://www.gamersdecide.com/sites/default/files/styles/responsive_image_512xauto/public/authors/u175279/x01_white_institute_paint.jpg?itok=6l5UkUw_"
+      ],
       "width": 512,
       "height": 320,
       "bytes": 19460,
@@ -5219,11 +5251,15 @@
       "sources": [
         "https://www.gamersdecide.com/sites/default/files/authors/u163954/5_t-51powerarmor.jpg"
       ],
-      "source_page": "https://www.gamersdecide.com/articles/fallout-4-best-power-armors",
+      "source_page": null,
       "local": "./assets/images/armor/t-51-left-leg.webp",
-      "source_file": "curated direct item artwork",
-      "source_category": "curated item-specific source",
-      "source_match_score": 1.0,
+      "source_excluded_domains": [
+        "www.gamersdecide.com"
+      ],
+      "reuse_status": "excluded_by_source_terms",
+      "source_reference_urls": [
+        "https://www.gamersdecide.com/sites/default/files/authors/u163954/5_t-51powerarmor.jpg"
+      ],
       "width": 640,
       "height": 523,
       "bytes": 37714,
@@ -5251,11 +5287,15 @@
       "sources": [
         "https://www.gamersdecide.com/sites/default/files/styles/responsive_image_512xauto/public/authors/u175279/x01_white_institute_paint.jpg?itok=6l5UkUw_"
       ],
-      "source_page": "https://www.gamersdecide.com/articles/fallout-4-best-armors",
+      "source_page": null,
       "local": "./assets/images/armor/x-01-left-leg.webp",
-      "source_file": "curated direct item artwork",
-      "source_category": "curated item-specific source",
-      "source_match_score": 1.0,
+      "source_excluded_domains": [
+        "www.gamersdecide.com"
+      ],
+      "reuse_status": "excluded_by_source_terms",
+      "source_reference_urls": [
+        "https://www.gamersdecide.com/sites/default/files/styles/responsive_image_512xauto/public/authors/u175279/x01_white_institute_paint.jpg?itok=6l5UkUw_"
+      ],
       "width": 512,
       "height": 320,
       "bytes": 19460,
@@ -5299,11 +5339,15 @@
       "sources": [
         "https://www.gamersdecide.com/sites/default/files/authors/u163954/5_t-51powerarmor.jpg"
       ],
-      "source_page": "https://www.gamersdecide.com/articles/fallout-4-best-power-armors",
+      "source_page": null,
       "local": "./assets/images/armor/t-51-right-leg.webp",
-      "source_file": "curated direct item artwork",
-      "source_category": "curated item-specific source",
-      "source_match_score": 1.0,
+      "source_excluded_domains": [
+        "www.gamersdecide.com"
+      ],
+      "reuse_status": "excluded_by_source_terms",
+      "source_reference_urls": [
+        "https://www.gamersdecide.com/sites/default/files/authors/u163954/5_t-51powerarmor.jpg"
+      ],
       "width": 640,
       "height": 523,
       "bytes": 37714,
@@ -5331,11 +5375,15 @@
       "sources": [
         "https://www.gamersdecide.com/sites/default/files/styles/responsive_image_512xauto/public/authors/u175279/x01_white_institute_paint.jpg?itok=6l5UkUw_"
       ],
-      "source_page": "https://www.gamersdecide.com/articles/fallout-4-best-armors",
+      "source_page": null,
       "local": "./assets/images/armor/x-01-right-leg.webp",
-      "source_file": "curated direct item artwork",
-      "source_category": "curated item-specific source",
-      "source_match_score": 1.0,
+      "source_excluded_domains": [
+        "www.gamersdecide.com"
+      ],
+      "reuse_status": "excluded_by_source_terms",
+      "source_reference_urls": [
+        "https://www.gamersdecide.com/sites/default/files/styles/responsive_image_512xauto/public/authors/u175279/x01_white_institute_paint.jpg?itok=6l5UkUw_"
+      ],
       "width": 512,
       "height": 320,
       "bytes": 19460,
@@ -6154,7 +6202,7 @@
       "source_file": "curated direct item artwork",
       "source_category": "curated item-specific source",
       "source_match_score": 1.0,
-      "download_error": "ChunkedEncodingError: ('Connection broken: IncompleteRead(8129 bytes read, 63 more expected)', IncompleteRead(8129 bytes read, 63 more expected))"
+      "download_error": "ChunkedEncodingError: ('Connection broken: IncompleteRead(8081 bytes read, 111 more expected)', IncompleteRead(8081 bytes read, 111 more expected))"
     },
     {
       "type": "armor",
