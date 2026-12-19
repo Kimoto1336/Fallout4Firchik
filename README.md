@@ -5,11 +5,11 @@
 ## Что входит
 
 - 159 видов оружия, 232 предмета брони и экипировки, 36 записей боеприпасов, 23 консольные команды.
-- Русские названия всех 427 записей. Английские оригиналы сохранены для поиска и сопоставления со справочниками и Form ID.
+- Русские отображаемые названия для всех 427 записей: оружие, броня/экипировка и боеприпасы. Английские оригиналы сохранены для двуязычного поиска, Form ID и команд консоли.
 - Поиск по русскому и английскому названию, Form ID, категории и дополнению.
 - Названия сверены с русскоязычными каталогами Fallout 4 и материалами по исправлению локализации. Исправлены в том числе названия типов оружия: «Боевой карабин», «Штурмовой карабин», «Плазменный карабин», «Институтский карабин», «Самодельный карабин».
-- Изображение запрашивается по точной странице предмета в ESO-UI Fallout Wiki. Резервный поиск в Fallout Wiki принимает только совпадающие по значимым словам названия файлов и отсекает скриншоты, карты и кадры интерфейса.
-- Если точного изображения нет или внешний источник недоступен, вместо пустого блока отображается встроенная SVG-иконка соответствующей категории.
+- Изображения предметов назначены статическими прямыми URL в карте предметов. Сайт не выполняет поисковые запросы к вики API при открытии карточек, поэтому не зависит от результатов поиска и доступности стороннего API.
+- Для предметов без отдельной найденной иллюстрации и при ошибке внешнего хостинга остаётся встроенная SVG-иконка категории; изображение не должно оставлять пустую карточку.
 - Изображения располагаются внутри отдельной области иллюстрации карточки; ошибка внешней картинки не скрывает резервную иконку.
 - Увеличены размеры основного текста, описаний, характеристик и названий карточек для более удобного чтения.
 
@@ -21,13 +21,13 @@
 python -m http.server 8000
 ```
 
-Открой <http://localhost:8000>. Не запускай через `file://`: браузеру нужен HTTP для загрузки базы. Требуется современный браузер с поддержкой `DecompressionStream`.
+Открой <http://localhost:8000>. Не запускай через `file://`: браузеру нужен HTTP для загрузки базы. База загружается как обычный JSON и не требует браузерного API распаковки gzip.
 
 ## GitHub Pages
 
 Репозиторий: <https://github.com/Kimoto1336/Fallout4Firchik>
 
-GitHub Actions проверяет JSON, gzip и все файлы JavaScript, затем публикует `index.html`, `assets` и `data/db.json.gz` при каждом push в `main`.
+GitHub Actions проверяет JSON, синтаксис JavaScript и наличие русских названий для 427 записей, затем публикует `index.html`, `assets` и `data/db.json` при каждом push в `main`.
 
 Сайт: <https://kimoto1336.github.io/Fallout4Firchik/>
 
@@ -37,10 +37,11 @@ GitHub Actions проверяет JSON, gzip и все файлы JavaScript, з
 - `assets/js/app.js` — базовая логика сайта.
 - `assets/js/ru-names.js` — компактный словарь русских названий и DLC.
 - `assets/js/translation-refinements.js` — уточнения терминологии по открытым русскоязычным источникам.
-- `assets/js/quality-fixes.js` — поиск по двум языкам, точная привязка изображений и резервные SVG-иконки.
+- `assets/js/quality-fixes.js` — русские карточки, страницы предметов и SVG-иконки-заглушки.
 - `assets/js/card-image-fix.js` — размещение изображения в области иллюстрации карточки.
+- `assets/js/catalog-localization.js` — полный слой русских названий, русские фильтры DLC и таблица статических изображений.
 - `assets/css/readability.css` — увеличенные размеры текста.
-- `data/db.json`, `data/db.json.gz` — исходная и сжатая база.
+- `data/db.json` — база данных, которую сайт загружает напрямую.
 - `build_data.py`, `patch_project.py` — скрипты сборки базы.
 
 ## Пересборка базы
@@ -55,6 +56,8 @@ node --check assets/js/ru-names.js
 node --check assets/js/translation-refinements.js
 node --check assets/js/quality-fixes.js
 node --check assets/js/card-image-fix.js
+node --check assets/js/catalog-localization.js
+node scripts/validate-localization.cjs
 ```
 
 ## Источники русской терминологии и изображений
@@ -71,6 +74,12 @@ node --check assets/js/card-image-fix.js
 - [Nexus Mods — Russian Localization - Fixes](https://www.nexusmods.com/fallout4/mods/2989)
 - [Nexus Mods — F4 Russian Localization Fixes](https://www.nexusmods.com/fallout4/mods/18430)
 - [Nexus Mods — Correction of Russian localization](https://www.nexusmods.com/fallout4/mods/52566)
-- [ESO-UI Fallout Wiki — список оружия с отдельными страницами предметов и изображениями](https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons)
+- [Fallout Wiki — Combat Rifle](https://fallout.wiki/wiki/Combat_Rifle_(Fallout_4))
+- [Fallout Wiki — Assault Rifle](https://fallout.wiki/wiki/Assault_Rifle_(Fallout_4))
+- [Fallout Wiki — Handmade Rifle](https://fallout.wiki/wiki/Handmade_Rifle_(Nuka-World))
+- [Gamer Guides — Fallout 4 Fusion Core icon](https://www.gamerguides.com/fallout-4/database/ammo/ammo/fusion-core)
+- [Gamer Guides — Fallout 4 Mini Nuke icon](https://www.gamerguides.com/fallout-4/database/ammo/ammo/mini-nuke)
+- [GS11 — Raider Armor](https://gs11.ru/fallout-4/bronja-i-odezhda/rejderskaja-bronja)
+- [GS11 — Combat Armor](https://gs11.ru/fallout-4/bronja-i-odezhda/boevaja-bronja)
 
 Это фанатский проект, не связанный с Bethesda Softworks. Названия и материалы Fallout принадлежат их правообладателям.
