@@ -403,7 +403,7 @@ def add_manual_sources(rows: list[dict]) -> int:
             continue
         item_key=(row.get("type"),row.get("name"))
         direct=DIRECT_SOURCES.get(item_key)
-        if direct and "gamerguides.com" in direct.get("url", "").lower():
+        if direct and any(domain in direct.get("url", "").lower() for domain in ("gamerguides.com", "gamersdecide.com")):
             print(f"MANUAL_SOURCE_SKIPPED_TERMS {row.get('type')}:{row.get('name')}", flush=True)
             direct = None
         if direct:
@@ -613,17 +613,25 @@ def separate_restricted_sources(rows: list[dict]) -> int:
     for row in rows:
         old_sources = list(row.get("sources") or [])
         used = row.get("source_used")
-        blocked = [url for url in old_sources if "gamerguides.com" in url.lower()]
-        if used and "gamerguides.com" in used.lower():
-            blocked.append(used)
-        if not blocked:
+        restricted = [url for url in old_sources if any(domain in url.lower() for domain in ("gamerguides.com", "gamersdecide.com"))]
+        if used and any(domain in used.lower() for domain in ("gamerguides.com", "gamersdecide.com")):
+            restricted.append(used)
+        if not restricted:
             continue
 
-        row["source_reference_urls"] = sorted(set((row.get("source_reference_urls") or []) + blocked))
+        preserve_refs = [url for url in restricted if "gamerguides.com" in url.lower()]
+        if preserve_refs:
+            row["source_reference_urls"] = sorted(set((row.get("source_reference_urls") or []) + preserve_refs))
         old_page = row.get("source_page")
         if old_page and "gamerguides.com" in old_page.lower():
             row["source_reference_pages"] = sorted(set((row.get("source_reference_pages") or []) + [old_page]))
             row["source_page"] = None
+        elif old_page and "gamersdecide.com" in old_page.lower():
+            row["source_page"] = None
+        row["source_excluded_domains"] = sorted(set((row.get("source_excluded_domains") or []) + [
+            (url.split("/")[2] if "://" in url else "restricted source")
+            for url in restricted if "gamersdecide.com" in url.lower()
+        ]))
 
         row["sources"] = [url for url in old_sources if "gamerguides.com" not in url.lower()]
         old_local = row.get("local")
@@ -635,7 +643,7 @@ def separate_restricted_sources(rows: list[dict]) -> int:
         row["local"] = None
         for key in ("width", "height", "bytes", "source_used", "source_file", "source_match_score", "source_category", "download_error"):
             row.pop(key, None)
-        row["reuse_status"] = "reference_only_terms"
+        row["reuse_status"] = "reference_only_terms" if preserve_refs else "excluded_by_source_terms"
         changed += 1
 
     if changed:

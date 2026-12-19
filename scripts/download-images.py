@@ -36,7 +36,7 @@ def client() -> requests.Session:
 def import_one(row: dict) -> tuple[dict, str]:
     sources = row.get("sources") or []
     # Gamer Guides terms (updated 2026-07-05) prohibit systematic downloading/republication without written permission.
-    prohibited = [url for url in sources if "gamerguides.com" in url.lower()]
+    prohibited = [url for url in sources if any(domain in url.lower() for domain in ("gamerguides.com", "gamersdecide.com"))]
     if prohibited:
         row["source_reference_urls"] = sorted(set((row.get("source_reference_urls") or []) + prohibited))
         sources = [url for url in sources if "gamerguides.com" not in url.lower()]
@@ -45,7 +45,7 @@ def import_one(row: dict) -> tuple[dict, str]:
         if old_local and old_local.startswith("./assets/images/"):
             (ROOT / old_local[2:]).unlink(missing_ok=True)
         row["local"] = None
-        row["reuse_status"] = "reference_only_terms"
+        row["reuse_status"] = "reference_only_terms" if any("gamerguides.com" in url.lower() for url in prohibited) else "excluded_by_source_terms"
     if not sources:
         row["local"] = None
         return row, "no-source"
