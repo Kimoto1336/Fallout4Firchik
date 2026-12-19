@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+<title id="title">December's Child</title>
+<desc id="desc">Original schematic vector illustration for Fallout4Firchik; not a game screenshot or official artwork.</desc>
+<style>.main{fill:none;stroke:#d4b36b;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}.accent{fill:none;stroke:#85bba5;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}.solid{fill:#85bba5;stroke:#85bba5}</style>
+<circle cx="64" cy="64" r="57" fill="none" stroke="#53685d" stroke-width="1.5" stroke-dasharray="3 7" opacity=".55"/>
+<path d="M64 4v8M64 116v8M4 64h8M116 64h8" stroke="#53685d" stroke-width="2" opacity=".7"/>
+<g class="main"><path d="M8 50h84l24-6v13l-24-2H8zM20 58l-8 13 28 8 10-16M48 48V37h26v11M56 36v-6h12v6M80 52v-8h10v8"/></g><g class="accent"><path d="M26 44h42M32 39v10M42 39v10M80 52v-8"/></g></svg>

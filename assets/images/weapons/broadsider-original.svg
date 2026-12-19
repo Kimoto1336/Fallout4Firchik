@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+<title id="title">Broadsider</title>
+<desc id="desc">Original schematic vector illustration for Fallout4Firchik; not a game screenshot or official artwork.</desc>
+<style>.main{fill:none;stroke:#d4b36b;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}.accent{fill:none;stroke:#85bba5;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}.solid{fill:#85bba5;stroke:#85bba5}</style>
+<circle cx="64" cy="64" r="57" fill="none" stroke="#53685d" stroke-width="1.5" stroke-dasharray="3 7" opacity=".55"/>
+<path d="M64 4v8M64 116v8M4 64h8M116 64h8" stroke="#53685d" stroke-width="2" opacity=".7"/>
+<g class="main"><path d="M22 38h80l14 12-7 15H22zM41 65l-9 28h52l-9-28M23 84h73M55 38V27h30v11"/><ellipse cx="105" cy="51" rx="11" ry="12"/></g><g class="accent"><circle cx="31" cy="24" r="8"/><path d="M31 16v16M23 24h16"/></g></svg>

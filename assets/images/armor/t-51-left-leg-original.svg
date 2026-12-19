@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+<title id="title">T-51 Left Leg</title>
+<desc id="desc">Original schematic vector illustration for Fallout4Firchik; not a game screenshot or official artwork.</desc>
+<style>.main{fill:none;stroke:#d4b36b;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}.accent{fill:none;stroke:#85bba5;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}.solid{fill:#85bba5;stroke:#85bba5}</style>
+<circle cx="64" cy="64" r="57" fill="none" stroke="#53685d" stroke-width="1.5" stroke-dasharray="3 7" opacity=".55"/>
+<path d="M64 4v8M64 116v8M4 64h8M116 64h8" stroke="#53685d" stroke-width="2" opacity=".7"/>
+<g class="main"><path d="M39 12h43l-5 30-9 18 2 35 18 13v10H29v-11l14-12 1-35-10-19zM36 44h47M43 62h34M42 91h39M30 112h70"/></g><g class="accent"><circle cx="61" cy="56" r="8"/><path d="M45 98h34"/></g></svg>

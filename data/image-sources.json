@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "description": "One row per Fallout 4 catalog record. Includes 363 source WebP assets, original schematic SVG fallbacks and selected openly licensed visual analogues with creator/license metadata.",
+  "description": "One row per Fallout 4 catalog record. Includes source WebP artwork and original schematic SVG illustrations for records without reusable exact artwork.",
   "assets": [
     {
       "type": "weapons",
@@ -85,14 +85,17 @@
       "name": "Deliverer",
       "sources": [],
       "source_page": null,
-      "local": null,
+      "local": "./assets/images/weapons/deliverer-original.svg",
       "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/15/40971/deliverer_icon-85b60c11.png"
       ],
       "source_reference_pages": [
         "https://www.gamerguides.com/fallout-4/database/weapons/pistols/deliverer"
       ],
-      "reuse_status": "reference_only_terms"
+      "reuse_status": "reference_only_terms",
+      "artwork_type": "original_vector",
+      "artwork_note": "Оригинальная схематичная иллюстрация Fallout4Firchik; не скриншот, не игровая модель и не официальный арт.",
+      "artwork_author": "Fallout4Firchik"
     },
     {
       "type": "weapons",
@@ -163,7 +166,7 @@
       "name": "December's Child",
       "sources": [],
       "source_page": null,
-      "local": null,
+      "local": "./assets/images/weapons/december-s-child-original.svg",
       "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/15/40938/decembers_child-4528b3e8.png",
         "https://upload.wikimedia.org/wikipedia/commons/2/2b/Rifle_M21_2.jpg"
@@ -178,7 +181,9 @@
       "reference_creator": "U.S. Army",
       "reference_license": "Public domain — работа федерального правительства США",
       "reference_note": "Профильный технический чертёж M21 — аналог компоновки винтовки, не изображение уникального оружия Fallout 4.",
-      "artwork_type": "reference_analogue"
+      "artwork_type": "original_vector",
+      "artwork_note": "Оригинальная схематичная иллюстрация Fallout4Firchik; не скриншот, не игровая модель и не официальный арт.",
+      "artwork_author": "Fallout4Firchik"
     },
     {
       "type": "weapons",
@@ -274,7 +279,7 @@
         "https://images.fallout.wiki/thumb/a/a2/Standard_hunting_rifle_fo4.png/1200px-Standard_hunting_rifle_fo4.png"
       ],
       "source_page": null,
-      "local": null,
+      "local": "./assets/images/weapons/hunting-rifle-original.svg",
       "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/15/40941/hunting_rifle_icon-5b3ae706.png",
         "https://upload.wikimedia.org/wikipedia/commons/2/2b/Rifle_M21_2.jpg"
@@ -284,13 +289,14 @@
         "https://commons.wikimedia.org/wiki/File:Rifle_M21_2.jpg"
       ],
       "reuse_status": "reference_only_terms",
-      "download_error": "HTTPError: 403 Client Error: Forbidden for url: https://images.fallout.wiki/thumb/a/a2/Standard_hunting_rifle_fo4.png/1200px-Standard_hunting_rifle_fo4.png",
       "reference_image_url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Rifle_M21_2.jpg",
       "reference_source_page": "https://commons.wikimedia.org/wiki/File:Rifle_M21_2.jpg",
       "reference_creator": "U.S. Army",
       "reference_license": "Public domain — работа федерального правительства США",
       "reference_note": "Профильный технический чертёж винтовки M21 — общий аналог длинноствольной винтовки, не модель Fallout 4.",
-      "artwork_type": "reference_analogue"
+      "artwork_type": "original_vector",
+      "artwork_note": "Оригинальная схематичная иллюстрация Fallout4Firchik; не скриншот, не игровая модель и не официальный арт.",
+      "artwork_author": "Fallout4Firchik"
     },
     {
       "type": "weapons",
@@ -299,7 +305,7 @@
         "https://images.fallout.wiki/thumb/a/a2/Standard_hunting_rifle_fo4.png/1200px-Standard_hunting_rifle_fo4.png"
       ],
       "source_page": null,
-      "local": null,
+      "local": "./assets/images/weapons/reba-original.svg",
       "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/15/40941/hunting_rifle_icon-5b3ae706.png",
         "https://upload.wikimedia.org/wikipedia/commons/2/2b/Rifle_M21_2.jpg"
@@ -309,13 +315,14 @@
         "https://commons.wikimedia.org/wiki/File:Rifle_M21_2.jpg"
       ],
       "reuse_status": "reference_only_terms",
-      "download_error": "HTTPError: 403 Client Error: Forbidden for url: https://images.fallout.wiki/thumb/a/a2/Standard_hunting_rifle_fo4.png/1200px-Standard_hunting_rifle_fo4.png",
       "reference_image_url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Rifle_M21_2.jpg",
       "reference_source_page": "https://commons.wikimedia.org/wiki/File:Rifle_M21_2.jpg",
       "reference_creator": "U.S. Army",
       "reference_license": "Public domain — работа федерального правительства США",
       "reference_note": "Профильный технический чертёж M21 — визуальный аналог охотничьей винтовки, не модель Fallout 4.",
-      "artwork_type": "reference_analogue"
+      "artwork_type": "original_vector",
+      "artwork_note": "Оригинальная схематичная иллюстрация Fallout4Firchik; не скриншот, не игровая модель и не официальный арт.",
+      "artwork_author": "Fallout4Firchik"
     },
     {
       "type": "weapons",
@@ -581,14 +588,17 @@
       "name": "Justice",
       "sources": [],
       "source_page": null,
-      "local": null,
+      "local": "./assets/images/weapons/justice-original.svg",
       "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/15/40977/combat_shotgun_icon-23369cb6.png"
       ],
       "source_reference_pages": [
         "https://www.gamerguides.com/fallout-4/database/weapons/shotguns/combat-shotgun"
       ],
-      "reuse_status": "reference_only_terms"
+      "reuse_status": "reference_only_terms",
+      "artwork_type": "original_vector",
+      "artwork_note": "Оригинальная схематичная иллюстрация Fallout4Firchik; не скриншот, не игровая модель и не официальный арт.",
+      "artwork_author": "Fallout4Firchik"
     },
     {
       "type": "weapons",
@@ -762,7 +772,7 @@
         "https://images.fallout.wiki/thumb/8/8d/Flamer_%28Fallout_4%29.png/1200px-Flamer_%28Fallout_4%29.png"
       ],
       "source_page": null,
-      "local": null,
+      "local": "./assets/images/weapons/flamer-original.svg",
       "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/15/68074/sergeant_ash-85f0eaa6.png"
       ],
@@ -770,7 +780,9 @@
         "https://www.gamerguides.com/fallout-4/database/weapons/heavy-guns/flamer"
       ],
       "reuse_status": "reference_only_terms",
-      "download_error": "HTTPError: 403 Client Error: Forbidden for url: https://images.fallout.wiki/thumb/8/8d/Flamer_%28Fallout_4%29.png/1200px-Flamer_%28Fallout_4%29.png"
+      "artwork_type": "original_vector",
+      "artwork_note": "Оригинальная схематичная иллюстрация Fallout4Firchik; не скриншот, не игровая модель и не официальный арт.",
+      "artwork_author": "Fallout4Firchik"
     },
     {
       "type": "weapons",
@@ -779,7 +791,7 @@
         "https://images.fallout.wiki/thumb/8/8d/Flamer_%28Fallout_4%29.png/1200px-Flamer_%28Fallout_4%29.png"
       ],
       "source_page": null,
-      "local": null,
+      "local": "./assets/images/weapons/sergeant-ash-original.svg",
       "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/15/68074/sergeant_ash-85f0eaa6.png"
       ],
@@ -787,7 +799,9 @@
         "https://www.gamerguides.com/fallout-4/database/weapons/heavy-guns/flamer"
       ],
       "reuse_status": "reference_only_terms",
-      "download_error": "HTTPError: 403 Client Error: Forbidden for url: https://images.fallout.wiki/thumb/8/8d/Flamer_%28Fallout_4%29.png/1200px-Flamer_%28Fallout_4%29.png"
+      "artwork_type": "original_vector",
+      "artwork_note": "Оригинальная схематичная иллюстрация Fallout4Firchik; не скриншот, не игровая модель и не официальный арт.",
+      "artwork_author": "Fallout4Firchik"
     },
     {
       "type": "weapons",
@@ -817,7 +831,7 @@
       "name": "Admiral's Friend",
       "sources": [],
       "source_page": null,
-      "local": null,
+      "local": "./assets/images/weapons/admiral-s-friend-original.svg",
       "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/15/65651/admirals_friend_icon-9d03c90c.png",
         "https://upload.wikimedia.org/wikipedia/commons/2/28/Harpoon_missile_profile_view_drawing.svg"
@@ -832,14 +846,16 @@
       "reference_creator": "Allocer",
       "reference_license": "CC BY-SA 3.0",
       "reference_note": "Чертёж ракеты Harpoon — открытый аналог длинного гарпунного снаряда; это не изображение гарпуномёта Fallout 4.",
-      "artwork_type": "reference_analogue"
+      "artwork_type": "original_vector",
+      "artwork_note": "Оригинальная схематичная иллюстрация Fallout4Firchik; не скриншот, не игровая модель и не официальный арт.",
+      "artwork_author": "Fallout4Firchik"
     },
     {
       "type": "weapons",
       "name": "Skipper's Last Stand",
       "sources": [],
       "source_page": null,
-      "local": null,
+      "local": "./assets/images/weapons/skipper-s-last-stand-original.svg",
       "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/15/65651/admirals_friend_icon-9d03c90c.png",
         "https://upload.wikimedia.org/wikipedia/commons/2/28/Harpoon_missile_profile_view_drawing.svg"
@@ -854,14 +870,16 @@
       "reference_creator": "Allocer",
       "reference_license": "CC BY-SA 3.0",
       "reference_note": "Чертёж ракеты Harpoon — открытый аналог длинного гарпунного снаряда; это не изображение гарпуномёта Fallout 4.",
-      "artwork_type": "reference_analogue"
+      "artwork_type": "original_vector",
+      "artwork_note": "Оригинальная схематичная иллюстрация Fallout4Firchik; не скриншот, не игровая модель и не официальный арт.",
+      "artwork_author": "Fallout4Firchik"
     },
     {
       "type": "weapons",
       "name": "Defender's Harpoon Gun",
       "sources": [],
       "source_page": null,
-      "local": null,
+      "local": "./assets/images/weapons/defender-s-harpoon-gun-original.svg",
       "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/15/65651/admirals_friend_icon-9d03c90c.png",
         "https://upload.wikimedia.org/wikipedia/commons/2/28/Harpoon_missile_profile_view_drawing.svg"
@@ -876,7 +894,9 @@
       "reference_creator": "Allocer",
       "reference_license": "CC BY-SA 3.0",
       "reference_note": "Чертёж ракеты Harpoon — открытый аналог длинного гарпунного снаряда; это не изображение гарпуномёта Fallout 4.",
-      "artwork_type": "reference_analogue"
+      "artwork_type": "original_vector",
+      "artwork_note": "Оригинальная схематичная иллюстрация Fallout4Firchik; не скриншот, не игровая модель и не официальный арт.",
+      "artwork_author": "Fallout4Firchik"
     },
     {
       "type": "weapons",
@@ -961,28 +981,34 @@
       "name": "Partystarter",
       "sources": [],
       "source_page": null,
-      "local": null,
+      "local": "./assets/images/weapons/partystarter-original.svg",
       "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/15/68079/missile_launcher_icon-252b8287.png"
       ],
       "source_reference_pages": [
         "https://www.gamerguides.com/fallout-4/database/weapons/heavy-guns/missile-launcher"
       ],
-      "reuse_status": "reference_only_terms"
+      "reuse_status": "reference_only_terms",
+      "artwork_type": "original_vector",
+      "artwork_note": "Оригинальная схематичная иллюстрация Fallout4Firchik; не скриншот, не игровая модель и не официальный арт.",
+      "artwork_author": "Fallout4Firchik"
     },
     {
       "type": "weapons",
       "name": "Death From Above",
       "sources": [],
       "source_page": null,
-      "local": null,
+      "local": "./assets/images/weapons/death-from-above-original.svg",
       "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/15/68079/missile_launcher_icon-252b8287.png"
       ],
       "source_reference_pages": [
         "https://www.gamerguides.com/fallout-4/database/weapons/heavy-guns/missile-launcher"
       ],
-      "reuse_status": "reference_only_terms"
+      "reuse_status": "reference_only_terms",
+      "artwork_type": "original_vector",
+      "artwork_note": "Оригинальная схематичная иллюстрация Fallout4Firchik; не скриншот, не игровая модель и не официальный арт.",
+      "artwork_author": "Fallout4Firchik"
     },
     {
       "type": "weapons",
@@ -991,8 +1017,10 @@
         "https://images.fallout.wiki/9/98/Broadsider.png"
       ],
       "source_page": "https://fallout.wiki/wiki/Broadsider_(Fallout_4)",
-      "local": null,
-      "download_error": "HTTPError: 403 Client Error: Forbidden for url: https://images.fallout.wiki/9/98/Broadsider.png"
+      "local": "./assets/images/weapons/broadsider-original.svg",
+      "artwork_type": "original_vector",
+      "artwork_note": "Оригинальная схематичная иллюстрация Fallout4Firchik; не скриншот, не игровая модель и не официальный арт.",
+      "artwork_author": "Fallout4Firchik"
     },
     {
       "type": "weapons",
@@ -1196,7 +1224,7 @@
       "name": "Aeternus",
       "sources": [],
       "source_page": null,
-      "local": null,
+      "local": "./assets/images/weapons/aeternus-original.svg",
       "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/crop768/15/73053/aeternus-1bcfa6ea.png",
         "https://upload.wikimedia.org/wikipedia/commons/5/5b/GPMG_components.JPG"
@@ -1211,7 +1239,9 @@
       "reference_creator": "KVDP",
       "reference_license": "Public domain — автор передал работу в общественное достояние worldwide",
       "reference_note": "Схема механизма пулемёта FN-MAG — аналог конструкции тяжёлого автоматического оружия, не чертёж лазерного гатлинга Fallout 4.",
-      "artwork_type": "reference_analogue"
+      "artwork_type": "original_vector",
+      "artwork_note": "Оригинальная схематичная иллюстрация Fallout4Firchik; не скриншот, не игровая модель и не официальный арт.",
+      "artwork_author": "Fallout4Firchik"
     },
     {
       "type": "weapons",
@@ -1289,14 +1319,17 @@
       "name": "Hub's Alien Blaster",
       "sources": [],
       "source_page": null,
-      "local": null,
+      "local": "./assets/images/weapons/hub-s-alien-blaster-original.svg",
       "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/15/46248/hubs_alien_blaster_icon-c10b0801.png"
       ],
       "source_reference_pages": [
         "https://www.gamerguides.com/fallout-4/database/weapons/energy/hubs-alien-blaster"
       ],
-      "reuse_status": "reference_only_terms"
+      "reuse_status": "reference_only_terms",
+      "artwork_type": "original_vector",
+      "artwork_note": "Оригинальная схематичная иллюстрация Fallout4Firchik; не скриншот, не игровая модель и не официальный арт.",
+      "artwork_author": "Fallout4Firchik"
     },
     {
       "type": "weapons",
@@ -1326,14 +1359,17 @@
       "name": "Thirst Zapper",
       "sources": [],
       "source_page": null,
-      "local": null,
+      "local": "./assets/images/weapons/thirst-zapper-original.svg",
       "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/15/44640/thirst_zapper-fe0d8395.png"
       ],
       "source_reference_pages": [
         "https://www.gamerguides.com/fallout-4/database/weapons/pistols/thirst-zapper"
       ],
-      "reuse_status": "reference_only_terms"
+      "reuse_status": "reference_only_terms",
+      "artwork_type": "original_vector",
+      "artwork_note": "Оригинальная схематичная иллюстрация Fallout4Firchik; не скриншот, не игровая модель и не официальный арт.",
+      "artwork_author": "Fallout4Firchik"
     },
     {
       "type": "weapons",
@@ -1539,57 +1575,63 @@
       "name": "Fury Grenade",
       "sources": [],
       "source_page": "https://falloutcheats.com/items/weapon",
-      "local": null,
+      "local": "./assets/images/weapons/fury-grenade-original.svg",
       "reference_image_url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Hand_grenade.jpg",
       "reference_source_page": "https://commons.wikimedia.org/wiki/File:Hand_grenade.jpg",
       "reference_creator": "quinet",
       "reference_license": "CC BY 2.0",
       "reference_note": "Фотография музейной ручной гранаты — визуальный аналог взрывчатого боеприпаса, не игровая модель.",
-      "artwork_type": "reference_analogue",
+      "artwork_type": "original_vector",
       "source_reference_pages": [
         "https://commons.wikimedia.org/wiki/File:Hand_grenade.jpg"
       ],
       "source_reference_urls": [
         "https://upload.wikimedia.org/wikipedia/commons/7/75/Hand_grenade.jpg"
-      ]
+      ],
+      "artwork_note": "Оригинальная схематичная иллюстрация Fallout4Firchik; не скриншот, не игровая модель и не официальный арт.",
+      "artwork_author": "Fallout4Firchik"
     },
     {
       "type": "weapons",
       "name": "Persuasion Grenade",
       "sources": [],
       "source_page": "https://falloutcheats.com/items/weapon",
-      "local": null,
+      "local": "./assets/images/weapons/persuasion-grenade-original.svg",
       "reference_image_url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Hand_grenade.jpg",
       "reference_source_page": "https://commons.wikimedia.org/wiki/File:Hand_grenade.jpg",
       "reference_creator": "quinet",
       "reference_license": "CC BY 2.0",
       "reference_note": "Фотография музейной ручной гранаты — визуальный аналог взрывчатого боеприпаса, не игровая модель.",
-      "artwork_type": "reference_analogue",
+      "artwork_type": "original_vector",
       "source_reference_pages": [
         "https://commons.wikimedia.org/wiki/File:Hand_grenade.jpg"
       ],
       "source_reference_urls": [
         "https://upload.wikimedia.org/wikipedia/commons/7/75/Hand_grenade.jpg"
-      ]
+      ],
+      "artwork_note": "Оригинальная схематичная иллюстрация Fallout4Firchik; не скриншот, не игровая модель и не официальный арт.",
+      "artwork_author": "Fallout4Firchik"
     },
     {
       "type": "weapons",
       "name": "Predator Grenade",
       "sources": [],
       "source_page": "https://falloutcheats.com/items/weapon",
-      "local": null,
+      "local": "./assets/images/weapons/predator-grenade-original.svg",
       "reference_image_url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Hand_grenade.jpg",
       "reference_source_page": "https://commons.wikimedia.org/wiki/File:Hand_grenade.jpg",
       "reference_creator": "quinet",
       "reference_license": "CC BY 2.0",
       "reference_note": "Фотография музейной ручной гранаты — визуальный аналог взрывчатого боеприпаса, не игровая модель.",
-      "artwork_type": "reference_analogue",
+      "artwork_type": "original_vector",
       "source_reference_pages": [
         "https://commons.wikimedia.org/wiki/File:Hand_grenade.jpg"
       ],
       "source_reference_urls": [
         "https://upload.wikimedia.org/wikipedia/commons/7/75/Hand_grenade.jpg"
-      ]
+      ],
+      "artwork_note": "Оригинальная схематичная иллюстрация Fallout4Firchik; не скриншот, не игровая модель и не официальный арт.",
+      "artwork_author": "Fallout4Firchik"
     },
     {
       "type": "weapons",
@@ -2163,42 +2205,51 @@
       "name": "Reckoning",
       "sources": [],
       "source_page": null,
-      "local": null,
+      "local": "./assets/images/weapons/reckoning-original.svg",
       "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/15/85035/ripper_icon-6a832c66.png"
       ],
       "source_reference_pages": [
         "https://www.gamerguides.com/fallout-4/database/weapons/melee/ripper"
       ],
-      "reuse_status": "reference_only_terms"
+      "reuse_status": "reference_only_terms",
+      "artwork_type": "original_vector",
+      "artwork_note": "Оригинальная схематичная иллюстрация Fallout4Firchik; не скриншот, не игровая модель и не официальный арт.",
+      "artwork_author": "Fallout4Firchik"
     },
     {
       "type": "weapons",
       "name": "The Harvester",
       "sources": [],
       "source_page": null,
-      "local": null,
+      "local": "./assets/images/weapons/the-harvester-original.svg",
       "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/15/44644/the_harvester-3c8f7cf4.png"
       ],
       "source_reference_pages": [
         "https://www.gamerguides.com/fallout-4/database/weapons/melee/the-harvester"
       ],
-      "reuse_status": "reference_only_terms"
+      "reuse_status": "reference_only_terms",
+      "artwork_type": "original_vector",
+      "artwork_note": "Оригинальная схематичная иллюстрация Fallout4Firchik; не скриншот, не игровая модель и не официальный арт.",
+      "artwork_author": "Fallout4Firchik"
     },
     {
       "type": "weapons",
       "name": "Shishkebab",
       "sources": [],
       "source_page": null,
-      "local": null,
+      "local": "./assets/images/weapons/shishkebab-original.svg",
       "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/15/68053/shishkebab_icon-2fa68e5c.png"
       ],
       "source_reference_pages": [
         "https://www.gamerguides.com/fallout-4/database/weapons/melee/shishkebab"
       ],
-      "reuse_status": "reference_only_terms"
+      "reuse_status": "reference_only_terms",
+      "artwork_type": "original_vector",
+      "artwork_note": "Оригинальная схематичная иллюстрация Fallout4Firchik; не скриншот, не игровая модель и не официальный арт.",
+      "artwork_author": "Fallout4Firchik"
     },
     {
       "type": "weapons",
@@ -2546,14 +2597,17 @@
       "name": "Swatter",
       "sources": [],
       "source_page": null,
-      "local": null,
+      "local": "./assets/images/weapons/swatter-original.svg",
       "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/15/85016/baseball_bat_icon-85c5bdc6.png"
       ],
       "source_reference_pages": [
         "https://www.gamerguides.com/fallout-4/database/weapons/melee/swatter"
       ],
-      "reuse_status": "reference_only_terms"
+      "reuse_status": "reference_only_terms",
+      "artwork_type": "original_vector",
+      "artwork_note": "Оригинальная схематичная иллюстрация Fallout4Firchik; не скриншот, не игровая модель и не официальный арт.",
+      "artwork_author": "Fallout4Firchik"
     },
     {
       "type": "weapons",
@@ -4151,7 +4205,10 @@
       "name": "Yao-guai Finger Necklace",
       "sources": [],
       "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "local": "./assets/images/armor/yao-guai-finger-necklace-original.svg",
+      "artwork_type": "original_vector",
+      "artwork_note": "Оригинальная схематичная иллюстрация Fallout4Firchik; не скриншот, не игровая модель и не официальный арт.",
+      "artwork_author": "Fallout4Firchik"
     },
     {
       "type": "armor",
@@ -4990,7 +5047,7 @@
       "name": "T-51 Helm",
       "sources": [],
       "source_page": null,
-      "local": null,
+      "local": "./assets/images/armor/t-51-helm-original.svg",
       "source_excluded_domains": [
         "www.gamersdecide.com"
       ],
@@ -5004,10 +5061,12 @@
       "reference_creator": "Richard L'Abbe",
       "reference_license": "CC BY-SA 4.0",
       "reference_note": "Эскиз прототипа защитного шлема EOD 1980 года — аналог формы защитного головного убора, не шлем силовой брони Fallout 4.",
-      "artwork_type": "reference_analogue",
+      "artwork_type": "original_vector",
       "source_reference_pages": [
         "https://commons.wikimedia.org/wiki/File:Helmet_prototype_drawing.png"
-      ]
+      ],
+      "artwork_note": "Оригинальная схематичная иллюстрация Fallout4Firchik; не скриншот, не игровая модель и не официальный арт.",
+      "artwork_author": "Fallout4Firchik"
     },
     {
       "type": "armor",
@@ -5030,7 +5089,7 @@
       "name": "X-01 Helm",
       "sources": [],
       "source_page": null,
-      "local": null,
+      "local": "./assets/images/armor/x-01-helm-original.svg",
       "source_excluded_domains": [
         "www.gamersdecide.com"
       ],
@@ -5044,10 +5103,12 @@
       "reference_creator": "Richard L'Abbe",
       "reference_license": "CC BY-SA 4.0",
       "reference_note": "Эскиз прототипа защитного шлема EOD 1980 года — аналог формы защитного головного убора, не шлем силовой брони Fallout 4.",
-      "artwork_type": "reference_analogue",
+      "artwork_type": "original_vector",
       "source_reference_pages": [
         "https://commons.wikimedia.org/wiki/File:Helmet_prototype_drawing.png"
-      ]
+      ],
+      "artwork_note": "Оригинальная схематичная иллюстрация Fallout4Firchik; не скриншот, не игровая модель и не официальный арт.",
+      "artwork_author": "Fallout4Firchik"
     },
     {
       "type": "armor",
@@ -5086,14 +5147,17 @@
       "name": "T-51 Chest Piece",
       "sources": [],
       "source_page": null,
-      "local": null,
+      "local": "./assets/images/armor/t-51-chest-piece-original.svg",
       "source_excluded_domains": [
         "www.gamersdecide.com"
       ],
       "reuse_status": "excluded_by_source_terms",
       "source_reference_urls": [
         "https://www.gamersdecide.com/sites/default/files/authors/u163954/5_t-51powerarmor.jpg"
-      ]
+      ],
+      "artwork_type": "original_vector",
+      "artwork_note": "Оригинальная схематичная иллюстрация Fallout4Firchik; не скриншот, не игровая модель и не официальный арт.",
+      "artwork_author": "Fallout4Firchik"
     },
     {
       "type": "armor",
@@ -5116,14 +5180,17 @@
       "name": "X-01 Torso",
       "sources": [],
       "source_page": null,
-      "local": null,
+      "local": "./assets/images/armor/x-01-torso-original.svg",
       "source_excluded_domains": [
         "www.gamersdecide.com"
       ],
       "reuse_status": "excluded_by_source_terms",
       "source_reference_urls": [
         "https://www.gamersdecide.com/sites/default/files/styles/responsive_image_512xauto/public/authors/u175279/x01_white_institute_paint.jpg?itok=6l5UkUw_"
-      ]
+      ],
+      "artwork_type": "original_vector",
+      "artwork_note": "Оригинальная схематичная иллюстрация Fallout4Firchik; не скриншот, не игровая модель и не официальный арт.",
+      "artwork_author": "Fallout4Firchik"
     },
     {
       "type": "armor",
@@ -5178,14 +5245,17 @@
       "name": "T-51 Left Arm",
       "sources": [],
       "source_page": null,
-      "local": null,
+      "local": "./assets/images/armor/t-51-left-arm-original.svg",
       "source_excluded_domains": [
         "www.gamersdecide.com"
       ],
       "reuse_status": "excluded_by_source_terms",
       "source_reference_urls": [
         "https://www.gamersdecide.com/sites/default/files/authors/u163954/5_t-51powerarmor.jpg"
-      ]
+      ],
+      "artwork_type": "original_vector",
+      "artwork_note": "Оригинальная схематичная иллюстрация Fallout4Firchik; не скриншот, не игровая модель и не официальный арт.",
+      "artwork_author": "Fallout4Firchik"
     },
     {
       "type": "armor",
@@ -5208,14 +5278,17 @@
       "name": "X-01 Left Arm",
       "sources": [],
       "source_page": null,
-      "local": null,
+      "local": "./assets/images/armor/x-01-left-arm-original.svg",
       "source_excluded_domains": [
         "www.gamersdecide.com"
       ],
       "reuse_status": "excluded_by_source_terms",
       "source_reference_urls": [
         "https://www.gamersdecide.com/sites/default/files/styles/responsive_image_512xauto/public/authors/u175279/x01_white_institute_paint.jpg?itok=6l5UkUw_"
-      ]
+      ],
+      "artwork_type": "original_vector",
+      "artwork_note": "Оригинальная схематичная иллюстрация Fallout4Firchik; не скриншот, не игровая модель и не официальный арт.",
+      "artwork_author": "Fallout4Firchik"
     },
     {
       "type": "armor",
@@ -5238,14 +5311,17 @@
       "name": "T-51 Right Arm",
       "sources": [],
       "source_page": null,
-      "local": null,
+      "local": "./assets/images/armor/t-51-right-arm-original.svg",
       "source_excluded_domains": [
         "www.gamersdecide.com"
       ],
       "reuse_status": "excluded_by_source_terms",
       "source_reference_urls": [
         "https://www.gamersdecide.com/sites/default/files/authors/u163954/5_t-51powerarmor.jpg"
-      ]
+      ],
+      "artwork_type": "original_vector",
+      "artwork_note": "Оригинальная схематичная иллюстрация Fallout4Firchik; не скриншот, не игровая модель и не официальный арт.",
+      "artwork_author": "Fallout4Firchik"
     },
     {
       "type": "armor",
@@ -5268,14 +5344,17 @@
       "name": "X-01 Right Arm",
       "sources": [],
       "source_page": null,
-      "local": null,
+      "local": "./assets/images/armor/x-01-right-arm-original.svg",
       "source_excluded_domains": [
         "www.gamersdecide.com"
       ],
       "reuse_status": "excluded_by_source_terms",
       "source_reference_urls": [
         "https://www.gamersdecide.com/sites/default/files/styles/responsive_image_512xauto/public/authors/u175279/x01_white_institute_paint.jpg?itok=6l5UkUw_"
-      ]
+      ],
+      "artwork_type": "original_vector",
+      "artwork_note": "Оригинальная схематичная иллюстрация Fallout4Firchik; не скриншот, не игровая модель и не официальный арт.",
+      "artwork_author": "Fallout4Firchik"
     },
     {
       "type": "armor",
@@ -5314,14 +5393,17 @@
       "name": "T-51 Left Leg",
       "sources": [],
       "source_page": null,
-      "local": null,
+      "local": "./assets/images/armor/t-51-left-leg-original.svg",
       "source_excluded_domains": [
         "www.gamersdecide.com"
       ],
       "reuse_status": "excluded_by_source_terms",
       "source_reference_urls": [
         "https://www.gamersdecide.com/sites/default/files/authors/u163954/5_t-51powerarmor.jpg"
-      ]
+      ],
+      "artwork_type": "original_vector",
+      "artwork_note": "Оригинальная схематичная иллюстрация Fallout4Firchik; не скриншот, не игровая модель и не официальный арт.",
+      "artwork_author": "Fallout4Firchik"
     },
     {
       "type": "armor",
@@ -5344,14 +5426,17 @@
       "name": "X-01 Left Leg",
       "sources": [],
       "source_page": null,
-      "local": null,
+      "local": "./assets/images/armor/x-01-left-leg-original.svg",
       "source_excluded_domains": [
         "www.gamersdecide.com"
       ],
       "reuse_status": "excluded_by_source_terms",
       "source_reference_urls": [
         "https://www.gamersdecide.com/sites/default/files/styles/responsive_image_512xauto/public/authors/u175279/x01_white_institute_paint.jpg?itok=6l5UkUw_"
-      ]
+      ],
+      "artwork_type": "original_vector",
+      "artwork_note": "Оригинальная схематичная иллюстрация Fallout4Firchik; не скриншот, не игровая модель и не официальный арт.",
+      "artwork_author": "Fallout4Firchik"
     },
     {
       "type": "armor",
@@ -5390,14 +5475,17 @@
       "name": "T-51 Right Leg",
       "sources": [],
       "source_page": null,
-      "local": null,
+      "local": "./assets/images/armor/t-51-right-leg-original.svg",
       "source_excluded_domains": [
         "www.gamersdecide.com"
       ],
       "reuse_status": "excluded_by_source_terms",
       "source_reference_urls": [
         "https://www.gamersdecide.com/sites/default/files/authors/u163954/5_t-51powerarmor.jpg"
-      ]
+      ],
+      "artwork_type": "original_vector",
+      "artwork_note": "Оригинальная схематичная иллюстрация Fallout4Firchik; не скриншот, не игровая модель и не официальный арт.",
+      "artwork_author": "Fallout4Firchik"
     },
     {
       "type": "armor",
@@ -5420,14 +5508,17 @@
       "name": "X-01 Right Leg",
       "sources": [],
       "source_page": null,
-      "local": null,
+      "local": "./assets/images/armor/x-01-right-leg-original.svg",
       "source_excluded_domains": [
         "www.gamersdecide.com"
       ],
       "reuse_status": "excluded_by_source_terms",
       "source_reference_urls": [
         "https://www.gamersdecide.com/sites/default/files/styles/responsive_image_512xauto/public/authors/u175279/x01_white_institute_paint.jpg?itok=6l5UkUw_"
-      ]
+      ],
+      "artwork_type": "original_vector",
+      "artwork_note": "Оригинальная схематичная иллюстрация Fallout4Firchik; не скриншот, не игровая модель и не официальный арт.",
+      "artwork_author": "Fallout4Firchik"
     },
     {
       "type": "armor",
@@ -5514,7 +5605,10 @@
       "name": "Pip-Boy Glove",
       "sources": [],
       "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "local": "./assets/images/armor/pip-boy-glove-original.svg",
+      "artwork_type": "original_vector",
+      "artwork_note": "Оригинальная схематичная иллюстрация Fallout4Firchik; не скриншот, не игровая модель и не официальный арт.",
+      "artwork_author": "Fallout4Firchik"
     },
     {
       "type": "armor",
@@ -5873,7 +5967,10 @@
       "name": "Watcher's Bandage",
       "sources": [],
       "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "local": "./assets/images/armor/watcher-s-bandage-original.svg",
+      "artwork_type": "original_vector",
+      "artwork_note": "Оригинальная схематичная иллюстрация Fallout4Firchik; не скриншот, не игровая модель и не официальный арт.",
+      "artwork_author": "Fallout4Firchik"
     },
     {
       "type": "armor",
@@ -6008,63 +6105,90 @@
       "name": "Child Uniform",
       "sources": [],
       "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "local": "./assets/images/armor/child-uniform-original.svg",
+      "artwork_type": "original_vector",
+      "artwork_note": "Оригинальная схематичная иллюстрация Fallout4Firchik; не скриншот, не игровая модель и не официальный арт.",
+      "artwork_author": "Fallout4Firchik"
     },
     {
       "type": "armor",
       "name": "Kid's Baseball Cap",
       "sources": [],
       "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "local": "./assets/images/armor/kid-s-baseball-cap-original.svg",
+      "artwork_type": "original_vector",
+      "artwork_note": "Оригинальная схематичная иллюстрация Fallout4Firchik; не скриншот, не игровая модель и не официальный арт.",
+      "artwork_author": "Fallout4Firchik"
     },
     {
       "type": "armor",
       "name": "Kid's Dress",
       "sources": [],
       "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "local": "./assets/images/armor/kid-s-dress-original.svg",
+      "artwork_type": "original_vector",
+      "artwork_note": "Оригинальная схематичная иллюстрация Fallout4Firchik; не скриншот, не игровая модель и не официальный арт.",
+      "artwork_author": "Fallout4Firchik"
     },
     {
       "type": "armor",
       "name": "Kid's Pajamas",
       "sources": [],
       "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "local": "./assets/images/armor/kid-s-pajamas-original.svg",
+      "artwork_type": "original_vector",
+      "artwork_note": "Оригинальная схематичная иллюстрация Fallout4Firchik; не скриншот, не игровая модель и не официальный арт.",
+      "artwork_author": "Fallout4Firchik"
     },
     {
       "type": "armor",
       "name": "Kid's Shirt and Jeans",
       "sources": [],
       "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "local": "./assets/images/armor/kid-s-shirt-and-jeans-original.svg",
+      "artwork_type": "original_vector",
+      "artwork_note": "Оригинальная схематичная иллюстрация Fallout4Firchik; не скриншот, не игровая модель и не официальный арт.",
+      "artwork_author": "Fallout4Firchik"
     },
     {
       "type": "armor",
       "name": "Nat's Dress",
       "sources": [],
       "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "local": "./assets/images/armor/nat-s-dress-original.svg",
+      "artwork_type": "original_vector",
+      "artwork_note": "Оригинальная схематичная иллюстрация Fallout4Firchik; не скриншот, не игровая модель и не официальный арт.",
+      "artwork_author": "Fallout4Firchik"
     },
     {
       "type": "armor",
       "name": "Street Urchin Rags",
       "sources": [],
       "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "local": "./assets/images/armor/street-urchin-rags-original.svg",
+      "artwork_type": "original_vector",
+      "artwork_note": "Оригинальная схематичная иллюстрация Fallout4Firchik; не скриншот, не игровая модель и не официальный арт.",
+      "artwork_author": "Fallout4Firchik"
     },
     {
       "type": "armor",
       "name": "Squire's Uniform",
       "sources": [],
       "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "local": "./assets/images/armor/squire-s-uniform-original.svg",
+      "artwork_type": "original_vector",
+      "artwork_note": "Оригинальная схематичная иллюстрация Fallout4Firchik; не скриншот, не игровая модель и не официальный арт.",
+      "artwork_author": "Fallout4Firchik"
     },
     {
       "type": "armor",
       "name": "Vault 81 Jumpsuit",
       "sources": [],
       "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "local": "./assets/images/armor/vault-81-jumpsuit-original.svg",
+      "artwork_type": "original_vector",
+      "artwork_note": "Оригинальная схематичная иллюстрация Fallout4Firchik; не скриншот, не игровая модель и не официальный арт.",
+      "artwork_author": "Fallout4Firchik"
     },
     {
       "type": "armor",
@@ -6087,21 +6211,27 @@
       "name": "Acadia's Shield",
       "sources": [],
       "source_page": null,
-      "local": null,
+      "local": "./assets/images/armor/acadia-s-shield-original.svg",
       "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/15/85050/acadias_shield_icon-e5ea6762.png"
       ],
       "source_reference_pages": [
         "https://www.gamerguides.com/fallout-4/database/armor/chestpiece/acadias-shield"
       ],
-      "reuse_status": "reference_only_terms"
+      "reuse_status": "reference_only_terms",
+      "artwork_type": "original_vector",
+      "artwork_note": "Оригинальная схематичная иллюстрация Fallout4Firchik; не скриншот, не игровая модель и не официальный арт.",
+      "artwork_author": "Fallout4Firchik"
     },
     {
       "type": "armor",
       "name": "Atom's Bulwark",
       "sources": [],
       "source_page": "https://gameranx.com/features/id/55286/article/fallout-4-dlc-item-console-codes-weapons-armor-cheats/",
-      "local": null
+      "local": "./assets/images/armor/atom-s-bulwark-original.svg",
+      "artwork_type": "original_vector",
+      "artwork_note": "Оригинальная схематичная иллюстрация Fallout4Firchik; не скриншот, не игровая модель и не официальный арт.",
+      "artwork_author": "Fallout4Firchik"
     },
     {
       "type": "armor",
@@ -6238,11 +6368,13 @@
         "https://www.pngkit.com/png/full/230-2308035_the-vault-fallout-wiki-robes-of-atoms-devoted.png"
       ],
       "source_page": "https://www.pngkit.com/bigpic/u2w7r5r5r5r5a9r5/",
-      "local": null,
+      "local": "./assets/images/armor/robes-of-atom-s-devoted-original.svg",
       "source_file": "curated direct item artwork",
       "source_category": "curated item-specific source",
-      "source_match_score": 1,
-      "download_error": "ChunkedEncodingError: ('Connection broken: IncompleteRead(8081 bytes read, 111 more expected)', IncompleteRead(8081 bytes read, 111 more expected))"
+      "source_match_score": 1.0,
+      "artwork_type": "original_vector",
+      "artwork_note": "Оригинальная схематичная иллюстрация Fallout4Firchik; не скриншот, не игровая модель и не официальный арт.",
+      "artwork_author": "Fallout4Firchik"
     },
     {
       "type": "armor",
@@ -6297,14 +6429,17 @@
       "name": "40mm Fragmentation Grenade",
       "sources": [],
       "source_page": null,
-      "local": null,
+      "local": "./assets/images/ammo/40mm-fragmentation-grenade-original.svg",
       "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/15/67513/40mm_frag_grenade_icon-5f94e4b0.png"
       ],
       "source_reference_pages": [
         "https://www.gamerguides.com/fallout-4/database/ammo/ammo/40mm-frag-grenade"
       ],
-      "reuse_status": "reference_only_terms"
+      "reuse_status": "reference_only_terms",
+      "artwork_type": "original_vector",
+      "artwork_note": "Оригинальная схематичная иллюстрация Fallout4Firchik; не скриншот, не игровая модель и не официальный арт.",
+      "artwork_author": "Fallout4Firchik"
     },
     {
       "type": "ammo",
@@ -6393,14 +6528,17 @@
       "name": ".45-70",
       "sources": [],
       "source_page": null,
-      "local": null,
+      "local": "./assets/images/ammo/45-70-original.svg",
       "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/15/67373/45_70_caliber_icon-d4e94e82.png"
       ],
       "source_reference_pages": [
         "https://www.gamerguides.com/fallout-4/database/ammo/ammo/45-70-caliber"
       ],
-      "reuse_status": "reference_only_terms"
+      "reuse_status": "reference_only_terms",
+      "artwork_type": "original_vector",
+      "artwork_note": "Оригинальная схематичная иллюстрация Fallout4Firchik; не скриншот, не игровая модель и не официальный арт.",
+      "artwork_author": "Fallout4Firchik"
     },
     {
       "type": "ammo",
@@ -6668,7 +6806,7 @@
         "https://fallout-wiki.com/images/3/35/FO76_Cartouche_Gamma.png"
       ],
       "source_page": "https://fallout-wiki.com/wiki/Cartouche_Gamma_(Fallout_4)",
-      "local": null,
+      "local": "./assets/images/ammo/gamma-round-original.svg",
       "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/15/67387/gamma_round_icon-66035ec2.png"
       ],
@@ -6679,7 +6817,9 @@
       "source_file": "Cartouche Gamma (Fallout 4)",
       "source_category": "MediaWiki page thumbnail",
       "source_match_score": 1,
-      "download_error": "HTTPError: 403 Client Error: Forbidden for url: https://images.fallout.wiki/1/13/Gamma_round.png"
+      "artwork_type": "original_vector",
+      "artwork_note": "Оригинальная схематичная иллюстрация Fallout4Firchik; не скриншот, не игровая модель и не официальный арт.",
+      "artwork_author": "Fallout4Firchik"
     },
     {
       "type": "ammo",
@@ -6771,14 +6911,20 @@
       "name": "Junk",
       "sources": [],
       "source_page": "https://falloutcheats.com/items/ammunition",
-      "local": null
+      "local": "./assets/images/ammo/junk-original.svg",
+      "artwork_type": "original_vector",
+      "artwork_note": "Оригинальная схематичная иллюстрация Fallout4Firchik; не скриншот, не игровая модель и не официальный арт.",
+      "artwork_author": "Fallout4Firchik"
     },
     {
       "type": "ammo",
       "name": "Syringer Ammo",
       "sources": [],
       "source_page": "https://falloutcheats.com/items/ammunition",
-      "local": null
+      "local": "./assets/images/ammo/syringer-ammo-original.svg",
+      "artwork_type": "original_vector",
+      "artwork_note": "Оригинальная схематичная иллюстрация Fallout4Firchik; не скриншот, не игровая модель и не официальный арт.",
+      "artwork_author": "Fallout4Firchik"
     },
     {
       "type": "ammo",
@@ -6808,28 +6954,34 @@
       "name": "Harpoon",
       "sources": [],
       "source_page": null,
-      "local": null,
+      "local": "./assets/images/ammo/harpoon-original.svg",
       "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/15/65650/harpoon_icon-c1974e04.png"
       ],
       "source_reference_pages": [
         "https://www.gamerguides.com/fallout-4/database/ammo/ammo/harpoon"
       ],
-      "reuse_status": "reference_only_terms"
+      "reuse_status": "reference_only_terms",
+      "artwork_type": "original_vector",
+      "artwork_note": "Оригинальная схематичная иллюстрация Fallout4Firchik; не скриншот, не игровая модель и не официальный арт.",
+      "artwork_author": "Fallout4Firchik"
     },
     {
       "type": "ammo",
       "name": "Modified Bowling Ball",
       "sources": [],
       "source_page": null,
-      "local": null,
+      "local": "./assets/images/ammo/modified-bowling-ball-original.svg",
       "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/15/65656/modified_bowling_ball_icon-900a44c6.png"
       ],
       "source_reference_pages": [
         "https://www.gamerguides.com/fallout-4/database/ammo/ammo/modified-bowling-ball"
       ],
-      "reuse_status": "reference_only_terms"
+      "reuse_status": "reference_only_terms",
+      "artwork_type": "original_vector",
+      "artwork_note": "Оригинальная схематичная иллюстрация Fallout4Firchik; не скриншот, не игровая модель и не официальный арт.",
+      "artwork_author": "Fallout4Firchik"
     },
     {
       "type": "ammo",
@@ -6859,49 +7011,70 @@
       "name": "Blue Paintball",
       "sources": [],
       "source_page": "https://steamcommunity.com/sharedfiles/filedetails/?id=555234708",
-      "local": null
+      "local": "./assets/images/ammo/blue-paintball-original.svg",
+      "artwork_type": "original_vector",
+      "artwork_note": "Оригинальная схематичная иллюстрация Fallout4Firchik; не скриншот, не игровая модель и не официальный арт.",
+      "artwork_author": "Fallout4Firchik"
     },
     {
       "type": "ammo",
       "name": "Green Paintball",
       "sources": [],
       "source_page": "https://steamcommunity.com/sharedfiles/filedetails/?id=555234708",
-      "local": null
+      "local": "./assets/images/ammo/green-paintball-original.svg",
+      "artwork_type": "original_vector",
+      "artwork_note": "Оригинальная схематичная иллюстрация Fallout4Firchik; не скриншот, не игровая модель и не официальный арт.",
+      "artwork_author": "Fallout4Firchik"
     },
     {
       "type": "ammo",
       "name": "Red Paintball",
       "sources": [],
       "source_page": "https://steamcommunity.com/sharedfiles/filedetails/?id=555234708",
-      "local": null
+      "local": "./assets/images/ammo/red-paintball-original.svg",
+      "artwork_type": "original_vector",
+      "artwork_note": "Оригинальная схематичная иллюстрация Fallout4Firchik; не скриншот, не игровая модель и не официальный арт.",
+      "artwork_author": "Fallout4Firchik"
     },
     {
       "type": "ammo",
       "name": "Orange Paintball",
       "sources": [],
       "source_page": "https://steamcommunity.com/sharedfiles/filedetails/?id=555234708",
-      "local": null
+      "local": "./assets/images/ammo/orange-paintball-original.svg",
+      "artwork_type": "original_vector",
+      "artwork_note": "Оригинальная схематичная иллюстрация Fallout4Firchik; не скриншот, не игровая модель и не официальный арт.",
+      "artwork_author": "Fallout4Firchik"
     },
     {
       "type": "ammo",
       "name": "Glow Paintball",
       "sources": [],
       "source_page": "https://steamcommunity.com/sharedfiles/filedetails/?id=555234708",
-      "local": null
+      "local": "./assets/images/ammo/glow-paintball-original.svg",
+      "artwork_type": "original_vector",
+      "artwork_note": "Оригинальная схематичная иллюстрация Fallout4Firchik; не скриншот, не игровая модель и не официальный арт.",
+      "artwork_author": "Fallout4Firchik"
     },
     {
       "type": "ammo",
       "name": "White Paintball",
       "sources": [],
       "source_page": "https://steamcommunity.com/sharedfiles/filedetails/?id=555234708",
-      "local": null
+      "local": "./assets/images/ammo/white-paintball-original.svg",
+      "artwork_type": "original_vector",
+      "artwork_note": "Оригинальная схематичная иллюстрация Fallout4Firchik; не скриншот, не игровая модель и не официальный арт.",
+      "artwork_author": "Fallout4Firchik"
     },
     {
       "type": "ammo",
       "name": "Yellow Paintball",
       "sources": [],
       "source_page": "https://steamcommunity.com/sharedfiles/filedetails/?id=555234708",
-      "local": null
+      "local": "./assets/images/ammo/yellow-paintball-original.svg",
+      "artwork_type": "original_vector",
+      "artwork_note": "Оригинальная схематичная иллюстрация Fallout4Firchik; не скриншот, не игровая модель и не официальный арт.",
+      "artwork_author": "Fallout4Firchik"
     }
   ],
   "import_requested_at": "2026-12-19T11:50:00Z"

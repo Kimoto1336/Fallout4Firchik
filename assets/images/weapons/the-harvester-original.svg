@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+<title id="title">The Harvester</title>
+<desc id="desc">Original schematic vector illustration for Fallout4Firchik; not a game screenshot or official artwork.</desc>
+<style>.main{fill:none;stroke:#d4b36b;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}.accent{fill:none;stroke:#85bba5;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}.solid{fill:#85bba5;stroke:#85bba5}</style>
+<circle cx="64" cy="64" r="57" fill="none" stroke="#53685d" stroke-width="1.5" stroke-dasharray="3 7" opacity=".55"/>
+<path d="M64 4v8M64 116v8M4 64h8M116 64h8" stroke="#53685d" stroke-width="2" opacity=".7"/>
+<g class="main"><path d="M13 47h83l17 10-17 12H13zM24 47V31h35v16M34 69l-6 26h22l8-26M89 69l-1 19h16l5-19"/><circle cx="76" cy="59" r="17"/></g><g class="accent"><circle cx="76" cy="59" r="7"/><path d="M67 39l5-7 5 8 8-3-1 9 8 4"/></g></svg>

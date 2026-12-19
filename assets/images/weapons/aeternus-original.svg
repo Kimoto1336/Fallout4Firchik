@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+<title id="title">Aeternus</title>
+<desc id="desc">Original schematic vector illustration for Fallout4Firchik; not a game screenshot or official artwork.</desc>
+<style>.main{fill:none;stroke:#d4b36b;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}.accent{fill:none;stroke:#85bba5;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}.solid{fill:#85bba5;stroke:#85bba5}</style>
+<circle cx="64" cy="64" r="57" fill="none" stroke="#53685d" stroke-width="1.5" stroke-dasharray="3 7" opacity=".55"/>
+<path d="M64 4v8M64 116v8M4 64h8M116 64h8" stroke="#53685d" stroke-width="2" opacity=".7"/>
+<g class="main"><path d="M23 49h78v25H23zM101 48l17-8v43l-17-8M38 74l-4 20h19l6-20M69 74l-1 20h18l4-20M27 49V32h61v17"/></g><g class="accent"><circle cx="61" cy="60" r="8"/><circle cx="61" cy="60" r="3" class="solid"/></g></svg>
