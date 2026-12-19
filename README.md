@@ -1,98 +1,66 @@
 # Fallout4Firchik — Wasteland Database
 
-Русскоязычный справочник по **Fallout 4** в стиле ретро-терминала Vault-Tec. Это статический сайт: для запуска не нужны сервер, Node.js, сборщик или сторонние JavaScript-библиотеки.
+Русскоязычный справочник Fallout 4 в стиле ретро-терминала Vault-Tec. Статический сайт без сервера и сторонних библиотек: консольные команды, оружие, броня и боеприпасы.
 
-## Возможности
+## Что входит
 
-- Разделы: консольные команды, оружие, броня и экипировка, боеприпасы.
-- Поиск по названию, Form ID и DLC; фильтры и сортировка.
-- Карточки предметов с описанием, подтверждёнными характеристиками, Form ID и командой player.additem.
-- Отметки квестовых наград и связки между предметами и боеприпасами.
-- Изображения загружаются при просмотре из открытой Fallout Wiki через MediaWiki API; при недоступности изображения показывается заглушка.
-- Сжатая база data/db.json.gz загружается браузером через встроенный DecompressionStream.
+- 159 видов оружия, 232 предмета брони и экипировки, 36 записей боеприпасов, 23 консольные команды.
+- Русские названия всех 427 записей. Английские оригиналы сохранены для поиска и сопоставления со справочниками и Form ID.
+- Поиск по русскому и английскому названию, Form ID, категории и дополнению.
+- Изображение запрашивается по точной странице предмета в ESO-UI Fallout Wiki. Резервный поиск в Fallout Wiki принимает только совпадающие по значимым словам названия файлов и отсекает скриншоты, карты и кадры интерфейса.
+- Если точного изображения нет или внешний источник недоступен, вместо пустого блока отображается встроенная SVG-иконка соответствующей категории.
+- Увеличены размеры основного текста, описаний, характеристик и названий карточек для более удобного чтения.
 
-## Состав базы
+## Запуск локально
 
-159 записей оружия, 232 записи брони/экипировки, 36 записей боеприпасов и 23 консольные команды. В базе присутствуют шесть официальных DLC. Числовые характеристики отображаются только там, где они подтверждены источниками.
-
-## Структура
-
-- index.html — точка входа сайта.
-- assets/css/style.css — оформление.
-- assets/js/app.js — логика интерфейса.
-- assets/favicon.svg — значок сайта.
-- data/db.json.gz — сжатая база для браузера.
-- data/db.json — исходная JSON-база для редактирования.
-- build_data.py, patch_project.py — скрипты сборки и проверки базы.
-- .github/workflows/deploy-pages.yml — автоматическая публикация на GitHub Pages.
-
-## Локальный запуск
-
-Из корня проекта:
+Из корня репозитория:
 
 ```bash
 python -m http.server 8000
 ```
 
-Открой http://localhost:8000. Не открывай index.html через file://: браузер может блокировать загрузку базы. Нужен современный браузер с поддержкой DecompressionStream.
+Открой <http://localhost:8000>. Не запускай через `file://`: браузеру нужен HTTP для загрузки базы. Требуется современный браузер с поддержкой `DecompressionStream`.
 
 ## GitHub Pages
 
-Репозиторий: https://github.com/Kimoto1336/Fallout4Firchik
+Репозиторий: <https://github.com/Kimoto1336/Fallout4Firchik>
 
-GitHub Actions проверяет JSON, сжатую базу и JavaScript, собирает из файлов сайта каталог публикации и отправляет его в GitHub Pages при каждом push в main. Архив ZIP не нужен для развертывания: сайт публикуется напрямую из index.html, assets и data/db.json.gz.
+GitHub Actions проверяет JSON, gzip и все файлы JavaScript, затем публикует `index.html`, `assets` и `data/db.json.gz` при каждом push в `main`.
 
-Ожидаемый адрес сайта: https://kimoto1336.github.io/Fallout4Firchik/
+Сайт: <https://kimoto1336.github.io/Fallout4Firchik/>
 
-## DLC и Form ID
+## Основные файлы
 
-Для чистой установки без сторонних плагинов стандартные префиксы официальных дополнений:
-
-| Дополнение | Префикс |
-|---|---:|
-| Automatron | 01 |
-| Wasteland Workshop | 02 |
-| Far Harbor | 03 |
-| Contraptions Workshop | 04 |
-| Vault-Tec Workshop | 05 |
-| Nuka-World | 06 |
-
-Creation Club и пользовательские моды могут менять фактические индексы. Для проверки ID в своей игре открой консоль и выполни, например:
-
-```text
-help "Handmade Rifle" 4
-```
-
-Используй полученный Form ID в player.additem. Если ID спорный или недостаточно подтверждён, команда не показывается автоматически.
+- `index.html` — страница и подключение стилей и скриптов.
+- `assets/js/app.js` — базовая логика сайта.
+- `assets/js/ru-names.js` — компактный словарь русских названий и DLC.
+- `assets/js/quality-fixes.js` — поиск по двум языкам, точная привязка изображений и резервные иконки.
+- `assets/css/readability.css` — увеличенные размеры текста.
+- `data/db.json`, `data/db.json.gz` — исходная и сжатая база.
+- `build_data.py`, `patch_project.py` — скрипты сборки базы.
 
 ## Пересборка базы
-
-Исходные данные создаются командами:
 
 ```bash
 python build_data.py
 python patch_project.py
-```
-
-После изменения базы проверь файлы:
-
-```bash
 python -m json.tool data/db.json > /dev/null
+gzip -t data/db.json.gz
 node --check assets/js/app.js
-python -m gzip -t data/db.json.gz
+node --check assets/js/quality-fixes.js
+node --check assets/js/ru-names.js
 ```
 
-## Источники
+## Источники русской терминологии и изображений
 
-Список ссылок также хранится в массиве sources файла data/db.json. Основные справочники:
+Названия сверялись с открытыми русскоязычными справочниками и материалами по корректировке локализации. Для предметов с несколькими вариантами перевода выбран единый вариант; английский оригинал остаётся доступен через поиск.
 
-- [Fallout Cheats — Weapons](https://falloutcheats.com/items/weapon)
-- [Fallout Cheats — Armor](https://falloutcheats.com/items/armor)
-- [Fallout Cheats — Ammunition](https://falloutcheats.com/items/ammunition)
-- [Fallout Cheats — DLC lists](https://falloutcheats.com/items/nuka-world)
-- [Gamer Guides — The Problem Solver](https://www.gamerguides.com/fallout-4/database/weapons/rifles/the-problem-solver)
-- [Gamepur — Marine Armor set](https://www.gamepur.com/guides/how-to-get-the-marine-armor-set-in-fallout-4)
-- [Prima Games — Fallout 4 guide](https://primagames.com/eguides/fallout-4-eguide)
-- [Independent Fallout Wiki](https://fallout.wiki/wiki/Fallout_4)
+- [GS11 — полный список оружия Fallout 4](https://gs11.ru/fallout-4/oruzhie/oruzhie-fallout-4)
+- [GS11 — карабины](https://gs11.ru/fallout-4/oruzhie/oruzhie-fallout-4-karabiny)
+- [GS11 — боеприпасы Fallout 4](https://gs11.ru/fallout-4/predmety/boepripasy-fallout-4)
+- [GS11 — «Спаситель»](https://gs11.ru/fallout-4/oruzhie/spasitel) и [«Карабин Гаусса»](https://gs11.ru/fallout-4/oruzhie/karabin-gaussa)
+- [Nexus Mods — Correction of Russian localization](https://www.nexusmods.com/fallout4/mods/52566)
+- [Nexus Mods — F4 Russian Localization Fixes](https://www.nexusmods.com/fallout4/mods/18430)
+- [ESO-UI Fallout Wiki — список оружия с отдельными страницами предметов и изображениями](https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons)
 
-Фанатский проект, не связанный с Bethesda Softworks. Названия, изображения и материалы Fallout принадлежат их правообладателям.
+Это фанатский проект, не связанный с Bethesda Softworks. Названия и материалы Fallout принадлежат их правообладателям.
