@@ -85,7 +85,7 @@
     try {
       const { db, manifest } = await getData();
       const information = new Map();
-      for (const source of [...(db.sources || []), ...((db.meta && db.meta.officialDlc) || [])]) {
+      for (const source of [...(db.sources || []), ...((db.meta && db.meta.officialDlc) || []), ...(db.guideSources || [])]) {
         const url = validUrl(source.url);
         if (!url) continue;
         information.set(url, {
