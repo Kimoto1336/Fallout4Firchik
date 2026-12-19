@@ -68,7 +68,7 @@
   };
 
   window.getWikiImage = (searchName, type = 'weapons') => {
-    const normalized = String(searchName || '').replace(/\\s+Fallout 4$/i, '').trim();
+    const normalized = String(searchName || '').replace(/\s+Fallout 4$/i, '').trim();
     return Promise.resolve(
       typeof window.F4_GET_STATIC_IMAGE === 'function'
         ? window.F4_GET_STATIC_IMAGE(type, normalized)
