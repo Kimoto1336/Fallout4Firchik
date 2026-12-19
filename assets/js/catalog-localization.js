@@ -128,6 +128,12 @@
       "Partystarter":["https://www.gamerguides.com/assets/media/15/68079/missile_launcher_icon-252b8287.png","https://www.gamerguides.com/fallout-4/database/weapons/heavy-guns/missile-launcher"],
       "Death From Above":["https://www.gamerguides.com/assets/media/15/68079/missile_launcher_icon-252b8287.png","https://www.gamerguides.com/fallout-4/database/weapons/heavy-guns/missile-launcher"],
       "Broadsider":["https://images.fallout.wiki/9/98/Broadsider.png","https://fallout.wiki/wiki/Broadsider_(Fallout_4)"],
+
+      "Bottlecap Mine":["https://images.fallout.wiki/thumb/a/a3/Bottlecap_mine_%28Fallout_4%29.png/1200px-Bottlecap_mine_%28Fallout_4%29.png","https://fallout.wiki/wiki/Bottlecap_Mine_(Fallout_4)"],
+      "Fragmentation Grenade":["https://images.fallout.wiki/5/51/Fragmentation_grenade_%28Fallout_4%29.png","https://fallout.wiki/wiki/Fragmentation_Grenade_(Fallout_4)"],
+      "Cryogenic Grenade":["https://images.fallout.wiki/5/51/Fragmentation_grenade_%28Fallout_4%29.png","https://fallout.wiki/wiki/Fragmentation_Grenade_(Fallout_4)"],
+      "Plasma Grenade":["https://images.fallout.wiki/5/51/Fragmentation_grenade_%28Fallout_4%29.png","https://fallout.wiki/wiki/Fragmentation_Grenade_(Fallout_4)"],
+      "Pulse Grenade":["https://images.fallout.wiki/5/51/Fragmentation_grenade_%28Fallout_4%29.png","https://fallout.wiki/wiki/Fragmentation_Grenade_(Fallout_4)"],
       "Pipe Revolver":["https://www.gamerguides.com/assets/media/crop768/15/85045/pipe_revolver_rifle_icon-28797637.png","https://www.gamerguides.com/fallout-4/database/weapons/rifles"],
       "Pipe Bolt-action":["https://www.gamerguides.com/assets/media/crop768/15/85045/pipe_revolver_rifle_icon-28797637.png","https://www.gamerguides.com/fallout-4/database/weapons/rifles"]
     },
