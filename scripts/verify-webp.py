@@ -50,6 +50,6 @@ for row in rows:
     except Exception as exc: errors.append(f"{row['type']}:{row['name']}: {exc}")
 print(f"LOCAL_ARTWORK webp={webp}; original_svg={svg}; total={webp+svg}; source-unresolved={remote}; manifest-records={len(rows)}")
 if errors:
-    print("\\n".join(errors[:60]),file=sys.stderr)
+    print(*errors[:60],sep="\\n",file=sys.stderr)
     sys.exit(1)
 if webp+svg != len(rows): sys.exit("Not every record has a local illustration")
