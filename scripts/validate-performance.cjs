@@ -36,6 +36,12 @@ assert.ok(mappedItems.length >= 50, '50+ unique or fixed acquisition locations m
 assert.ok(mappedItems.every(item => ['commonwealth','farharbor','nukaworld'].includes(item.locationMap.region) && item.locationMap.label && item.locationMap.note && item.locationMap.source), 'every mapped record must have region, label, explanation, and source');
 assert.ok(mappedItems.every(item => item.locationMap.pin === false || (Number.isFinite(item.locationMap.x) && item.locationMap.x >= 0 && item.locationMap.x <= 100 && Number.isFinite(item.locationMap.y) && item.locationMap.y >= 0 && item.locationMap.y <= 100)), 'map marker coordinates must stay inside regional image');
 assert.ok(quality.includes('renderLocationMap(item.locationMap)') && quality.includes('locationMapGuide'), 'detail pages must render location maps');
+const interactiveMap = read('assets/js/interactive-map.js');
+assert.ok(html.includes('data-nav="map"') && html.includes('assets/js/interactive-map.js'), 'interactive map must be included in site navigation and scripts');
+assert.ok(app.includes("'map'") && app.includes('F4_RENDER_INTERACTIVE_MAP'), 'router must open the interactive map page');
+assert.ok(interactiveMap.includes('data-map-region') && interactiveMap.includes('data-map-cluster') && interactiveMap.includes('map-acquisition'), 'map must support region tabs, grouped markers, and acquisition filters');
+assert.ok(interactiveMap.includes("href=\"#' + type + '/'") && interactiveMap.includes('map-results-list'), 'map results must link directly to catalog item detail pages');
+
 assert.ok(mapCss.includes('.location-map-marker') && mapCss.includes('.location-map-viewport'), 'regional maps must be styled responsively');
 
 const questItems = [...db.weapons, ...db.armor].filter(item => item.questReward || item.questName);
@@ -78,4 +84,4 @@ assert.ok(scale.includes('window.localStorage.setItem(KEY'), 'display scale pref
 assert.ok(scale.includes('const MIN = 0.90') && scale.includes('const MAX = 1.30'), 'display scale must have safe minimum and maximum bounds');
 assert.ok(readability.includes('zoom: var(--ui-scale, 1.05)'), 'whole interface must follow the selected display scale');
 
-console.log('PERFORMANCE_SMOKE_OK: shared data fetches, lazy source register, incremental catalog, debounced search, single-gate image loading, localization fallback, bounded database startup, show-all catalog, quest acquisition guides and regional marked maps, persistent display scaling and explicit weapon class mapping');
+console.log('PERFORMANCE_SMOKE_OK: shared data fetches, lazy source register, incremental catalog, debounced search, single-gate image loading, localization fallback, bounded database startup, show-all catalog, quest acquisition guides, regional map detail previews and interactive map filters, persistent display scaling and explicit weapon class mapping');

@@ -1,6 +1,6 @@
 'use strict';
 
-const DATA_URL = './data/db.json?v=20261219.8';
+const DATA_URL = './data/db.json?v=20261219.9';
 const PAGE_SIZE = 24;
 
 const state = {
@@ -38,7 +38,7 @@ function escapeHtml(value) {
 function getRoute() {
   const raw = (window.location.hash || '#home').slice(1).split('/').filter(Boolean);
   const page = raw[0] || 'home';
-  const supported = ['home', 'cheats', 'weapons', 'armor', 'ammo'];
+  const supported = ['home', 'cheats', 'map', 'weapons', 'armor', 'ammo'];
   if (!supported.includes(page)) return { page: 'home', itemId: null };
   return { page, itemId: raw[1] || null };
 }
@@ -54,6 +54,8 @@ function updateNavigation() {
     document.getElementById('weapons-count').textContent = state.db.weapons.length;
     document.getElementById('armor-count').textContent = state.db.armor.length;
     document.getElementById('ammo-count').textContent = state.db.ammo.length;
+    const mapCount = document.getElementById('map-count');
+    if (mapCount) mapCount.textContent = [...state.db.weapons, ...state.db.armor].filter((item) => item.locationMap).length;
   }
 }
 
@@ -417,6 +419,9 @@ function render() {
     renderHome();
   } else if (state.route.page === 'cheats') {
     renderCheats();
+  } else if (state.route.page === 'map') {
+    if (typeof window.F4_RENDER_INTERACTIVE_MAP === 'function') window.F4_RENDER_INTERACTIVE_MAP(state.db, state.route.itemId);
+    else app.innerHTML = '<div class="page-wrap"><div class="empty-state"><div><strong>Карта не загрузилась</strong><span>Обнови страницу или открой каталог.</span></div></div></div>';
   } else {
     renderCatalog(state.route.page);
   }
