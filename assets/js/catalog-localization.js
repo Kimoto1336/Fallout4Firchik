@@ -100,9 +100,12 @@
 
   window.F4_IMAGE_MANIFEST_READY = Promise.resolve(new Map());
   window.F4_GET_STATIC_IMAGE = imageFor;
-  window.addEventListener('DOMContentLoaded', () => {
-    window.F4_IMAGE_MANIFEST_READY = loadImageManifest();
-  }, { once: true });
+  const beginManifestLoad = () => { window.F4_IMAGE_MANIFEST_READY = loadImageManifest(); };
+  if (document.readyState === 'loading') {
+    window.addEventListener('DOMContentLoaded', beginManifestLoad, { once: true });
+  } else {
+    beginManifestLoad();
+  }
   window.filteredItems = (type) => {
     let items = [...state.db[type]];
     if (state.search) items = items.filter((item) => [translateName(type,item),item.name,item.idLabel || "",translateDlcItem(item),item.dlcName || "",item.description || ""].join(" ").toLocaleLowerCase("ru").includes(state.search));
