@@ -24,13 +24,15 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v6
 
-      - name: Validate project data
+      - name: Validate project data and scripts
         run: |
           python -m json.tool data/db.json > /dev/null
           gzip -t data/db.json.gz
           node --check assets/js/app.js
           node --check assets/js/ru-names.js
+          node --check assets/js/translation-refinements.js
           node --check assets/js/quality-fixes.js
+          node --check assets/js/card-image-fix.js
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
@@ -45,7 +47,9 @@ jobs:
           test -s dist/index.html
           test -s dist/assets/js/app.js
           test -s dist/assets/js/ru-names.js
+          test -s dist/assets/js/translation-refinements.js
           test -s dist/assets/js/quality-fixes.js
+          test -s dist/assets/js/card-image-fix.js
           test -s dist/assets/css/readability.css
           test -s dist/data/db.json.gz
 
