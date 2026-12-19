@@ -307,6 +307,89 @@ PAGE_ALIASES = {
     "Vault 81 Jumpsuit":"Vault 81 Jumpsuit (Fallout 4)"
 }
 
+DIRECT_SOURCES = {
+    ("weapons","Thirst Zapper"): {
+        "url":"https://www.gamerguides.com/assets/media/15/44640/thirst_zapper-fe0d8395.png",
+        "page":"https://www.gamerguides.com/fallout-4/database/weapons/pistols/thirst-zapper"
+    },
+    ("armor","T-51 Helm"): {"url":"https://www.gamersdecide.com/sites/default/files/authors/u163954/5_t-51powerarmor.jpg","page":"https://www.gamersdecide.com/articles/fallout-4-best-power-armors"},
+    ("armor","T-51 Chest Piece"): {"url":"https://www.gamersdecide.com/sites/default/files/authors/u163954/5_t-51powerarmor.jpg","page":"https://www.gamersdecide.com/articles/fallout-4-best-power-armors"},
+    ("armor","T-51 Left Arm"): {"url":"https://www.gamersdecide.com/sites/default/files/authors/u163954/5_t-51powerarmor.jpg","page":"https://www.gamersdecide.com/articles/fallout-4-best-power-armors"},
+    ("armor","T-51 Right Arm"): {"url":"https://www.gamersdecide.com/sites/default/files/authors/u163954/5_t-51powerarmor.jpg","page":"https://www.gamersdecide.com/articles/fallout-4-best-power-armors"},
+    ("armor","T-51 Left Leg"): {"url":"https://www.gamersdecide.com/sites/default/files/authors/u163954/5_t-51powerarmor.jpg","page":"https://www.gamersdecide.com/articles/fallout-4-best-power-armors"},
+    ("armor","T-51 Right Leg"): {"url":"https://www.gamersdecide.com/sites/default/files/authors/u163954/5_t-51powerarmor.jpg","page":"https://www.gamersdecide.com/articles/fallout-4-best-power-armors"},
+    ("armor","X-01 Helm"): {"url":"https://www.gamersdecide.com/sites/default/files/styles/responsive_image_512xauto/public/authors/u175279/x01_white_institute_paint.jpg?itok=6l5UkUw_","page":"https://www.gamersdecide.com/articles/fallout-4-best-armors"},
+    ("armor","X-01 Torso"): {"url":"https://www.gamersdecide.com/sites/default/files/styles/responsive_image_512xauto/public/authors/u175279/x01_white_institute_paint.jpg?itok=6l5UkUw_","page":"https://www.gamersdecide.com/articles/fallout-4-best-armors"},
+    ("armor","X-01 Left Arm"): {"url":"https://www.gamersdecide.com/sites/default/files/styles/responsive_image_512xauto/public/authors/u175279/x01_white_institute_paint.jpg?itok=6l5UkUw_","page":"https://www.gamersdecide.com/articles/fallout-4-best-armors"},
+    ("armor","X-01 Right Arm"): {"url":"https://www.gamersdecide.com/sites/default/files/styles/responsive_image_512xauto/public/authors/u175279/x01_white_institute_paint.jpg?itok=6l5UkUw_","page":"https://www.gamersdecide.com/articles/fallout-4-best-armors"},
+    ("armor","X-01 Left Leg"): {"url":"https://www.gamersdecide.com/sites/default/files/styles/responsive_image_512xauto/public/authors/u175279/x01_white_institute_paint.jpg?itok=6l5UkUw_","page":"https://www.gamersdecide.com/articles/fallout-4-best-armors"},
+    ("armor","X-01 Right Leg"): {"url":"https://www.gamersdecide.com/sites/default/files/styles/responsive_image_512xauto/public/authors/u175279/x01_white_institute_paint.jpg?itok=6l5UkUw_","page":"https://www.gamersdecide.com/articles/fallout-4-best-armors"},
+    ("armor","Mechanist's Armor"): {"url":"https://www.pngkey.com/png/detail/784-7849409_mechanists-armor-mechanist-fallout-4.png","page":"https://www.pngkey.com/detail/u2t4r5t4a9u2e6u2_mechanists-armor-mechanist-fallout-4/"},
+    ("armor","Tessa's Fist"): {"url":"https://fallout-wiki.com/thumb.php?f=FO4-nate-raider.jpg&width=960","page":"https://fallout-wiki.com/Catégorie:Image_d'armure_et_vêtement_de_Fallout_4"},
+    ("armor","Vengeance"): {"url":"https://fallout-wiki.com/images/a/ab/Armure_assist%C3%A9e_T-60_%28Fallout_4%29.jpg","page":"https://fallout-wiki.com/Catégorie:Image_d'armure_et_vêtement_de_Fallout_4"},
+    ("ammo","Gamma Round"): {"url":"https://fallout-wiki.com/images/5/5d/Gamma_round.png","page":"https://fallout.huijiwiki.com/wiki/弹药（辐射4）"},
+}
+
+MANUAL_FILE_TITLES = {
+    ("ammo","Gamma Round"): ["Fichier:Gamma round.png","File:Gamma round.png"],
+    ("ammo","Alien Blaster Round"): ["Fichier:Alien blaster round.png","File:Alien blaster round.png"],
+    ("ammo","Cryo Cell"): ["Fichier:Cryo cell.png","File:Cryo cell.png"],
+    ("ammo","Flamer Fuel"): ["Fichier:Fo4 flamer fuel.png","File:Fo4 flamer fuel.png"],
+    ("ammo","40mm Fragmentation Grenade"): ["Fichier:40mm fragmentation grenade.png","File:40mm fragmentation grenade.png"],
+    ("ammo","Modified Bowling Ball"): ["Fichier:Modified bowling ball.png","File:Modified bowling ball.png"],
+    ("ammo","Syringer Ammo"): ["Fichier:Syringer ammo.png","File:Syringer ammo.png"],
+    ("ammo","5mm"): ["Fichier:5mm round.png","File:5mm round.png","Fichier:Fo4 5mm round.png"]
+}
+
+def add_manual_sources(rows: list[dict]) -> int:
+    count=0
+    for row in rows:
+        if row.get("local"):
+            continue
+        item_key=(row.get("type"),row.get("name"))
+        direct=DIRECT_SOURCES.get(item_key)
+        if direct:
+            current=row.get("sources") or []
+            row["sources"]=[direct["url"]]+[url for url in current if url != direct["url"]]
+            row["source_page"]=direct["page"]
+            row["source_file"]="curated direct item artwork"
+            row["source_category"]="curated item-specific source"
+            row["source_match_score"]=1.0
+            count+=1
+
+    pending=[row for row in rows if not row.get("local") and item_key_for(row) in MANUAL_FILE_TITLES]
+    title_to_rows={}
+    titles=[]
+    for row in pending:
+        key=item_key_for(row)
+        for title in MANUAL_FILE_TITLES[key]:
+            title_to_rows.setdefault(title,[]).append(row)
+            titles.append(title)
+    if titles:
+        try:
+            found=image_info(list(dict.fromkeys(titles)))
+            normalised={norm(title.split(":",1)[-1]):info for title,info in found.items()}
+            for title,targets in title_to_rows.items():
+                info=found.get(title) or normalised.get(norm(title.split(":",1)[-1]))
+                if not info:
+                    continue
+                for row in targets:
+                    url=info["url"]
+                    current=row.get("sources") or []
+                    row["sources"]=[url]+[candidate for candidate in current if candidate!=url]
+                    row["source_page"]=info["page"]
+                    row["source_file"]=title
+                    row["source_category"]="Fallout Wiki ammo media file"
+                    row["source_match_score"]=1.0
+                    count+=1
+        except Exception as error:
+            print(f"MANUAL_FILE_LOOKUP_WARNING {type(error).__name__}: {error}",flush=True)
+    print(f"MANUAL_SOURCES matched={count}",flush=True)
+    return count
+
+def item_key_for(row: dict) -> tuple[str,str]:
+    return row.get("type"),row.get("name")
+
 def discover_page_thumbnails(rows: list[dict]) -> int:
     title_rows: dict[str, list[dict]] = {}
     for row in rows:
@@ -401,7 +484,16 @@ def aliases_for_row(row: dict) -> list[str]:
             "Big Jim":["pipe wrench"],
             "Bloodletter":["pole hook"],
             "The Fish Catcher":["pole hook"],
-            "Butcher's Hook":["meat hook"]
+            "Butcher's Hook":["meat hook"],
+            "The Striker":["fatman fo4"],
+            "Fragmentation Grenade MIRV":["fragmentation grenade"],
+            "Smart Fragmentation Grenade":["fragmentation grenade"],
+            "Fury Grenade":["hallucigen gas grenade"],
+            "Persuasion Grenade":["hallucigen gas grenade"],
+            "Predator Grenade":["hallucigen gas grenade"],
+            "Institute Beacon":["homing beacon"],
+            "Synth Relay Grenade":["homing beacon"],
+            "Vertibird Signal Grenade":["homing beacon"]
         }
         aliases.extend(weapon_aliases.get(name,[]))
         return aliases
@@ -419,6 +511,13 @@ def aliases_for_row(row: dict) -> list[str]:
         if re.search(pattern,lower):
             aliases.insert(0,target)
             return aliases
+    if name == "Assaultron Helmet": aliases.insert(0,"assaultron helmet2")
+    elif name == "Shock Collar": aliases.insert(0,"shockcollar nukaworld")
+    elif name == "Tessa's Fist": aliases.insert(0,"nate raider")
+    elif name == "Vengeance": aliases.insert(0,"armure assistee t 60")
+    elif name == "Super Mutant Bearskin Outfit": aliases.insert(0,"super mutant heavy armor")
+    elif name == "Super Mutant Chains": aliases.insert(0,"super mutant chest harness")
+    elif name == "Rescue Diver Suit": aliases.insert(0,"fo4 assault marine armor")
     if lower.startswith("dc guard"):
         if "shoulder" in lower: aliases.insert(0,"nate dc shoulder")
         elif "forearm" in lower: aliases.insert(0,"nate dc wrist")
@@ -460,6 +559,7 @@ def main() -> int:
         except Exception as error:
             print(f"MEDIA_CATEGORY_ERROR {kind}: {type(error).__name__}: {error}",flush=True)
             candidates[kind]={}
+    manual_matches=add_manual_sources(data.get("assets",[]))
     page_matches=discover_page_thumbnails(data.get("assets",[]))
     counts={"matched":0,"no-match":0,"existing":0}
     for row in data.get("assets",[]):
