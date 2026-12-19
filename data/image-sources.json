@@ -3066,9 +3066,18 @@
     {
       "type": "armor",
       "name": "Disciples Hood",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/6/6b/Fo4DisciplesHood.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fo4DisciplesHood.png",
+      "local": "./assets/images/armor/disciples-hood.webp",
+      "source_file": "Fichier:Fo4DisciplesHood.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 349,
+      "height": 349,
+      "bytes": 8126,
+      "source_used": "https://fallout-wiki.com/images/6/6b/Fo4DisciplesHood.png"
     },
     {
       "type": "armor",
@@ -3377,149 +3386,338 @@
     {
       "type": "armor",
       "name": "Operators Belted Chest Piece",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/8/8b/Fo4OperatorsArmorFull.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fo4OperatorsArmorFull.png",
+      "local": "./assets/images/armor/operators-belted-chest-piece.webp",
+      "source_file": "Fichier:Fo4OperatorsArmorFull.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 446,
+      "height": 640,
+      "bytes": 40790,
+      "source_used": "https://fallout-wiki.com/images/8/8b/Fo4OperatorsArmorFull.png"
     },
     {
       "type": "armor",
       "name": "Operators Chest Piece",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/8/8b/Fo4OperatorsArmorFull.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fo4OperatorsArmorFull.png",
+      "local": "./assets/images/armor/operators-chest-piece.webp",
+      "source_file": "Fichier:Fo4OperatorsArmorFull.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 446,
+      "height": 640,
+      "bytes": 40790,
+      "source_used": "https://fallout-wiki.com/images/8/8b/Fo4OperatorsArmorFull.png"
     },
     {
       "type": "armor",
       "name": "Operators Heavy Chest Piece",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/a/a7/Fo4OperatorsHeavyFull.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fo4OperatorsHeavyFull.png",
+      "local": "./assets/images/armor/operators-heavy-chest-piece.webp",
+      "source_file": "Fichier:Fo4OperatorsHeavyFull.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 446,
+      "height": 640,
+      "bytes": 39368,
+      "source_used": "https://fallout-wiki.com/images/a/a7/Fo4OperatorsHeavyFull.png"
     },
     {
       "type": "armor",
       "name": "Operators Left Arm",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/8/8b/Fo4OperatorsArmorFull.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fo4OperatorsArmorFull.png",
+      "local": "./assets/images/armor/operators-left-arm.webp",
+      "source_file": "Fichier:Fo4OperatorsArmorFull.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 446,
+      "height": 640,
+      "bytes": 40790,
+      "source_used": "https://fallout-wiki.com/images/8/8b/Fo4OperatorsArmorFull.png"
     },
     {
       "type": "armor",
       "name": "Operators Right Arm",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/8/8b/Fo4OperatorsArmorFull.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fo4OperatorsArmorFull.png",
+      "local": "./assets/images/armor/operators-right-arm.webp",
+      "source_file": "Fichier:Fo4OperatorsArmorFull.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 446,
+      "height": 640,
+      "bytes": 40790,
+      "source_used": "https://fallout-wiki.com/images/8/8b/Fo4OperatorsArmorFull.png"
     },
     {
       "type": "armor",
       "name": "Operators Left Armband",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/8/8b/Fo4OperatorsArmorFull.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fo4OperatorsArmorFull.png",
+      "local": "./assets/images/armor/operators-left-armband.webp",
+      "source_file": "Fichier:Fo4OperatorsArmorFull.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 446,
+      "height": 640,
+      "bytes": 40790,
+      "source_used": "https://fallout-wiki.com/images/8/8b/Fo4OperatorsArmorFull.png"
     },
     {
       "type": "armor",
       "name": "Operators Right Armband",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/8/8b/Fo4OperatorsArmorFull.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fo4OperatorsArmorFull.png",
+      "local": "./assets/images/armor/operators-right-armband.webp",
+      "source_file": "Fichier:Fo4OperatorsArmorFull.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 446,
+      "height": 640,
+      "bytes": 40790,
+      "source_used": "https://fallout-wiki.com/images/8/8b/Fo4OperatorsArmorFull.png"
     },
     {
       "type": "armor",
       "name": "Operators Heavy Left Arm",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/a/a7/Fo4OperatorsHeavyFull.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fo4OperatorsHeavyFull.png",
+      "local": "./assets/images/armor/operators-heavy-left-arm.webp",
+      "source_file": "Fichier:Fo4OperatorsHeavyFull.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 446,
+      "height": 640,
+      "bytes": 39368,
+      "source_used": "https://fallout-wiki.com/images/a/a7/Fo4OperatorsHeavyFull.png"
     },
     {
       "type": "armor",
       "name": "Operators Heavy Right Arm",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/a/a7/Fo4OperatorsHeavyFull.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fo4OperatorsHeavyFull.png",
+      "local": "./assets/images/armor/operators-heavy-right-arm.webp",
+      "source_file": "Fichier:Fo4OperatorsHeavyFull.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 446,
+      "height": 640,
+      "bytes": 39368,
+      "source_used": "https://fallout-wiki.com/images/a/a7/Fo4OperatorsHeavyFull.png"
     },
     {
       "type": "armor",
       "name": "Operators Heavy Left Bracer",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/a/a7/Fo4OperatorsHeavyFull.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fo4OperatorsHeavyFull.png",
+      "local": "./assets/images/armor/operators-heavy-left-bracer.webp",
+      "source_file": "Fichier:Fo4OperatorsHeavyFull.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 446,
+      "height": 640,
+      "bytes": 39368,
+      "source_used": "https://fallout-wiki.com/images/a/a7/Fo4OperatorsHeavyFull.png"
     },
     {
       "type": "armor",
       "name": "Operators Heavy Right Bracer",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/a/a7/Fo4OperatorsHeavyFull.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fo4OperatorsHeavyFull.png",
+      "local": "./assets/images/armor/operators-heavy-right-bracer.webp",
+      "source_file": "Fichier:Fo4OperatorsHeavyFull.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 446,
+      "height": 640,
+      "bytes": 39368,
+      "source_used": "https://fallout-wiki.com/images/a/a7/Fo4OperatorsHeavyFull.png"
     },
     {
       "type": "armor",
       "name": "Operators Left Leg",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/8/8b/Fo4OperatorsArmorFull.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fo4OperatorsArmorFull.png",
+      "local": "./assets/images/armor/operators-left-leg.webp",
+      "source_file": "Fichier:Fo4OperatorsArmorFull.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 446,
+      "height": 640,
+      "bytes": 40790,
+      "source_used": "https://fallout-wiki.com/images/8/8b/Fo4OperatorsArmorFull.png"
     },
     {
       "type": "armor",
       "name": "Operators Right Leg",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/8/8b/Fo4OperatorsArmorFull.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fo4OperatorsArmorFull.png",
+      "local": "./assets/images/armor/operators-right-leg.webp",
+      "source_file": "Fichier:Fo4OperatorsArmorFull.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 446,
+      "height": 640,
+      "bytes": 40790,
+      "source_used": "https://fallout-wiki.com/images/8/8b/Fo4OperatorsArmorFull.png"
     },
     {
       "type": "armor",
       "name": "Operators Heavy Left Leg",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/a/a7/Fo4OperatorsHeavyFull.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fo4OperatorsHeavyFull.png",
+      "local": "./assets/images/armor/operators-heavy-left-leg.webp",
+      "source_file": "Fichier:Fo4OperatorsHeavyFull.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 446,
+      "height": 640,
+      "bytes": 39368,
+      "source_used": "https://fallout-wiki.com/images/a/a7/Fo4OperatorsHeavyFull.png"
     },
     {
       "type": "armor",
       "name": "Operators Heavy Right Leg",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/a/a7/Fo4OperatorsHeavyFull.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fo4OperatorsHeavyFull.png",
+      "local": "./assets/images/armor/operators-heavy-right-leg.webp",
+      "source_file": "Fichier:Fo4OperatorsHeavyFull.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 446,
+      "height": 640,
+      "bytes": 39368,
+      "source_used": "https://fallout-wiki.com/images/a/a7/Fo4OperatorsHeavyFull.png"
     },
     {
       "type": "armor",
       "name": "Operators Heavy Left Leg Guard",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/a/a7/Fo4OperatorsHeavyFull.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fo4OperatorsHeavyFull.png",
+      "local": "./assets/images/armor/operators-heavy-left-leg-guard.webp",
+      "source_file": "Fichier:Fo4OperatorsHeavyFull.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 446,
+      "height": 640,
+      "bytes": 39368,
+      "source_used": "https://fallout-wiki.com/images/a/a7/Fo4OperatorsHeavyFull.png"
     },
     {
       "type": "armor",
       "name": "Operators Heavy Right Leg Guard",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/a/a7/Fo4OperatorsHeavyFull.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fo4OperatorsHeavyFull.png",
+      "local": "./assets/images/armor/operators-heavy-right-leg-guard.webp",
+      "source_file": "Fichier:Fo4OperatorsHeavyFull.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 446,
+      "height": 640,
+      "bytes": 39368,
+      "source_used": "https://fallout-wiki.com/images/a/a7/Fo4OperatorsHeavyFull.png"
     },
     {
       "type": "armor",
       "name": "Pack Moose Helmet",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/f/fa/Fo4PackArmor_wHelm.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fo4PackArmor_wHelm.png",
+      "local": "./assets/images/armor/pack-moose-helmet.webp",
+      "source_file": "Fichier:Fo4PackArmor wHelm.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 446,
+      "height": 640,
+      "bytes": 39784,
+      "source_used": "https://fallout-wiki.com/images/f/fa/Fo4PackArmor_wHelm.png"
     },
     {
       "type": "armor",
       "name": "Pack Feather Necklace",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/f/fa/Fo4PackArmor_wHelm.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fo4PackArmor_wHelm.png",
+      "local": "./assets/images/armor/pack-feather-necklace.webp",
+      "source_file": "Fichier:Fo4PackArmor wHelm.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 446,
+      "height": 640,
+      "bytes": 39784,
+      "source_used": "https://fallout-wiki.com/images/f/fa/Fo4PackArmor_wHelm.png"
     },
     {
       "type": "armor",
       "name": "Pack Necklace",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/f/fa/Fo4PackArmor_wHelm.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fo4PackArmor_wHelm.png",
+      "local": "./assets/images/armor/pack-necklace.webp",
+      "source_file": "Fichier:Fo4PackArmor wHelm.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 446,
+      "height": 640,
+      "bytes": 39784,
+      "source_used": "https://fallout-wiki.com/images/f/fa/Fo4PackArmor_wHelm.png"
     },
     {
       "type": "armor",
       "name": "Pack Shawl",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/f/fa/Fo4PackArmor_wHelm.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fo4PackArmor_wHelm.png",
+      "local": "./assets/images/armor/pack-shawl.webp",
+      "source_file": "Fichier:Fo4PackArmor wHelm.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 446,
+      "height": 640,
+      "bytes": 39784,
+      "source_used": "https://fallout-wiki.com/images/f/fa/Fo4PackArmor_wHelm.png"
     },
     {
       "type": "armor",
@@ -3531,72 +3729,162 @@
     {
       "type": "armor",
       "name": "Pack Stuffed Chest Piece",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/3/39/Fo4PackHeavyArmor_wHelm.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fo4PackHeavyArmor_wHelm.png",
+      "local": "./assets/images/armor/pack-stuffed-chest-piece.webp",
+      "source_file": "Fichier:Fo4PackHeavyArmor wHelm.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 446,
+      "height": 640,
+      "bytes": 41570,
+      "source_used": "https://fallout-wiki.com/images/3/39/Fo4PackHeavyArmor_wHelm.png"
     },
     {
       "type": "armor",
       "name": "Pack Chest Armor",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/f/fa/Fo4PackArmor_wHelm.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fo4PackArmor_wHelm.png",
+      "local": "./assets/images/armor/pack-chest-armor.webp",
+      "source_file": "Fichier:Fo4PackArmor wHelm.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 446,
+      "height": 640,
+      "bytes": 39784,
+      "source_used": "https://fallout-wiki.com/images/f/fa/Fo4PackArmor_wHelm.png"
     },
     {
       "type": "armor",
       "name": "Pack Left Bracer",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/f/fa/Fo4PackArmor_wHelm.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fo4PackArmor_wHelm.png",
+      "local": "./assets/images/armor/pack-left-bracer.webp",
+      "source_file": "Fichier:Fo4PackArmor wHelm.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 446,
+      "height": 640,
+      "bytes": 39784,
+      "source_used": "https://fallout-wiki.com/images/f/fa/Fo4PackArmor_wHelm.png"
     },
     {
       "type": "armor",
       "name": "Pack Right Bracer",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/f/fa/Fo4PackArmor_wHelm.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fo4PackArmor_wHelm.png",
+      "local": "./assets/images/armor/pack-right-bracer.webp",
+      "source_file": "Fichier:Fo4PackArmor wHelm.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 446,
+      "height": 640,
+      "bytes": 39784,
+      "source_used": "https://fallout-wiki.com/images/f/fa/Fo4PackArmor_wHelm.png"
     },
     {
       "type": "armor",
       "name": "Pack Left Arm",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/f/fa/Fo4PackArmor_wHelm.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fo4PackArmor_wHelm.png",
+      "local": "./assets/images/armor/pack-left-arm.webp",
+      "source_file": "Fichier:Fo4PackArmor wHelm.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 446,
+      "height": 640,
+      "bytes": 39784,
+      "source_used": "https://fallout-wiki.com/images/f/fa/Fo4PackArmor_wHelm.png"
     },
     {
       "type": "armor",
       "name": "Pack Right Arm",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/f/fa/Fo4PackArmor_wHelm.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fo4PackArmor_wHelm.png",
+      "local": "./assets/images/armor/pack-right-arm.webp",
+      "source_file": "Fichier:Fo4PackArmor wHelm.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 446,
+      "height": 640,
+      "bytes": 39784,
+      "source_used": "https://fallout-wiki.com/images/f/fa/Fo4PackArmor_wHelm.png"
     },
     {
       "type": "armor",
       "name": "Pack Stuffed Left Leg",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/3/39/Fo4PackHeavyArmor_wHelm.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fo4PackHeavyArmor_wHelm.png",
+      "local": "./assets/images/armor/pack-stuffed-left-leg.webp",
+      "source_file": "Fichier:Fo4PackHeavyArmor wHelm.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 446,
+      "height": 640,
+      "bytes": 41570,
+      "source_used": "https://fallout-wiki.com/images/3/39/Fo4PackHeavyArmor_wHelm.png"
     },
     {
       "type": "armor",
       "name": "Pack Stuffed Right Leg",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/3/39/Fo4PackHeavyArmor_wHelm.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fo4PackHeavyArmor_wHelm.png",
+      "local": "./assets/images/armor/pack-stuffed-right-leg.webp",
+      "source_file": "Fichier:Fo4PackHeavyArmor wHelm.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 446,
+      "height": 640,
+      "bytes": 41570,
+      "source_used": "https://fallout-wiki.com/images/3/39/Fo4PackHeavyArmor_wHelm.png"
     },
     {
       "type": "armor",
       "name": "Pack Bone Left Leg",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/f/fa/Fo4PackArmor_wHelm.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fo4PackArmor_wHelm.png",
+      "local": "./assets/images/armor/pack-bone-left-leg.webp",
+      "source_file": "Fichier:Fo4PackArmor wHelm.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 446,
+      "height": 640,
+      "bytes": 39784,
+      "source_used": "https://fallout-wiki.com/images/f/fa/Fo4PackArmor_wHelm.png"
     },
     {
       "type": "armor",
       "name": "Pack Right Bone Leg",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/f/fa/Fo4PackArmor_wHelm.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fo4PackArmor_wHelm.png",
+      "local": "./assets/images/armor/pack-right-bone-leg.webp",
+      "source_file": "Fichier:Fo4PackArmor wHelm.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 446,
+      "height": 640,
+      "bytes": 39784,
+      "source_used": "https://fallout-wiki.com/images/f/fa/Fo4PackArmor_wHelm.png"
     },
     {
       "type": "armor",
@@ -3880,79 +4168,178 @@
     {
       "type": "armor",
       "name": "Pack Beanie and Crow Mask",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/2/22/Fo4PackBeanieAndCrowMask.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fo4PackBeanieAndCrowMask.png",
+      "local": "./assets/images/armor/pack-beanie-and-crow-mask.webp",
+      "source_file": "Fichier:Fo4PackBeanieAndCrowMask.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 610,
+      "height": 610,
+      "bytes": 18318,
+      "source_used": "https://fallout-wiki.com/images/2/22/Fo4PackBeanieAndCrowMask.png"
     },
     {
       "type": "armor",
       "name": "Pack Buffalo Helmet",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/thumb.php?f=Fo4PackBuffaloHelmet.png&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fo4PackBuffaloHelmet.png",
+      "local": "./assets/images/armor/pack-buffalo-helmet.webp",
+      "source_file": "Fichier:Fo4PackBuffaloHelmet.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 640,
+      "height": 474,
+      "bytes": 33086,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=Fo4PackBuffaloHelmet.png&width=960"
     },
     {
       "type": "armor",
       "name": "Pack Carnival Mask",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/f/fa/Fo4PackArmor_wHelm.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fo4PackArmor_wHelm.png",
+      "local": "./assets/images/armor/pack-carnival-mask.webp",
+      "source_file": "Fichier:Fo4PackArmor wHelm.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 446,
+      "height": 640,
+      "bytes": 39784,
+      "source_used": "https://fallout-wiki.com/images/f/fa/Fo4PackArmor_wHelm.png"
     },
     {
       "type": "armor",
       "name": "Pack Crow Mask",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/2/22/Fo4PackBeanieAndCrowMask.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fo4PackBeanieAndCrowMask.png",
+      "local": "./assets/images/armor/pack-crow-mask.webp",
+      "source_file": "Fichier:Fo4PackBeanieAndCrowMask.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 610,
+      "height": 610,
+      "bytes": 18318,
+      "source_used": "https://fallout-wiki.com/images/2/22/Fo4PackBeanieAndCrowMask.png"
     },
     {
       "type": "armor",
       "name": "Pack Deer Mask",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/f/fa/Fo4PackArmor_wHelm.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fo4PackArmor_wHelm.png",
+      "local": "./assets/images/armor/pack-deer-mask.webp",
+      "source_file": "Fichier:Fo4PackArmor wHelm.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 446,
+      "height": 640,
+      "bytes": 39784,
+      "source_used": "https://fallout-wiki.com/images/f/fa/Fo4PackArmor_wHelm.png"
     },
     {
       "type": "armor",
       "name": "Pack Elephant Helmet",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/thumb.php?f=Fo4PackElephantHelmet.png&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fo4PackElephantHelmet.png",
+      "local": "./assets/images/armor/pack-elephant-helmet.webp",
+      "source_file": "Fichier:Fo4PackElephantHelmet.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 640,
+      "height": 473,
+      "bytes": 26916,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=Fo4PackElephantHelmet.png&width=960"
     },
     {
       "type": "armor",
       "name": "Pack Helmet",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/f/fa/Fo4PackArmor_wHelm.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fo4PackArmor_wHelm.png",
+      "local": "./assets/images/armor/pack-helmet.webp",
+      "source_file": "Fichier:Fo4PackArmor wHelm.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 446,
+      "height": 640,
+      "bytes": 39784,
+      "source_used": "https://fallout-wiki.com/images/f/fa/Fo4PackArmor_wHelm.png"
     },
     {
       "type": "armor",
       "name": "Pack Horned Helm",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/f/fa/Fo4PackArmor_wHelm.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fo4PackArmor_wHelm.png",
+      "local": "./assets/images/armor/pack-horned-helm.webp",
+      "source_file": "Fichier:Fo4PackArmor wHelm.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 446,
+      "height": 640,
+      "bytes": 39784,
+      "source_used": "https://fallout-wiki.com/images/f/fa/Fo4PackArmor_wHelm.png"
     },
     {
       "type": "armor",
       "name": "Pack Jaguar Helmet",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/f/fa/Fo4PackArmor_wHelm.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fo4PackArmor_wHelm.png",
+      "local": "./assets/images/armor/pack-jaguar-helmet.webp",
+      "source_file": "Fichier:Fo4PackArmor wHelm.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 446,
+      "height": 640,
+      "bytes": 39784,
+      "source_used": "https://fallout-wiki.com/images/f/fa/Fo4PackArmor_wHelm.png"
     },
     {
       "type": "armor",
       "name": "Pack Masked Helm",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/f/fa/Fo4PackArmor_wHelm.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fo4PackArmor_wHelm.png",
+      "local": "./assets/images/armor/pack-masked-helm.webp",
+      "source_file": "Fichier:Fo4PackArmor wHelm.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 446,
+      "height": 640,
+      "bytes": 39784,
+      "source_used": "https://fallout-wiki.com/images/f/fa/Fo4PackArmor_wHelm.png"
     },
     {
       "type": "armor",
       "name": "Pack Moose Helmet (Nuka-World)",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/armor",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/images/f/fa/Fo4PackArmor_wHelm.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fo4PackArmor_wHelm.png",
+      "local": "./assets/images/armor/pack-moose-helmet-nuka-world.webp",
+      "source_file": "Fichier:Fo4PackArmor wHelm.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'armure et vêtement de Fallout 4",
+      "width": 446,
+      "height": 640,
+      "bytes": 39784,
+      "source_used": "https://fallout-wiki.com/images/f/fa/Fo4PackArmor_wHelm.png"
     },
     {
       "type": "armor",
