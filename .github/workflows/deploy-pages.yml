@@ -1,0 +1,54 @@
+name: Deploy Fallout4Firchik to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Validate project data
+        run: |
+          python -m json.tool data/db.json > /dev/null
+          python -m gzip -t data/db.json.gz
+          node --check assets/js/app.js
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Assemble static website
+        run: |
+          mkdir -p dist/assets dist/data
+          cp index.html dist/
+          cp -R assets/. dist/assets/
+          cp data/db.json.gz dist/data/
+          touch dist/.nojekyll
+          test -s dist/index.html
+          test -s dist/assets/js/app.js
+          test -s dist/data/db.json.gz
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: dist
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
