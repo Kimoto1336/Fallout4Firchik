@@ -29,6 +29,8 @@ jobs:
           python -m json.tool data/db.json > /dev/null
           gzip -t data/db.json.gz
           node --check assets/js/app.js
+          node --check assets/js/ru-names.js
+          node --check assets/js/quality-fixes.js
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
@@ -42,6 +44,9 @@ jobs:
           touch dist/.nojekyll
           test -s dist/index.html
           test -s dist/assets/js/app.js
+          test -s dist/assets/js/ru-names.js
+          test -s dist/assets/js/quality-fixes.js
+          test -s dist/assets/css/readability.css
           test -s dist/data/db.json.gz
 
       - name: Upload Pages artifact
