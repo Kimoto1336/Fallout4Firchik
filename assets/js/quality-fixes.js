@@ -3,17 +3,17 @@
   'use strict';
 
   const names = window.F4_LOCALIZATION || {};
-  const ru = (type, item) => names[type]?.[item?.name] || names.weapons?.[item?.name] || names.armor?.[item?.name] || names.ammo?.[item?.name] || item?.name || '';
-  const label = (value) => names.dlc?.[value] || value || '';
+  const ru = (type, item) => (window.F4_TRANSLATE_NAME && window.F4_TRANSLATE_NAME(type, item)) || names[type]?.[item?.name] || names.weapons?.[item?.name] || names.armor?.[item?.name] || names.ammo?.[item?.name] || item?.name || '';
+  const label = (value) => (window.F4_TRANSLATE_DLC && window.F4_TRANSLATE_DLC(value)) || names.dlc?.[value] || value || '';
   const quest = (value) => names.quests?.[value] || value || '';
 
   window.displayName = (type, item) => ru(type, item);
   window.displayQuestName = quest;
   window.localizeLabel = label;
-  window.dlcLabel = (item) => item.contentType ? label(item.contentType) : label(item.dlcName || (item.dlc ? 'DLC' : 'BASE GAME'));
-  window.localizedItemName = (item) => ru('weapons', item);
+  window.dlcLabel = (item) => window.F4_TRANSLATE_DLC_ITEM ? window.F4_TRANSLATE_DLC_ITEM(item) : (item.contentType ? label(item.contentType) : label(item.dlcName || (item.dlc ? 'DLC' : 'BASE GAME')));
+  window.localizedItemName = (item) => ru(item.category || 'weapons', item);
   window.commandHelp = (item) => {
-    const name = ru('weapons', item);
+    const name = ru(item.category || 'weapons', item);
     let text;
     if (!item.itemId && item.contentType) {
       text = `Это содержимое типа ${label(item.contentType)}; индекс лёгкого плагина зависит от набора установленных модулей. Найди точный Form ID в своей игре: help "${name}" 4.`;
@@ -129,7 +129,7 @@
     const searchName = container.dataset.imageName;
     if (!searchName || container.dataset.imageLoaded === 'yes') return;
     container.dataset.imageLoaded = 'yes';
-    const result = await window.getWikiImage(searchName);
+    const result = await window.getWikiImage(searchName, container.dataset.imageType || 'weapons');
     if (!result || !container.isConnected) return;
     const detail = container.classList.contains('detail-visual');
     const image = document.createElement('img');
@@ -167,7 +167,7 @@
       if (stats.magazine != null) rows.push(['Магазин', stats.magazine]);
       if (stats.range != null) rows.push(['Дальность', stats.range]);
       if (stats.accuracy != null) rows.push(['Точность', stats.accuracy]);
-      if (stats.ammo) rows.push(['Боеприпас', names.ammo?.[stats.ammo] || stats.ammo]);
+      if (stats.ammo) rows.push(['Боеприпас', (window.F4_TRANSLATE_NAME && window.F4_TRANSLATE_NAME('ammo', {name: stats.ammo})) || names.ammo?.[stats.ammo] || stats.ammo]);
       if (stats.weight != null) rows.push(['Вес', stats.weight]);
       if (stats.value != null) rows.push(['Стоимость', stats.value]);
     } else if (type === 'armor') {
