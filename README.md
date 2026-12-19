@@ -50,7 +50,6 @@ GitHub Actions проверяет JSON, синтаксис JavaScript и нал�
 python build_data.py
 python patch_project.py
 python -m json.tool data/db.json > /dev/null
-gzip -t data/db.json.gz
 node --check assets/js/app.js
 node --check assets/js/ru-names.js
 node --check assets/js/translation-refinements.js
