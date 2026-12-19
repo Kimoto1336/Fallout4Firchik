@@ -72,9 +72,15 @@
 
   const images = {
     weapons: {
-      "10mm Pistol":["https://vignette.wikia.nocookie.net/fallout/images/c/c8/Fallout4_10mm_pistol.png/revision/latest?cb=20170115061838","https://fallout.wiki/wiki/10mm_Pistol_(Fallout_4)"],
+      "10mm Pistol":["https://wiki.eso-ui.com/images/thumb/b/bd/Fallout_4_10mm_Pistol.webp/900px-Fallout_4_10mm_Pistol.webp.png","https://wiki.eso-ui.com/index.php/Fallout_4:10mm_Pistol"],
+      ".44 Pistol":["https://fallout-wiki.com/images/a/a7/Fallout4_44_pistol.png","https://fallout-wiki.com/Pistolet_.44_(Fallout_4)"],
+      "Eddie's Peace":["https://fallout-wiki.com/images/a/a7/Fallout4_44_pistol.png","https://fallout-wiki.com/Pistolet_.44_(Fallout_4)"],
+      "Kellogg's Pistol":["https://fallout-wiki.com/images/a/a7/Fallout4_44_pistol.png","https://fallout-wiki.com/Pistolet_.44_(Fallout_4)"],
+      "The Gainer":["https://fallout-wiki.com/images/a/a7/Fallout4_44_pistol.png","https://fallout-wiki.com/Pistolet_.44_(Fallout_4)"],
+      "Wastelander's Friend":["https://wiki.eso-ui.com/images/thumb/b/bd/Fallout_4_10mm_Pistol.webp/900px-Fallout_4_10mm_Pistol.webp.png","https://wiki.eso-ui.com/index.php/Fallout_4:10mm_Pistol"],
+      "Deliverer":["https://www.gamerguides.com/assets/media/15/40971/deliverer_icon-85b60c11.png","https://www.gamerguides.com/fallout-4/database/weapons/pistols/deliverer"],
       "Assault Rifle":["https://images.fallout.wiki/thumb/7/78/AssaultrifleFO4.png/1200px-AssaultrifleFO4.png","https://fallout.wiki/wiki/Assault_Rifle_(Fallout_4)"],
-      "December's Child":["https://images.fallout.wiki/thumb/7/78/AssaultrifleFO4.png/1200px-AssaultrifleFO4.png","https://fallout.wiki/wiki/Assault_Rifle_(Fallout_4)"],
+      "December's Child":["https://www.gamerguides.com/assets/media/15/40938/decembers_child-4528b3e8.png","https://www.gamerguides.com/fallout-4/database/weapons/rifles/decembers-child"],
       "Combat Rifle":["https://images.fallout.wiki/6/67/Fallout4_Combat_rifle.png","https://fallout.wiki/wiki/Combat_Rifle_(Fallout_4)"],
       "Overseer's Guardian":["https://images.fallout.wiki/6/67/Fallout4_Combat_rifle.png","https://fallout.wiki/wiki/Combat_Rifle_(Fallout_4)"],
       "Handmade Rifle":["https://images.fallout.wiki/e/e7/FO4NW_Handmade_rifle.png","https://fallout.wiki/wiki/Handmade_Rifle_(Nuka-World)"],
@@ -88,27 +94,39 @@
       "Fat Man":["https://images.fallout.wiki/thumb/f/fb/Fallout4_Fat_man.png/1200px-Fallout4_Fat_man.png","https://fallout.wiki/wiki/Fat_Man_(Fallout_4)"],
       "Big Boy":["https://images.fallout.wiki/thumb/f/fb/Fallout4_Fat_man.png/1200px-Fallout4_Fat_man.png","https://fallout.wiki/wiki/Fat_Man_(Fallout_4)"],
       "Nuka-nuke Launcher":["https://images.fallout.wiki/thumb/f/fb/Fallout4_Fat_man.png/1200px-Fallout4_Fat_man.png","https://fallout.wiki/wiki/Fat_Man_(Fallout_4)"],
-      "Gauss Rifle":["https://fallout-wiki.com/thumb.php?f=Gauss_rifle_%28Fallout_4%29.png&width=1200","https://fallout-wiki.com/Fusil_de_Gauss_(Fallout_4)"],
+      "Gauss Rifle":["https://www.gamerguides.com/assets/media/crop768/15/40939/gauss_rifle_icon-720984c7.png","https://www.gamerguides.com/fallout-4/database/weapons/rifles/gauss-rifle"],
       "Plasma Gun":["https://images.fallout.wiki/2/21/Fallout4_plasma_pistol.png","https://fallout.wiki/wiki/Plasma_Gun_(Fallout_4)"],
       "Experiment 18-A":["https://images.fallout.wiki/2/21/Fallout4_plasma_pistol.png","https://fallout.wiki/wiki/Plasma_Gun_(Fallout_4)"],
       "Sentinel's Plasmacaster":["https://images.fallout.wiki/2/21/Fallout4_plasma_pistol.png","https://fallout.wiki/wiki/Plasma_Gun_(Fallout_4)"],
       "Laser Gun":["https://fallout-wiki.com/thumb.php?f=Pistol_laser_fo4.png&width=640","https://fallout-wiki.com/Arme_laser_(Fallout_4)"],
       "Institute Laser":["https://fallout-wiki.com/thumb.php?f=Pistol_laser_fo4.png&width=640","https://fallout-wiki.com/Arme_laser_(Fallout_4)"],
       "Old Faithful":["https://fallout-wiki.com/thumb.php?f=Pistol_laser_fo4.png&width=640","https://fallout-wiki.com/Arme_laser_(Fallout_4)"],
-      "Double-barrel Shotgun":["https://www.gamerguides.com/assets/media/15/40980/double_barrel_shotgun_icon-6a910e90.png","https://www.gamerguides.com/fallout-4/database/weapons/shotguns/double-barrel-shotgun"]
+      "Double-barrel Shotgun":["https://www.gamerguides.com/assets/media/15/40980/double_barrel_shotgun_icon-6a910e90.png","https://www.gamerguides.com/fallout-4/database/weapons/shotguns/double-barrel-shotgun"],
+      "Pipe Revolver":["https://www.gamerguides.com/assets/media/crop768/15/85045/pipe_revolver_rifle_icon-28797637.png","https://www.gamerguides.com/fallout-4/database/weapons/rifles"],
+      "Pipe Bolt-action":["https://www.gamerguides.com/assets/media/crop768/15/85045/pipe_revolver_rifle_icon-28797637.png","https://www.gamerguides.com/fallout-4/database/weapons/rifles"]
     },
     armor: {
-      raider:["https://livedoor.blogimg.jp/toriatama0318/imgs/d/4/d48b4203.png","https://gs11.ru/fallout-4/bronja-i-odezhda/rejderskaja-bronja"],
+      raider:["https://i.imgur.com/h6mSQMBg.jpg","https://imgur.com/gallery/fallout-4-armor-types-variations-differences-combat-leather-raider-metal-credit-to-whoever-made-these-was-not-me-b6rjg"],
       combat:["https://gs11.ru/storage/fallout-4/fo4-combat-armor-torso-cut.png","https://gs11.ru/fallout-4/bronja-i-odezhda/boevaja-bronja"],
       leather:["https://gamepedia.cursecdn.com/fallout_gamepedia/6/6c/HeavyLeatherArmor.png","https://fallout.wiki/wiki/Leather_Armor_(Fallout_4)"],
-      power:["https://gamenews.es/wp-content/uploads/2021/12/FO4_Power_Armor_Infobox-101-1024x820-1.png","https://fallout.wiki/wiki/Power_armor_(Fallout_4)"],
+      power:["https://gamezo.gg/wp-content/uploads/2021/10/FO4_Power_Armor_Infobox-101-1024x820.png","https://fallout.wiki/wiki/Power_armor_(Fallout_4)"],
       marine:["https://assets.gamepur.com/wp-content/uploads/2022/10/02081836/fallout-4-marine-armor.jpg","https://gs11.ru/fallout-4/bronja-i-odezhda/bronja-morskoj-pehoty"],
-      t60:["https://www.kindpng.com/picc/m/300-3004310_nukapedia-the-vault-t-60-power-armor-helmet.png","https://fallout.wiki/wiki/T-60_power_armor_(Fallout_4)"]
+      t60:["https://images.cgames.de/images/gsgp/290/fallout-4-powerr%C3%BCstungen_6296533.jpg","https://www.gamepro.de/artikel/fallout-powerruestungen-ueberblick%2C3415179.html"],
+      disciples:["https://images.fallout.wiki/6/6c/DisciplesMetalArmor.png","https://fallout.wiki/wiki/Disciples_Metal_Armor"],
+      disciplesSpiked:["https://images.fallout.wiki/0/0c/DisciplesSpikedArmor.png","https://fallout.wiki/wiki/Disciples_Spiked_Armor"],
+      trapper:["https://steamuserimages-a.akamaihd.net/ugc/88226010743004432/4A211B92AA6E04D22FD4EBE5B0832A0EA6F41B51/","https://steamcommunity.com/sharedfiles/filedetails/?id=899762138"]
     },
     ammo: {
       "Mini Nuke":["https://www.gamerguides.com/assets/media/crop768/15/65652/mini_nuke_icon-c28d6b06.png","https://www.gamerguides.com/fallout-4/database/ammo/ammo/mini-nuke"],
       "Fusion Core":["https://www.gamerguides.com/assets/media/crop512/15/65654/fusion_core_icon-e8219e5c.png","https://www.gamerguides.com/fallout-4/database/ammo/ammo/fusion-core"],
       "Fusion Cell":["https://www.gamerguides.com/assets/media/15/67386/fusion_cell_icon-c5bd4ad4.png","https://www.gamerguides.com/fallout-4/database/ammo/ammo/fusion-cell"],
+      ".308 Round":["https://vignette.wikia.nocookie.net/fallout/images/b/b1/Fo4_.308_round.png/revision/latest?cb=20170419231346","https://fallout.wiki/wiki/.308_Round_(Fallout_4)"],
+      ".38 Round":["https://www.gamerguides.com/assets/media/15/67370/38_round_icon-6b20ef9c.png","https://www.gamerguides.com/fallout-4/database/ammo/ammo/38-round"],
+      ".45 Round":["https://www.gamerguides.com/assets/media/crop512/15/68054/45_round_icon-b9e3374a.png","https://www.gamerguides.com/fallout-4/database/ammo/ammo/45-round"],
+      "7.62mm":["https://www.gamerguides.com/assets/media/15/67379/762_round_icon-b65ddc75.png","https://www.gamerguides.com/fallout-4/database/ammo/ammo/7-62-round"],
+      "Plasma Cartridge":["https://www.gamerguides.com/assets/media/15/67390/plasma_cartridge_icon-852ca7b6.png","https://www.gamerguides.com/fallout-4/database/ammo/ammo/plasma-cartridge"],
+      "Missile":["https://fallout-wiki.com/images/3/3c/Fo4_Missile.png","https://fallout-wiki.com/Missile_(Fallout_4)"],
+      "Gamma Round":["https://images.fallout.wiki/1/13/Gamma_round.png","https://fallout.wiki/wiki/Gamma_Round_(Fallout_4)"],
       "2mm EC":["https://images.fallout.wiki/0/07/Fo4_2mm_EC.png","https://fallout.wiki/wiki/2mm_Electromagnetic_Cartridge_(Fallout_4)"],
       "5mm":["https://images.fallout.wiki/7/74/Fo4_5mm_round.png","https://fallout.wiki/wiki/5mm_Round_(Fallout_4)"]
     }
@@ -117,7 +135,10 @@
     let row = images[type] && images[type][name];
     if (!row && type === "armor") {
       if (/^Raider\s/i.test(name)) row = images.armor.raider;
-      else if (/^(Combat Armor|Synth|Robot|DC Guard)/i.test(name)) row = images.armor.combat;
+      else if (/^Disciples.*Spiked/i.test(name)) row = images.armor.disciplesSpiked;
+      else if (/^Disciples/i.test(name)) row = images.armor.disciples;
+      else if (/^Trapper/i.test(name)) row = images.armor.trapper;
+      else if (/^Combat Armor/i.test(name)) row = images.armor.combat;
       else if (/^Leather/i.test(name)) row = images.armor.leather;
       else if (/^Marine Armor/i.test(name) || name === "Marine Wetsuit") row = images.armor.marine;
       else if (/^Raider Power/i.test(name) || /\b(T-45|T-51|T-60|X-01)\b/i.test(name)) row = /\bT-60\b/i.test(name) ? images.armor.t60 : images.armor.power;
