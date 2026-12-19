@@ -272,7 +272,7 @@ def image_info(titles: list[str]) -> dict[str,dict]:
                 }
     return output
 
-PAGE_API_ENDPOINTS = ["https://fallout.wiki/api.php", "https://wiki.eso-ui.com/api.php"]
+PAGE_API_ENDPOINTS = ["https://fallout-wiki.com/api.php", "https://wiki.eso-ui.com/api.php"]
 PAGE_ALIASES = {
     "T-51 Helm":"T-51 Power Armor (Fallout 4)",
     "T-51 Chest Piece":"T-51 Power Armor (Fallout 4)",
