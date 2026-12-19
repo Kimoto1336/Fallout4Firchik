@@ -11,6 +11,8 @@ ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = ROOT / "data" / "image-sources.json"
 OUT = ROOT / "assets" / "images"
 MAX_SIDE = 640
+MAX_TOTAL_SECONDS = 90
+started_at = time.monotonic()
 QUALITY = 78
 ImageFile.LOAD_TRUNCATED_IMAGES = False
 session = requests.Session()
@@ -27,6 +29,9 @@ def main() -> int:
     ok = failed = skipped = 0
     assets = data.get("assets", [])
     for index, row in enumerate(assets, 1):
+        if time.monotonic() - started_at > MAX_TOTAL_SECONDS:
+            print(f'Time budget reached after {index-1}/{len(assets)} entries; remaining entries keep fallback icons.', flush=True)
+            break
         sources = row.get("sources") or []
         if not sources:
             skipped += 1
@@ -39,9 +44,9 @@ def main() -> int:
             ok += 1
             continue
         last_error = None
-        for url in sources:
+        for url in sources[:1]:
             try:
-                response = session.get(url, timeout=(4, 8), allow_redirects=True)
+                response = session.get(url, timeout=(3, 5), allow_redirects=True)
                 response.raise_for_status()
                 mime = response.headers.get("Content-Type", "").split(";")[0].lower()
                 if not mime.startswith("image/"):
@@ -78,9 +83,10 @@ def main() -> int:
             failed += 1
         if index % 10 == 0 or index == len(assets):
             print(f"[{index}/{len(assets)}] converted={ok} failed={failed} no-source={skipped}", flush=True)
-        time.sleep(0.005)
+        time.sleep(0)
     MANIFEST.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"WEBP_IMPORT converted={ok} failed={failed} no-source={skipped}")
+    remaining = sum(1 for row in assets if not row.get('local'))
+    print(f"WEBP_IMPORT converted={ok} failed={failed} no-source={skipped} remaining-fallback={remaining}")
     return 0 if ok else 2
 
 if __name__ == "__main__":
