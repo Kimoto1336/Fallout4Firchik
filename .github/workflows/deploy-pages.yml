@@ -24,6 +24,13 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v6
 
+      - name: Cache downloaded WebP assets
+        uses: actions/cache@v4
+        with:
+          path: assets/images
+          key: fallout4-webp-v1-${{ hashFiles('data/image-sources.json') }}
+          restore-keys: fallout4-webp-v1-
+
       - name: Validate project data and scripts
         run: |
           python -m json.tool data/db.json > /dev/null
