@@ -38,6 +38,7 @@ jobs:
           python -m pip install --disable-pip-version-check Pillow requests
           python scripts/verify-webp.py
           node --check assets/js/catalog-localization.js
+          node --check assets/js/source-footer.js
           node scripts/validate-localization.cjs
           node --check assets/js/app.js
           node --check assets/js/ru-names.js
@@ -62,6 +63,7 @@ jobs:
           test -s dist/assets/js/quality-fixes.js
           test -s dist/assets/js/card-image-fix.js
           test -s dist/assets/js/catalog-localization.js
+          test -s dist/assets/js/source-footer.js
           test -s dist/assets/css/readability.css
           test -s dist/data/db.json
           test -s dist/data/image-sources.json

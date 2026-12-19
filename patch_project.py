@@ -429,6 +429,7 @@ db['sources'] += [
     {'label': 'Nukes & Dragons — Armor', 'url': 'https://nukesdragons.com/fallout-4/db/armor'},
     {'label': 'Nukes & Dragons — Ammunition', 'url': 'https://nukesdragons.com/fallout-4/db/ammo'},
     {'label': 'Fallout Wiki — file license categories', 'url': 'https://fallout-wiki.com/MediaWiki:Licenses'},
+    {'label': 'Archives de Vault-Tec — Fallout 4 ammunition artwork category', 'url': 'https://fallout-wiki.com/Catégorie:Munition_de_Fallout_4'},
     {'label': 'Gamer Guides — Terms of Use', 'url': 'https://www.gamerguides.com/terms'},
 ]
 seen = set()
