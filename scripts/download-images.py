@@ -41,7 +41,7 @@ def main() -> int:
         last_error = None
         for url in sources:
             try:
-                response = session.get(url, timeout=(10, 30), allow_redirects=True)
+                response = session.get(url, timeout=(4, 8), allow_redirects=True)
                 response.raise_for_status()
                 mime = response.headers.get("Content-Type", "").split(";")[0].lower()
                 if not mime.startswith("image/"):
@@ -76,9 +76,9 @@ def main() -> int:
             row["local"] = None
             row["download_error"] = last_error[:220]
             failed += 1
-        if index % 25 == 0 or index == len(assets):
+        if index % 10 == 0 or index == len(assets):
             print(f"[{index}/{len(assets)}] converted={ok} failed={failed} no-source={skipped}", flush=True)
-        time.sleep(0.02)
+        time.sleep(0.005)
     MANIFEST.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"WEBP_IMPORT converted={ok} failed={failed} no-source={skipped}")
     return 0 if ok else 2
