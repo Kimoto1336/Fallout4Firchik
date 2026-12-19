@@ -304,7 +304,7 @@ PAGE_ALIASES = {
     "Robes of Atom's Devoted":"Robes of Atom's Devoted (Far Harbor)",
     "Mechanist's Armor":"Mechanist's Armor (Automatron)",
     "Vault 88 Jumpsuit":"Vault 88 Jumpsuit (Vault-Tec Workshop)",
-    "Vault 81 Jumpsuit":"Vault 81 Jumpsuit (Fallout 4)"
+    "Vault 81 Jumpsuit":"Vault 81 Jumpsuit (Fallout 4)",
     # French Fallout Wiki ammunition article titles for lead-image discovery.
     ".308 Round":"Cartouche .308 (Fallout 4)",
     ".38 Round":"Cartouche .38 (Fallout 4)",
@@ -335,7 +335,6 @@ PAGE_ALIASES = {
     "Reba":"Hunting Rifle (Fallout 4)",
     "Flamer":"Flamer (Fallout 4)",
     "Sergeant Ash":"Flamer (Fallout 4)",
-    "Thirst Zapper":"Thirst Zapper (Nuka-World)",
     "The Harvester":"The Harvester (Fallout 4)",
     "Reckoning":"Ripper (Fallout 4)",
 
