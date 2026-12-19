@@ -15,6 +15,14 @@
     || (window.F4_TRANSLATE_NAME && window.F4_TRANSLATE_NAME(type, item))
     || item.name;
   const requiresQuestProgress = (item) => Boolean(item.questReward || (item.questName && item.questOnly !== false));
+  const russianPlural = (number, one, few, many) => {
+    const value = Math.abs(number) % 100;
+    const last = value % 10;
+    if (value > 10 && value < 20) return many;
+    if (last > 1 && last < 5) return few;
+    if (last === 1) return one;
+    return many;
+  };
 
   window.F4_RENDER_INTERACTIVE_MAP = (db, initialRegion) => {
     const root = document.getElementById('app');
@@ -193,7 +201,7 @@
         const number = cluster.entries.length > 1 ? cluster.entries.length : '•';
         const label = cluster.label || 'Место находки';
         const title = label + ': ' + cluster.entries.map((entry) => displayName(entry.type, entry.item)).join(', ');
-        const labelSide = cluster.x > 74 ? ' label-left' : '';
+        const labelSide = cluster.x > 56 ? ' label-left' : '';
         return '<button type="button" class="world-map-pin' + (active ? ' active' : '') + labelSide + '" data-map-cluster="' + escapeMapHtml(cluster.key) + '" data-label="' + escapeMapHtml(label) + '" style="--map-x:' + cluster.x + '%;--map-y:' + cluster.y + '%" aria-label="' + escapeMapHtml(title) + '" aria-pressed="' + active + '"><span>' + number + '</span></button>';
       }).join('') || '<div class="map-result-empty map-empty-overlay">Для выбранных фильтров меток в этом регионе нет. Попробуй другой тип предмета или способ получения.</div>';
 
@@ -208,8 +216,8 @@
 
       const regionTotal = regionCounts[filters.region] || 0;
       const dynamicCount = dynamicItems.length;
-      const placeCount = clusters.length + (dynamicCount ? 1 : 0);
-      root.querySelector('#map-place-count').textContent = placeCount + ' ' + (placeCount === 1 ? 'РАЙОН' : 'РАЙОНОВ') + ' · ' + items.length + ' ПРЕДМ.';
+      const placeLabel = russianPlural(clusters.length, 'РАЙОН', 'РАЙОНА', 'РАЙОНОВ');
+      root.querySelector('#map-place-count').textContent = clusters.length + ' ' + placeLabel + ' · ' + items.length + ' ПРЕДМ.' + (dynamicCount ? ' · ' + dynamicCount + ' БЕЗ КООРДИНАТ' : '');
       resultsCount.textContent = items.length + ' / ' + regionTotal;
 
       resultsList.innerHTML = items.length ? items.map(({ type, item }) => {
