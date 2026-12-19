@@ -90,7 +90,7 @@
         if (!url) continue;
         information.set(url, {
           url,
-          label: source.label || source.name || hostOf(url),
+          label: source.label || source.name || source.title || hostOf(url),
           meta: source.label ? hostOf(url) : 'справочная страница'
         });
       }
