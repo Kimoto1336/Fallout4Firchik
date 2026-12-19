@@ -505,13 +505,32 @@ mobileMenuButton.addEventListener('click', () => {
 document.querySelectorAll('[data-nav]').forEach((link) => link.addEventListener('click', closeMobileMenu));
 
 async function fetchDatabase() {
-  const response = await fetch(DATA_URL, { cache: 'default' });
-  if (!response.ok) throw new Error(`Не удалось загрузить базу: ${response.status}`);
-  const database = await response.json();
-  if (!database || !Array.isArray(database.weapons) || !Array.isArray(database.armor) || !Array.isArray(database.ammo)) {
-    throw new Error('Структура data/db.json повреждена.');
+  const controller = typeof AbortController === 'function' ? new AbortController() : null;
+  let timeoutId;
+  const load = async () => {
+    const options = { cache: 'default' };
+    if (controller) options.signal = controller.signal;
+    const response = await fetch(DATA_URL, options);
+    if (!response.ok) throw new Error(`Не удалось загрузить базу: ${response.status}`);
+    const database = await response.json();
+    if (!database || !Array.isArray(database.weapons) || !Array.isArray(database.armor) || !Array.isArray(database.ammo)) {
+      throw new Error('Структура data/db.json повреждена.');
+    }
+    return database;
+  };
+  try {
+    return await Promise.race([
+      load(),
+      new Promise((_, reject) => {
+        timeoutId = window.setTimeout(() => {
+          if (controller) controller.abort();
+          reject(new Error('База не ответила за 12 секунд. Проверь интернет-соединение и обнови страницу.'));
+        }, 12000);
+      })
+    ]);
+  } finally {
+    window.clearTimeout(timeoutId);
   }
-  return database;
 }
 
 window.F4_DB_READY = window.F4_DB_READY || fetchDatabase();

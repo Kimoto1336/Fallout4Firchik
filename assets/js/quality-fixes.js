@@ -187,8 +187,19 @@
 
   const originalRender = window.render;
   window.render = (...args) => {
-    if (!window.F4_LOCALIZATION_LOADED && window.F4_LOCALIZATION_READY) {
-      window.F4_LOCALIZATION_READY.then(() => originalRender(...args));
+    const ready = window.F4_LOCALIZATION_READY;
+    if (!window.F4_LOCALIZATION_LOADED && ready && typeof ready.then === 'function') {
+      let timeoutId;
+      const fallback = new Promise((resolve) => {
+        timeoutId = window.setTimeout(resolve, 2500);
+      });
+      const localization = Promise.resolve(ready).catch((error) => {
+        console.warn('Continuing without optional localization:', error);
+      });
+      Promise.race([localization, fallback]).then(() => {
+        window.clearTimeout(timeoutId);
+        originalRender(...args);
+      });
       return;
     }
     return originalRender(...args);

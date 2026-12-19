@@ -1,5 +1,12 @@
 /* Corrections from Russian Fallout 4 weapon and localization references. */
 window.F4_LOCALIZATION_READY = Promise.resolve(window.F4_LOCALIZATION_READY).then((names) => {
+  names = names || window.F4_LOCALIZATION || {};
+  names.weapons = names.weapons || {};
+  names.armor = names.armor || {};
+  names.ammo = names.ammo || {};
+  names.dlc = names.dlc || {};
+  names.quests = names.quests || {};
+  window.F4_LOCALIZATION = names;
   Object.assign(names.weapons, {
     'Assault Rifle': 'Штурмовой карабин',
     'Combat Rifle': 'Боевой карабин',
@@ -44,4 +51,7 @@ window.F4_LOCALIZATION_READY = Promise.resolve(window.F4_LOCALIZATION_READY).the
     'Flamer Fuel': 'Топливо для огнемёта'
   });
   return names;
+}).catch((error) => {
+  console.warn('Localization refinements unavailable; using base labels:', error);
+  return window.F4_LOCALIZATION || { weapons: {}, armor: {}, ammo: {}, dlc: {}, quests: {} };
 });
