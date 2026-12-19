@@ -67,54 +67,6 @@
       </a>`;
   };
 
-  const exactTokens = (value) => String(value || '')
-    .replace(/^File:/i, '').replace(/\.[a-z0-9]{2,5}$/i, '')
-    .replace(/\b([tx])[- ]+(\d+)\b/gi, '$1$2').replace(/\bhelm\b/gi, 'helmet').replace(/\barmour\b/gi, 'armor')
-    .toLocaleLowerCase('en').replace(/[^a-z0-9]+/g, ' ').trim().split(/\s+/)
-    .filter((token) => token && !['the','of','and','fallout','4','icon','image','file','render','artwork'].includes(token));
-
-  const fetchJson = async (api, params) => {
-    const url = new URL(api);
-    Object.entries(params).forEach(([key, value]) => url.searchParams.set(key, value));
-    const response = await fetch(url, { mode: 'cors', credentials: 'omit', cache: 'force-cache', headers: { Accept: 'application/json' } });
-    if (!response.ok) throw new Error(`Wiki API ${response.status}`);
-    return response.json();
-  };
-
-  const imageFromItemPage = async (englishName) => {
-    const title = `Fallout_4:${String(englishName).replaceAll(' ', '_')}`;
-    const payload = await fetchJson('https://wiki.eso-ui.com/api.php', {
-      action: 'query', titles: title, prop: 'pageimages', piprop: 'thumbnail', pithumbsize: '560', redirects: '1',
-      format: 'json', formatversion: '2', origin: '*'
-    });
-    const page = payload?.query?.pages?.find((entry) => !entry.missing);
-    if (!page?.thumbnail?.source) return null;
-    return { url: page.thumbnail.source, pageUrl: `https://wiki.eso-ui.com/index.php/${encodeURIComponent(page.title.replaceAll(' ', '_'))}` };
-  };
-
-  const imageFromExactFile = async (englishName) => {
-    const payload = await fetchJson('https://fallout.wiki/api.php', {
-      action: 'query', list: 'search', srsearch: `intitle:"${englishName}"`, srnamespace: '6', srlimit: '12',
-      format: 'json', formatversion: '2', origin: '*'
-    });
-    const expected = exactTokens(englishName);
-    const candidates = (payload?.query?.search || []).filter((candidate) => {
-      if (/\b(screenshot|gameplay|walkthrough|location|map|inventory|pip.?boy|menu|crafting|guide)\b/i.test(candidate.title)) return false;
-      const actual = new Set(exactTokens(candidate.title));
-      return expected.length && expected.every((token) => actual.has(token));
-    });
-    if (!candidates.length) return null;
-    candidates.sort((a, b) => exactTokens(b.title).length - exactTokens(a.title).length);
-    const title = candidates[0].title;
-    const info = await fetchJson('https://fallout.wiki/api.php', {
-      action: 'query', titles: title, prop: 'imageinfo', iiprop: 'url', iiurlwidth: '520',
-      format: 'json', formatversion: '2', origin: '*'
-    });
-    const image = info?.query?.pages?.[0]?.imageinfo?.[0];
-    if (!image?.thumburl && !image?.url) return null;
-    return { url: image.thumburl || image.url, pageUrl: `https://fallout.wiki/wiki/${encodeURIComponent(title.replaceAll(' ', '_'))}` };
-  };
-
   window.getWikiImage = (searchName, type = 'weapons') => {
     const normalized = String(searchName || '').replace(/\\s+Fallout 4$/i, '').trim();
     return Promise.resolve(
