@@ -36,6 +36,11 @@
         <a href="#armor" class="nav-link" data-nav="armor"><span class="nav-icon">◈</span><span>Броня</span><span class="nav-index" id="armor-count">—</span></a>
         <a href="#ammo" class="nav-link" data-nav="ammo"><span class="nav-icon">▤</span><span>Боеприпасы</span><span class="nav-index" id="ammo-count">—</span></a>
       </nav>
+      <div class="project-notice" role="note" aria-label="О проекте">
+        <strong>БЕСПЛАТНЫЙ ФАНАТСКИЙ СПРАВОЧНИК</strong>
+        <p>Неофициальный проект. Не связан с Bethesda Softworks, ZeniMax или перечисленными сайтами. Информация собрана из открытых публичных источников для бесплатного ознакомления.</p>
+        <small>Права на названия, товарные знаки и изображения принадлежат соответствующим правообладателям. Условия использования определяются источником каждого материала.</small>
+      </div>
       <div class="sidebar-bottom">
         <div class="vault-card">
           <div class="vault-card-top"><span>VAULT-TEC</span><span class="vault-number">04</span></div>
@@ -50,7 +55,19 @@
       <div class="loading-state"><div class="loader"></div><p>ЗАГРУЗКА АРХИВА…</p></div>
     </main>
   </div>
-  <footer class="site-footer"><span>NOT AN OFFICIAL BETHESDA PRODUCT</span><span>MADE FOR THE COMMONWEALTH <b>✳</b></span></footer>
+  <footer class="site-footer">
+    <div class="footer-credit">
+      <span>НЕОФИЦИАЛЬНЫЙ ФАНАТСКИЙ ПРОЕКТ · НЕ СВЯЗАН С BETHESDA / ZENIMAX</span>
+      <span>БЕСПЛАТНО ДЛЯ ОЗНАКОМЛЕНИЯ <b>✳</b></span>
+    </div>
+    <details class="sources-details">
+      <summary>Источники информации и изображений <span id="source-count">загрузка списка…</span></summary>
+      <div id="sources-list" class="sources-list" aria-live="polite">
+        <p class="sources-loading">Список источников загружается из реестра проекта…</p>
+      </div>
+      <p class="sources-caveat">Ссылки ведут на использованные справочные страницы и страницы/файлы иллюстраций. Права на материалы принадлежат их авторам и правообладателям; указание источника не означает передачу прав или разрешение на дальнейшее использование.</p>
+    </details>
+  </footer>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
   <script src="./assets/js/ru-names.js" defer></script>
   <script src="./assets/js/translation-refinements.js" defer></script>
@@ -58,5 +75,6 @@
   <script src="./assets/js/app.js" defer></script>
   <script src="./assets/js/quality-fixes.js" defer></script>
   <script src="./assets/js/card-image-fix.js" defer></script>
+  <script src="./assets/js/source-footer.js" defer></script>
 </body>
 </html>

@@ -424,6 +424,12 @@ db['sources'] += [
     {'label': 'MMO4Ever — Visions in the Fog', 'url': 'https://mmo4ever.com/fallout4/quests/visions-in-the-fog/'},
     {'label': 'Gameranx — Far Harbor clothing and armor', 'url': 'https://gameranx.com/features/id/53967/article/fallout-4-far-harbor-all-new-apparel-armor-locations-guide/'},
     {'label': 'Oyun Gunlugu — Fallout 4 weapon Form IDs', 'url': 'https://www.oyungunlugu.com/en/cheats/fallout-4/weapons'},
+    {'label': 'Nukes & Dragons — Fallout 4 database', 'url': 'https://nukesdragons.com/fallout-4/db'},
+    {'label': 'Nukes & Dragons — Weapons', 'url': 'https://nukesdragons.com/fallout-4/db/weapons'},
+    {'label': 'Nukes & Dragons — Armor', 'url': 'https://nukesdragons.com/fallout-4/db/armor'},
+    {'label': 'Nukes & Dragons — Ammunition', 'url': 'https://nukesdragons.com/fallout-4/db/ammo'},
+    {'label': 'Fallout Wiki — file license categories', 'url': 'https://fallout-wiki.com/MediaWiki:Licenses'},
+    {'label': 'Gamer Guides — Terms of Use', 'url': 'https://www.gamerguides.com/terms'},
 ]
 seen = set()
 unique_sources = []
