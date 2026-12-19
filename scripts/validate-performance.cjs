@@ -14,7 +14,8 @@ assert.ok(app.includes('state.visibleCount + PAGE_SIZE'), 'load-more must append
 assert.ok(!app.includes('showAll'), 'catalog must not render every result in one click');
 assert.ok(app.includes('setTimeout(() => updateCatalog(type), 85)'), 'search updates must be debounced');
 assert.ok(localization.includes('window.F4_IMAGE_MANIFEST_DATA = data'), 'manifest data must be shared');
-assert.ok(localization.includes('window.F4_IMAGE_MANIFEST_READY = loadImageManifest()'), 'manifest loading must start once');
+assert.ok(localization.includes('window.F4_LOAD_IMAGE_MANIFEST = () => typeof fetch'), 'manifest loader must be shared and environment-safe');
+assert.ok(localization.includes('window.F4_IMAGE_MANIFEST_READY = typeof fetch'), 'browser manifest preload must start once');
 assert.ok(quality.includes("image.loading = 'eager'"), 'IntersectionObserver must be the only lazy gate');
 assert.ok(footer.includes("details.addEventListener('toggle'"), 'source register must load only when expanded');
 assert.ok(footer.includes('window.F4_DB_READY'), 'source register must reuse the database promise');
