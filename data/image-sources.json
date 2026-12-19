@@ -83,15 +83,16 @@
     {
       "type": "weapons",
       "name": "Deliverer",
-      "sources": [
+      "sources": [],
+      "source_page": null,
+      "local": null,
+      "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/15/40971/deliverer_icon-85b60c11.png"
       ],
-      "source_page": "https://www.gamerguides.com/fallout-4/database/weapons/pistols/deliverer",
-      "local": "./assets/images/weapons/deliverer.webp",
-      "width": 640,
-      "height": 640,
-      "bytes": 8252,
-      "source_used": "https://www.gamerguides.com/assets/media/15/40971/deliverer_icon-85b60c11.png"
+      "source_reference_pages": [
+        "https://www.gamerguides.com/fallout-4/database/weapons/pistols/deliverer"
+      ],
+      "reuse_status": "reference_only_terms"
     },
     {
       "type": "weapons",
@@ -160,15 +161,16 @@
     {
       "type": "weapons",
       "name": "December's Child",
-      "sources": [
+      "sources": [],
+      "source_page": null,
+      "local": null,
+      "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/15/40938/decembers_child-4528b3e8.png"
       ],
-      "source_page": "https://www.gamerguides.com/fallout-4/database/weapons/rifles/decembers-child",
-      "local": "./assets/images/weapons/december-s-child.webp",
-      "width": 640,
-      "height": 640,
-      "bytes": 9266,
-      "source_used": "https://www.gamerguides.com/assets/media/15/40938/decembers_child-4528b3e8.png"
+      "source_reference_pages": [
+        "https://www.gamerguides.com/fallout-4/database/weapons/rifles/decembers-child"
+      ],
+      "reuse_status": "reference_only_terms"
     },
     {
       "type": "weapons",
@@ -206,14 +208,24 @@
       "type": "weapons",
       "name": "Gauss Rifle",
       "sources": [
+        "https://fallout-wiki.com/thumb.php?f=Gauss_rifle_%28Fallout_4%29.png&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Gauss_rifle_%28Fallout_4%29.png",
+      "local": "./assets/images/weapons/gauss-rifle.webp",
+      "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/crop768/15/40939/gauss_rifle_icon-720984c7.png"
       ],
-      "source_page": "https://www.gamerguides.com/fallout-4/database/weapons/rifles/gauss-rifle",
-      "local": "./assets/images/weapons/gauss-rifle.webp",
+      "source_reference_pages": [
+        "https://www.gamerguides.com/fallout-4/database/weapons/rifles/gauss-rifle"
+      ],
+      "reuse_status": "reference_only_terms",
+      "source_file": "Fichier:Gauss rifle (Fallout 4).png",
+      "source_match_score": 0.75,
+      "source_category": "Catégorie:Image d'arme de Fallout 4",
       "width": 640,
-      "height": 640,
-      "bytes": 14872,
-      "source_used": "https://www.gamerguides.com/assets/media/crop768/15/40939/gauss_rifle_icon-720984c7.png"
+      "height": 300,
+      "bytes": 14524,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=Gauss_rifle_%28Fallout_4%29.png&width=960"
     },
     {
       "type": "weapons",
@@ -251,35 +263,35 @@
       "type": "weapons",
       "name": "Hunting Rifle",
       "sources": [
-        "https://www.gamerguides.com/assets/media/15/40941/hunting_rifle_icon-5b3ae706.png",
         "https://images.fallout.wiki/thumb/a/a2/Standard_hunting_rifle_fo4.png/1200px-Standard_hunting_rifle_fo4.png"
       ],
-      "source_page": "https://www.gamerguides.com/fallout-4/database/weapons/rifles/hunting-rifle",
-      "local": "./assets/images/weapons/hunting-rifle.webp",
-      "source_file": "curated direct item artwork",
-      "source_category": "curated item-specific source",
-      "source_match_score": 1.0,
-      "width": 640,
-      "height": 640,
-      "bytes": 6838,
-      "source_used": "https://www.gamerguides.com/assets/media/15/40941/hunting_rifle_icon-5b3ae706.png"
+      "source_page": null,
+      "local": null,
+      "source_reference_urls": [
+        "https://www.gamerguides.com/assets/media/15/40941/hunting_rifle_icon-5b3ae706.png"
+      ],
+      "source_reference_pages": [
+        "https://www.gamerguides.com/fallout-4/database/weapons/rifles/hunting-rifle"
+      ],
+      "reuse_status": "reference_only_terms",
+      "download_error": "HTTPError: 403 Client Error: Forbidden for url: https://images.fallout.wiki/thumb/a/a2/Standard_hunting_rifle_fo4.png/1200px-Standard_hunting_rifle_fo4.png"
     },
     {
       "type": "weapons",
       "name": "Reba",
       "sources": [
-        "https://www.gamerguides.com/assets/media/15/40941/hunting_rifle_icon-5b3ae706.png",
         "https://images.fallout.wiki/thumb/a/a2/Standard_hunting_rifle_fo4.png/1200px-Standard_hunting_rifle_fo4.png"
       ],
-      "source_page": "https://www.gamerguides.com/fallout-4/database/weapons/rifles/hunting-rifle",
-      "local": "./assets/images/weapons/reba.webp",
-      "source_file": "curated direct item artwork",
-      "source_category": "curated item-specific source",
-      "source_match_score": 1.0,
-      "width": 640,
-      "height": 640,
-      "bytes": 6838,
-      "source_used": "https://www.gamerguides.com/assets/media/15/40941/hunting_rifle_icon-5b3ae706.png"
+      "source_page": null,
+      "local": null,
+      "source_reference_urls": [
+        "https://www.gamerguides.com/assets/media/15/40941/hunting_rifle_icon-5b3ae706.png"
+      ],
+      "source_reference_pages": [
+        "https://www.gamerguides.com/fallout-4/database/weapons/rifles/hunting-rifle"
+      ],
+      "reuse_status": "reference_only_terms",
+      "download_error": "HTTPError: 403 Client Error: Forbidden for url: https://images.fallout.wiki/thumb/a/a2/Standard_hunting_rifle_fo4.png/1200px-Standard_hunting_rifle_fo4.png"
     },
     {
       "type": "weapons",
@@ -413,53 +425,93 @@
       "type": "weapons",
       "name": "Railway Rifle",
       "sources": [
+        "https://fallout-wiki.com/thumb.php?f=Railway_rifle_%28Fallout_4%29.png&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Railway_rifle_%28Fallout_4%29.png",
+      "local": "./assets/images/weapons/railway-rifle.webp",
+      "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/15/40950/railway_rifle_icon-d4991188.png"
       ],
-      "source_page": "https://www.gamerguides.com/fallout-4/database/weapons/rifles/railway-rifle",
-      "local": "./assets/images/weapons/railway-rifle.webp",
+      "source_reference_pages": [
+        "https://www.gamerguides.com/fallout-4/database/weapons/rifles/railway-rifle"
+      ],
+      "reuse_status": "reference_only_terms",
+      "source_file": "Fichier:Railway rifle (Fallout 4).png",
+      "source_match_score": 0.75,
+      "source_category": "Catégorie:Image d'arme de Fallout 4",
       "width": 640,
-      "height": 640,
-      "bytes": 14952,
-      "source_used": "https://www.gamerguides.com/assets/media/15/40950/railway_rifle_icon-d4991188.png"
+      "height": 261,
+      "bytes": 17664,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=Railway_rifle_%28Fallout_4%29.png&width=960"
     },
     {
       "type": "weapons",
       "name": "Submachine Gun",
       "sources": [
+        "https://fallout-wiki.com/thumb.php?f=Fallout4_Submachine_gun.png&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fallout4_Submachine_gun.png",
+      "local": "./assets/images/weapons/submachine-gun.webp",
+      "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/crop768/15/68067/submachine_gun_icon-de26029e.png"
       ],
-      "source_page": "https://www.gamerguides.com/fallout-4/database/weapons/smgs/submachine-gun",
-      "local": "./assets/images/weapons/submachine-gun.webp",
+      "source_reference_pages": [
+        "https://www.gamerguides.com/fallout-4/database/weapons/smgs/submachine-gun"
+      ],
+      "reuse_status": "reference_only_terms",
+      "source_file": "Fichier:Fallout4 Submachine gun.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'arme de Fallout 4",
       "width": 640,
-      "height": 640,
-      "bytes": 11038,
-      "source_used": "https://www.gamerguides.com/assets/media/crop768/15/68067/submachine_gun_icon-de26029e.png"
+      "height": 217,
+      "bytes": 13034,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=Fallout4_Submachine_gun.png&width=960"
     },
     {
       "type": "weapons",
       "name": "Silver Submachine Gun",
       "sources": [
+        "https://fallout-wiki.com/thumb.php?f=Silver_submachine_gun.png&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Silver_submachine_gun.png",
+      "local": "./assets/images/weapons/silver-submachine-gun.webp",
+      "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/crop768/15/68067/submachine_gun_icon-de26029e.png"
       ],
-      "source_page": "https://www.gamerguides.com/fallout-4/database/weapons/smgs/submachine-gun",
-      "local": "./assets/images/weapons/silver-submachine-gun.webp",
+      "source_reference_pages": [
+        "https://www.gamerguides.com/fallout-4/database/weapons/smgs/submachine-gun"
+      ],
+      "reuse_status": "reference_only_terms",
+      "source_file": "Fichier:Silver submachine gun.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'arme de Fallout 4",
       "width": 640,
-      "height": 640,
-      "bytes": 11038,
-      "source_used": "https://www.gamerguides.com/assets/media/crop768/15/68067/submachine_gun_icon-de26029e.png"
+      "height": 243,
+      "bytes": 11100,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=Silver_submachine_gun.png&width=960"
     },
     {
       "type": "weapons",
       "name": "Spray N' Pray",
       "sources": [
+        "https://fallout-wiki.com/images/f/f6/Spray_n_Pray.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Spray_n_Pray.png",
+      "local": "./assets/images/weapons/spray-n-pray.webp",
+      "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/crop768/15/68067/submachine_gun_icon-de26029e.png"
       ],
-      "source_page": "https://www.gamerguides.com/fallout-4/database/weapons/smgs/submachine-gun",
-      "local": "./assets/images/weapons/spray-n-pray.webp",
+      "source_reference_pages": [
+        "https://www.gamerguides.com/fallout-4/database/weapons/smgs/submachine-gun"
+      ],
+      "reuse_status": "reference_only_terms",
+      "source_file": "Fichier:Spray n Pray.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'arme de Fallout 4",
       "width": 640,
-      "height": 640,
-      "bytes": 11038,
-      "source_used": "https://www.gamerguides.com/assets/media/crop768/15/68067/submachine_gun_icon-de26029e.png"
+      "height": 236,
+      "bytes": 10474,
+      "source_used": "https://fallout-wiki.com/images/f/f6/Spray_n_Pray.png"
     },
     {
       "type": "weapons",
@@ -481,27 +533,38 @@
       "type": "weapons",
       "name": "Combat Shotgun",
       "sources": [
+        "https://fallout-wiki.com/thumb.php?f=Combat_shotgun_fo4.png&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Combat_shotgun_fo4.png",
+      "local": "./assets/images/weapons/combat-shotgun.webp",
+      "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/15/40977/combat_shotgun_icon-23369cb6.png"
       ],
-      "source_page": "https://www.gamerguides.com/fallout-4/database/weapons/shotguns/combat-shotgun",
-      "local": "./assets/images/weapons/combat-shotgun.webp",
+      "source_reference_pages": [
+        "https://www.gamerguides.com/fallout-4/database/weapons/shotguns/combat-shotgun"
+      ],
+      "reuse_status": "reference_only_terms",
+      "source_file": "Fichier:Combat shotgun fo4.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'arme de Fallout 4",
       "width": 640,
-      "height": 640,
-      "bytes": 10498,
-      "source_used": "https://www.gamerguides.com/assets/media/15/40977/combat_shotgun_icon-23369cb6.png"
+      "height": 161,
+      "bytes": 12312,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=Combat_shotgun_fo4.png&width=960"
     },
     {
       "type": "weapons",
       "name": "Justice",
-      "sources": [
+      "sources": [],
+      "source_page": null,
+      "local": null,
+      "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/15/40977/combat_shotgun_icon-23369cb6.png"
       ],
-      "source_page": "https://www.gamerguides.com/fallout-4/database/weapons/shotguns/combat-shotgun",
-      "local": "./assets/images/weapons/justice.webp",
-      "width": 640,
-      "height": 640,
-      "bytes": 10498,
-      "source_used": "https://www.gamerguides.com/assets/media/15/40977/combat_shotgun_icon-23369cb6.png"
+      "source_reference_pages": [
+        "https://www.gamerguides.com/fallout-4/database/weapons/shotguns/combat-shotgun"
+      ],
+      "reuse_status": "reference_only_terms"
     },
     {
       "type": "weapons",
@@ -523,27 +586,47 @@
       "type": "weapons",
       "name": "Double-barrel Shotgun",
       "sources": [
+        "https://fallout-wiki.com/thumb.php?f=Double-Barrel_shotgun_fo4.png&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Double-Barrel_shotgun_fo4.png",
+      "local": "./assets/images/weapons/double-barrel-shotgun.webp",
+      "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/15/40980/double_barrel_shotgun_icon-6a910e90.png"
       ],
-      "source_page": "https://www.gamerguides.com/fallout-4/database/weapons/shotguns/double-barrel-shotgun",
-      "local": "./assets/images/weapons/double-barrel-shotgun.webp",
+      "source_reference_pages": [
+        "https://www.gamerguides.com/fallout-4/database/weapons/shotguns/double-barrel-shotgun"
+      ],
+      "reuse_status": "reference_only_terms",
+      "source_file": "Fichier:Double-Barrel shotgun fo4.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'arme de Fallout 4",
       "width": 640,
-      "height": 640,
-      "bytes": 7246,
-      "source_used": "https://www.gamerguides.com/assets/media/15/40980/double_barrel_shotgun_icon-6a910e90.png"
+      "height": 203,
+      "bytes": 9144,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=Double-Barrel_shotgun_fo4.png&width=960"
     },
     {
       "type": "weapons",
       "name": "Pipe Bolt-action",
       "sources": [
+        "https://fallout-wiki.com/thumb.php?f=Rifle_pipe_fo4.png&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Rifle_pipe_fo4.png",
+      "local": "./assets/images/weapons/pipe-bolt-action.webp",
+      "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/crop768/15/85045/pipe_revolver_rifle_icon-28797637.png"
       ],
-      "source_page": "https://www.gamerguides.com/fallout-4/database/weapons/rifles",
-      "local": "./assets/images/weapons/pipe-bolt-action.webp",
+      "source_reference_pages": [
+        "https://www.gamerguides.com/fallout-4/database/weapons/rifles"
+      ],
+      "reuse_status": "reference_only_terms",
+      "source_file": "Fichier:Rifle pipe fo4.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'arme de Fallout 4",
       "width": 640,
-      "height": 640,
-      "bytes": 15712,
-      "source_used": "https://www.gamerguides.com/assets/media/crop768/15/85045/pipe_revolver_rifle_icon-28797637.png"
+      "height": 205,
+      "bytes": 10660,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=Rifle_pipe_fo4.png&width=960"
     },
     {
       "type": "weapons",
@@ -565,14 +648,24 @@
       "type": "weapons",
       "name": "Pipe Revolver",
       "sources": [
+        "https://fallout-wiki.com/images/c/c9/Fallout4_Pipe_revolver.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fallout4_Pipe_revolver.png",
+      "local": "./assets/images/weapons/pipe-revolver.webp",
+      "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/crop768/15/85045/pipe_revolver_rifle_icon-28797637.png"
       ],
-      "source_page": "https://www.gamerguides.com/fallout-4/database/weapons/rifles",
-      "local": "./assets/images/weapons/pipe-revolver.webp",
-      "width": 640,
-      "height": 640,
-      "bytes": 15712,
-      "source_used": "https://www.gamerguides.com/assets/media/crop768/15/85045/pipe_revolver_rifle_icon-28797637.png"
+      "source_reference_pages": [
+        "https://www.gamerguides.com/fallout-4/database/weapons/rifles"
+      ],
+      "reuse_status": "reference_only_terms",
+      "source_file": "Fichier:Fallout4 Pipe revolver.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'arme de Fallout 4",
+      "width": 521,
+      "height": 353,
+      "bytes": 13464,
+      "source_used": "https://fallout-wiki.com/images/c/c9/Fallout4_Pipe_revolver.png"
     },
     {
       "type": "weapons",
@@ -642,100 +735,123 @@
       "type": "weapons",
       "name": "Flamer",
       "sources": [
-        "https://www.gamerguides.com/assets/media/15/68074/sergeant_ash-85f0eaa6.png",
         "https://images.fallout.wiki/thumb/8/8d/Flamer_%28Fallout_4%29.png/1200px-Flamer_%28Fallout_4%29.png"
       ],
-      "source_page": "https://www.gamerguides.com/fallout-4/database/weapons/heavy-guns/flamer",
-      "local": "./assets/images/weapons/flamer.webp",
-      "source_file": "curated direct item artwork",
-      "source_category": "curated item-specific source",
-      "source_match_score": 1.0,
-      "width": 640,
-      "height": 640,
-      "bytes": 25834,
-      "source_used": "https://www.gamerguides.com/assets/media/15/68074/sergeant_ash-85f0eaa6.png"
+      "source_page": null,
+      "local": null,
+      "source_reference_urls": [
+        "https://www.gamerguides.com/assets/media/15/68074/sergeant_ash-85f0eaa6.png"
+      ],
+      "source_reference_pages": [
+        "https://www.gamerguides.com/fallout-4/database/weapons/heavy-guns/flamer"
+      ],
+      "reuse_status": "reference_only_terms",
+      "download_error": "HTTPError: 403 Client Error: Forbidden for url: https://images.fallout.wiki/thumb/8/8d/Flamer_%28Fallout_4%29.png/1200px-Flamer_%28Fallout_4%29.png"
     },
     {
       "type": "weapons",
       "name": "Sergeant Ash",
       "sources": [
-        "https://www.gamerguides.com/assets/media/15/68074/sergeant_ash-85f0eaa6.png",
         "https://images.fallout.wiki/thumb/8/8d/Flamer_%28Fallout_4%29.png/1200px-Flamer_%28Fallout_4%29.png"
       ],
-      "source_page": "https://www.gamerguides.com/fallout-4/database/weapons/heavy-guns/flamer",
-      "local": "./assets/images/weapons/sergeant-ash.webp",
-      "source_file": "curated direct item artwork",
-      "source_category": "curated item-specific source",
-      "source_match_score": 1.0,
-      "width": 640,
-      "height": 640,
-      "bytes": 25834,
-      "source_used": "https://www.gamerguides.com/assets/media/15/68074/sergeant_ash-85f0eaa6.png"
+      "source_page": null,
+      "local": null,
+      "source_reference_urls": [
+        "https://www.gamerguides.com/assets/media/15/68074/sergeant_ash-85f0eaa6.png"
+      ],
+      "source_reference_pages": [
+        "https://www.gamerguides.com/fallout-4/database/weapons/heavy-guns/flamer"
+      ],
+      "reuse_status": "reference_only_terms",
+      "download_error": "HTTPError: 403 Client Error: Forbidden for url: https://images.fallout.wiki/thumb/8/8d/Flamer_%28Fallout_4%29.png/1200px-Flamer_%28Fallout_4%29.png"
     },
     {
       "type": "weapons",
       "name": "Harpoon Gun",
       "sources": [
+        "https://fallout-wiki.com/thumb.php?f=Harpoon_gun.png&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Harpoon_gun.png",
+      "local": "./assets/images/weapons/harpoon-gun.webp",
+      "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/15/65651/admirals_friend_icon-9d03c90c.png"
       ],
-      "source_page": "https://www.gamerguides.com/fallout-4/database/weapons/heavy-guns/harpoon-gun",
-      "local": "./assets/images/weapons/harpoon-gun.webp",
+      "source_reference_pages": [
+        "https://www.gamerguides.com/fallout-4/database/weapons/heavy-guns/harpoon-gun"
+      ],
+      "reuse_status": "reference_only_terms",
+      "source_file": "Fichier:Harpoon gun.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'arme de Fallout 4",
       "width": 640,
-      "height": 640,
-      "bytes": 10676,
-      "source_used": "https://www.gamerguides.com/assets/media/15/65651/admirals_friend_icon-9d03c90c.png"
+      "height": 222,
+      "bytes": 14198,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=Harpoon_gun.png&width=960"
     },
     {
       "type": "weapons",
       "name": "Admiral's Friend",
-      "sources": [
+      "sources": [],
+      "source_page": null,
+      "local": null,
+      "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/15/65651/admirals_friend_icon-9d03c90c.png"
       ],
-      "source_page": "https://www.gamerguides.com/fallout-4/database/weapons/heavy-guns/harpoon-gun",
-      "local": "./assets/images/weapons/admiral-s-friend.webp",
-      "width": 640,
-      "height": 640,
-      "bytes": 10676,
-      "source_used": "https://www.gamerguides.com/assets/media/15/65651/admirals_friend_icon-9d03c90c.png"
+      "source_reference_pages": [
+        "https://www.gamerguides.com/fallout-4/database/weapons/heavy-guns/harpoon-gun"
+      ],
+      "reuse_status": "reference_only_terms"
     },
     {
       "type": "weapons",
       "name": "Skipper's Last Stand",
-      "sources": [
+      "sources": [],
+      "source_page": null,
+      "local": null,
+      "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/15/65651/admirals_friend_icon-9d03c90c.png"
       ],
-      "source_page": "https://www.gamerguides.com/fallout-4/database/weapons/heavy-guns/harpoon-gun",
-      "local": "./assets/images/weapons/skipper-s-last-stand.webp",
-      "width": 640,
-      "height": 640,
-      "bytes": 10676,
-      "source_used": "https://www.gamerguides.com/assets/media/15/65651/admirals_friend_icon-9d03c90c.png"
+      "source_reference_pages": [
+        "https://www.gamerguides.com/fallout-4/database/weapons/heavy-guns/harpoon-gun"
+      ],
+      "reuse_status": "reference_only_terms"
     },
     {
       "type": "weapons",
       "name": "Defender's Harpoon Gun",
-      "sources": [
+      "sources": [],
+      "source_page": null,
+      "local": null,
+      "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/15/65651/admirals_friend_icon-9d03c90c.png"
       ],
-      "source_page": "https://www.gamerguides.com/fallout-4/database/weapons/heavy-guns/harpoon-gun",
-      "local": "./assets/images/weapons/defender-s-harpoon-gun.webp",
-      "width": 640,
-      "height": 640,
-      "bytes": 10676,
-      "source_used": "https://www.gamerguides.com/assets/media/15/65651/admirals_friend_icon-9d03c90c.png"
+      "source_reference_pages": [
+        "https://www.gamerguides.com/fallout-4/database/weapons/heavy-guns/harpoon-gun"
+      ],
+      "reuse_status": "reference_only_terms"
     },
     {
       "type": "weapons",
       "name": "Junk Jet",
       "sources": [
+        "https://fallout-wiki.com/thumb.php?f=Junk_jet_fo4.png&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Junk_jet_fo4.png",
+      "local": "./assets/images/weapons/junk-jet.webp",
+      "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/crop768/15/68050/junk_jet_icon-277fa495.png"
       ],
-      "source_page": "https://www.gamerguides.com/fallout-4/database/weapons/heavy-guns/junk-jet",
-      "local": "./assets/images/weapons/junk-jet.webp",
+      "source_reference_pages": [
+        "https://www.gamerguides.com/fallout-4/database/weapons/heavy-guns/junk-jet"
+      ],
+      "reuse_status": "reference_only_terms",
+      "source_file": "Fichier:Junk jet fo4.png",
+      "source_category": "Catégorie:Image d'arme de Fallout 4",
+      "source_match_score": 1.0,
       "width": 640,
-      "height": 640,
-      "bytes": 25454,
-      "source_used": "https://www.gamerguides.com/assets/media/crop768/15/68050/junk_jet_icon-277fa495.png"
+      "height": 422,
+      "bytes": 29330,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=Junk_jet_fo4.png&width=960"
     },
     {
       "type": "weapons",
@@ -773,40 +889,52 @@
       "type": "weapons",
       "name": "Missile Launcher",
       "sources": [
+        "https://fallout-wiki.com/thumb.php?f=Lance-missiles_fo4.png&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Lance-missiles_fo4.png",
+      "local": "./assets/images/weapons/missile-launcher.webp",
+      "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/15/68079/missile_launcher_icon-252b8287.png"
       ],
-      "source_page": "https://www.gamerguides.com/fallout-4/database/weapons/heavy-guns/missile-launcher",
-      "local": "./assets/images/weapons/missile-launcher.webp",
+      "source_reference_pages": [
+        "https://www.gamerguides.com/fallout-4/database/weapons/heavy-guns/missile-launcher"
+      ],
+      "reuse_status": "reference_only_terms",
+      "source_file": "Fichier:Lance-missiles fo4.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'arme de Fallout 4",
       "width": 640,
-      "height": 640,
-      "bytes": 10720,
-      "source_used": "https://www.gamerguides.com/assets/media/15/68079/missile_launcher_icon-252b8287.png"
+      "height": 237,
+      "bytes": 12942,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=Lance-missiles_fo4.png&width=960"
     },
     {
       "type": "weapons",
       "name": "Partystarter",
-      "sources": [
+      "sources": [],
+      "source_page": null,
+      "local": null,
+      "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/15/68079/missile_launcher_icon-252b8287.png"
       ],
-      "source_page": "https://www.gamerguides.com/fallout-4/database/weapons/heavy-guns/missile-launcher",
-      "local": "./assets/images/weapons/partystarter.webp",
-      "width": 640,
-      "height": 640,
-      "bytes": 10720,
-      "source_used": "https://www.gamerguides.com/assets/media/15/68079/missile_launcher_icon-252b8287.png"
+      "source_reference_pages": [
+        "https://www.gamerguides.com/fallout-4/database/weapons/heavy-guns/missile-launcher"
+      ],
+      "reuse_status": "reference_only_terms"
     },
     {
       "type": "weapons",
       "name": "Death From Above",
-      "sources": [
+      "sources": [],
+      "source_page": null,
+      "local": null,
+      "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/15/68079/missile_launcher_icon-252b8287.png"
       ],
-      "source_page": "https://www.gamerguides.com/fallout-4/database/weapons/heavy-guns/missile-launcher",
-      "local": "./assets/images/weapons/death-from-above.webp",
-      "width": 640,
-      "height": 640,
-      "bytes": 10720,
-      "source_used": "https://www.gamerguides.com/assets/media/15/68079/missile_launcher_icon-252b8287.png"
+      "source_reference_pages": [
+        "https://www.gamerguides.com/fallout-4/database/weapons/heavy-guns/missile-launcher"
+      ],
+      "reuse_status": "reference_only_terms"
     },
     {
       "type": "weapons",
@@ -851,14 +979,24 @@
       "type": "weapons",
       "name": "Laser Musket",
       "sources": [
+        "https://fallout-wiki.com/images/8/8b/Laser_musket-fo4.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Laser_musket-fo4.png",
+      "local": "./assets/images/weapons/laser-musket.webp",
+      "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/15/73051/laser_musket_icon-11f2a68d.png"
       ],
-      "source_page": "https://www.gamerguides.com/fallout-4/database/weapons/energy/laser-musket",
-      "local": "./assets/images/weapons/laser-musket.webp",
+      "source_reference_pages": [
+        "https://www.gamerguides.com/fallout-4/database/weapons/energy/laser-musket"
+      ],
+      "reuse_status": "reference_only_terms",
+      "source_file": "Fichier:Laser musket-fo4.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'arme de Fallout 4",
       "width": 640,
-      "height": 640,
-      "bytes": 19902,
-      "source_used": "https://www.gamerguides.com/assets/media/15/73051/laser_musket_icon-11f2a68d.png"
+      "height": 169,
+      "bytes": 10852,
+      "source_used": "https://fallout-wiki.com/images/8/8b/Laser_musket-fo4.png"
     },
     {
       "type": "weapons",
@@ -970,14 +1108,24 @@
       "type": "weapons",
       "name": "Gatling Laser",
       "sources": [
+        "https://fallout-wiki.com/thumb.php?f=Gatling_laser_%28Fallout_4%29.png&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Gatling_laser_%28Fallout_4%29.png",
+      "local": "./assets/images/weapons/gatling-laser.webp",
+      "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/crop768/15/73053/aeternus-1bcfa6ea.png"
       ],
-      "source_page": "https://www.gamerguides.com/fallout-4/database/weapons/energy/gatling-laser",
-      "local": "./assets/images/weapons/gatling-laser.webp",
+      "source_reference_pages": [
+        "https://www.gamerguides.com/fallout-4/database/weapons/energy/gatling-laser"
+      ],
+      "reuse_status": "reference_only_terms",
+      "source_file": "Fichier:Gatling laser (Fallout 4).png",
+      "source_match_score": 0.75,
+      "source_category": "Catégorie:Image d'arme de Fallout 4",
       "width": 640,
-      "height": 640,
-      "bytes": 17438,
-      "source_used": "https://www.gamerguides.com/assets/media/crop768/15/73053/aeternus-1bcfa6ea.png"
+      "height": 313,
+      "bytes": 22222,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=Gatling_laser_%28Fallout_4%29.png&width=960"
     },
     {
       "type": "weapons",
@@ -998,15 +1146,16 @@
     {
       "type": "weapons",
       "name": "Aeternus",
-      "sources": [
+      "sources": [],
+      "source_page": null,
+      "local": null,
+      "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/crop768/15/73053/aeternus-1bcfa6ea.png"
       ],
-      "source_page": "https://www.gamerguides.com/fallout-4/database/weapons/energy/gatling-laser",
-      "local": "./assets/images/weapons/aeternus.webp",
-      "width": 640,
-      "height": 640,
-      "bytes": 17438,
-      "source_used": "https://www.gamerguides.com/assets/media/crop768/15/73053/aeternus-1bcfa6ea.png"
+      "source_reference_pages": [
+        "https://www.gamerguides.com/fallout-4/database/weapons/energy/gatling-laser"
+      ],
+      "reuse_status": "reference_only_terms"
     },
     {
       "type": "weapons",
@@ -1060,56 +1209,75 @@
       "type": "weapons",
       "name": "Alien Blaster Pistol",
       "sources": [
+        "https://fallout-wiki.com/thumb.php?f=Fallout4_Alien_blaster_pistol.png&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fallout4_Alien_blaster_pistol.png",
+      "local": "./assets/images/weapons/alien-blaster-pistol.webp",
+      "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/15/46248/hubs_alien_blaster_icon-c10b0801.png"
       ],
-      "source_page": "https://www.gamerguides.com/fallout-4/database/weapons/energy/hubs-alien-blaster",
-      "local": "./assets/images/weapons/alien-blaster-pistol.webp",
+      "source_reference_pages": [
+        "https://www.gamerguides.com/fallout-4/database/weapons/energy/hubs-alien-blaster"
+      ],
+      "reuse_status": "reference_only_terms",
+      "source_file": "Fichier:Fallout4 Alien blaster pistol.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'arme de Fallout 4",
       "width": 640,
-      "height": 640,
-      "bytes": 21176,
-      "source_used": "https://www.gamerguides.com/assets/media/15/46248/hubs_alien_blaster_icon-c10b0801.png"
+      "height": 475,
+      "bytes": 23240,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=Fallout4_Alien_blaster_pistol.png&width=960"
     },
     {
       "type": "weapons",
       "name": "Hub's Alien Blaster",
-      "sources": [
+      "sources": [],
+      "source_page": null,
+      "local": null,
+      "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/15/46248/hubs_alien_blaster_icon-c10b0801.png"
       ],
-      "source_page": "https://www.gamerguides.com/fallout-4/database/weapons/energy/hubs-alien-blaster",
-      "local": "./assets/images/weapons/hub-s-alien-blaster.webp",
-      "width": 640,
-      "height": 640,
-      "bytes": 21176,
-      "source_used": "https://www.gamerguides.com/assets/media/15/46248/hubs_alien_blaster_icon-c10b0801.png"
+      "source_reference_pages": [
+        "https://www.gamerguides.com/fallout-4/database/weapons/energy/hubs-alien-blaster"
+      ],
+      "reuse_status": "reference_only_terms"
     },
     {
       "type": "weapons",
       "name": "Cryolator",
       "sources": [
+        "https://fallout-wiki.com/thumb.php?f=Cryolator_%28Fallout_4%29.png&width=640"
+      ],
+      "source_page": "https://fallout-wiki.com/wiki/Cryolator",
+      "local": "./assets/images/weapons/cryolator.webp",
+      "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/15/68048/cryolator_icon-d1245ec2.png"
       ],
-      "source_page": "https://www.gamerguides.com/fallout-4/database/weapons/heavy-guns/cryolator",
-      "local": "./assets/images/weapons/cryolator.webp",
+      "source_reference_pages": [
+        "https://www.gamerguides.com/fallout-4/database/weapons/heavy-guns/cryolator"
+      ],
+      "reuse_status": "reference_only_terms",
+      "source_file": "Cryolator",
+      "source_category": "MediaWiki page thumbnail",
+      "source_match_score": 1.0,
       "width": 640,
-      "height": 640,
-      "bytes": 25996,
-      "source_used": "https://www.gamerguides.com/assets/media/15/68048/cryolator_icon-d1245ec2.png"
+      "height": 360,
+      "bytes": 22874,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=Cryolator_%28Fallout_4%29.png&width=640"
     },
     {
       "type": "weapons",
       "name": "Thirst Zapper",
-      "sources": [
+      "sources": [],
+      "source_page": null,
+      "local": null,
+      "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/15/44640/thirst_zapper-fe0d8395.png"
       ],
-      "source_page": "https://www.gamerguides.com/fallout-4/database/weapons/pistols/thirst-zapper",
-      "local": "./assets/images/weapons/thirst-zapper.webp",
-      "source_file": "curated direct item artwork",
-      "source_category": "curated item-specific source",
-      "source_match_score": 1.0,
-      "width": 640,
-      "height": 640,
-      "bytes": 17514,
-      "source_used": "https://www.gamerguides.com/assets/media/15/44640/thirst_zapper-fe0d8395.png"
+      "source_reference_pages": [
+        "https://www.gamerguides.com/fallout-4/database/weapons/pistols/thirst-zapper"
+      ],
+      "reuse_status": "reference_only_terms"
     },
     {
       "type": "weapons",
@@ -1131,14 +1299,24 @@
       "type": "weapons",
       "name": "Tesla Rifle",
       "sources": [
+        "https://fallout-wiki.com/images/4/42/Tesla_rifle.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Tesla_rifle.png",
+      "local": "./assets/images/weapons/tesla-rifle.webp",
+      "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/crop768/15/73453/tesla_rifle_icon-2f56327a.png"
       ],
-      "source_page": "https://www.gamerguides.com/fallout-4/database/weapons/energy/tesla-rifle",
-      "local": "./assets/images/weapons/tesla-rifle.webp",
+      "source_reference_pages": [
+        "https://www.gamerguides.com/fallout-4/database/weapons/energy/tesla-rifle"
+      ],
+      "reuse_status": "reference_only_terms",
+      "source_file": "Fichier:Tesla rifle.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'arme de Fallout 4",
       "width": 640,
-      "height": 640,
-      "bytes": 23374,
-      "source_used": "https://www.gamerguides.com/assets/media/crop768/15/73453/tesla_rifle_icon-2f56327a.png"
+      "height": 337,
+      "bytes": 26728,
+      "source_used": "https://fallout-wiki.com/images/4/42/Tesla_rifle.png"
     },
     {
       "type": "weapons",
@@ -1789,14 +1967,24 @@
       "type": "weapons",
       "name": "Grognak's Axe",
       "sources": [
+        "https://fallout-wiki.com/thumb.php?f=Grognaks_axe.png&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Grognaks_axe.png",
+      "local": "./assets/images/weapons/grognak-s-axe.webp",
+      "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/crop768/15/85015/grognaks_axe_icon-d5863ee6.png"
       ],
-      "source_page": "https://www.gamerguides.com/fallout-4/database/weapons/melee/grognaks-axe",
-      "local": "./assets/images/weapons/grognak-s-axe.webp",
+      "source_reference_pages": [
+        "https://www.gamerguides.com/fallout-4/database/weapons/melee/grognaks-axe"
+      ],
+      "reuse_status": "reference_only_terms",
+      "source_file": "Fichier:Grognaks axe.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'arme de Fallout 4",
       "width": 640,
-      "height": 640,
-      "bytes": 8194,
-      "source_used": "https://www.gamerguides.com/assets/media/crop768/15/85015/grognaks_axe_icon-d5863ee6.png"
+      "height": 214,
+      "bytes": 7982,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=Grognaks_axe.png&width=960"
     },
     {
       "type": "weapons",
@@ -1881,47 +2069,44 @@
     {
       "type": "weapons",
       "name": "Reckoning",
-      "sources": [
+      "sources": [],
+      "source_page": null,
+      "local": null,
+      "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/15/85035/ripper_icon-6a832c66.png"
       ],
-      "source_page": "https://www.gamerguides.com/fallout-4/database/weapons/melee/ripper",
-      "local": "./assets/images/weapons/reckoning.webp",
-      "source_file": "curated direct item artwork",
-      "source_category": "curated item-specific source",
-      "source_match_score": 1.0,
-      "width": 640,
-      "height": 640,
-      "bytes": 21132,
-      "source_used": "https://www.gamerguides.com/assets/media/15/85035/ripper_icon-6a832c66.png"
+      "source_reference_pages": [
+        "https://www.gamerguides.com/fallout-4/database/weapons/melee/ripper"
+      ],
+      "reuse_status": "reference_only_terms"
     },
     {
       "type": "weapons",
       "name": "The Harvester",
-      "sources": [
+      "sources": [],
+      "source_page": null,
+      "local": null,
+      "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/15/44644/the_harvester-3c8f7cf4.png"
       ],
-      "source_page": "https://www.gamerguides.com/fallout-4/database/weapons/melee/the-harvester",
-      "local": "./assets/images/weapons/the-harvester.webp",
-      "source_file": "curated direct item artwork",
-      "source_category": "curated item-specific source",
-      "source_match_score": 1.0,
-      "width": 640,
-      "height": 640,
-      "bytes": 21060,
-      "source_used": "https://www.gamerguides.com/assets/media/15/44644/the_harvester-3c8f7cf4.png"
+      "source_reference_pages": [
+        "https://www.gamerguides.com/fallout-4/database/weapons/melee/the-harvester"
+      ],
+      "reuse_status": "reference_only_terms"
     },
     {
       "type": "weapons",
       "name": "Shishkebab",
-      "sources": [
+      "sources": [],
+      "source_page": null,
+      "local": null,
+      "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/15/68053/shishkebab_icon-2fa68e5c.png"
       ],
-      "source_page": "https://www.gamerguides.com/fallout-4/database/weapons/melee/shishkebab",
-      "local": "./assets/images/weapons/shishkebab.webp",
-      "width": 640,
-      "height": 640,
-      "bytes": 13742,
-      "source_used": "https://www.gamerguides.com/assets/media/15/68053/shishkebab_icon-2fa68e5c.png"
+      "source_reference_pages": [
+        "https://www.gamerguides.com/fallout-4/database/weapons/melee/shishkebab"
+      ],
+      "reuse_status": "reference_only_terms"
     },
     {
       "type": "weapons",
@@ -1943,27 +2128,47 @@
       "type": "weapons",
       "name": "Baseball Bat",
       "sources": [
+        "https://fallout-wiki.com/thumb.php?f=Batte_de_baseball_fo4.png&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Batte_de_baseball_fo4.png",
+      "local": "./assets/images/weapons/baseball-bat.webp",
+      "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/15/85016/baseball_bat_icon-85c5bdc6.png"
       ],
-      "source_page": "https://www.gamerguides.com/fallout-4/database/weapons/melee/swatter",
-      "local": "./assets/images/weapons/baseball-bat.webp",
+      "source_reference_pages": [
+        "https://www.gamerguides.com/fallout-4/database/weapons/melee/swatter"
+      ],
+      "reuse_status": "reference_only_terms",
+      "source_file": "Fichier:Batte de baseball fo4.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'arme de Fallout 4",
       "width": 640,
-      "height": 640,
-      "bytes": 6224,
-      "source_used": "https://www.gamerguides.com/assets/media/15/85016/baseball_bat_icon-85c5bdc6.png"
+      "height": 160,
+      "bytes": 8160,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=Batte_de_baseball_fo4.png&width=960"
     },
     {
       "type": "weapons",
       "name": "2076 World Series Baseball Bat",
       "sources": [
+        "https://fallout-wiki.com/thumb.php?f=Batte_de_baseball_fo4.png&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Batte_de_baseball_fo4.png",
+      "local": "./assets/images/weapons/2076-world-series-baseball-bat.webp",
+      "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/15/85016/baseball_bat_icon-85c5bdc6.png"
       ],
-      "source_page": "https://www.gamerguides.com/fallout-4/database/weapons/melee/swatter",
-      "local": "./assets/images/weapons/2076-world-series-baseball-bat.webp",
+      "source_reference_pages": [
+        "https://www.gamerguides.com/fallout-4/database/weapons/melee/swatter"
+      ],
+      "reuse_status": "reference_only_terms",
+      "source_file": "Fichier:Batte de baseball fo4.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'arme de Fallout 4",
       "width": 640,
-      "height": 640,
-      "bytes": 6224,
-      "source_used": "https://www.gamerguides.com/assets/media/15/85016/baseball_bat_icon-85c5bdc6.png"
+      "height": 160,
+      "bytes": 8160,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=Batte_de_baseball_fo4.png&width=960"
     },
     {
       "type": "weapons",
@@ -2001,14 +2206,24 @@
       "type": "weapons",
       "name": "Rockville Slugger",
       "sources": [
+        "https://fallout-wiki.com/thumb.php?f=Rockville_Slugger.png&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Rockville_Slugger.png",
+      "local": "./assets/images/weapons/rockville-slugger.webp",
+      "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/15/85016/baseball_bat_icon-85c5bdc6.png"
       ],
-      "source_page": "https://www.gamerguides.com/fallout-4/database/weapons/melee/swatter",
-      "local": "./assets/images/weapons/rockville-slugger.webp",
+      "source_reference_pages": [
+        "https://www.gamerguides.com/fallout-4/database/weapons/melee/swatter"
+      ],
+      "reuse_status": "reference_only_terms",
+      "source_file": "Fichier:Rockville Slugger.png",
+      "source_match_score": 1.0,
+      "source_category": "Catégorie:Image d'arme de Fallout 4",
       "width": 640,
-      "height": 640,
-      "bytes": 6224,
-      "source_used": "https://www.gamerguides.com/assets/media/15/85016/baseball_bat_icon-85c5bdc6.png"
+      "height": 202,
+      "bytes": 14852,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=Rockville_Slugger.png&width=960"
     },
     {
       "type": "weapons",
@@ -2237,15 +2452,16 @@
     {
       "type": "weapons",
       "name": "Swatter",
-      "sources": [
+      "sources": [],
+      "source_page": null,
+      "local": null,
+      "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/15/85016/baseball_bat_icon-85c5bdc6.png"
       ],
-      "source_page": "https://www.gamerguides.com/fallout-4/database/weapons/melee/swatter",
-      "local": "./assets/images/weapons/swatter.webp",
-      "width": 640,
-      "height": 640,
-      "bytes": 6224,
-      "source_used": "https://www.gamerguides.com/assets/media/15/85016/baseball_bat_icon-85c5bdc6.png"
+      "source_reference_pages": [
+        "https://www.gamerguides.com/fallout-4/database/weapons/melee/swatter"
+      ],
+      "reuse_status": "reference_only_terms"
     },
     {
       "type": "weapons",
@@ -2299,14 +2515,24 @@
       "type": "weapons",
       "name": "Deathclaw Gauntlet",
       "sources": [
+        "https://fallout-wiki.com/thumb.php?f=Deathclaw_gauntlet_%28Fallout_4%29.png&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Deathclaw_gauntlet_%28Fallout_4%29.png",
+      "local": "./assets/images/weapons/deathclaw-gauntlet.webp",
+      "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/crop512/15/68055/deathclaw_gauntlet_icon-3420c895.png"
       ],
-      "source_page": "https://www.gamerguides.com/fallout-4/database/weapons/unarmed/deathclaw-gauntlet",
-      "local": "./assets/images/weapons/deathclaw-gauntlet.webp",
-      "width": 512,
-      "height": 512,
-      "bytes": 10776,
-      "source_used": "https://www.gamerguides.com/assets/media/crop512/15/68055/deathclaw_gauntlet_icon-3420c895.png"
+      "source_reference_pages": [
+        "https://www.gamerguides.com/fallout-4/database/weapons/unarmed/deathclaw-gauntlet"
+      ],
+      "reuse_status": "reference_only_terms",
+      "source_file": "Fichier:Deathclaw gauntlet (Fallout 4).png",
+      "source_match_score": 0.75,
+      "source_category": "Catégorie:Image d'arme de Fallout 4",
+      "width": 640,
+      "height": 260,
+      "bytes": 24382,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=Deathclaw_gauntlet_%28Fallout_4%29.png&width=960"
     },
     {
       "type": "weapons",
@@ -5771,18 +5997,16 @@
     {
       "type": "armor",
       "name": "Acadia's Shield",
-      "sources": [
+      "sources": [],
+      "source_page": null,
+      "local": null,
+      "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/15/85050/acadias_shield_icon-e5ea6762.png"
       ],
-      "source_page": "https://www.gamerguides.com/fallout-4/database/armor/chestpiece/acadias-shield",
-      "local": "./assets/images/armor/acadia-s-shield.webp",
-      "source_file": "curated direct item artwork",
-      "source_category": "curated item-specific source",
-      "source_match_score": 1.0,
-      "width": 640,
-      "height": 640,
-      "bytes": 19382,
-      "source_used": "https://www.gamerguides.com/assets/media/15/85050/acadias_shield_icon-e5ea6762.png"
+      "source_reference_pages": [
+        "https://www.gamerguides.com/fallout-4/database/armor/chestpiece/acadias-shield"
+      ],
+      "reuse_status": "reference_only_terms"
     },
     {
       "type": "armor",
@@ -5983,18 +6207,16 @@
     {
       "type": "ammo",
       "name": "40mm Fragmentation Grenade",
-      "sources": [
+      "sources": [],
+      "source_page": null,
+      "local": null,
+      "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/15/67513/40mm_frag_grenade_icon-5f94e4b0.png"
       ],
-      "source_page": "https://www.gamerguides.com/fallout-4/database/ammo/ammo/40mm-frag-grenade",
-      "local": "./assets/images/ammo/40mm-fragmentation-grenade.webp",
-      "source_file": "curated direct item artwork",
-      "source_category": "curated item-specific source",
-      "source_match_score": 1.0,
-      "width": 640,
-      "height": 640,
-      "bytes": 10924,
-      "source_used": "https://www.gamerguides.com/assets/media/15/67513/40mm_frag_grenade_icon-5f94e4b0.png"
+      "source_reference_pages": [
+        "https://www.gamerguides.com/fallout-4/database/ammo/ammo/40mm-frag-grenade"
+      ],
+      "reuse_status": "reference_only_terms"
     },
     {
       "type": "ammo",
@@ -6013,161 +6235,269 @@
       "type": "ammo",
       "name": ".38 Round",
       "sources": [
+        "https://fallout-wiki.com/images/f/f5/Fo4_Cartouche_38.png"
+      ],
+      "source_page": "https://fallout-wiki.com/wiki/Cartouche_.38_(Fallout_4)",
+      "local": "./assets/images/ammo/38-round.webp",
+      "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/15/67370/38_round_icon-6b20ef9c.png"
       ],
-      "source_page": "https://www.gamerguides.com/fallout-4/database/ammo/ammo/38-round",
-      "local": "./assets/images/ammo/38-round.webp",
-      "width": 640,
-      "height": 640,
-      "bytes": 18254,
-      "source_used": "https://www.gamerguides.com/assets/media/15/67370/38_round_icon-6b20ef9c.png"
+      "source_reference_pages": [
+        "https://www.gamerguides.com/fallout-4/database/ammo/ammo/38-round"
+      ],
+      "reuse_status": "reference_only_terms",
+      "source_file": "Cartouche .38 (Fallout 4)",
+      "source_category": "MediaWiki page thumbnail",
+      "source_match_score": 1.0,
+      "width": 409,
+      "height": 312,
+      "bytes": 11986,
+      "source_used": "https://fallout-wiki.com/images/f/f5/Fo4_Cartouche_38.png"
     },
     {
       "type": "ammo",
       "name": ".44 Round",
       "sources": [
+        "https://fallout-wiki.com/images/3/30/Fo4_Cartouche_44.png"
+      ],
+      "source_page": "https://fallout-wiki.com/wiki/Cartouche_.44_(Fallout_4)",
+      "local": "./assets/images/ammo/44-round.webp",
+      "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/15/67372/44_round_icon-ebd4bace.png"
       ],
-      "source_page": "https://www.gamerguides.com/fallout-4/database/ammo/ammo/44-round",
-      "local": "./assets/images/ammo/44-round.webp",
-      "width": 640,
-      "height": 640,
-      "bytes": 19254,
-      "source_used": "https://www.gamerguides.com/assets/media/15/67372/44_round_icon-ebd4bace.png"
+      "source_reference_pages": [
+        "https://www.gamerguides.com/fallout-4/database/ammo/ammo/44-round"
+      ],
+      "reuse_status": "reference_only_terms",
+      "source_file": "Cartouche .44 (Fallout 4)",
+      "source_category": "MediaWiki page thumbnail",
+      "source_match_score": 1.0,
+      "width": 397,
+      "height": 284,
+      "bytes": 11296,
+      "source_used": "https://fallout-wiki.com/images/3/30/Fo4_Cartouche_44.png"
     },
     {
       "type": "ammo",
       "name": ".45 Round",
       "sources": [
+        "https://fallout-wiki.com/images/3/3c/Fo4_Cartouche_45.png"
+      ],
+      "source_page": "https://fallout-wiki.com/wiki/Cartouche_.45_(Fallout_4)",
+      "local": "./assets/images/ammo/45-round.webp",
+      "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/crop512/15/68054/45_round_icon-b9e3374a.png"
       ],
-      "source_page": "https://www.gamerguides.com/fallout-4/database/ammo/ammo/45-round",
-      "local": "./assets/images/ammo/45-round.webp",
-      "width": 512,
-      "height": 512,
-      "bytes": 8702,
-      "source_used": "https://www.gamerguides.com/assets/media/crop512/15/68054/45_round_icon-b9e3374a.png"
+      "source_reference_pages": [
+        "https://www.gamerguides.com/fallout-4/database/ammo/ammo/45-round"
+      ],
+      "reuse_status": "reference_only_terms",
+      "source_file": "Cartouche .45 (Fallout 4)",
+      "source_category": "MediaWiki page thumbnail",
+      "source_match_score": 1.0,
+      "width": 369,
+      "height": 255,
+      "bytes": 8570,
+      "source_used": "https://fallout-wiki.com/images/3/3c/Fo4_Cartouche_45.png"
     },
     {
       "type": "ammo",
       "name": ".45-70",
-      "sources": [
+      "sources": [],
+      "source_page": null,
+      "local": null,
+      "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/15/67373/45_70_caliber_icon-d4e94e82.png"
       ],
-      "source_page": "https://www.gamerguides.com/fallout-4/database/ammo/ammo/45-70-caliber",
-      "local": "./assets/images/ammo/45-70.webp",
-      "width": 640,
-      "height": 640,
-      "bytes": 22534,
-      "source_used": "https://www.gamerguides.com/assets/media/15/67373/45_70_caliber_icon-d4e94e82.png"
+      "source_reference_pages": [
+        "https://www.gamerguides.com/fallout-4/database/ammo/ammo/45-70-caliber"
+      ],
+      "reuse_status": "reference_only_terms"
     },
     {
       "type": "ammo",
       "name": ".50 Caliber",
       "sources": [
+        "https://fallout-wiki.com/thumb.php?f=Fo4_Calibre_50.png&width=640"
+      ],
+      "source_page": "https://fallout-wiki.com/wiki/Calibre_.50_(Fallout_4)",
+      "local": "./assets/images/ammo/50-caliber.webp",
+      "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/15/67374/50_caliber_icon-f0bcd3a2.png"
       ],
-      "source_page": "https://www.gamerguides.com/fallout-4/database/ammo/ammo/50-caliber",
-      "local": "./assets/images/ammo/50-caliber.webp",
+      "source_reference_pages": [
+        "https://www.gamerguides.com/fallout-4/database/ammo/ammo/50-caliber"
+      ],
+      "reuse_status": "reference_only_terms",
+      "source_file": "Calibre .50 (Fallout 4)",
+      "source_category": "MediaWiki page thumbnail",
+      "source_match_score": 1.0,
       "width": 640,
-      "height": 640,
-      "bytes": 20580,
-      "source_used": "https://www.gamerguides.com/assets/media/15/67374/50_caliber_icon-f0bcd3a2.png"
+      "height": 400,
+      "bytes": 24756,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=Fo4_Calibre_50.png&width=640"
     },
     {
       "type": "ammo",
       "name": "5mm",
       "sources": [
-        "https://www.gamerguides.com/assets/media/15/67378/5mm_round_icon-7ac2559a.png",
-        "https://images.fallout.wiki/7/74/Fo4_5mm_round.png"
+        "https://images.fallout.wiki/7/74/Fo4_5mm_round.png",
+        "https://fallout-wiki.com/images/9/93/Fo4_Cartouche_5mm.png"
       ],
-      "source_page": "https://www.gamerguides.com/fallout-4/database/ammo/ammo/5mm-round",
+      "source_page": "https://fallout-wiki.com/wiki/Cartouche_5_mm_(Fallout_4)",
       "local": "./assets/images/ammo/5mm.webp",
-      "source_file": "curated direct item artwork",
-      "source_category": "curated item-specific source",
+      "source_reference_urls": [
+        "https://www.gamerguides.com/assets/media/15/67378/5mm_round_icon-7ac2559a.png"
+      ],
+      "source_reference_pages": [
+        "https://www.gamerguides.com/fallout-4/database/ammo/ammo/5mm-round"
+      ],
+      "reuse_status": "reference_only_terms",
+      "source_file": "Cartouche 5 mm (Fallout 4)",
+      "source_category": "MediaWiki page thumbnail",
       "source_match_score": 1.0,
-      "width": 640,
-      "height": 640,
-      "bytes": 17796,
-      "source_used": "https://www.gamerguides.com/assets/media/15/67378/5mm_round_icon-7ac2559a.png"
+      "width": 473,
+      "height": 331,
+      "bytes": 15256,
+      "source_used": "https://fallout-wiki.com/images/9/93/Fo4_Cartouche_5mm.png"
     },
     {
       "type": "ammo",
       "name": "5.56mm",
       "sources": [
+        "https://fallout-wiki.com/images/7/7d/Fo4_Cartouche_5.56mm.png"
+      ],
+      "source_page": "https://fallout-wiki.com/wiki/Cartouche_5.56_mm_(Fallout_4)",
+      "local": "./assets/images/ammo/5-56mm.webp",
+      "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/15/67377/556_round_icon-64863dec.png"
       ],
-      "source_page": "https://www.gamerguides.com/fallout-4/database/ammo/ammo/5-56-round",
-      "local": "./assets/images/ammo/5-56mm.webp",
-      "width": 640,
-      "height": 640,
-      "bytes": 18858,
-      "source_used": "https://www.gamerguides.com/assets/media/15/67377/556_round_icon-64863dec.png"
+      "source_reference_pages": [
+        "https://www.gamerguides.com/fallout-4/database/ammo/ammo/5-56-round"
+      ],
+      "reuse_status": "reference_only_terms",
+      "source_file": "Cartouche 5.56 mm (Fallout 4)",
+      "source_category": "MediaWiki page thumbnail",
+      "source_match_score": 1.0,
+      "width": 639,
+      "height": 401,
+      "bytes": 19926,
+      "source_used": "https://fallout-wiki.com/images/7/7d/Fo4_Cartouche_5.56mm.png"
     },
     {
       "type": "ammo",
       "name": "7.62mm",
       "sources": [
+        "https://fallout-wiki.com/thumb.php?f=Fo4NW_7.62mm_round.png&width=640"
+      ],
+      "source_page": "https://fallout-wiki.com/wiki/Cartouche_7.62_(Fallout_4)",
+      "local": "./assets/images/ammo/7-62mm.webp",
+      "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/15/67379/762_round_icon-b65ddc75.png"
       ],
-      "source_page": "https://www.gamerguides.com/fallout-4/database/ammo/ammo/7-62-round",
-      "local": "./assets/images/ammo/7-62mm.webp",
+      "source_reference_pages": [
+        "https://www.gamerguides.com/fallout-4/database/ammo/ammo/7-62-round"
+      ],
+      "reuse_status": "reference_only_terms",
+      "source_file": "Cartouche 7.62 (Fallout 4)",
+      "source_category": "MediaWiki page thumbnail",
+      "source_match_score": 1.0,
       "width": 640,
-      "height": 640,
-      "bytes": 18562,
-      "source_used": "https://www.gamerguides.com/assets/media/15/67379/762_round_icon-b65ddc75.png"
+      "height": 404,
+      "bytes": 20576,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=Fo4NW_7.62mm_round.png&width=640"
     },
     {
       "type": "ammo",
       "name": "10mm",
       "sources": [
+        "https://fallout-wiki.com/thumb.php?f=Fo4_Cartouche_10mm.png&width=640"
+      ],
+      "source_page": "https://fallout-wiki.com/wiki/Cartouche_10_mm_(Fallout_4)",
+      "local": "./assets/images/ammo/10mm.webp",
+      "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/15/67375/10mm_round_icon-94ba9f02.png"
       ],
-      "source_page": "https://www.gamerguides.com/fallout-4/database/ammo/ammo/10mm-round",
-      "local": "./assets/images/ammo/10mm.webp",
+      "source_reference_pages": [
+        "https://www.gamerguides.com/fallout-4/database/ammo/ammo/10mm-round"
+      ],
+      "reuse_status": "reference_only_terms",
+      "source_file": "Cartouche 10 mm (Fallout 4)",
+      "source_category": "MediaWiki page thumbnail",
+      "source_match_score": 1.0,
       "width": 640,
-      "height": 640,
-      "bytes": 19364,
-      "source_used": "https://www.gamerguides.com/assets/media/15/67375/10mm_round_icon-94ba9f02.png"
+      "height": 440,
+      "bytes": 23808,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=Fo4_Cartouche_10mm.png&width=640"
     },
     {
       "type": "ammo",
       "name": "Shotgun Shell",
       "sources": [
+        "https://fallout-wiki.com/images/3/34/Fo4_Calibre_12.png"
+      ],
+      "source_page": "https://fallout-wiki.com/wiki/Calibre_12_(Fallout_4)",
+      "local": "./assets/images/ammo/shotgun-shell.webp",
+      "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/15/67393/shotgun_shell_icon-acf6f06f.png"
       ],
-      "source_page": "https://www.gamerguides.com/fallout-4/database/ammo/ammo/shotgun-shell",
-      "local": "./assets/images/ammo/shotgun-shell.webp",
-      "width": 640,
-      "height": 640,
-      "bytes": 25758,
-      "source_used": "https://www.gamerguides.com/assets/media/15/67393/shotgun_shell_icon-acf6f06f.png"
+      "source_reference_pages": [
+        "https://www.gamerguides.com/fallout-4/database/ammo/ammo/shotgun-shell"
+      ],
+      "reuse_status": "reference_only_terms",
+      "source_file": "Calibre 12 (Fallout 4)",
+      "source_category": "MediaWiki page thumbnail",
+      "source_match_score": 1.0,
+      "width": 510,
+      "height": 482,
+      "bytes": 19582,
+      "source_used": "https://fallout-wiki.com/images/3/34/Fo4_Calibre_12.png"
     },
     {
       "type": "ammo",
       "name": "2mm EC",
       "sources": [
+        "https://fallout-wiki.com/images/5/5e/Fo4_CE_2mm.png"
+      ],
+      "source_page": "https://fallout-wiki.com/wiki/CE_2_mm_(Fallout_4)",
+      "local": "./assets/images/ammo/2mm-ec.webp",
+      "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/15/67376/2mm_electromagnetic_cartridge_icon-fdd82a2e.png"
       ],
-      "source_page": "https://www.gamerguides.com/fallout-4/database/ammo/ammo/2mm-electromagnetic-cartridge",
-      "local": "./assets/images/ammo/2mm-ec.webp",
-      "width": 640,
-      "height": 640,
-      "bytes": 21104,
-      "source_used": "https://www.gamerguides.com/assets/media/15/67376/2mm_electromagnetic_cartridge_icon-fdd82a2e.png"
+      "source_reference_pages": [
+        "https://www.gamerguides.com/fallout-4/database/ammo/ammo/2mm-electromagnetic-cartridge"
+      ],
+      "reuse_status": "reference_only_terms",
+      "source_file": "CE 2 mm (Fallout 4)",
+      "source_category": "MediaWiki page thumbnail",
+      "source_match_score": 1.0,
+      "width": 510,
+      "height": 482,
+      "bytes": 17140,
+      "source_used": "https://fallout-wiki.com/images/5/5e/Fo4_CE_2mm.png"
     },
     {
       "type": "ammo",
       "name": "Mini Nuke",
       "sources": [
+        "https://fallout-wiki.com/thumb.php?f=Fo4_Mini_bombe.png&width=640"
+      ],
+      "source_page": "https://fallout-wiki.com/wiki/Mini-bombe_(Fallout_4)",
+      "local": "./assets/images/ammo/mini-nuke.webp",
+      "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/crop768/15/65652/mini_nuke_icon-c28d6b06.png"
       ],
-      "source_page": "https://www.gamerguides.com/fallout-4/database/ammo/ammo/mini-nuke",
-      "local": "./assets/images/ammo/mini-nuke.webp",
+      "source_reference_pages": [
+        "https://www.gamerguides.com/fallout-4/database/ammo/ammo/mini-nuke"
+      ],
+      "reuse_status": "reference_only_terms",
+      "source_file": "Mini-bombe (Fallout 4)",
+      "source_category": "MediaWiki page thumbnail",
+      "source_match_score": 1.0,
       "width": 640,
-      "height": 640,
-      "bytes": 14926,
-      "source_used": "https://www.gamerguides.com/assets/media/crop768/15/65652/mini_nuke_icon-c28d6b06.png"
+      "height": 362,
+      "bytes": 16948,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=Fo4_Mini_bombe.png&width=640"
     },
     {
       "type": "ammo",
@@ -6199,91 +6529,154 @@
       "type": "ammo",
       "name": "Plasma Cartridge",
       "sources": [
+        "https://fallout-wiki.com/images/9/9b/Fo4_Cartouche_plasma.png"
+      ],
+      "source_page": "https://fallout-wiki.com/wiki/Cartouche_au_plasma_(Fallout_4)",
+      "local": "./assets/images/ammo/plasma-cartridge.webp",
+      "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/15/67390/plasma_cartridge_icon-852ca7b6.png"
       ],
-      "source_page": "https://www.gamerguides.com/fallout-4/database/ammo/ammo/plasma-cartridge",
-      "local": "./assets/images/ammo/plasma-cartridge.webp",
-      "width": 640,
-      "height": 640,
-      "bytes": 21702,
-      "source_used": "https://www.gamerguides.com/assets/media/15/67390/plasma_cartridge_icon-852ca7b6.png"
+      "source_reference_pages": [
+        "https://www.gamerguides.com/fallout-4/database/ammo/ammo/plasma-cartridge"
+      ],
+      "reuse_status": "reference_only_terms",
+      "source_file": "Cartouche au plasma (Fallout 4)",
+      "source_category": "MediaWiki page thumbnail",
+      "source_match_score": 1.0,
+      "width": 637,
+      "height": 505,
+      "bytes": 22362,
+      "source_used": "https://fallout-wiki.com/images/9/9b/Fo4_Cartouche_plasma.png"
     },
     {
       "type": "ammo",
       "name": "Fusion Cell",
       "sources": [
+        "https://fallout-wiki.com/images/8/83/Fo4_Cellule_%C3%A0_fusion.png"
+      ],
+      "source_page": "https://fallout-wiki.com/wiki/Cellule_%C3%A0_fusion_(Fallout_4)",
+      "local": "./assets/images/ammo/fusion-cell.webp",
+      "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/15/67386/fusion_cell_icon-c5bd4ad4.png"
       ],
-      "source_page": "https://www.gamerguides.com/fallout-4/database/ammo/ammo/fusion-cell",
-      "local": "./assets/images/ammo/fusion-cell.webp",
-      "width": 640,
-      "height": 640,
-      "bytes": 19996,
-      "source_used": "https://www.gamerguides.com/assets/media/15/67386/fusion_cell_icon-c5bd4ad4.png"
+      "source_reference_pages": [
+        "https://www.gamerguides.com/fallout-4/database/ammo/ammo/fusion-cell"
+      ],
+      "reuse_status": "reference_only_terms",
+      "source_file": "Cellule à fusion (Fallout 4)",
+      "source_category": "MediaWiki page thumbnail",
+      "source_match_score": 1.0,
+      "width": 510,
+      "height": 582,
+      "bytes": 16504,
+      "source_used": "https://fallout-wiki.com/images/8/83/Fo4_Cellule_%C3%A0_fusion.png"
     },
     {
       "type": "ammo",
       "name": "Gamma Round",
       "sources": [
-        "https://www.gamerguides.com/assets/media/15/67387/gamma_round_icon-66035ec2.png",
         "https://fallout-wiki.com/images/5/5d/Gamma_round.png",
-        "https://images.fallout.wiki/1/13/Gamma_round.png"
+        "https://images.fallout.wiki/1/13/Gamma_round.png",
+        "https://fallout-wiki.com/images/3/35/FO76_Cartouche_Gamma.png"
       ],
-      "source_page": "https://www.gamerguides.com/fallout-4/database/ammo/ammo/gamma-round",
-      "local": "./assets/images/ammo/gamma-round.webp",
-      "source_file": "curated direct item artwork",
-      "source_category": "curated item-specific source",
+      "source_page": "https://fallout-wiki.com/wiki/Cartouche_Gamma_(Fallout_4)",
+      "local": null,
+      "source_reference_urls": [
+        "https://www.gamerguides.com/assets/media/15/67387/gamma_round_icon-66035ec2.png"
+      ],
+      "source_reference_pages": [
+        "https://www.gamerguides.com/fallout-4/database/ammo/ammo/gamma-round"
+      ],
+      "reuse_status": "reference_only_terms",
+      "source_file": "Cartouche Gamma (Fallout 4)",
+      "source_category": "MediaWiki page thumbnail",
       "source_match_score": 1.0,
-      "width": 640,
-      "height": 640,
-      "bytes": 22690,
-      "source_used": "https://www.gamerguides.com/assets/media/15/67387/gamma_round_icon-66035ec2.png"
+      "download_error": "HTTPError: 403 Client Error: Forbidden for url: https://images.fallout.wiki/1/13/Gamma_round.png"
     },
     {
       "type": "ammo",
       "name": "Alien Blaster Round",
-      "sources": [],
-      "source_page": "https://falloutcheats.com/items/ammunition",
-      "local": null
+      "sources": [
+        "https://fallout-wiki.com/thumb.php?f=Fo4_Munition_de_laser_alien.png&width=640"
+      ],
+      "source_page": "https://fallout-wiki.com/wiki/Munition_de_laser_alien_(Fallout_4)",
+      "local": "./assets/images/ammo/alien-blaster-round.webp",
+      "source_file": "Munition de laser alien (Fallout 4)",
+      "source_category": "MediaWiki page thumbnail",
+      "source_match_score": 1.0,
+      "width": 640,
+      "height": 640,
+      "bytes": 9418,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=Fo4_Munition_de_laser_alien.png&width=640"
     },
     {
       "type": "ammo",
       "name": "Cryo Cell",
       "sources": [
+        "https://fallout-wiki.com/images/0/0d/Fo4_Cellule_cryog%C3%A9nique.png"
+      ],
+      "source_page": "https://fallout-wiki.com/wiki/Cellule_cryog%C3%A9nique",
+      "local": "./assets/images/ammo/cryo-cell.webp",
+      "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/15/67383/cryo_cell_icon-cc62b0bf.png"
       ],
-      "source_page": "https://www.gamerguides.com/fallout-4/database/ammo/ammo/cryo-cell",
-      "local": "./assets/images/ammo/cryo-cell.webp",
-      "width": 640,
-      "height": 640,
-      "bytes": 20790,
-      "source_used": "https://www.gamerguides.com/assets/media/15/67383/cryo_cell_icon-cc62b0bf.png"
+      "source_reference_pages": [
+        "https://www.gamerguides.com/fallout-4/database/ammo/ammo/cryo-cell"
+      ],
+      "reuse_status": "reference_only_terms",
+      "source_file": "Cellule cryogénique",
+      "source_category": "MediaWiki page thumbnail",
+      "source_match_score": 1.0,
+      "width": 485,
+      "height": 485,
+      "bytes": 20982,
+      "source_used": "https://fallout-wiki.com/images/0/0d/Fo4_Cellule_cryog%C3%A9nique.png"
     },
     {
       "type": "ammo",
       "name": "Flamer Fuel",
       "sources": [
+        "https://fallout-wiki.com/images/e/e9/Fo4_carburant.png"
+      ],
+      "source_page": "https://fallout-wiki.com/wiki/Carburant_de_lance-flammes_(Fallout_4)",
+      "local": "./assets/images/ammo/flamer-fuel.webp",
+      "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/crop768/15/67384/flamer_fuel_icon-bbedfe6f.png"
       ],
-      "source_page": "https://www.gamerguides.com/fallout-4/database/ammo/ammo/flamer-fuel",
-      "local": "./assets/images/ammo/flamer-fuel.webp",
-      "width": 640,
-      "height": 640,
-      "bytes": 20784,
-      "source_used": "https://www.gamerguides.com/assets/media/crop768/15/67384/flamer_fuel_icon-bbedfe6f.png"
+      "source_reference_pages": [
+        "https://www.gamerguides.com/fallout-4/database/ammo/ammo/flamer-fuel"
+      ],
+      "reuse_status": "reference_only_terms",
+      "source_file": "Carburant de lance-flammes (Fallout 4)",
+      "source_category": "MediaWiki page thumbnail",
+      "source_match_score": 1.0,
+      "width": 356,
+      "height": 561,
+      "bytes": 22904,
+      "source_used": "https://fallout-wiki.com/images/e/e9/Fo4_carburant.png"
     },
     {
       "type": "ammo",
       "name": "Flare",
       "sources": [
+        "https://fallout-wiki.com/images/4/4b/Fo4_Fus%C3%A9e_%C3%A9clairante.png"
+      ],
+      "source_page": "https://fallout-wiki.com/wiki/Fus%C3%A9e_%C3%A9clairante_(Fallout_4)",
+      "local": "./assets/images/ammo/flare.webp",
+      "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/15/67385/flare_icon-60b8a522.png"
       ],
-      "source_page": "https://www.gamerguides.com/fallout-4/database/ammo/ammo/flare",
-      "local": "./assets/images/ammo/flare.webp",
-      "width": 640,
-      "height": 640,
-      "bytes": 17504,
-      "source_used": "https://www.gamerguides.com/assets/media/15/67385/flare_icon-60b8a522.png"
+      "source_reference_pages": [
+        "https://www.gamerguides.com/fallout-4/database/ammo/ammo/flare"
+      ],
+      "reuse_status": "reference_only_terms",
+      "source_file": "Fusée éclairante (Fallout 4)",
+      "source_category": "MediaWiki page thumbnail",
+      "source_match_score": 1.0,
+      "width": 482,
+      "height": 482,
+      "bytes": 10044,
+      "source_used": "https://fallout-wiki.com/images/4/4b/Fo4_Fus%C3%A9e_%C3%A9clairante.png"
     },
     {
       "type": "ammo",
@@ -6303,56 +6696,75 @@
       "type": "ammo",
       "name": "Railway Spike",
       "sources": [
+        "https://fallout-wiki.com/thumb.php?f=Fo4_Clou_de_rail.png&width=640"
+      ],
+      "source_page": "https://fallout-wiki.com/wiki/Clou_de_rail_(Fallout_4)",
+      "local": "./assets/images/ammo/railway-spike.webp",
+      "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/15/67391/railway_spike_icon-998ebb56.png"
       ],
-      "source_page": "https://www.gamerguides.com/fallout-4/database/ammo/ammo/railway-spike",
-      "local": "./assets/images/ammo/railway-spike.webp",
+      "source_reference_pages": [
+        "https://www.gamerguides.com/fallout-4/database/ammo/ammo/railway-spike"
+      ],
+      "reuse_status": "reference_only_terms",
+      "source_file": "Clou de rail (Fallout 4)",
+      "source_category": "MediaWiki page thumbnail",
+      "source_match_score": 1.0,
       "width": 640,
-      "height": 640,
-      "bytes": 13314,
-      "source_used": "https://www.gamerguides.com/assets/media/15/67391/railway_spike_icon-998ebb56.png"
+      "height": 349,
+      "bytes": 14394,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=Fo4_Clou_de_rail.png&width=640"
     },
     {
       "type": "ammo",
       "name": "Harpoon",
-      "sources": [
+      "sources": [],
+      "source_page": null,
+      "local": null,
+      "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/15/65650/harpoon_icon-c1974e04.png"
       ],
-      "source_page": "https://www.gamerguides.com/fallout-4/database/ammo/ammo/harpoon",
-      "local": "./assets/images/ammo/harpoon.webp",
-      "width": 640,
-      "height": 640,
-      "bytes": 4052,
-      "source_used": "https://www.gamerguides.com/assets/media/15/65650/harpoon_icon-c1974e04.png"
+      "source_reference_pages": [
+        "https://www.gamerguides.com/fallout-4/database/ammo/ammo/harpoon"
+      ],
+      "reuse_status": "reference_only_terms"
     },
     {
       "type": "ammo",
       "name": "Modified Bowling Ball",
-      "sources": [
+      "sources": [],
+      "source_page": null,
+      "local": null,
+      "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/15/65656/modified_bowling_ball_icon-900a44c6.png"
       ],
-      "source_page": "https://www.gamerguides.com/fallout-4/database/ammo/ammo/modified-bowling-ball",
-      "local": "./assets/images/ammo/modified-bowling-ball.webp",
-      "source_file": "curated direct item artwork",
-      "source_category": "curated item-specific source",
-      "source_match_score": 1.0,
-      "width": 640,
-      "height": 640,
-      "bytes": 19114,
-      "source_used": "https://www.gamerguides.com/assets/media/15/65656/modified_bowling_ball_icon-900a44c6.png"
+      "source_reference_pages": [
+        "https://www.gamerguides.com/fallout-4/database/ammo/ammo/modified-bowling-ball"
+      ],
+      "reuse_status": "reference_only_terms"
     },
     {
       "type": "ammo",
       "name": "Fusion Core",
       "sources": [
+        "https://fallout-wiki.com/thumb.php?f=Fo4_R%C3%A9acteur_%C3%A0_fusion.png&width=640"
+      ],
+      "source_page": "https://fallout-wiki.com/wiki/R%C3%A9acteur_%C3%A0_fusion_(Fallout_4)",
+      "local": "./assets/images/ammo/fusion-core.webp",
+      "source_reference_urls": [
         "https://www.gamerguides.com/assets/media/crop512/15/65654/fusion_core_icon-e8219e5c.png"
       ],
-      "source_page": "https://www.gamerguides.com/fallout-4/database/ammo/ammo/fusion-core",
-      "local": "./assets/images/ammo/fusion-core.webp",
-      "width": 512,
-      "height": 512,
-      "bytes": 8782,
-      "source_used": "https://www.gamerguides.com/assets/media/crop512/15/65654/fusion_core_icon-e8219e5c.png"
+      "source_reference_pages": [
+        "https://www.gamerguides.com/fallout-4/database/ammo/ammo/fusion-core"
+      ],
+      "reuse_status": "reference_only_terms",
+      "source_file": "Réacteur à fusion (Fallout 4)",
+      "source_category": "MediaWiki page thumbnail",
+      "source_match_score": 1.0,
+      "width": 640,
+      "height": 298,
+      "bytes": 12586,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=Fo4_R%C3%A9acteur_%C3%A0_fusion.png&width=640"
     },
     {
       "type": "ammo",
