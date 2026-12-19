@@ -14,7 +14,7 @@ permissions:
 
 concurrency:
   group: fallout4-image-import
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
   import:
@@ -56,5 +56,7 @@ jobs:
             echo "No artwork changes to commit."
           else
             git commit -m "Import Fallout 4 images as optimized WebP"
+            git fetch origin main
+            git rebase origin/main
             git push origin HEAD:main
           fi
