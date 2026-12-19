@@ -41,6 +41,9 @@ def import_one(row: dict) -> tuple[dict, str]:
         row["source_reference_urls"] = sorted(set((row.get("source_reference_urls") or []) + prohibited))
         sources = [url for url in sources if "gamerguides.com" not in url.lower()]
         row["sources"] = sources
+        old_local = row.get("local")
+        if old_local and old_local.startswith("./assets/images/"):
+            (ROOT / old_local[2:]).unlink(missing_ok=True)
         row["local"] = None
         row["reuse_status"] = "reference_only_terms"
     if not sources:

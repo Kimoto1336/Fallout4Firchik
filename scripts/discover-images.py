@@ -607,8 +607,45 @@ def aliases_for_row(row: dict) -> list[str]:
         aliases.insert(0,"fo4 assault marine armor")
     return aliases
 
+
+def separate_restricted_sources(rows: list[dict]) -> int:
+    """Move Gamer Guides URLs to attribution-only fields; never mirror those assets."""
+    changed = 0
+    for row in rows:
+        old_sources = list(row.get("sources") or [])
+        used = row.get("source_used")
+        blocked = [url for url in old_sources if "gamerguides.com" in url.lower()]
+        if used and "gamerguides.com" in used.lower():
+            blocked.append(used)
+        if not blocked:
+            continue
+
+        row["source_reference_urls"] = sorted(set((row.get("source_reference_urls") or []) + blocked))
+        old_page = row.get("source_page")
+        if old_page and "gamerguides.com" in old_page.lower():
+            row["source_reference_pages"] = sorted(set((row.get("source_reference_pages") or []) + [old_page]))
+            row["source_page"] = None
+
+        row["sources"] = [url for url in old_sources if "gamerguides.com" not in url.lower()]
+        old_local = row.get("local")
+        if old_local and old_local.startswith("./assets/images/"):
+            try:
+                (ROOT / old_local[2:]).unlink(missing_ok=True)
+            except OSError as error:
+                print(f"RESTRICTED_ASSET_REMOVE_WARNING {old_local}: {error}", flush=True)
+        row["local"] = None
+        for key in ("width", "height", "bytes", "source_used", "source_file", "source_match_score", "source_category", "download_error"):
+            row.pop(key, None)
+        row["reuse_status"] = "reference_only_terms"
+        changed += 1
+
+    if changed:
+        print(f"RESTRICTED_SOURCES_MOVED_TO_REFERENCES count={changed}", flush=True)
+    return changed
+
 def main() -> int:
     data=json.loads(MANIFEST.read_text(encoding="utf-8"))
+    separate_restricted_sources(data.get("assets", []))
     candidates={}
     for kind,category in CATEGORIES.items():
         try:

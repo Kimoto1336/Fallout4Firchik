@@ -89,8 +89,10 @@
       for (const asset of manifest.assets || []) {
         const name = asset.name || 'Предмет каталога';
         remember(pages, asset.source_page, name);
+        for (const referencePage of asset.source_reference_pages || []) remember(pages, referencePage, name);
         if (asset.source_used) remember(files, asset.source_used, name);
         else for (const source of asset.sources || []) remember(files, source, name);
+        for (const referenceUrl of asset.source_reference_urls || []) remember(files, referenceUrl, name);
       }
 
       const groupedPages = new Map();
