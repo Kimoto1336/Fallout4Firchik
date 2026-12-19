@@ -405,7 +405,7 @@ function render() {
 }
 
 async function getWikiImage(searchName, type = 'weapons') {
-  const normalized = String(searchName || '').replace(/\\s+Fallout 4$/i, '').trim();
+  const normalized = String(searchName || '').replace(/\s+Fallout 4$/i, '').trim();
   const cacheKey = `${type}:${normalized}`;
   if (state.imageCache.has(cacheKey)) return state.imageCache.get(cacheKey);
   const result = typeof window.F4_GET_STATIC_IMAGE === 'function'
