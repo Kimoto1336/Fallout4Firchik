@@ -268,7 +268,7 @@ def main() -> int:
     counts={"matched":0,"no-match":0,"existing":0}
     for row in data.get("assets",[]):
         kind=row.get("type")
-        if kind not in candidates or row.get("local") or row.get("sources"):
+        if kind not in candidates or row.get("local"):
             counts["existing"]+=1
             continue
         files=candidates[kind]
