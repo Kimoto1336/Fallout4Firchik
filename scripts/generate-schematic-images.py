@@ -169,7 +169,7 @@ def main():
         row.pop("download_error",None)
         generated+=1
     data["description"]="One row per Fallout 4 catalog record. Includes source WebP artwork and original schematic SVG illustrations for records without reusable exact artwork."
-    MANIFEST.write_text(json.dumps(data,ensure_ascii=False,indent=2)),encoding="utf-8")
+    MANIFEST.write_text(json.dumps(data,ensure_ascii=False,indent=2), encoding="utf-8")
     total=sum(1 for row in rows if row.get("local"))
     print(f"ORIGINAL_SVG_GENERATED={generated}; LOCAL_ARTWORK={total}/{len(rows)}")
     if total != len(rows): raise SystemExit("Some catalog records still lack local artwork")
