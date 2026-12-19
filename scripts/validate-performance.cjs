@@ -9,6 +9,8 @@ const refinements = read('assets/js/translation-refinements.js');
 const quality = read('assets/js/quality-fixes.js');
 const footer = read('assets/js/source-footer.js');
 const html = read('index.html');
+const scale = read('assets/js/ui-scale.js');
+const readability = read('assets/css/readability.css');
 assert.ok(app.includes('window.F4_DB_READY = window.F4_DB_READY || fetchDatabase()'), 'database request must be shared');
 assert.ok(app.includes("cache: 'default'"), 'database request must use normal HTTP caching');
 assert.ok(app.includes('new Promise((_, reject)') && app.includes('12000'), 'database startup must have a finite timeout');
@@ -42,4 +44,10 @@ assert.ok(footer.includes('window.F4_DB_READY'), 'source register must reuse the
 assert.ok(footer.includes('window.F4_LOAD_IMAGE_MANIFEST'), 'source register must reuse the image manifest promise');
 assert.ok(!footer.includes('\n  run();\n})();'), 'source register must not render on initial load');
 assert.ok(html.includes('class="sources-details"'), 'source register disclosure must be present');
-console.log('PERFORMANCE_SMOKE_OK: shared data fetches, lazy source register, incremental catalog, debounced search, single-gate image loading, localization fallback, bounded database startup, show-all catalog and quest acquisition guides');
+assert.ok(html.includes('id="ui-scale-down"') && html.includes('id="ui-scale-up"'), 'accessible display scale controls must be in the header');
+assert.ok(html.includes('assets/js/ui-scale.js'), 'display scale script must be loaded');
+assert.ok(scale.includes('window.localStorage.setItem(KEY'), 'display scale preference must persist');
+assert.ok(scale.includes('const MIN = 0.90') && scale.includes('const MAX = 1.30'), 'display scale must have safe minimum and maximum bounds');
+assert.ok(readability.includes('zoom: var(--ui-scale, 1.05)'), 'whole interface must follow the selected display scale');
+
+console.log('PERFORMANCE_SMOKE_OK: shared data fetches, lazy source register, incremental catalog, debounced search, single-gate image loading, localization fallback, bounded database startup, show-all catalog, quest acquisition guides and persistent display scaling');
