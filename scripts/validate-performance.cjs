@@ -27,6 +27,15 @@ assert.ok(app.includes('setTimeout(() => updateCatalog(type), 85)'), 'search upd
 assert.ok(localization.includes('window.F4_IMAGE_MANIFEST_DATA = data'), 'manifest data must be shared');
 assert.ok(localization.includes('row.reference_image_url'), 'open image analogues must be supported');
 assert.ok(quality.includes('АНАЛОГ'), 'open image analogues must be credited in the UI');
+const mapCss = read('assets/css/style.css');
+assert.ok(fs.existsSync('assets/maps/wasteland-regions.svg') && read('assets/maps/wasteland-regions.svg').includes('viewBox="0 0 1000 2100"'), 'regional map SVG must be present and contain all three regions');
+const mappedItems = [...db.weapons, ...db.armor].filter(item => item.locationMap);
+assert.ok(mappedItems.length >= 50, '50+ unique or fixed acquisition locations must have regional maps');
+assert.ok(mappedItems.every(item => ['commonwealth','farharbor','nukaworld'].includes(item.locationMap.region) && item.locationMap.label && item.locationMap.note && item.locationMap.source), 'every mapped record must have region, label, explanation, and source');
+assert.ok(mappedItems.every(item => item.locationMap.pin === false || (Number.isFinite(item.locationMap.x) && item.locationMap.x >= 0 && item.locationMap.x <= 100 && Number.isFinite(item.locationMap.y) && item.locationMap.y >= 0 && item.locationMap.y <= 100)), 'map marker coordinates must stay inside regional image');
+assert.ok(quality.includes('renderLocationMap(item.locationMap)') && quality.includes('locationMapGuide'), 'detail pages must render location maps');
+assert.ok(mapCss.includes('.location-map-marker') && mapCss.includes('.location-map-viewport'), 'regional maps must be styled responsively');
+
 const db = JSON.parse(read('data/db.json'));
 const questItems = [...db.weapons, ...db.armor].filter(item => item.questReward || item.questName);
 assert.ok(questItems.length === 41, 'all quest-related weapon/armor records must be represented');
@@ -68,4 +77,4 @@ assert.ok(scale.includes('window.localStorage.setItem(KEY'), 'display scale pref
 assert.ok(scale.includes('const MIN = 0.90') && scale.includes('const MAX = 1.30'), 'display scale must have safe minimum and maximum bounds');
 assert.ok(readability.includes('zoom: var(--ui-scale, 1.05)'), 'whole interface must follow the selected display scale');
 
-console.log('PERFORMANCE_SMOKE_OK: shared data fetches, lazy source register, incremental catalog, debounced search, single-gate image loading, localization fallback, bounded database startup, show-all catalog, quest acquisition guides, persistent display scaling and explicit weapon class mapping');
+console.log('PERFORMANCE_SMOKE_OK: shared data fetches, lazy source register, incremental catalog, debounced search, single-gate image loading, localization fallback, bounded database startup, show-all catalog, quest acquisition guides and regional marked maps, persistent display scaling and explicit weapon class mapping');

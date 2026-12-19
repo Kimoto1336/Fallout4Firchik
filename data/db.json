@@ -233,7 +233,16 @@
         "https://www.gamepressure.com/fallout4/long-time-coming/z28244"
       ],
       "questNameOriginal": "Long Time Coming",
-      "weaponClass": "pistol"
+      "weaponClass": "pistol",
+      "locationMap": {
+        "region": "commonwealth",
+        "x": 66,
+        "y": 70,
+        "label": "Станция Эндрю",
+        "note": "В убежище Эдди Уинтера под станцией; доступ связан с делом Ника Валентайна.",
+        "source": "https://primagames.com/eguides/fallout-4-eguide/map/zone-18-neighborhood-south-boston/primary-locations/1803-andrew-station",
+        "precision": "район"
+      }
     },
     {
       "id": "kellogg-s-pistol",
@@ -256,7 +265,16 @@
         "https://primagames.com/eguides/fallout-4-eguide/inv/unique-weapons"
       ],
       "questNameOriginal": "Reunions",
-      "weaponClass": "pistol"
+      "weaponClass": "pistol",
+      "locationMap": {
+        "region": "commonwealth",
+        "x": 36,
+        "y": 44,
+        "label": "Форт-Хаген",
+        "note": "Сними с тела Келлога после финального боя внутри комплекса.",
+        "source": "https://primagames.com/eguides/fallout-4-eguide/inv/unique-weapons",
+        "precision": "район"
+      }
     },
     {
       "id": "the-gainer",
@@ -331,7 +349,16 @@
         "https://www.gosunoob.com/fallout-4/best-unique-weapons-in-fo4/"
       ],
       "questNameOriginal": "Tradecraft",
-      "weaponClass": "pistol"
+      "weaponClass": "pistol",
+      "locationMap": {
+        "region": "commonwealth",
+        "x": 31,
+        "y": 41,
+        "label": "«Переключатель» / Switchboard",
+        "note": "В ходе «Тонкой работы» обыщи тело погибшего агента в штаб-квартире Подземки.",
+        "source": "https://www.gosunoob.com/fallout-4/best-unique-weapons-in-fo4/",
+        "precision": "район"
+      }
     },
     {
       "id": "classic-10mm-pistol",
@@ -505,7 +532,16 @@
         "https://primagames.com/eguides/fallout-4-eguide/inv/unique-weapons"
       ],
       "questNameOriginal": "Old Guns",
-      "weaponClass": "rifle"
+      "weaponClass": "rifle",
+      "locationMap": {
+        "region": "commonwealth",
+        "x": 62,
+        "y": 72,
+        "label": "Замок",
+        "note": "После задания «Старые пушки» Ронни Шоу продаёт винтовку в арсенале Замка.",
+        "source": "https://primagames.com/eguides/fallout-4-eguide/inv/unique-weapons",
+        "precision": "район"
+      }
     },
     {
       "id": "handmade-rifle",
@@ -567,7 +603,16 @@
       "artworkReferenceCreator": "U.S. Army",
       "artworkReferenceLicense": "Public domain — работа федерального правительства США",
       "artworkReferencePage": "https://commons.wikimedia.org/wiki/File:Rifle_M21_2.jpg",
-      "weaponClass": "rifle"
+      "weaponClass": "rifle",
+      "locationMap": {
+        "region": "commonwealth",
+        "x": 89,
+        "y": 18,
+        "label": "Дом семьи Рук, Салем",
+        "note": "Оружие Барни Рука; можно забрать у него, в том числе с тела.",
+        "source": "https://www.pcgamer.com/fallout-4-reba-ii-where-to-find/",
+        "precision": "район"
+      }
     },
     {
       "id": "reba-ii",
@@ -590,7 +635,16 @@
         "https://primagames.com/eguides/fallout-4-eguide/map/zone-4-coastal-commonwealth/primary-locations/408-rook-family-house-salem-township"
       ],
       "questNameOriginal": "Barney Rook / Big Game Hunt",
-      "weaponClass": "rifle"
+      "weaponClass": "rifle",
+      "locationMap": {
+        "region": "commonwealth",
+        "x": 89,
+        "y": 18,
+        "label": "Дом семьи Рук, Салем",
+        "note": "После активации пяти турелей Барни открывает оружейную комнату в подвале; винтовка лежит внутри.",
+        "source": "https://primagames.com/eguides/fallout-4-eguide/map/zone-4-coastal-commonwealth/primary-locations/408-rook-family-house-salem-township",
+        "precision": "район"
+      }
     },
     {
       "id": "tinker-tom-special",
@@ -777,7 +831,16 @@
       ],
       "itemNote": "Реквизитный пистолет-пулемёт в Hubris Comics; не является функциональным огнестрельным оружием.",
       "questNameOriginal": "The Silver Shroud",
-      "weaponClass": "smg"
+      "weaponClass": "smg",
+      "locationMap": {
+        "region": "commonwealth",
+        "x": 56,
+        "y": 51,
+        "label": "Hubris Comics",
+        "note": "Реквизитная копия за декорациями студии на верхнем этаже, а не функциональное оружие.",
+        "source": "https://www.gamepressure.com/fallout4/hubris-comics/z58337",
+        "precision": "район"
+      }
     },
     {
       "id": "spray-n-pray",
@@ -805,7 +868,16 @@
       "imageQuery": "Syringer Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
       "command": "player.additem 0014D09E [количество]",
-      "weaponClass": "rifle"
+      "weaponClass": "rifle",
+      "locationMap": {
+        "region": "commonwealth",
+        "x": 36,
+        "y": 59,
+        "label": "Убежище 81",
+        "note": "Награда за задание «Дыра в стене»; проверь у доктора Форсайта.",
+        "source": "https://game-maps.com/fallout4/fallout-4-unique-items",
+        "precision": "район"
+      }
     },
     {
       "id": "combat-shotgun",
@@ -853,7 +925,16 @@
       "imageQuery": "Le Fusil Terribles Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
       "command": "player.additem 00225771 [количество]",
-      "weaponClass": "shotgun"
+      "weaponClass": "shotgun",
+      "locationMap": {
+        "region": "commonwealth",
+        "x": 79,
+        "y": 43,
+        "label": "Либерталия",
+        "note": "В каюте капитана на верхней части затонувшего корабля.",
+        "source": "https://game-maps.com/fallout4/fallout-4-unique-items",
+        "precision": "район"
+      }
     },
     {
       "id": "double-barrel-shotgun",
@@ -1016,7 +1097,16 @@
         "https://www.neoseeker.com/fallout-4/walkthrough/Nuka_World_Items"
       ],
       "questNameOriginal": "Cappy in a Haystack",
-      "weaponClass": "heavy"
+      "weaponClass": "heavy",
+      "locationMap": {
+        "region": "nukaworld",
+        "x": 66,
+        "y": 69,
+        "label": "Хранилище Брэдбертона",
+        "note": "Откроется после «Кэппи в стоге сена», если в финале отключить систему жизнеобеспечения Брэдбертона.",
+        "source": "https://primagames.com/eguides/fallout-4-eguide/dlc-nuka-world/nuka-world-side-quests/cappy-in-a-haystack",
+        "precision": "район"
+      }
     },
     {
       "id": "flamer",
@@ -1127,7 +1217,15 @@
       "artworkReferenceLicense": "CC BY-SA 3.0",
       "artworkReferencePage": "https://commons.wikimedia.org/wiki/File:Harpoon_missile_profile_view_drawing.svg",
       "questNameOriginal": "Shipbreaker",
-      "weaponClass": "heavy"
+      "weaponClass": "heavy",
+      "locationMap": {
+        "region": "farharbor",
+        "label": "Радиосигнал Shipbreaker",
+        "pin": false,
+        "precision": "динамическая",
+        "note": "Shipbreaker появляется в динамической точке острова. Настройся на радиосигнал и следуй за его усилением; фиксированного места появления нет.",
+        "source": "https://www.gameskinny.com/tips/starting-far-harbors-secret-shipbreaker-quest/"
+      }
     },
     {
       "id": "defender-s-harpoon-gun",
@@ -1170,7 +1268,16 @@
       },
       "ammoLinkId": "junk",
       "command": "player.additem 000E942B [количество]",
-      "weaponClass": "heavy"
+      "weaponClass": "heavy",
+      "locationMap": {
+        "region": "commonwealth",
+        "x": 38,
+        "y": 48,
+        "label": "ArcJet Systems",
+        "note": "Находится внутри комплекса; ищи во время зачистки ArcJet Systems.",
+        "source": "https://game-maps.com/fallout4/fallout-4-unique-items",
+        "precision": "район"
+      }
     },
     {
       "id": "minigun",
@@ -1213,7 +1320,16 @@
         "https://www.gosunoob.com/fallout-4/best-unique-weapons-in-fo4/"
       ],
       "questNameOriginal": "The Big Dig (если поддержать Fahrenheit)",
-      "weaponClass": "heavy"
+      "weaponClass": "heavy",
+      "locationMap": {
+        "region": "commonwealth",
+        "x": 57,
+        "y": 56,
+        "label": "Добрососедство",
+        "note": "Награда в финале «Большой копки» при поддержке Фаренгейт; при другом исходе оружие можно снять с её тела.",
+        "source": "https://www.gosunoob.com/fallout-4/best-unique-weapons-in-fo4/",
+        "precision": "район"
+      }
     },
     {
       "id": "missile-launcher",
@@ -1291,7 +1407,16 @@
         "https://www.gosunoob.com/fallout-4/best-unique-weapons-in-fo4/"
       ],
       "questNameOriginal": "Last Voyage of the U.S.S. Constitution",
-      "weaponClass": "heavy"
+      "weaponClass": "heavy",
+      "locationMap": {
+        "region": "commonwealth",
+        "x": 62,
+        "y": 43,
+        "label": "USS Constitution",
+        "note": "После завершения задания на стороне роботов вернись к Айронсайдсу за наградой.",
+        "source": "https://primagames.com/eguides/fallout-4-eguide/inv/unique-weapons",
+        "precision": "район"
+      }
     },
     {
       "id": "institute-laser",
@@ -1391,7 +1516,16 @@
       "imageQuery": "Good Intentions Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
       "command": "player.additem 0022537B [количество]",
-      "weaponClass": "rifle"
+      "weaponClass": "rifle",
+      "locationMap": {
+        "region": "commonwealth",
+        "x": 69,
+        "y": 79,
+        "label": "Руины Куинси",
+        "note": "Сними оружие с Клинта на верхнем уровне эстакады.",
+        "source": "https://game-maps.com/fallout4/fallout-4-unique-items",
+        "precision": "район"
+      }
     },
     {
       "id": "prototype-up77-limitless-potential",
@@ -1405,7 +1539,16 @@
       "imageQuery": "Prototype Up77 \"Limitless Potential\" Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
       "command": "player.additem 0023E5EE [количество]",
-      "weaponClass": "pistol"
+      "weaponClass": "pistol",
+      "locationMap": {
+        "region": "commonwealth",
+        "x": 77,
+        "y": 79,
+        "label": "University Point",
+        "note": "Секретная лаборатория банка; вход открывается через терминалы и скрытый сейф.",
+        "source": "https://game-maps.com/fallout4/fallout-4-unique-items",
+        "precision": "район"
+      }
     },
     {
       "id": "righteous-authority",
@@ -1428,7 +1571,16 @@
         "https://primagames.com/eguides/fallout-4-eguide/inv/unique-weapons"
       ],
       "questNameOriginal": "Call to Arms",
-      "weaponClass": "rifle"
+      "weaponClass": "rifle",
+      "locationMap": {
+        "region": "commonwealth",
+        "x": 38,
+        "y": 48,
+        "label": "ArcJet Systems",
+        "note": "Награда Данса после завершения «К оружию»; метка показывает комплекс, где проходит задание.",
+        "source": "https://game-maps.com/fallout4/fallout-4-unique-items",
+        "precision": "район"
+      }
     },
     {
       "id": "wazer-wifle",
@@ -1500,7 +1652,16 @@
         "https://primagames.com/eguides/fallout-4-eguide/inv/unique-weapons"
       ],
       "questNameOriginal": "Сюжетная развязка Братства Стали",
-      "weaponClass": "heavy"
+      "weaponClass": "heavy",
+      "locationMap": {
+        "region": "commonwealth",
+        "x": 70,
+        "y": 59,
+        "label": "Аэропорт Бостона / «Придвен»",
+        "note": "Снимается с тела Старейшины Максона на враждебной сюжетной ветке против Братства Стали.",
+        "source": "https://www.gamerguides.com/fallout-4/database/weapons/energy/final-judgment",
+        "precision": "район"
+      }
     },
     {
       "id": "aeternus",
@@ -1533,7 +1694,16 @@
       "artworkReferenceLicense": "Public domain — автор передал работу в общественное достояние worldwide",
       "artworkReferencePage": "https://commons.wikimedia.org/wiki/File:GPMG_components.JPG",
       "questNameOriginal": "Amoral Combat",
-      "weaponClass": "heavy"
+      "weaponClass": "heavy",
+      "locationMap": {
+        "region": "nukaworld",
+        "x": 74,
+        "y": 69,
+        "label": "Cola-Cars Arena",
+        "note": "После открытия территорий проходи «Безнравственный бой»; Изгой-рыцарь в одном из поздних боёв роняет оружие.",
+        "source": "https://www.gamerguides.com/fallout-4/database/weapons/energy/aeternus/",
+        "precision": "район"
+      }
     },
     {
       "id": "plasma-gun",
@@ -1618,7 +1788,16 @@
         "https://primagames.com/eguides/fallout-4-eguide/dlc-nuka-world/nuka-world-side-quests/trip-to-the-stars"
       ],
       "questNameOriginal": "Trip to the Stars",
-      "weaponClass": "pistol"
+      "weaponClass": "pistol",
+      "locationMap": {
+        "region": "nukaworld",
+        "x": 18,
+        "y": 80,
+        "label": "Лагерь хабологов",
+        "note": "Дара Хаббелл выдаёт бластер за продвижение по заданию «Путешествие к звёздам».",
+        "source": "https://primagames.com/eguides/fallout-4-eguide/dlc-nuka-world/nuka-world-side-quests/trip-to-the-stars",
+        "precision": "район"
+      }
     },
     {
       "id": "cryolator",
@@ -1632,7 +1811,16 @@
       "imageQuery": "Cryolator Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
       "command": "player.additem 00171B2B [количество]",
-      "weaponClass": "heavy"
+      "weaponClass": "heavy",
+      "locationMap": {
+        "region": "commonwealth",
+        "x": 14,
+        "y": 10,
+        "label": "Убежище 111",
+        "note": "Витрина с замком уровня «Мастер» в зоне выхода из Убежища 111.",
+        "source": "https://game-maps.com/fallout4/fallout-4-unique-items",
+        "precision": "район"
+      }
     },
     {
       "id": "thirst-zapper",
@@ -1659,7 +1847,16 @@
         "https://www.neoseeker.com/fallout-4/walkthrough/Nuka_World_Armor_and_Weapons"
       ],
       "questNameOriginal": "Taken for a Ride",
-      "weaponClass": "pistol"
+      "weaponClass": "pistol",
+      "locationMap": {
+        "region": "nukaworld",
+        "x": 50,
+        "y": 13,
+        "label": "Гаунтлет",
+        "note": "Подбери во время прохождения испытаний до финальной схватки с Колтером.",
+        "source": "https://www.neoseeker.com/fallout-4/walkthrough/Nuka_World_Armor_and_Weapons",
+        "precision": "район"
+      }
     },
     {
       "id": "salvaged-assaultron-head",
@@ -1732,7 +1929,16 @@
         "https://www.gamesradar.com/fallout-4-legendary-unique-weapons-armour-guide/"
       ],
       "questNameOriginal": "The Secret of Cabot House",
-      "weaponClass": "pistol"
+      "weaponClass": "pistol",
+      "locationMap": {
+        "region": "commonwealth",
+        "x": 81,
+        "y": 31,
+        "label": "Дом Кэботов",
+        "note": "После выбора стороны Джека и гибели Лоренцо вернись к Джеку примерно через неделю игрового времени.",
+        "source": "https://www.gamesradar.com/fallout-4-legendary-unique-weapons-armour-guide/",
+        "precision": "район"
+      }
     },
     {
       "id": "zeta-gun",
@@ -1948,7 +2154,16 @@
         "https://www.gamepressure.com/fallout4/here-there-be-monsters-the-shamrock-taphouse/z68329"
       ],
       "questNameOriginal": "Here There Be Monsters",
-      "weaponClass": "grenade"
+      "weaponClass": "grenade",
+      "locationMap": {
+        "region": "commonwealth",
+        "x": 74,
+        "y": 58,
+        "label": "Подлодка «Янцзы»",
+        "note": "Маяки выдаёт капитан Чжао после поручения; метка показывает положение подлодки в гавани.",
+        "source": "https://www.gamepressure.com/fallout4/here-there-be-monsters-the-shamrock-taphouse/z68329",
+        "precision": "район"
+      }
     },
     {
       "id": "institute-em-pulse-grenade",
@@ -2325,7 +2540,16 @@
         "https://www.gamepressure.com/fallout4/here-there-be-monsters-the-shamrock-taphouse/z68329"
       ],
       "questNameOriginal": "Here There Be Monsters",
-      "weaponClass": "melee_one"
+      "weaponClass": "melee_one",
+      "locationMap": {
+        "region": "commonwealth",
+        "x": 74,
+        "y": 58,
+        "label": "Подлодка «Янцзы»",
+        "note": "Меч выдаёт капитан Чжао после трёх успешных проверок убеждения.",
+        "source": "https://www.gamepressure.com/fallout4/here-there-be-monsters-the-shamrock-taphouse/z68329",
+        "precision": "район"
+      }
     },
     {
       "id": "combat-knife",
@@ -2362,7 +2586,16 @@
         "https://primagames.com/eguides/fallout-4-eguide/inv/unique-weapons"
       ],
       "questNameOriginal": "Pickman's Gift",
-      "weaponClass": "melee_one"
+      "weaponClass": "melee_one",
+      "locationMap": {
+        "region": "commonwealth",
+        "x": 56,
+        "y": 51,
+        "label": "Галерея Пикмана",
+        "note": "Открой тайник Пикмана; его можно пощадить.",
+        "source": "https://game-maps.com/fallout4/fallout-4-unique-items",
+        "precision": "район"
+      }
     },
     {
       "id": "disciples-blade",
@@ -2412,7 +2645,16 @@
       "imageQuery": "Grognak's Axe Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
       "command": "player.additem 00183FCD [количество]",
-      "weaponClass": "melee_two"
+      "weaponClass": "melee_two",
+      "locationMap": {
+        "region": "commonwealth",
+        "x": 56,
+        "y": 51,
+        "label": "Hubris Comics",
+        "note": "В стеклянной витрине на верхнем этаже магазина комиксов.",
+        "source": "https://game-maps.com/fallout4/fallout-4-unique-items",
+        "precision": "район"
+      }
     },
     {
       "id": "machete",
@@ -2440,7 +2682,16 @@
       "imageQuery": "Kremvh's Tooth Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
       "command": "player.additem 0022576D [количество]",
-      "weaponClass": "melee_one"
+      "weaponClass": "melee_one",
+      "locationMap": {
+        "region": "commonwealth",
+        "x": 86,
+        "y": 19,
+        "label": "Dunwich Borers",
+        "note": "На самом дне карьера, в затопленной части подземелья.",
+        "source": "https://game-maps.com/fallout4/fallout-4-unique-items",
+        "precision": "район"
+      }
     },
     {
       "id": "mr-handy-buzz-blade",
@@ -2495,7 +2746,16 @@
         "https://www.neoseeker.com/fallout-4/faqs/1726293-a.html"
       ],
       "questNameOriginal": "The Gilded Grasshopper",
-      "weaponClass": "melee_one"
+      "weaponClass": "melee_one",
+      "locationMap": {
+        "region": "commonwealth",
+        "x": 57,
+        "y": 54,
+        "label": "Granary Burying Ground",
+        "note": "В могиле Шема Драуна на кладбище в центре Бостона.",
+        "source": "https://www.neoseeker.com/fallout-4/faqs/1726293-a.html",
+        "precision": "район"
+      }
     },
     {
       "id": "reckoning",
@@ -2541,7 +2801,16 @@
       "imageQuery": "Shishkebab Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
       "command": "player.additem 000FA2FB [количество]",
-      "weaponClass": "melee_one"
+      "weaponClass": "melee_one",
+      "locationMap": {
+        "region": "commonwealth",
+        "x": 78,
+        "y": 27,
+        "label": "Saugus Ironworks",
+        "note": "Связан со Слэгом и заданием «Из огня да в полымя»; меч можно передать Финчу и получить как награду.",
+        "source": "https://game-maps.com/fallout4/fallout-4-unique-items",
+        "precision": "район"
+      }
     },
     {
       "id": "switchblade",
@@ -2610,7 +2879,16 @@
         "https://fallout.wiki/wiki/Safari_Adventure"
       ],
       "questNameOriginal": "Safari Adventure",
-      "weaponClass": "melee_two"
+      "weaponClass": "melee_two",
+      "locationMap": {
+        "region": "nukaworld",
+        "x": 22,
+        "y": 27,
+        "label": "Safari Adventure",
+        "note": "Награда Цито после помощи его семье и зачистки угроз в Safari Adventure.",
+        "source": "https://fallout.wiki/wiki/Safari_Adventure",
+        "precision": "район"
+      }
     },
     {
       "id": "fencebuster",
@@ -2716,7 +2994,16 @@
       "imageQuery": "Big Jim Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
       "command": "player.additem 0023E5EC [количество]",
-      "weaponClass": "melee_one"
+      "weaponClass": "melee_one",
+      "locationMap": {
+        "region": "commonwealth",
+        "x": 25,
+        "y": 29,
+        "label": "Вальден-Понд",
+        "note": "Подвал сувенирного магазина; вход через дренажную трубу.",
+        "source": "https://game-maps.com/fallout4/fallout-4-unique-items",
+        "precision": "район"
+      }
     },
     {
       "id": "pole-hook",
@@ -2762,7 +3049,16 @@
         "https://www.supercheats.com/fallout-4-far-harbor/walkthrough/blood-tide"
       ],
       "questNameOriginal": "Blood Tide",
-      "weaponClass": "melee_two"
+      "weaponClass": "melee_two",
+      "locationMap": {
+        "region": "farharbor",
+        "x": 78,
+        "y": 82,
+        "label": "Brooke's Head Lighthouse",
+        "note": "Уничтожь главаря трапперов в маяке, затем вернись к Кэсси Далтон за наградой.",
+        "source": "https://www.supercheats.com/fallout-4-far-harbor/walkthrough/blood-tide",
+        "precision": "район"
+      }
     },
     {
       "id": "the-fish-catcher",
@@ -2877,7 +3173,16 @@
         "https://www.gamerguides.com/fallout-4/guide/dlc/far-harbor/what-atom-requires/"
       ],
       "questNameOriginal": "The Heretic",
-      "weaponClass": "melee_two"
+      "weaponClass": "melee_two",
+      "locationMap": {
+        "region": "farharbor",
+        "x": 55,
+        "y": 28,
+        "label": "Разрушенная церковь",
+        "note": "Район поиска Гвинет в задании «Еретик»; оружие выдаёт Рихтер после завершения поручения.",
+        "source": "https://www.gamerguides.com/fallout-4/guide/dlc/far-harbor/what-atom-requires/",
+        "precision": "район"
+      }
     },
     {
       "id": "swatter",
@@ -2956,7 +3261,16 @@
         "https://www.gamerguides.com/fallout-4/database/side-quests/secondary-quests/the-devils-due"
       ],
       "questNameOriginal": "Devil's Due",
-      "weaponClass": "unarmed"
+      "weaponClass": "unarmed",
+      "locationMap": {
+        "region": "commonwealth",
+        "x": 86,
+        "y": 22,
+        "label": "Гнездо в Lynn Woods",
+        "note": "Перчатка лежит в гнезде. Помести туда чистое яйцо до сдачи его Уэллингему.",
+        "source": "https://www.gamerguides.com/fallout-4/database/side-quests/secondary-quests/the-devils-due",
+        "precision": "район"
+      }
     },
     {
       "id": "knuckles",
@@ -3058,7 +3372,16 @@
         "https://www.gamerguides.com/fallout-4/database/weapons/rifles/the-problem-solver"
       ],
       "questNameOriginal": "An Ambitious Plan",
-      "weaponClass": "rifle"
+      "weaponClass": "rifle",
+      "locationMap": {
+        "region": "nukaworld",
+        "x": 64,
+        "y": 67,
+        "label": "Bradberton Amphitheater",
+        "note": "Во время первой встречи с Мейсоном выбирай жёсткие ответы и пройди красную проверку харизмы.",
+        "source": "https://www.gamerguides.com/fallout-4/database/weapons/rifles/the-problem-solver/",
+        "precision": "район"
+      }
     }
   ],
   "armor": [
@@ -4857,7 +5180,16 @@
       "questSources": [
         "https://www.gamerguides.com/fallout-4/guide/dlc/far-harbor/what-atom-requires/"
       ],
-      "questNameOriginal": "Witch Hunt"
+      "questNameOriginal": "Witch Hunt",
+      "locationMap": {
+        "region": "farharbor",
+        "x": 55,
+        "y": 28,
+        "label": "Ядро / The Nucleus",
+        "note": "Награда Рихтера за завершение «Охоты на ведьму»; ориентир — штаб Детей Атома.",
+        "source": "https://www.gamerguides.com/fallout-4/guide/dlc/far-harbor/what-atom-requires/",
+        "precision": "район"
+      }
     },
     {
       "id": "lobster-trap-helmet",
@@ -4917,7 +5249,16 @@
       "questSources": [
         "https://www.carls-fallout-4-guide.com/automatron/restoring-order-mechanist-options.php"
       ],
-      "questNameOriginal": "Restoring Order"
+      "questNameOriginal": "Restoring Order",
+      "locationMap": {
+        "region": "commonwealth",
+        "x": 82,
+        "y": 60,
+        "label": "RobCo Sales & Service Center",
+        "note": "Получается в финале Automatron: с тела Механиста или после мирного исхода и разговора с ней.",
+        "source": "https://www.gamerguides.com/fallout-4/guide/dlc/automatron/headhunting",
+        "precision": "район"
+      }
     },
     {
       "id": "pack-beanie-and-crow-mask",
@@ -5971,7 +6312,16 @@
       },
       "idWarning": "Form ID совпадает с базовой правой рукой силовой брони рейдеров. При выдаче через player.additem может появиться обычная деталь без уникального эффекта.",
       "requiresAmmoId": "fusion-core",
-      "command": "player.additem 00140C53 [количество]"
+      "command": "player.additem 00140C53 [количество]",
+      "locationMap": {
+        "region": "commonwealth",
+        "x": 69,
+        "y": 79,
+        "label": "Руины Куинси",
+        "note": "Уникальная силовая перчатка Тессы; ищи её в руинах Куинси.",
+        "source": "https://game-maps.com/fallout4/fallout-4-unique-items",
+        "precision": "район"
+      }
     },
     {
       "id": "vengeance",
@@ -6560,7 +6910,16 @@
       "questSources": [
         "https://www.carls-fallout-4-guide.com/automatron/restoring-order-mechanist-options.php"
       ],
-      "questNameOriginal": "Restoring Order"
+      "questNameOriginal": "Restoring Order",
+      "locationMap": {
+        "region": "commonwealth",
+        "x": 82,
+        "y": 60,
+        "label": "RobCo Sales & Service Center",
+        "note": "Награда за финал Automatron; после победы поговори с Изабель Круз или забери костюм с её тела.",
+        "source": "https://www.gamerguides.com/fallout-4/guide/dlc/automatron/headhunting",
+        "precision": "район"
+      }
     },
     {
       "id": "acadia-shield",
@@ -6590,7 +6949,16 @@
       "questSources": [
         "https://gameranx.com/features/id/53967/article/fallout-4-far-harbor-all-new-apparel-armor-locations-guide/"
       ],
-      "questNameOriginal": "The Way Life Should Be"
+      "questNameOriginal": "The Way Life Should Be",
+      "locationMap": {
+        "region": "farharbor",
+        "x": 24,
+        "y": 60,
+        "label": "Акадия",
+        "note": "Дима выдаёт щит за поддержку его плана в задании «Такова жизнь».",
+        "source": "https://gameranx.com/features/id/53967/article/fallout-4-far-harbor-all-new-apparel-armor-locations-guide/",
+        "precision": "район"
+      }
     },
     {
       "id": "atoms-bulwark",
@@ -6615,7 +6983,16 @@
       "questSources": [
         "https://gameranx.com/features/id/53967/article/fallout-4-far-harbor-all-new-apparel-armor-locations-guide/"
       ],
-      "questNameOriginal": "Reformation"
+      "questNameOriginal": "Reformation",
+      "locationMap": {
+        "region": "farharbor",
+        "x": 55,
+        "y": 28,
+        "label": "Ядро / The Nucleus",
+        "note": "Выдаётся после завершения «Реформации», не за «Очищение земли».",
+        "source": "https://gameranx.com/features/id/53967/article/fallout-4-far-harbor-all-new-apparel-armor-locations-guide/",
+        "precision": "район"
+      }
     },
     {
       "id": "captains-hat",
@@ -6640,7 +7017,16 @@
       "questSources": [
         "https://primagames.com/eguides/fallout-4-eguide/dlc-far-harbor/far-harbor-side-quests/rite-of-passage"
       ],
-      "questNameOriginal": "Rite of Passage"
+      "questNameOriginal": "Rite of Passage",
+      "locationMap": {
+        "region": "farharbor",
+        "x": 73,
+        "y": 76,
+        "label": "Emmet's Causeway",
+        "note": "После победы над болотниками и королевой вернись к Тедди Райту в Фар-Харборе.",
+        "source": "https://primagames.com/eguides/fallout-4-eguide/dlc-far-harbor/far-harbor-side-quests/rite-of-passage",
+        "precision": "район"
+      }
     },
     {
       "id": "rescue-diver-suit",
@@ -6666,7 +7052,16 @@
       "questSources": [
         "https://www.gamerguides.com/fallout-4/guide/dlc/far-harbor/rite-of-passage/rayburn-point"
       ],
-      "questNameOriginal": "The Changing Tide"
+      "questNameOriginal": "The Changing Tide",
+      "locationMap": {
+        "region": "farharbor",
+        "x": 86,
+        "y": 55,
+        "label": "Фар-Харбор",
+        "note": "Капитан Эйвери выдаёт костюм после поручений цепочки «Перемена течения».",
+        "source": "https://www.gamerguides.com/fallout-4/guide/dlc/far-harbor/rite-of-passage/rayburn-point",
+        "precision": "район"
+      }
     },
     {
       "id": "marine-armor-chest-piece",
@@ -6691,7 +7086,16 @@
       "questSources": [
         "https://gameranx.com/features/id/54690/article/fallout-4-far-harbor-best-gear-guide-assault-marine-locations/"
       ],
-      "questNameOriginal": "Best Left Forgotten — Marine Armor Shipments"
+      "questNameOriginal": "Best Left Forgotten — Marine Armor Shipments",
+      "locationMap": {
+        "region": "farharbor",
+        "x": 31,
+        "y": 53,
+        "label": "Юго-западнее Rayburn Point",
+        "note": "Подводный грузовой контейнер. Маркеры тайников открываются после пятого воспоминания Димы.",
+        "source": "https://gameranx.com/features/id/54690/article/fallout-4-far-harbor-best-gear-guide-assault-marine-locations/",
+        "precision": "район"
+      }
     },
     {
       "id": "marine-armor-left-arm",
@@ -6716,7 +7120,16 @@
       "questSources": [
         "https://gameranx.com/features/id/54690/article/fallout-4-far-harbor-best-gear-guide-assault-marine-locations/"
       ],
-      "questNameOriginal": "Best Left Forgotten — Marine Armor Shipments"
+      "questNameOriginal": "Best Left Forgotten — Marine Armor Shipments",
+      "locationMap": {
+        "region": "farharbor",
+        "x": 80,
+        "y": 58,
+        "label": "Восточнее Harbor Grand Hotel",
+        "note": "Затонувший корабль к востоку от отеля; обе руки лежат в одном контейнере.",
+        "source": "https://gameranx.com/features/id/54690/article/fallout-4-far-harbor-best-gear-guide-assault-marine-locations/",
+        "precision": "район"
+      }
     },
     {
       "id": "marine-armor-right-arm",
@@ -6741,7 +7154,16 @@
       "questSources": [
         "https://gameranx.com/features/id/54690/article/fallout-4-far-harbor-best-gear-guide-assault-marine-locations/"
       ],
-      "questNameOriginal": "Best Left Forgotten — Marine Armor Shipments"
+      "questNameOriginal": "Best Left Forgotten — Marine Armor Shipments",
+      "locationMap": {
+        "region": "farharbor",
+        "x": 80,
+        "y": 58,
+        "label": "Восточнее Harbor Grand Hotel",
+        "note": "Затонувший корабль к востоку от отеля; обе руки лежат в одном контейнере.",
+        "source": "https://gameranx.com/features/id/54690/article/fallout-4-far-harbor-best-gear-guide-assault-marine-locations/",
+        "precision": "район"
+      }
     },
     {
       "id": "marine-armor-left-leg",
@@ -6766,7 +7188,16 @@
       "questSources": [
         "https://gameranx.com/features/id/54690/article/fallout-4-far-harbor-best-gear-guide-assault-marine-locations/"
       ],
-      "questNameOriginal": "Best Left Forgotten — Marine Armor Shipments"
+      "questNameOriginal": "Best Left Forgotten — Marine Armor Shipments",
+      "locationMap": {
+        "region": "farharbor",
+        "x": 25,
+        "y": 80,
+        "label": "Западнее Haddock Cove",
+        "note": "Контейнер на затонувшем буксире; обе ноги лежат вместе.",
+        "source": "https://gameranx.com/features/id/54690/article/fallout-4-far-harbor-best-gear-guide-assault-marine-locations/",
+        "precision": "район"
+      }
     },
     {
       "id": "marine-armor-right-leg",
@@ -6791,7 +7222,16 @@
       "questSources": [
         "https://gameranx.com/features/id/54690/article/fallout-4-far-harbor-best-gear-guide-assault-marine-locations/"
       ],
-      "questNameOriginal": "Best Left Forgotten — Marine Armor Shipments"
+      "questNameOriginal": "Best Left Forgotten — Marine Armor Shipments",
+      "locationMap": {
+        "region": "farharbor",
+        "x": 25,
+        "y": 80,
+        "label": "Западнее Haddock Cove",
+        "note": "Контейнер на затонувшем буксире; обе ноги лежат вместе.",
+        "source": "https://gameranx.com/features/id/54690/article/fallout-4-far-harbor-best-gear-guide-assault-marine-locations/",
+        "precision": "район"
+      }
     },
     {
       "id": "marine-wetsuit",
@@ -6832,7 +7272,16 @@
       "questSources": [
         "https://mmo4ever.com/fallout4/quests/visions-in-the-fog/"
       ],
-      "questNameOriginal": "Visions in the Fog"
+      "questNameOriginal": "Visions in the Fog",
+      "locationMap": {
+        "region": "farharbor",
+        "x": 55,
+        "y": 28,
+        "label": "Ядро / The Nucleus",
+        "note": "Получишь после обряда вступления в Дети Атома по заданию «Видения в тумане».",
+        "source": "https://mmo4ever.com/fallout4/quests/visions-in-the-fog/",
+        "precision": "район"
+      }
     },
     {
       "id": "vault-88-jumpsuit",
@@ -6869,7 +7318,16 @@
       "questSources": [
         "https://www.gamepressure.com/fallout4/hubris-comics/z58337"
       ],
-      "questNameOriginal": "The Silver Shroud"
+      "questNameOriginal": "The Silver Shroud",
+      "locationMap": {
+        "region": "commonwealth",
+        "x": 56,
+        "y": 51,
+        "label": "Hubris Comics",
+        "note": "На манекене в студийной зоне верхнего этажа; квест для подбора не требуется.",
+        "source": "https://www.gamepressure.com/fallout4/hubris-comics/z58337",
+        "precision": "район"
+      }
     },
     {
       "id": "silver-shroud-hat",
@@ -6890,7 +7348,16 @@
       "questSources": [
         "https://www.gamepressure.com/fallout4/hubris-comics/z58337"
       ],
-      "questNameOriginal": "The Silver Shroud"
+      "questNameOriginal": "The Silver Shroud",
+      "locationMap": {
+        "region": "commonwealth",
+        "x": 56,
+        "y": 51,
+        "label": "Hubris Comics",
+        "note": "На манекене рядом с костюмом в студийной зоне верхнего этажа.",
+        "source": "https://www.gamepressure.com/fallout4/hubris-comics/z58337",
+        "precision": "район"
+      }
     }
   ],
   "ammo": [

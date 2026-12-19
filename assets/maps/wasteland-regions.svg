@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 2100">
+<defs>
+ <pattern id="grid" width="50" height="50" patternUnits="userSpaceOnUse"><path d="M50 0H0V50" fill="none" stroke="#b3b891" stroke-opacity=".14"/></pattern>
+ <linearGradient id="water" x2="0" y2="1"><stop stop-color="#1b3032"/><stop offset="1" stop-color="#0d1c20"/></linearGradient>
+ <linearGradient id="land" x2="1" y2="1"><stop stop-color="#435141"/><stop offset="1" stop-color="#26382f"/></linearGradient>
+</defs>
+<!-- COMMONWEALTH -->
+<g>
+ <rect width="1000" height="700" fill="url(#water)"/>
+ <path d="M35 20H930l22 48-30 43 29 46-55 52 23 52-54 44 30 54-55 41 18 53-64 45 4 59-78 70-120 20-118-9-108-30-95-45-79-68-52-82-34-93-22-100 5-91 23-79Z" fill="url(#land)" stroke="#9a9d79" stroke-width="4"/>
+ <g fill="none" stroke="#aab08a" stroke-opacity=".42" stroke-width="3"><path d="M80 130C180 80 235 105 310 150S430 180 500 135 660 110 790 160 870 180 930 165M65 210C170 175 250 200 320 245S460 270 540 220 680 205 780 255 870 270 920 250M60 315C165 285 250 300 325 355S440 390 520 335 675 330 785 380 855 405 900 390M75 430C180 390 250 430 335 465S480 500 560 455 690 455 765 500 820 520 860 510M120 545C220 500 300 550 390 570S535 590 620 555 725 555 790 590"/></g>
+ <g fill="none" stroke="#b9a77a" stroke-width="5" stroke-linecap="round" opacity=".78"><path d="M140 95C200 155 225 215 290 265S390 350 440 410 510 520 590 610M240 60C285 140 360 205 390 275S440 390 535 430 655 500 720 575M70 330C190 330 270 345 360 360S510 350 610 380 760 415 890 450M340 70C335 170 380 220 480 255S620 300 690 340 790 400 850 470"/></g>
+ <g fill="none" stroke="#75a9a5" stroke-width="5" stroke-opacity=".85"><path d="M370 45C395 120 375 185 410 240S445 325 425 370 435 450 480 505 515 590 530 665M580 110C550 165 565 225 610 270S640 335 615 380 600 460 645 500M170 270C200 305 205 350 190 390S200 465 235 500M690 180C660 220 690 260 730 290S755 350 735 385"/></g>
+ <g fill="#d3c89e" font-family="Arial,sans-serif" font-size="19" letter-spacing="3"><text x="90" y="90">САНКТУАРИЙ</text><text x="760" y="105">СЕЙЛЕМ</text><text x="350" y="310">ЛЕКСИНГТОН</text><text x="400" y="435">КАМБРИДЖ</text><text x="570" y="535">БОСТОН</text><text x="665" y="625">КУИНСИ</text><text x="105" y="615" font-size="14">СВЕТЯЩЕЕСЯ МОРЕ</text><text x="40" y="42" font-size="13">REGION 01 / COMMONWEALTH</text><text x="960" y="680" text-anchor="end" font-size="12">СХЕМА РЕГИОНА · НЕ В МАСШТАБЕ</text></g>
+ <rect width="1000" height="700" fill="url(#grid)"/>
+</g>
+<!-- FAR HARBOR -->
+<g transform="translate(0 700)">
+ <rect width="1000" height="700" fill="url(#water)"/>
+ <g fill="none" stroke="#6c9596" stroke-opacity=".35" stroke-width="3"><path d="M0 150Q180 110 300 165T600 140T1000 180M0 520Q200 470 370 520T720 500T1000 540M100 0Q145 190 105 350T150 700M850 0Q800 170 850 340T810 700"/></g>
+ <path d="M290 55Q380 28 470 55L565 34 670 82 760 105 840 175 820 240 880 300 850 385 795 430 825 500 760 585 670 630 580 650 500 625 420 665 320 620 245 555 210 465 165 390 190 300 160 210 220 145Z" fill="url(#land)" stroke="#a5a17b" stroke-width="4"/>
+ <g fill="none" stroke="#b6a77d" stroke-width="5" stroke-linecap="round" opacity=".78"><path d="M295 105Q390 180 410 280T470 480 620 600M760 145Q680 230 700 325T760 480 720 575M245 440Q380 405 510 390T760 360"/></g>
+ <g fill="none" stroke="#76a8a4" stroke-width="5" stroke-opacity=".75"><path d="M380 55Q430 150 405 235T475 365 450 480M590 100Q560 180 610 245T635 370 600 460M275 470Q320 535 390 570"/></g>
+ <g fill="#d3c89e" font-family="Arial,sans-serif" font-size="19" letter-spacing="2"><text x="790" y="110">ФАР-ХАРБОР</text><text x="465" y="180">ЯДРО</text><text x="240" y="605">АКАДИЯ</text><text x="748" y="470">HARBOR GRAND</text><text x="770" y="650" font-size="14">HADDOCK COVE</text><text x="40" y="42" font-size="13">REGION 02 / FAR HARBOR</text><text x="960" y="680" text-anchor="end" font-size="12">СХЕМА ОСТРОВА · НЕ В МАСШТАБЕ</text></g>
+ <rect width="1000" height="700" fill="url(#grid)"/>
+</g>
+<!-- NUKA-WORLD -->
+<g transform="translate(0 1400)">
+ <rect width="1000" height="700" fill="url(#water)"/>
+ <path d="M125 120Q180 40 330 65L490 55 690 85Q850 120 895 260L870 470Q825 610 650 635L355 635Q175 600 105 440Z" fill="url(#land)" stroke="#a5a17b" stroke-width="4"/>
+ <g stroke="#8a9b78" stroke-width="3"><path d="M160 150L390 100 445 245 280 300 130 255Z" fill="#3d5541"/><path d="M575 105L810 145 845 285 670 310 535 240Z" fill="#4b5441"/><path d="M125 315L330 300 420 440 255 510 125 445Z" fill="#554a36"/><path d="M630 315L845 300 870 470 690 515 560 430Z" fill="#4d4e3a"/><path d="M300 450L510 420 595 600 375 620 240 550Z" fill="#334c49"/><path d="M540 455L760 490 730 615 590 630 505 555Z" fill="#5a4c34"/></g>
+ <g stroke="#c0b58a" stroke-opacity=".65" stroke-width="7" fill="none" stroke-linecap="round"><path d="M500 92Q490 195 520 295T570 475 650 605M180 360Q320 330 430 350T680 345 850 380M280 115Q360 210 420 250T520 330 680 435"/></g>
+ <g fill="#e1d7ad" font-family="Arial,sans-serif" font-size="18" letter-spacing="2" text-anchor="middle"><text x="275" y="195">SAFARI</text><text x="695" y="195">WORLD OF</text><text x="695" y="220">REFRESHMENT</text><text x="270" y="395">DRY ROCK</text><text x="735" y="395">KIDDIE</text><text x="735" y="420">KINGDOM</text><text x="395" y="540">GALACTIC</text><text x="660" y="555">NUKA-TOWN</text><text x="660" y="580">USA</text></g>
+ <g fill="#d3c89e" font-family="Arial,sans-serif"><text x="40" y="42" font-size="13" letter-spacing="3">REGION 03 / NUKA-WORLD</text><text x="960" y="680" text-anchor="end" font-size="12">СХЕМА ПАРКА · НЕ В МАСШТАБЕ</text></g>
+ <rect width="1000" height="700" fill="url(#grid)"/>
+</g>
+</svg>

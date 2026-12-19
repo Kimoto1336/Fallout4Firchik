@@ -6,6 +6,16 @@
   const ru = (type, item) => (window.F4_TRANSLATE_NAME && window.F4_TRANSLATE_NAME(type, item)) || names[type]?.[item?.name] || names.weapons?.[item?.name] || names.armor?.[item?.name] || names.ammo?.[item?.name] || item?.name || '';
   const label = (value) => (window.F4_TRANSLATE_DLC && window.F4_TRANSLATE_DLC(value)) || names.dlc?.[value] || value || '';
   const quest = (value) => names.quests?.[value] || value || '';
+  const mapFiles = { commonwealth: './assets/maps/wasteland-regions.svg', farharbor: './assets/maps/wasteland-regions.svg', nukaworld: './assets/maps/wasteland-regions.svg' };
+  const mapRegions = { commonwealth: 'Содружество', farharbor: 'Фар-Харбор', nukaworld: 'Нука-Уорлд' };
+  const mapOffsets = { commonwealth: '0%', farharbor: '-33.333333%', nukaworld: '-66.666667%' };
+  const renderLocationMap = (map) => {
+    if (!map || !mapFiles[map.region]) return '';
+    const hasPin = map.pin !== false && Number.isFinite(Number(map.x)) && Number.isFinite(Number(map.y)) && Number(map.x) >= 0 && Number(map.x) <= 100 && Number(map.y) >= 0 && Number(map.y) <= 100;
+    const marker = hasPin ? `<span class="location-map-marker" style="--map-x:${Number(map.x)}%;--map-y:${Number(map.y)}%" role="img" aria-label="Метка района: ${escapeHtml(map.label || 'место находки')}"><span></span></span>` : '<span class="location-map-no-pin">ТОЧКА ПОЯВЛЕНИЯ МЕНЯЕТСЯ</span>';
+    const source = map.source ? `<p class="location-map-source"><a class="inline-link" href="${escapeHtml(map.source)}" target="_blank" rel="noopener noreferrer">Проверить описание локации ↗</a></p>` : '';
+    return `<section class="data-panel location-map-panel"><div class="panel-heading"><span>КАРТА МЕСТА НАХОДКИ</span><span>${map.precision === 'динамическая' ? 'ТОЧКА НЕ ФИКСИРОВАНА' : 'РАЙОННАЯ МЕТКА'}</span></div><div class="location-map-viewport"><img class="location-map-image" src="${mapFiles[map.region]}" style="--map-offset:${mapOffsets[map.region]}" alt="Схема региона ${mapRegions[map.region]}: ${escapeHtml(map.label || 'район поиска')}" loading="lazy" decoding="async">${marker}<span class="location-map-compass" aria-hidden="true">N ↑</span></div><div class="location-map-caption"><strong>${escapeHtml(map.label || mapRegions[map.region])}</strong><p>${escapeHtml(map.note || 'На схеме указан район поиска предмета.')}</p><small>Авторская схема региона, не внутренняя карта здания. Метка показывает район; точное положение предмета внутри комплекса, подвала или под водой ищи по описанию задания.</small>${source}</div></section>`;
+  };
 
   window.displayName = (type, item) => ru(type, item);
   window.displayQuestName = quest;
@@ -162,6 +172,7 @@
       : '';
     const description = item.description || 'Подробное описание для этой записи пока не добавлено.';
     const questGuide = item.questName ? `<section class="data-panel"><div class="panel-heading"><span>КАК ПОЛУЧИТЬ</span><span>${item.questOnly === false ? 'ЗАДАНИЕ НЕ ОБЯЗАТЕЛЬНО' : 'КВЕСТОВЫЙ СПОСОБ'}</span></div><div class="command-panel"><p class="command-help"><strong>Задание:</strong> ${escapeHtml(item.questNameRu || quest(item.questName))}</p><p class="command-help"><strong>Как открыть:</strong> ${escapeHtml(item.questStart || 'Начни задание у указанного персонажа или по маркеру журнала.')}</p><p class="command-help"><strong>Условие получения:</strong> ${escapeHtml(item.questCondition || 'Выполни связанный этап и проверь указанное место или награду.')}</p>${(item.questSources || []).length ? `<p class="command-help"><strong>Источники:</strong> ${item.questSources.map((url,index) => `<a class="inline-link" href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer">источник ${index+1} ↗</a>`).join(' · ')}</p>` : ''}</div></section>` : '';
+    const locationMapGuide = renderLocationMap(item.locationMap);
     const artworkNotice = item.artworkReference ? `<div class="note-strip"><span class="note-symbol">i</span><div>${escapeHtml(item.artworkReferenceNote || 'Иллюстрация-аналог, не точная модель Fallout 4.')} Автор: ${escapeHtml(item.artworkReferenceCreator || '')}. Лицензия: ${escapeHtml(item.artworkReferenceLicense || '')}. <a class="inline-link" href="${escapeHtml(item.artworkReferencePage || '#')}" target="_blank" rel="noopener noreferrer">страница файла ↗</a></div></div>` : '';
     const noStats = type !== 'ammo' && !rows.length;
     const title = ru(type, item);
@@ -179,6 +190,7 @@
             <p class="detail-description">${escapeHtml(description)}${item.itemNote ? `<br><br><strong>Примечание:</strong> ${escapeHtml(item.itemNote)}` : ''}${item.weaponClassNote ? `<br><br><strong>О классе:</strong> ${escapeHtml(item.weaponClassNote)}` : ''}${item.specialEffect ? `<br><br><strong>Особенность:</strong> ${escapeHtml(item.specialEffect)}.` : ''}${item.questName ? `<br><br><strong>Связанное задание:</strong> ${escapeHtml(item.questNameRu || quest(item.questName))}.` : ''}</p>
             ${artworkNotice}
             ${questGuide}
+            ${locationMapGuide}
             <section class="data-panel">
               <div class="panel-heading"><span>ХАРАКТЕРИСТИКИ</span><span>${rows.length ? 'БАЗОВЫЕ ДАННЫЕ' : 'НЕТ ПРОВЕРЕННЫХ ЧИСЕЛ'}</span></div>
               ${rows.length ? `<div class="stats-grid">${rows.map(([labelText,value]) => `<div class="stat"><div class="stat-label">${escapeHtml(labelText)}</div><div class="stat-value">${escapeHtml(value)}</div></div>`).join('')}</div>` : '<div class="command-panel"><div class="command-help">Для этой записи числовые характеристики в текущей версии архива не подтверждены. Значения не подставляются автоматически, чтобы не показывать выдуманные цифры.</div></div>'}
