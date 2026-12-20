@@ -29,7 +29,9 @@
         "precision": "районная"
       },
       "region": "Масс Фьюжн",
-      "source": "https://playtested.guide/fallout-4/guides/bobbleheads/"
+      "source": "https://playtested.guide/fallout-4/guides/bobbleheads/",
+      "description": "+1 к силе",
+      "effectSource": "https://fallout-wiki.com/Figurines_Vault-Tec_de_Fallout_4"
     },
     {
       "id": "bobble-perception",
@@ -54,7 +56,9 @@
         "precision": "районная"
       },
       "region": "Музей свободы",
-      "source": "https://playtested.guide/fallout-4/guides/bobbleheads/"
+      "source": "https://playtested.guide/fallout-4/guides/bobbleheads/",
+      "description": "+1 к восприятию",
+      "effectSource": "https://fallout-wiki.com/Figurines_Vault-Tec_de_Fallout_4"
     },
     {
       "id": "bobble-endurance",
@@ -79,7 +83,9 @@
         "precision": "районная"
       },
       "region": "Энергетическая станция «Посейдон»",
-      "source": "https://playtested.guide/fallout-4/guides/bobbleheads/"
+      "source": "https://playtested.guide/fallout-4/guides/bobbleheads/",
+      "description": "+1 к выносливости",
+      "effectSource": "https://fallout-wiki.com/Figurines_Vault-Tec_de_Fallout_4"
     },
     {
       "id": "bobble-charisma",
@@ -104,7 +110,9 @@
         "precision": "районная"
       },
       "region": "Лечебница «Парсонс»",
-      "source": "https://playtested.guide/fallout-4/guides/bobbleheads/"
+      "source": "https://playtested.guide/fallout-4/guides/bobbleheads/",
+      "description": "+1 к харизме",
+      "effectSource": "https://fallout-wiki.com/Figurines_Vault-Tec_de_Fallout_4"
     },
     {
       "id": "bobble-intelligence",
@@ -129,7 +137,9 @@
         "precision": "районная"
       },
       "region": "Бостонская публичная библиотека",
-      "source": "https://playtested.guide/fallout-4/guides/bobbleheads/"
+      "source": "https://playtested.guide/fallout-4/guides/bobbleheads/",
+      "description": "+1 к интеллекту",
+      "effectSource": "https://fallout-wiki.com/Figurines_Vault-Tec_de_Fallout_4"
     },
     {
       "id": "bobble-agility",
@@ -154,7 +164,9 @@
         "precision": "районная"
       },
       "region": "Корабль «Северная звезда»",
-      "source": "https://playtested.guide/fallout-4/guides/bobbleheads/"
+      "source": "https://playtested.guide/fallout-4/guides/bobbleheads/",
+      "description": "+1 к ловкости",
+      "effectSource": "https://fallout-wiki.com/Figurines_Vault-Tec_de_Fallout_4"
     },
     {
       "id": "bobble-luck",
@@ -179,7 +191,9 @@
         "precision": "районная"
       },
       "region": "Остров Спектакл",
-      "source": "https://playtested.guide/fallout-4/guides/bobbleheads/"
+      "source": "https://playtested.guide/fallout-4/guides/bobbleheads/",
+      "description": "+1 к удаче",
+      "effectSource": "https://fallout-wiki.com/Figurines_Vault-Tec_de_Fallout_4"
     },
     {
       "id": "bobble-barter",
@@ -187,7 +201,7 @@
       "originalName": "Торговля",
       "type": "bobblehead",
       "category": "Пупсы",
-      "bonus": "Цены у торговцев выгоднее на 5%",
+      "bonus": "Цены у торговцев выгоднее на 10% (постоянная скидка на покупки и более выгодные продажи).",
       "location": "Консервный завод «Лонгнек-Луковски»",
       "detail": "В металлической будке на верхнем северо-западном ярусе главного цеха.",
       "access": "Свободный доступ; в цехе обитают враждебные рейдеры.",
@@ -204,7 +218,10 @@
         "precision": "районная"
       },
       "region": "Консервный завод «Лонгнек-Луковски»",
-      "source": "https://playtested.guide/fallout-4/guides/bobbleheads/"
+      "source": "https://playtested.guide/fallout-4/guides/bobbleheads/",
+      "effect": "Цены у торговцев выгоднее на 10% (постоянная скидка на покупки и более выгодные продажи).",
+      "description": "Цены у торговцев выгоднее на 10% (постоянная скидка на покупки и более выгодные продажи).",
+      "effectSource": "https://fallout-wiki.com/Figurines_Vault-Tec_de_Fallout_4"
     },
     {
       "id": "bobble-lockpicking",
@@ -229,7 +246,9 @@
         "precision": "районная"
       },
       "region": "Галерея Пикмана",
-      "source": "https://playtested.guide/fallout-4/guides/bobbleheads/"
+      "source": "https://playtested.guide/fallout-4/guides/bobbleheads/",
+      "description": "Окно взлома замков становится шире",
+      "effectSource": "https://fallout-wiki.com/Figurines_Vault-Tec_de_Fallout_4"
     },
     {
       "id": "bobble-medicine",
@@ -254,7 +273,9 @@
         "precision": "районная"
       },
       "region": "Убежище 81",
-      "source": "https://playtested.guide/fallout-4/guides/bobbleheads/"
+      "source": "https://playtested.guide/fallout-4/guides/bobbleheads/",
+      "description": "Аптечки восстанавливают на 10% больше здоровья",
+      "effectSource": "https://fallout-wiki.com/Figurines_Vault-Tec_de_Fallout_4"
     },
     {
       "id": "bobble-repair",
@@ -279,7 +300,9 @@
         "precision": "районная"
       },
       "region": "Сборочный цех «Корвега»",
-      "source": "https://playtested.guide/fallout-4/guides/bobbleheads/"
+      "source": "https://playtested.guide/fallout-4/guides/bobbleheads/",
+      "description": "Ядерные блоки работают на 10% дольше",
+      "effectSource": "https://fallout-wiki.com/Figurines_Vault-Tec_de_Fallout_4"
     },
     {
       "id": "bobble-science",
@@ -304,7 +327,9 @@
         "precision": "районная"
       },
       "region": "Убежище 75",
-      "source": "https://playtested.guide/fallout-4/guides/bobbleheads/"
+      "source": "https://playtested.guide/fallout-4/guides/bobbleheads/",
+      "description": "+1 дополнительная попытка при взломе терминалов",
+      "effectSource": "https://fallout-wiki.com/Figurines_Vault-Tec_de_Fallout_4"
     },
     {
       "id": "bobble-sneak",
@@ -329,7 +354,9 @@
         "precision": "районная"
       },
       "region": "Карьер «Данвич Борерс»",
-      "source": "https://playtested.guide/fallout-4/guides/bobbleheads/"
+      "source": "https://playtested.guide/fallout-4/guides/bobbleheads/",
+      "description": "Обнаружить персонажа в режиме скрытности на 10% сложнее",
+      "effectSource": "https://fallout-wiki.com/Figurines_Vault-Tec_de_Fallout_4"
     },
     {
       "id": "bobble-speech",
@@ -354,7 +381,9 @@
         "precision": "районная"
       },
       "region": "Убежище 114",
-      "source": "https://playtested.guide/fallout-4/guides/bobbleheads/"
+      "source": "https://playtested.guide/fallout-4/guides/bobbleheads/",
+      "description": "У всех торговцев постоянно на 100 крышек больше",
+      "effectSource": "https://fallout-wiki.com/Figurines_Vault-Tec_de_Fallout_4"
     },
     {
       "id": "bobble-big-guns",
@@ -379,7 +408,9 @@
         "precision": "районная"
       },
       "region": "Убежище 95",
-      "source": "https://playtested.guide/fallout-4/guides/bobbleheads/"
+      "source": "https://playtested.guide/fallout-4/guides/bobbleheads/",
+      "description": "+25% критического урона тяжёлым оружием",
+      "effectSource": "https://fallout-wiki.com/Figurines_Vault-Tec_de_Fallout_4"
     },
     {
       "id": "bobble-energy-weapons",
@@ -404,7 +435,9 @@
         "precision": "районная"
       },
       "region": "Форт-Хаген",
-      "source": "https://playtested.guide/fallout-4/guides/bobbleheads/"
+      "source": "https://playtested.guide/fallout-4/guides/bobbleheads/",
+      "description": "+25% критического урона энергетическим оружием",
+      "effectSource": "https://fallout-wiki.com/Figurines_Vault-Tec_de_Fallout_4"
     },
     {
       "id": "bobble-explosives",
@@ -429,7 +462,9 @@
         "precision": "районная"
       },
       "region": "Литейный завод «Согас»",
-      "source": "https://playtested.guide/fallout-4/guides/bobbleheads/"
+      "source": "https://playtested.guide/fallout-4/guides/bobbleheads/",
+      "description": "+15% урона от взрывчатки",
+      "effectSource": "https://fallout-wiki.com/Figurines_Vault-Tec_de_Fallout_4"
     },
     {
       "id": "bobble-melee",
@@ -454,7 +489,9 @@
         "precision": "районная"
       },
       "region": "Башня Тринити",
-      "source": "https://playtested.guide/fallout-4/guides/bobbleheads/"
+      "source": "https://playtested.guide/fallout-4/guides/bobbleheads/",
+      "description": "+25% критического урона оружием ближнего боя",
+      "effectSource": "https://fallout-wiki.com/Figurines_Vault-Tec_de_Fallout_4"
     },
     {
       "id": "bobble-small-guns",
@@ -479,7 +516,9 @@
         "precision": "районная"
       },
       "region": "Плаза стрелков",
-      "source": "https://playtested.guide/fallout-4/guides/bobbleheads/"
+      "source": "https://playtested.guide/fallout-4/guides/bobbleheads/",
+      "description": "+25% критического урона баллистическим оружием",
+      "effectSource": "https://fallout-wiki.com/Figurines_Vault-Tec_de_Fallout_4"
     },
     {
       "id": "bobble-unarmed",
@@ -504,7 +543,9 @@
         "precision": "районная"
       },
       "region": "Гараж «Атомных котов»",
-      "source": "https://playtested.guide/fallout-4/guides/bobbleheads/"
+      "source": "https://playtested.guide/fallout-4/guides/bobbleheads/",
+      "description": "+25% критического урона безоружными атаками",
+      "effectSource": "https://fallout-wiki.com/Figurines_Vault-Tec_de_Fallout_4"
     },
     {
       "id": "mag-000",
@@ -533,7 +574,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 0016969F 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "Каждый выпуск добавляет отдельный ранг перка «Невероятные сказания»."
     },
     {
       "id": "mag-001",
@@ -562,7 +604,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 001696A7 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "Каждый выпуск добавляет отдельный ранг перка «Невероятные сказания»."
     },
     {
       "id": "mag-002",
@@ -590,7 +633,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 001696A0 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "Каждый выпуск добавляет отдельный ранг перка «Невероятные сказания»."
     },
     {
       "id": "mag-003",
@@ -619,7 +663,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 0016969D 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "Каждый выпуск добавляет отдельный ранг перка «Невероятные сказания»."
     },
     {
       "id": "mag-004",
@@ -647,7 +692,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 001696A2 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "Каждый выпуск добавляет отдельный ранг перка «Невероятные сказания»."
     },
     {
       "id": "mag-005",
@@ -676,7 +722,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 0016969A 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "Каждый выпуск добавляет отдельный ранг перка «Невероятные сказания»."
     },
     {
       "id": "mag-006",
@@ -705,7 +752,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 001696A1 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "Каждый выпуск добавляет отдельный ранг перка «Невероятные сказания»."
     },
     {
       "id": "mag-007",
@@ -733,7 +781,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 0016969C 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "Каждый выпуск добавляет отдельный ранг перка «Невероятные сказания»."
     },
     {
       "id": "mag-008",
@@ -762,7 +811,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 001696A5 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "Каждый выпуск добавляет отдельный ранг перка «Невероятные сказания»."
     },
     {
       "id": "mag-009",
@@ -791,7 +841,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 0016969E 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "Каждый выпуск добавляет отдельный ранг перка «Невероятные сказания»."
     },
     {
       "id": "mag-010",
@@ -820,7 +871,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 0016969B 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "Каждый выпуск добавляет отдельный ранг перка «Невероятные сказания»."
     },
     {
       "id": "mag-011",
@@ -849,7 +901,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 001696A6 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "Каждый выпуск добавляет отдельный ранг перка «Невероятные сказания»."
     },
     {
       "id": "mag-012",
@@ -878,7 +931,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 001696A3 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "Каждый выпуск добавляет отдельный ранг перка «Невероятные сказания»."
     },
     {
       "id": "mag-013",
@@ -907,7 +961,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 001696A4 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "Каждый выпуск добавляет отдельный ранг перка «Невероятные сказания»."
     },
     {
       "id": "mag-014",
@@ -936,7 +991,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 0008E741 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "+5% критического урона безоружными атаками и оружием ближнего боя за каждый выпуск."
     },
     {
       "id": "mag-015",
@@ -965,7 +1021,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 0008E742 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "+5% критического урона безоружными атаками и оружием ближнего боя за каждый выпуск."
     },
     {
       "id": "mag-016",
@@ -993,7 +1050,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 0008E743 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "+5% критического урона безоружными атаками и оружием ближнего боя за каждый выпуск."
     },
     {
       "id": "mag-017",
@@ -1022,7 +1080,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 0008E744 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "+5% критического урона безоружными атаками и оружием ближнего боя за каждый выпуск."
     },
     {
       "id": "mag-018",
@@ -1051,7 +1110,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 0008E745 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "+5% критического урона безоружными атаками и оружием ближнего боя за каждый выпуск."
     },
     {
       "id": "mag-019",
@@ -1079,7 +1139,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 0008E746 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "+5% критического урона безоружными атаками и оружием ближнего боя за каждый выпуск."
     },
     {
       "id": "mag-020",
@@ -1108,7 +1169,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 0008E747 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "+5% критического урона безоружными атаками и оружием ближнего боя за каждый выпуск."
     },
     {
       "id": "mag-021",
@@ -1136,7 +1198,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 0008E748 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "+5% критического урона безоружными атаками и оружием ближнего боя за каждый выпуск."
     },
     {
       "id": "mag-022",
@@ -1165,7 +1228,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 0008E749 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "+5% критического урона безоружными атаками и оружием ближнего боя за каждый выпуск."
     },
     {
       "id": "mag-023",
@@ -1194,7 +1258,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 0008E74A 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "+5% критического урона безоружными атаками и оружием ближнего боя за каждый выпуск."
     },
     {
       "id": "mag-024",
@@ -1223,7 +1288,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00092A83 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "+5% критического урона баллистическим оружием за каждый выпуск."
     },
     {
       "id": "mag-025",
@@ -1251,7 +1317,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00092A87 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "+5% критического урона баллистическим оружием за каждый выпуск."
     },
     {
       "id": "mag-026",
@@ -1280,7 +1347,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00092A88 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "+5% критического урона баллистическим оружием за каждый выпуск."
     },
     {
       "id": "mag-027",
@@ -1309,7 +1377,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00092A89 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "+5% критического урона баллистическим оружием за каждый выпуск."
     },
     {
       "id": "mag-028",
@@ -1337,7 +1406,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00092A8A 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "+5% критического урона баллистическим оружием за каждый выпуск."
     },
     {
       "id": "mag-029",
@@ -1366,7 +1436,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00092A8B 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "+5% критического урона баллистическим оружием за каждый выпуск."
     },
     {
       "id": "mag-030",
@@ -1395,7 +1466,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00092A8C 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "+5% критического урона баллистическим оружием за каждый выпуск."
     },
     {
       "id": "mag-031",
@@ -1424,7 +1496,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00092A8D 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "+5% критического урона баллистическим оружием за каждый выпуск."
     },
     {
       "id": "mag-032",
@@ -1453,7 +1526,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00092A8E 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "+5% критического урона баллистическим оружием за каждый выпуск."
     },
     {
       "id": "mag-033",
@@ -1482,7 +1556,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00092A8F 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "+5% критического урона баллистическим оружием за каждый выпуск."
     },
     {
       "id": "mag-034",
@@ -1511,7 +1586,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 0008E74B 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "+2% урона по конечностям всеми видами оружия за каждый выпуск."
     },
     {
       "id": "mag-035",
@@ -1540,7 +1616,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 0008E74C 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "+2% урона по конечностям всеми видами оружия за каждый выпуск."
     },
     {
       "id": "mag-036",
@@ -1569,7 +1646,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 0008E74D 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "+2% урона по конечностям всеми видами оружия за каждый выпуск."
     },
     {
       "id": "mag-037",
@@ -1598,7 +1676,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 0008E74E 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "+2% урона по конечностям всеми видами оружия за каждый выпуск."
     },
     {
       "id": "mag-038",
@@ -1626,7 +1705,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 0008E74F 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "+2% урона по конечностям всеми видами оружия за каждый выпуск."
     },
     {
       "id": "mag-039",
@@ -1655,7 +1735,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 0008E750 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "+2% урона по конечностям всеми видами оружия за каждый выпуск."
     },
     {
       "id": "mag-040",
@@ -1684,7 +1765,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 0008E751 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "+2% урона по конечностям всеми видами оружия за каждый выпуск."
     },
     {
       "id": "mag-041",
@@ -1713,7 +1795,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 001D1F53 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "+2% урона по конечностям всеми видами оружия за каждый выпуск."
     },
     {
       "id": "mag-042",
@@ -1742,7 +1825,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 001D1F55 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "+2% урона по конечностям всеми видами оружия за каждый выпуск."
     },
     {
       "id": "mag-043",
@@ -1770,7 +1854,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00092A63 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "Цены у торговцев выгоднее на 3% за каждый выпуск."
     },
     {
       "id": "mag-044",
@@ -1799,7 +1884,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00092A64 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "Цены у торговцев выгоднее на 3% за каждый выпуск."
     },
     {
       "id": "mag-045",
@@ -1828,7 +1914,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00092A65 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "Цены у торговцев выгоднее на 3% за каждый выпуск."
     },
     {
       "id": "mag-046",
@@ -1857,7 +1944,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00092A66 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "Цены у торговцев выгоднее на 3% за каждый выпуск."
     },
     {
       "id": "mag-047",
@@ -1886,7 +1974,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00092A67 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "Цены у торговцев выгоднее на 3% за каждый выпуск."
     },
     {
       "id": "mag-048",
@@ -1915,7 +2004,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00092A68 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "Цены у торговцев выгоднее на 3% за каждый выпуск."
     },
     {
       "id": "mag-049",
@@ -1944,7 +2034,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00092A69 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "Цены у торговцев выгоднее на 3% за каждый выпуск."
     },
     {
       "id": "mag-050",
@@ -1973,7 +2064,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00092A6A 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "Цены у торговцев выгоднее на 3% за каждый выпуск."
     },
     {
       "id": "mag-051",
@@ -2002,7 +2094,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00092A78 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "+5% критического урона энергетическим оружием за каждый выпуск."
     },
     {
       "id": "mag-052",
@@ -2031,7 +2124,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00092A79 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "+5% критического урона энергетическим оружием за каждый выпуск."
     },
     {
       "id": "mag-053",
@@ -2060,7 +2154,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00092A7A 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "+5% критического урона энергетическим оружием за каждый выпуск."
     },
     {
       "id": "mag-054",
@@ -2089,7 +2184,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00092A7B 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "+5% критического урона энергетическим оружием за каждый выпуск."
     },
     {
       "id": "mag-055",
@@ -2117,7 +2213,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00092A7C 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "+5% критического урона энергетическим оружием за каждый выпуск."
     },
     {
       "id": "mag-056",
@@ -2146,7 +2243,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00092A7D 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "+5% критического урона энергетическим оружием за каждый выпуск."
     },
     {
       "id": "mag-057",
@@ -2175,7 +2273,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00092A7E 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "+5% критического урона энергетическим оружием за каждый выпуск."
     },
     {
       "id": "mag-058",
@@ -2204,7 +2303,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00092A7F 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "+5% критического урона энергетическим оружием за каждый выпуск."
     },
     {
       "id": "mag-059",
@@ -2233,7 +2333,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00092A80 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "+5% критического урона энергетическим оружием за каждый выпуск."
     },
     {
       "id": "mag-060",
@@ -2262,7 +2363,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00092A6D 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "Окно для взлома замков становится шире за каждый выпуск."
     },
     {
       "id": "mag-061",
@@ -2291,7 +2393,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00092A6F 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "Окно для взлома замков становится шире за каждый выпуск."
     },
     {
       "id": "mag-062",
@@ -2320,7 +2423,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00092A70 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "Окно для взлома замков становится шире за каждый выпуск."
     },
     {
       "id": "mag-063",
@@ -2349,7 +2453,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00092A71 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "Окно для взлома замков становится шире за каждый выпуск."
     },
     {
       "id": "mag-064",
@@ -2378,7 +2483,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00092A72 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "Окно для взлома замков становится шире за каждый выпуск."
     },
     {
       "id": "mag-065",
@@ -2407,7 +2513,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 0008E737 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "Персонажа сложнее обнаружить в режиме скрытности; эффект усиливается за каждый выпуск."
     },
     {
       "id": "mag-066",
@@ -2436,7 +2543,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 0008E738 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "Персонажа сложнее обнаружить в режиме скрытности; эффект усиливается за каждый выпуск."
     },
     {
       "id": "mag-067",
@@ -2465,7 +2573,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 0008E739 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "Персонажа сложнее обнаружить в режиме скрытности; эффект усиливается за каждый выпуск."
     },
     {
       "id": "mag-068",
@@ -2494,7 +2603,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 0008E73A 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "Персонажа сложнее обнаружить в режиме скрытности; эффект усиливается за каждый выпуск."
     },
     {
       "id": "mag-069",
@@ -2523,7 +2633,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 0008E73B 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "Персонажа сложнее обнаружить в режиме скрытности; эффект усиливается за каждый выпуск."
     },
     {
       "id": "mag-070",
@@ -2551,7 +2662,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 0008E73C 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "Персонажа сложнее обнаружить в режиме скрытности; эффект усиливается за каждый выпуск."
     },
     {
       "id": "mag-071",
@@ -2580,7 +2692,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 0008E73D 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "Персонажа сложнее обнаружить в режиме скрытности; эффект усиливается за каждый выпуск."
     },
     {
       "id": "mag-072",
@@ -2609,7 +2722,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 0008E73E 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "Персонажа сложнее обнаружить в режиме скрытности; эффект усиливается за каждый выпуск."
     },
     {
       "id": "mag-073",
@@ -2638,7 +2752,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 0008E73F 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "Персонажа сложнее обнаружить в режиме скрытности; эффект усиливается за каждый выпуск."
     },
     {
       "id": "mag-074",
@@ -2667,7 +2782,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 0008E740 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "Персонажа сложнее обнаружить в режиме скрытности; эффект усиливается за каждый выпуск."
     },
     {
       "id": "mag-075",
@@ -2696,7 +2812,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00135F03 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "+1% вероятности полностью избежать урона от атаки за каждый выпуск."
     },
     {
       "id": "mag-076",
@@ -2725,7 +2842,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00135F04 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "+1% вероятности полностью избежать урона от атаки за каждый выпуск."
     },
     {
       "id": "mag-077",
@@ -2754,7 +2872,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00135F05 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "+1% вероятности полностью избежать урона от атаки за каждый выпуск."
     },
     {
       "id": "mag-078",
@@ -2783,7 +2902,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00135F06 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "+1% вероятности полностью избежать урона от атаки за каждый выпуск."
     },
     {
       "id": "mag-079",
@@ -2812,7 +2932,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00135F07 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "+1% вероятности полностью избежать урона от атаки за каждый выпуск."
     },
     {
       "id": "mag-080",
@@ -2821,8 +2942,8 @@
       "type": "magazine",
       "category": "Жизнь и любовь",
       "series": "Жизнь и любовь",
-      "bonus": "Эффект зависит от выпуска: усиливает здоровье, урон, переносимый вес, защиту или опыт с компаньоном.",
-      "effect": "Эффект зависит от выпуска: усиливает здоровье, урон, переносимый вес, защиту или опыт с компаньоном.",
+      "bonus": "Здоровье всех компаньонов +10.",
+      "effect": "Здоровье всех компаньонов +10.",
       "location": "Зал Фанейл",
       "detail": "На маленьком столе у вершины главной лестницы, на уровне чердака.",
       "access": "Свободный доступ.",
@@ -2841,7 +2962,9 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00184DA7 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "Здоровье всех компаньонов +10.",
+      "effectSource": "https://fallout-wiki.com/Vie_et_amour"
     },
     {
       "id": "mag-081",
@@ -2850,8 +2973,8 @@
       "type": "magazine",
       "category": "Жизнь и любовь",
       "series": "Жизнь и любовь",
-      "bonus": "Эффект зависит от выпуска: усиливает здоровье, урон, переносимый вес, защиту или опыт с компаньоном.",
-      "effect": "Эффект зависит от выпуска: усиливает здоровье, урон, переносимый вес, защиту или опыт с компаньоном.",
+      "bonus": "Компаньоны наносят на 5% больше урона.",
+      "effect": "Компаньоны наносят на 5% больше урона.",
       "location": "Станция «Колледж-сквер»",
       "detail": "В безопасном месте за стойкой у входа, перед лестницей вниз.",
       "access": "Свободный доступ.",
@@ -2870,7 +2993,9 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00184DB9 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "Компаньоны наносят на 5% больше урона.",
+      "effectSource": "https://fallout-wiki.com/Vie_et_amour"
     },
     {
       "id": "mag-082",
@@ -2879,8 +3004,8 @@
       "type": "magazine",
       "category": "Жизнь и любовь",
       "series": "Жизнь и любовь",
-      "bonus": "Эффект зависит от выпуска: усиливает здоровье, урон, переносимый вес, защиту или опыт с компаньоном.",
-      "effect": "Эффект зависит от выпуска: усиливает здоровье, урон, переносимый вес, защиту или опыт с компаньоном.",
+      "bonus": "Максимальный переносимый вес компаньонов +10.",
+      "effect": "Максимальный переносимый вес компаньонов +10.",
       "location": "Радиостанция «ВРВР»",
       "detail": "На столе рядом с пультом записи и настенным компьютером.",
       "access": "Свободный доступ.",
@@ -2899,7 +3024,9 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00184DC6 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "Максимальный переносимый вес компаньонов +10.",
+      "effectSource": "https://fallout-wiki.com/Vie_et_amour"
     },
     {
       "id": "mag-083",
@@ -2908,8 +3035,8 @@
       "type": "magazine",
       "category": "Жизнь и любовь",
       "series": "Жизнь и любовь",
-      "bonus": "Эффект зависит от выпуска: усиливает здоровье, урон, переносимый вес, защиту или опыт с компаньоном.",
-      "effect": "Эффект зависит от выпуска: усиливает здоровье, урон, переносимый вес, защиту или опыт с компаньоном.",
+      "bonus": "+25% опыта за успешное убеждение женщины.",
+      "effect": "+25% опыта за успешное убеждение женщины.",
       "location": "Бар «Третья рельса», Добрососедство",
       "detail": "В туалете у входа.",
       "access": "Свободный доступ.",
@@ -2928,7 +3055,9 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00185CC2 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "+25% опыта за успешное убеждение женщины.",
+      "effectSource": "https://fallout-wiki.com/Vie_et_amour"
     },
     {
       "id": "mag-084",
@@ -2937,8 +3066,8 @@
       "type": "magazine",
       "category": "Жизнь и любовь",
       "series": "Жизнь и любовь",
-      "bonus": "Эффект зависит от выпуска: усиливает здоровье, урон, переносимый вес, защиту или опыт с компаньоном.",
-      "effect": "Эффект зависит от выпуска: усиливает здоровье, урон, переносимый вес, защиту или опыт с компаньоном.",
+      "bonus": "Удача +1, когда персонаж пьёт алкоголь, путешествуя с компаньоном.",
+      "effect": "Удача +1, когда персонаж пьёт алкоголь, путешествуя с компаньоном.",
       "location": "Бункер-Хилл",
       "detail": "На самой вершине монумента.",
       "access": "Свободный доступ; поднимись на монумент.",
@@ -2957,7 +3086,9 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00185CCD 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "Удача +1, когда персонаж пьёт алкоголь, путешествуя с компаньоном.",
+      "effectSource": "https://fallout-wiki.com/Vie_et_amour"
     },
     {
       "id": "mag-085",
@@ -2966,8 +3097,8 @@
       "type": "magazine",
       "category": "Жизнь и любовь",
       "series": "Жизнь и любовь",
-      "bonus": "Эффект зависит от выпуска: усиливает здоровье, урон, переносимый вес, защиту или опыт с компаньоном.",
-      "effect": "Эффект зависит от выпуска: усиливает здоровье, урон, переносимый вес, защиту или опыт с компаньоном.",
+      "bonus": "Компаньоны получают +5 к сопротивлению обычному и энергетическому урону.",
+      "effect": "Компаньоны получают +5 к сопротивлению обычному и энергетическому урону.",
       "location": "Отель «Рексфорд», Добрососедство",
       "detail": "На стойке бара в холле, справа от входа.",
       "access": "Свободный доступ.",
@@ -2986,7 +3117,9 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 001C2E24 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "Компаньоны получают +5 к сопротивлению обычному и энергетическому урону.",
+      "effectSource": "https://fallout-wiki.com/Vie_et_amour"
     },
     {
       "id": "mag-086",
@@ -2995,8 +3128,8 @@
       "type": "magazine",
       "category": "Жизнь и любовь",
       "series": "Жизнь и любовь",
-      "bonus": "Эффект зависит от выпуска: усиливает здоровье, урон, переносимый вес, защиту или опыт с компаньоном.",
-      "effect": "Эффект зависит от выпуска: усиливает здоровье, урон, переносимый вес, защиту или опыт с компаньоном.",
+      "bonus": "+25% опыта за успешное убеждение мужчины.",
+      "effect": "+25% опыта за успешное убеждение мужчины.",
       "location": "Школа Даймонд-сити",
       "detail": "На бетонном блоке в спальне на первом этаже.",
       "access": "Свободный доступ.",
@@ -3015,7 +3148,9 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 001C2E26 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "+25% опыта за успешное убеждение мужчины.",
+      "effectSource": "https://fallout-wiki.com/Vie_et_amour"
     },
     {
       "id": "mag-087",
@@ -3024,8 +3159,8 @@
       "type": "magazine",
       "category": "Жизнь и любовь",
       "series": "Жизнь и любовь",
-      "bonus": "Эффект зависит от выпуска: усиливает здоровье, урон, переносимый вес, защиту или опыт с компаньоном.",
-      "effect": "Эффект зависит от выпуска: усиливает здоровье, урон, переносимый вес, защиту или опыт с компаньоном.",
+      "bonus": "+5% опыта за путешествие с компаньоном.",
+      "effect": "+5% опыта за путешествие с компаньоном.",
       "location": "Караванный посёлок «Фиддлерс-Грин»",
       "detail": "Внутри трейлера с восточной стороны, рядом с бассейном.",
       "access": "Свободный доступ после зачистки посёлка.",
@@ -3044,7 +3179,9 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 001C2E28 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "+5% опыта за путешествие с компаньоном.",
+      "effectSource": "https://fallout-wiki.com/Vie_et_amour"
     },
     {
       "id": "mag-088",
@@ -3053,8 +3190,8 @@
       "type": "magazine",
       "category": "Жизнь и любовь",
       "series": "Жизнь и любовь",
-      "bonus": "Эффект зависит от выпуска: усиливает здоровье, урон, переносимый вес, защиту или опыт с компаньоном.",
-      "effect": "Эффект зависит от выпуска: усиливает здоровье, урон, переносимый вес, защиту или опыт с компаньоном.",
+      "bonus": "Роботы-компаньоны наносят на 5% больше урона.",
+      "effect": "Роботы-компаньоны наносят на 5% больше урона.",
       "location": "Станция «Ревир-Бич»",
       "detail": "На бетонных блоках у кастрюли в верхнем помещении променада.",
       "access": "Свободный доступ; станция занята врагами.",
@@ -3073,7 +3210,9 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 001D1CD6 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "Роботы-компаньоны наносят на 5% больше урона.",
+      "effectSource": "https://fallout-wiki.com/Vie_et_amour"
     },
     {
       "id": "mag-089",
@@ -3082,8 +3221,8 @@
       "type": "magazine",
       "category": "Путеводитель по пустошам",
       "series": "Путеводитель по пустошам",
-      "bonus": "Разные постоянные бонусы к лечению, защите, ресурсам, карте и исследованию мира.",
-      "effect": "Разные постоянные бонусы к лечению, защите, ресурсам, карте и исследованию мира.",
+      "bonus": "Лечение от фруктов и овощей увеличивается на 50%.",
+      "effect": "Лечение от фруктов и овощей увеличивается на 50%.",
       "location": "Обломки корабля «Риптайд»",
       "detail": "На столе под мостиком внутри корабля на уровне воды.",
       "access": "Свободный доступ; потребуется пробраться в затопленный корабль.",
@@ -3102,7 +3241,9 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 0008E75E 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "Лечение от фруктов и овощей увеличивается на 50%.",
+      "effectSource": "https://fallout-wiki.com/Guide_de_survie_des_Terres_d%C3%A9sol%C3%A9es_(Fallout_4)"
     },
     {
       "id": "mag-090",
@@ -3111,8 +3252,8 @@
       "type": "magazine",
       "category": "Путеводитель по пустошам",
       "series": "Путеводитель по пустошам",
-      "bonus": "Разные постоянные бонусы к лечению, защите, ресурсам, карте и исследованию мира.",
-      "effect": "Разные постоянные бонусы к лечению, защите, ресурсам, карте и исследованию мира.",
+      "bonus": "Получаемый от насекомых урон снижается на 5%.",
+      "effect": "Получаемый от насекомых урон снижается на 5%.",
       "location": "Дом у кратера",
       "detail": "На столе с фонарём в нижнем помещении дома на сваях у западного края кратера.",
       "access": "Свободный доступ.",
@@ -3131,7 +3272,9 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00135F0A 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "Получаемый от насекомых урон снижается на 5%.",
+      "effectSource": "https://fallout-wiki.com/Guide_de_survie_des_Terres_d%C3%A9sol%C3%A9es_(Fallout_4)"
     },
     {
       "id": "mag-091",
@@ -3140,8 +3283,8 @@
       "type": "magazine",
       "category": "Путеводитель по пустошам",
       "series": "Путеводитель по пустошам",
-      "bonus": "Разные постоянные бонусы к лечению, защите, ресурсам, карте и исследованию мира.",
-      "effect": "Разные постоянные бонусы к лечению, защите, ресурсам, карте и исследованию мира.",
+      "bonus": "Лечение от упакованной еды и напитков с радиацией увеличивается на 50%.",
+      "effect": "Лечение от упакованной еды и напитков с радиацией увеличивается на 50%.",
       "location": "Марина «Эгрет-Турс»",
       "detail": "На прилавке закусочной.",
       "access": "Свободный доступ.",
@@ -3160,7 +3303,9 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00135F0D 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "Лечение от упакованной еды и напитков с радиацией увеличивается на 50%.",
+      "effectSource": "https://fallout-wiki.com/Guide_de_survie_des_Terres_d%C3%A9sol%C3%A9es_(Fallout_4)"
     },
     {
       "id": "mag-092",
@@ -3169,8 +3314,8 @@
       "type": "magazine",
       "category": "Путеводитель по пустошам",
       "series": "Путеводитель по пустошам",
-      "bonus": "Разные постоянные бонусы к лечению, защите, ресурсам, карте и исследованию мира.",
-      "effect": "Разные постоянные бонусы к лечению, защите, ресурсам, карте и исследованию мира.",
+      "bonus": "Открывает новые предметы декора для мастерских поселений.",
+      "effect": "Открывает новые предметы декора для мастерских поселений.",
       "location": "Линн-Вудс",
       "detail": "На спальном мешке в главной хижине.",
       "access": "Свободный доступ.",
@@ -3189,7 +3334,9 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00135F0E 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "Открывает новые предметы декора для мастерских поселений.",
+      "effectSource": "https://fallout-wiki.com/Guide_de_survie_des_Terres_d%C3%A9sol%C3%A9es_(Fallout_4)"
     },
     {
       "id": "mag-093",
@@ -3198,8 +3345,8 @@
       "type": "magazine",
       "category": "Путеводитель по пустошам",
       "series": "Путеводитель по пустошам",
-      "bonus": "Разные постоянные бонусы к лечению, защите, ресурсам, карте и исследованию мира.",
-      "effect": "Разные постоянные бонусы к лечению, защите, ресурсам, карте и исследованию мира.",
+      "bonus": "Даймонд-сити навсегда отмечается на карте.",
+      "effect": "Даймонд-сити навсегда отмечается на карте.",
       "location": "Хижина Горски",
       "detail": "На металлическом столе в подземном бункере рядом с терминалом журнала.",
       "access": "Свободный доступ; вход в бункер скрыт в хижине.",
@@ -3218,7 +3365,9 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00185CBA 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "Даймонд-сити навсегда отмечается на карте.",
+      "effectSource": "https://fallout-wiki.com/Guide_de_survie_des_Terres_d%C3%A9sol%C3%A9es_(Fallout_4)"
     },
     {
       "id": "mag-094",
@@ -3227,8 +3376,8 @@
       "type": "magazine",
       "category": "Путеводитель по пустошам",
       "series": "Путеводитель по пустошам",
-      "bonus": "Разные постоянные бонусы к лечению, защите, ресурсам, карте и исследованию мира.",
-      "effect": "Разные постоянные бонусы к лечению, защите, ресурсам, карте и исследованию мира.",
+      "bonus": "Цены у торговцев едой и напитками снижаются на 10%.",
+      "effect": "Цены у торговцев едой и напитками снижаются на 10%.",
       "location": "Океанологическое общество Нахант",
       "detail": "На металлическом столе с пишущей машинкой в комнате у входа на первом этаже.",
       "access": "Свободный доступ.",
@@ -3247,7 +3396,9 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00185CBD 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "Цены у торговцев едой и напитками снижаются на 10%.",
+      "effectSource": "https://fallout-wiki.com/Guide_de_survie_des_Terres_d%C3%A9sol%C3%A9es_(Fallout_4)"
     },
     {
       "id": "mag-095",
@@ -3256,8 +3407,8 @@
       "type": "magazine",
       "category": "Путеводитель по пустошам",
       "series": "Путеводитель по пустошам",
-      "bonus": "Разные постоянные бонусы к лечению, защите, ресурсам, карте и исследованию мира.",
-      "effect": "Разные постоянные бонусы к лечению, защите, ресурсам, карте и исследованию мира.",
+      "bonus": "Скорость плавания увеличивается на 25%.",
+      "effect": "Скорость плавания увеличивается на 25%.",
       "location": "Провал Олд-Галлет",
       "detail": "На бетонном блоке у костра внутри провала.",
       "access": "Спустись в провал.",
@@ -3276,7 +3427,9 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00185CC4 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "Скорость плавания увеличивается на 25%.",
+      "effectSource": "https://fallout-wiki.com/Guide_de_survie_des_Terres_d%C3%A9sol%C3%A9es_(Fallout_4)"
     },
     {
       "id": "mag-096",
@@ -3285,8 +3438,8 @@
       "type": "magazine",
       "category": "Путеводитель по пустошам",
       "series": "Путеводитель по пустошам",
-      "bonus": "Разные постоянные бонусы к лечению, защите, ресурсам, карте и исследованию мира.",
-      "effect": "Разные постоянные бонусы к лечению, защите, ресурсам, карте и исследованию мира.",
+      "bonus": "Получаемый урон в ближнем бою снижается на 5%.",
+      "effect": "Получаемый урон в ближнем бою снижается на 5%.",
       "location": "Лесничий домик",
       "detail": "На буфете внутри домика.",
       "access": "Свободный доступ.",
@@ -3305,7 +3458,9 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00185CCA 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "Получаемый урон в ближнем бою снижается на 5%.",
+      "effectSource": "https://fallout-wiki.com/Guide_de_survie_des_Terres_d%C3%A9sol%C3%A9es_(Fallout_4)"
     },
     {
       "id": "mag-097",
@@ -3314,8 +3469,8 @@
       "type": "magazine",
       "category": "Путеводитель по пустошам",
       "series": "Путеводитель по пустошам",
-      "bonus": "Разные постоянные бонусы к лечению, защите, ресурсам, карте и исследованию мира.",
-      "effect": "Разные постоянные бонусы к лечению, защите, ресурсам, карте и исследованию мира.",
+      "bonus": "С убитых животных можно собирать больше мяса.",
+      "effect": "С убитых животных можно собирать больше мяса.",
       "location": "Кооператив «Саншайн-Тидингс»",
       "detail": "На полу у матраса в запертом домике рядом с силосами.",
       "access": "Открой дверь домика; можно взломать замок.",
@@ -3334,7 +3489,9 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00185CD8 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "С убитых животных можно собирать больше мяса.",
+      "effectSource": "https://fallout-wiki.com/Guide_de_survie_des_Terres_d%C3%A9sol%C3%A9es_(Fallout_4)"
     },
     {
       "id": "mag-098",
@@ -3362,7 +3519,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 001A62D4 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "+1 к любой характеристике семи основных характеристик на выбор игрока."
     },
     {
       "id": "mag-099",
@@ -3391,7 +3549,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00180A24 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "Открывает новые раскраски для силовой брони."
     },
     {
       "id": "mag-100",
@@ -3419,7 +3578,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00185CBF 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "Открывает новые раскраски для силовой брони."
     },
     {
       "id": "mag-101",
@@ -3448,7 +3608,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00185CD1 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "Открывает новые раскраски для силовой брони."
     },
     {
       "id": "mag-102",
@@ -3477,7 +3638,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 0009473E 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "Открывает новые варианты причёсок у парикмахера."
     },
     {
       "id": "mag-103",
@@ -3506,7 +3668,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 001C63ED 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "Открывает новые варианты причёсок у парикмахера."
     },
     {
       "id": "mag-104",
@@ -3515,8 +3678,8 @@
       "type": "magazine",
       "category": "Частоколы",
       "series": "Частоколы",
-      "bonus": "Открывает новые предметы строительства поселений и декора.",
-      "effect": "№ 1. Дом будущего… сегодня! — Открывает новые предметы строительства поселений и декора.",
+      "bonus": "Открывает для поселений заборы-пикеты и ворота.",
+      "effect": "Открывает для поселений заборы-пикеты и ворота.",
       "location": "Пивоварня «Бинтаун»",
       "detail": "В бетонном офисе прораба на верхнем переходе над чанами, рядом с сундуком.",
       "access": "Свободный доступ после зачистки пивоварни.",
@@ -3535,7 +3698,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00184D8B 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "Открывает для поселений заборы-пикеты и ворота."
     },
     {
       "id": "mag-105",
@@ -3544,8 +3708,8 @@
       "type": "magazine",
       "category": "Частоколы",
       "series": "Частоколы",
-      "bonus": "Открывает новые предметы строительства поселений и декора.",
-      "effect": "№ 2. Современный очаг! — Открывает новые предметы строительства поселений и декора.",
+      "bonus": "Открывает высокотехнологичные светильники для мастерских поселений.",
+      "effect": "Открывает высокотехнологичные светильники для мастерских поселений.",
       "location": "Магазин «Хардвер-Таун»",
       "detail": "На столе в офисе на втором этаже, рядом с ключом.",
       "access": "Свободный доступ.",
@@ -3564,7 +3728,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00184DB7 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "Открывает высокотехнологичные светильники для мастерских поселений."
     },
     {
       "id": "mag-106",
@@ -3573,8 +3738,8 @@
       "type": "magazine",
       "category": "Частоколы",
       "series": "Частоколы",
-      "bonus": "Открывает новые предметы строительства поселений и декора.",
-      "effect": "№ 3. Необходимые улучшения! — Открывает новые предметы строительства поселений и декора.",
+      "bonus": "Открывает новые статуи для мастерских поселений.",
+      "effect": "Открывает новые статуи для мастерских поселений.",
       "location": "Литейный завод «Согас»",
       "detail": "На переходе литейного цеха чуть ниже сундука и пупса взрывчатки.",
       "access": "Свободный доступ; будь готов к бою с Изгоями.",
@@ -3592,7 +3757,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00180A36 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "Открывает новые статуи для мастерских поселений."
     },
     {
       "id": "mag-107",
@@ -3601,8 +3767,8 @@
       "type": "magazine",
       "category": "Частоколы",
       "series": "Частоколы",
-      "bonus": "Открывает новые предметы строительства поселений и декора.",
-      "effect": "№ 4. Современный уход за газоном! — Открывает новые предметы строительства поселений и декора.",
+      "bonus": "Открывает горшечные растения для мастерских поселений.",
+      "effect": "Открывает горшечные растения для мастерских поселений.",
       "location": "Боевая зона",
       "detail": "На столике перед сценой у бара на первом этаже.",
       "access": "Свободный доступ после зачистки Боевой зоны.",
@@ -3621,7 +3787,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00185CDD 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "Открывает горшечные растения для мастерских поселений."
     },
     {
       "id": "mag-108",
@@ -3630,8 +3797,8 @@
       "type": "magazine",
       "category": "Частоколы",
       "series": "Частоколы",
-      "bonus": "Открывает новые предметы строительства поселений и декора.",
-      "effect": "№ 5. Добро пожаловать домой! — Открывает новые предметы строительства поселений и декора.",
+      "bonus": "Открывает мебель для патио для мастерских поселений.",
+      "effect": "Открывает мебель для патио для мастерских поселений.",
       "location": "Очистная станция «Уэстон»",
       "detail": "В металлическом офисе над машинным залом, перед основной камерой очистки.",
       "access": "Свободный доступ; комплекс занят мутантами.",
@@ -3650,7 +3817,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00185CEE 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "Открывает мебель для патио для мастерских поселений."
     },
     {
       "id": "mag-109",
@@ -3659,8 +3827,8 @@
       "type": "magazine",
       "category": "РобКо Фан",
       "series": "РобКо Фан",
-      "bonus": "Открывает голоигры для портативного компьютера Пип-Бой.",
-      "effect": "№ 1. Атомная команда — Открывает голоигры для портативного компьютера Пип-Бой.",
+      "bonus": "Открывает голоигру «Атомная команда» для Пип-Боя.",
+      "effect": "Открывает голоигру «Атомная команда» для Пип-Боя.",
       "location": "Музей свободы",
       "detail": "На столе Стёрджеса в комнате над парадным входом, где укрылась группа Престона.",
       "access": "Свободный доступ; можно забрать во время задания «Когда зовёт свобода».",
@@ -3678,7 +3846,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00184DA1 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "Открывает голоигру «Атомная команда» для Пип-Боя."
     },
     {
       "id": "mag-110",
@@ -3687,8 +3856,8 @@
       "type": "magazine",
       "category": "РобКо Фан",
       "series": "РобКо Фан",
-      "bonus": "Открывает голоигры для портативного компьютера Пип-Бой.",
-      "effect": "№ 2. Грогнак-варвар — Открывает голоигры для портативного компьютера Пип-Бой.",
+      "bonus": "Открывает голоигру «Грогнак-варвар» для Пип-Боя.",
+      "effect": "Открывает голоигру «Грогнак-варвар» для Пип-Боя.",
       "location": "Дом памяти, Добрососедство",
       "detail": "В задней комнате и подвале.",
       "access": "Открывается после перехода основной сюжетной линии ко второму акту.",
@@ -3707,7 +3876,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00184DB2 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "Открывает голоигру «Грогнак-варвар» для Пип-Боя."
     },
     {
       "id": "mag-111",
@@ -3716,8 +3886,8 @@
       "type": "magazine",
       "category": "РобКо Фан",
       "series": "РобКо Фан",
-      "bonus": "Открывает голоигры для портативного компьютера Пип-Бой.",
-      "effect": "№ 3. Пип-Падение — Открывает голоигры для портативного компьютера Пип-Бой.",
+      "bonus": "Открывает голоигру «Пип-Падение» для Пип-Боя.",
+      "effect": "Открывает голоигру «Пип-Падение» для Пип-Боя.",
       "location": "Форт-Хаген",
       "detail": "В командном центре, под столом рядом с терминалом Келлога.",
       "access": "Доступ открывается во время задания «Воссоединение».",
@@ -3735,7 +3905,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00184DC4 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "Открывает голоигру «Пип-Падение» для Пип-Боя."
     },
     {
       "id": "mag-112",
@@ -3744,8 +3915,8 @@
       "type": "magazine",
       "category": "РобКо Фан",
       "series": "РобКо Фан",
-      "bonus": "Открывает голоигры для портативного компьютера Пип-Бой.",
-      "effect": "№ 5. Зета-захватчики — Открывает голоигры для портативного компьютера Пип-Бой.",
+      "bonus": "Открывает голоигру «Зета-захватчики» для Пип-Боя.",
+      "effect": "Открывает голоигру «Зета-захватчики» для Пип-Боя.",
       "location": "Детективное агентство Валентайна, Даймонд-сити",
       "detail": "На письменном столе в агентстве.",
       "access": "Свободный доступ после открытия Даймонд-сити.",
@@ -3764,7 +3935,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 001C1418 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "Открывает голоигру «Зета-захватчики» для Пип-Боя."
     },
     {
       "id": "mag-113",
@@ -3793,7 +3965,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00184D9B 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "Открывает варианты татуировок лица в салоне."
     },
     {
       "id": "mag-114",
@@ -3822,7 +3995,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00184DA5 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "Открывает варианты татуировок лица в салоне."
     },
     {
       "id": "mag-115",
@@ -3851,7 +4025,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00184DC0 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "Открывает варианты татуировок лица в салоне."
     },
     {
       "id": "mag-116",
@@ -3880,7 +4055,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00180A2A 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "Открывает варианты татуировок лица в салоне."
     },
     {
       "id": "mag-117",
@@ -3908,7 +4084,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00185CE2 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "Открывает варианты татуировок лица в салоне."
     },
     {
       "id": "mag-118",
@@ -3917,8 +4094,8 @@
       "type": "magazine",
       "category": "Полный взлом",
       "series": "Полный взлом",
-      "bonus": "Открывает возможность управлять роботами, прожекторами и турелями через терминалы.",
-      "effect": "№ 1. Управление роботами — Открывает возможность управлять роботами, прожекторами и турелями через терминалы.",
+      "bonus": "Открывает управление роботами через терминалы.",
+      "effect": "Открывает управление роботами через терминалы.",
       "location": "Магазин электроники «Уоттс»",
       "detail": "На столе терминала в серверной на северной стене подвала.",
       "access": "Свободный доступ.",
@@ -3937,7 +4114,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00094734 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "Открывает управление роботами через терминалы."
     },
     {
       "id": "mag-119",
@@ -3946,8 +4124,8 @@
       "type": "magazine",
       "category": "Полный взлом",
       "series": "Полный взлом",
-      "bonus": "Открывает возможность управлять роботами, прожекторами и турелями через терминалы.",
-      "effect": "№ 2. Управление прожекторами — Открывает возможность управлять роботами, прожекторами и турелями через терминалы.",
+      "bonus": "Открывает управление прожекторами через терминалы.",
+      "effect": "Открывает управление прожекторами через терминалы.",
       "location": "Таверна «Шемрок»",
       "detail": "У манекена, стоящего на столе в игровой комнате.",
       "access": "Свободный доступ; можно забрать при зачистке таверны.",
@@ -3966,7 +4144,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00094735 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "Открывает управление прожекторами через терминалы."
     },
     {
       "id": "mag-120",
@@ -3975,8 +4154,8 @@
       "type": "magazine",
       "category": "Полный взлом",
       "series": "Полный взлом",
-      "bonus": "Открывает возможность управлять роботами, прожекторами и турелями через терминалы.",
-      "effect": "№ 3. Управление турелями — Открывает возможность управлять роботами, прожекторами и турелями через терминалы.",
+      "bonus": "Открывает управление турелями через терминалы.",
+      "effect": "Открывает управление турелями через терминалы.",
       "location": "Кладбище «Уайлдвуд»",
       "detail": "Под деревом в центре кладбища.",
       "access": "Свободный доступ.",
@@ -3995,7 +4174,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00094736 1",
-      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение."
+      "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
+      "description": "Открывает управление турелями через терминалы."
     },
     {
       "id": "mag-121",
@@ -4024,7 +4204,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem XX04EF8B 1",
-      "commandNote": "XX — номер загрузки дополнения в твоём порядке модулей. Замени XX на двухзначный индекс «Фар-Харбор» или «Нука-Уорлд» из своей игры; он может отличаться при модах и дополнительный контент."
+      "commandNote": "XX — номер загрузки дополнения в твоём порядке модулей. Замени XX на двухзначный индекс «Фар-Харбор» или «Нука-Уорлд» из своей игры; он может отличаться при модах и дополнительный контент.",
+      "description": "Разные бонусы к выживанию на острове Фар-Харбор; эффекты суммируются по выпускам."
     },
     {
       "id": "mag-122",
@@ -4053,7 +4234,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem XX04EF8D 1",
-      "commandNote": "XX — номер загрузки дополнения в твоём порядке модулей. Замени XX на двухзначный индекс «Фар-Харбор» или «Нука-Уорлд» из своей игры; он может отличаться при модах и дополнительный контент."
+      "commandNote": "XX — номер загрузки дополнения в твоём порядке модулей. Замени XX на двухзначный индекс «Фар-Харбор» или «Нука-Уорлд» из своей игры; он может отличаться при модах и дополнительный контент.",
+      "description": "Разные бонусы к выживанию на острове Фар-Харбор; эффекты суммируются по выпускам."
     },
     {
       "id": "mag-123",
@@ -4082,7 +4264,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem XX04EF8F 1",
-      "commandNote": "XX — номер загрузки дополнения в твоём порядке модулей. Замени XX на двухзначный индекс «Фар-Харбор» или «Нука-Уорлд» из своей игры; он может отличаться при модах и дополнительный контент."
+      "commandNote": "XX — номер загрузки дополнения в твоём порядке модулей. Замени XX на двухзначный индекс «Фар-Харбор» или «Нука-Уорлд» из своей игры; он может отличаться при модах и дополнительный контент.",
+      "description": "Разные бонусы к выживанию на острове Фар-Харбор; эффекты суммируются по выпускам."
     },
     {
       "id": "mag-124",
@@ -4110,7 +4293,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem XX04EF92 1",
-      "commandNote": "XX — номер загрузки дополнения в твоём порядке модулей. Замени XX на двухзначный индекс «Фар-Харбор» или «Нука-Уорлд» из своей игры; он может отличаться при модах и дополнительный контент."
+      "commandNote": "XX — номер загрузки дополнения в твоём порядке модулей. Замени XX на двухзначный индекс «Фар-Харбор» или «Нука-Уорлд» из своей игры; он может отличаться при модах и дополнительный контент.",
+      "description": "Разные бонусы к выживанию на острове Фар-Харбор; эффекты суммируются по выпускам."
     },
     {
       "id": "mag-125",
@@ -4139,7 +4323,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem XX04EF94 1",
-      "commandNote": "XX — номер загрузки дополнения в твоём порядке модулей. Замени XX на двухзначный индекс «Фар-Харбор» или «Нука-Уорлд» из своей игры; он может отличаться при модах и дополнительный контент."
+      "commandNote": "XX — номер загрузки дополнения в твоём порядке модулей. Замени XX на двухзначный индекс «Фар-Харбор» или «Нука-Уорлд» из своей игры; он может отличаться при модах и дополнительный контент.",
+      "description": "Разные бонусы к выживанию на острове Фар-Харбор; эффекты суммируются по выпускам."
     },
     {
       "id": "mag-126",
@@ -4148,8 +4333,8 @@
       "type": "magazine",
       "category": "Мусорщик!",
       "series": "Мусорщик!",
-      "bonus": "Бонусы к убеждению, ближнему бою и параметрам при малом количестве крышек.",
-      "effect": "Бонусы к убеждению, ближнему бою и параметрам при малом количестве крышек.",
+      "bonus": "Успешные проверки убеждения проходят на 10% чаще.",
+      "effect": "Успешные проверки убеждения проходят на 10% чаще.",
       "location": "Галактическая зона, «Звёздный контроль»",
       "detail": "На ящике сзади здания «Звёздного контроля», рядом со взрывчаткой.",
       "access": "Дополнение «Нука-Уорлд».",
@@ -4168,7 +4353,9 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem XX02A9F3 1",
-      "commandNote": "XX — номер загрузки дополнения в твоём порядке модулей. Замени XX на двухзначный индекс «Фар-Харбор» или «Нука-Уорлд» из своей игры; он может отличаться при модах и дополнительный контент."
+      "commandNote": "XX — номер загрузки дополнения в твоём порядке модулей. Замени XX на двухзначный индекс «Фар-Харбор» или «Нука-Уорлд» из своей игры; он может отличаться при модах и дополнительный контент.",
+      "description": "Успешные проверки убеждения проходят на 10% чаще.",
+      "effectSource": "https://fallout-wiki.com/R%C3%89CUP_!"
     },
     {
       "id": "mag-127",
@@ -4177,8 +4364,8 @@
       "type": "magazine",
       "category": "Мусорщик!",
       "series": "Мусорщик!",
-      "bonus": "Бонусы к убеждению, ближнему бою и параметрам при малом количестве крышек.",
-      "effect": "Бонусы к убеждению, ближнему бою и параметрам при малом количестве крышек.",
+      "bonus": "Урон боевых ножей и выкидных ножей увеличивается на 25%.",
+      "effect": "Урон боевых ножей и выкидных ножей увеличивается на 25%.",
       "location": "Свалка Нука-Уорлда",
       "detail": "В сарае к северо-востоку от свалки.",
       "access": "Дополнение «Нука-Уорлд».",
@@ -4197,7 +4384,9 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem XX02A9F4 1",
-      "commandNote": "XX — номер загрузки дополнения в твоём порядке модулей. Замени XX на двухзначный индекс «Фар-Харбор» или «Нука-Уорлд» из своей игры; он может отличаться при модах и дополнительный контент."
+      "commandNote": "XX — номер загрузки дополнения в твоём порядке модулей. Замени XX на двухзначный индекс «Фар-Харбор» или «Нука-Уорлд» из своей игры; он может отличаться при модах и дополнительный контент.",
+      "description": "Урон боевых ножей и выкидных ножей увеличивается на 25%.",
+      "effectSource": "https://fallout-wiki.com/R%C3%89CUP_!"
     },
     {
       "id": "mag-128",
@@ -4206,8 +4395,8 @@
       "type": "magazine",
       "category": "Мусорщик!",
       "series": "Мусорщик!",
-      "bonus": "Бонусы к убеждению, ближнему бою и параметрам при малом количестве крышек.",
-      "effect": "Бонусы к убеждению, ближнему бою и параметрам при малом количестве крышек.",
+      "bonus": "Урон безоружных атак увеличивается на 10%.",
+      "effect": "Урон безоружных атак увеличивается на 10%.",
       "location": "Королевство детей, Дом веселья",
       "detail": "В лабиринте с вращающимися зелёными туннелями.",
       "access": "Дополнение «Нука-Уорлд».",
@@ -4226,7 +4415,9 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem XX02A9F5 1",
-      "commandNote": "XX — номер загрузки дополнения в твоём порядке модулей. Замени XX на двухзначный индекс «Фар-Харбор» или «Нука-Уорлд» из своей игры; он может отличаться при модах и дополнительный контент."
+      "commandNote": "XX — номер загрузки дополнения в твоём порядке модулей. Замени XX на двухзначный индекс «Фар-Харбор» или «Нука-Уорлд» из своей игры; он может отличаться при модах и дополнительный контент.",
+      "description": "Урон безоружных атак увеличивается на 10%.",
+      "effectSource": "https://fallout-wiki.com/R%C3%89CUP_!"
     },
     {
       "id": "mag-129",
@@ -4235,8 +4426,8 @@
       "type": "magazine",
       "category": "Мусорщик!",
       "series": "Мусорщик!",
-      "bonus": "Бонусы к убеждению, ближнему бою и параметрам при малом количестве крышек.",
-      "effect": "Бонусы к убеждению, ближнему бою и параметрам при малом количестве крышек.",
+      "bonus": "Урон от взрывчатки увеличивается на 5%.",
+      "effect": "Урон от взрывчатки увеличивается на 5%.",
       "location": "Особняк «Тайна Гранчестера»",
       "detail": "На ящике на чердаке.",
       "access": "Дополнение «Нука-Уорлд».",
@@ -4255,7 +4446,9 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem XX02A9F6 1",
-      "commandNote": "XX — номер загрузки дополнения в твоём порядке модулей. Замени XX на двухзначный индекс «Фар-Харбор» или «Нука-Уорлд» из своей игры; он может отличаться при модах и дополнительный контент."
+      "commandNote": "XX — номер загрузки дополнения в твоём порядке модулей. Замени XX на двухзначный индекс «Фар-Харбор» или «Нука-Уорлд» из своей игры; он может отличаться при модах и дополнительный контент.",
+      "description": "Урон от взрывчатки увеличивается на 5%.",
+      "effectSource": "https://fallout-wiki.com/R%C3%89CUP_!"
     },
     {
       "id": "mag-130",
@@ -4264,8 +4457,8 @@
       "type": "magazine",
       "category": "Мусорщик!",
       "series": "Мусорщик!",
-      "bonus": "Бонусы к убеждению, ближнему бою и параметрам при малом количестве крышек.",
-      "effect": "Бонусы к убеждению, ближнему бою и параметрам при малом количестве крышек.",
+      "bonus": "Сила и Выносливость повышаются в зависимости от количества крышек: +1 при запасе до 10 000, +2 при запасе до 1 000 и +3 при запасе до 100 крышек.",
+      "effect": "Сила и Выносливость повышаются в зависимости от количества крышек: +1 при запасе до 10 000, +2 при запасе до 1 000 и +3 при запасе до 100 крышек.",
       "location": "Сухое ущелье, служебная зона",
       "detail": "На столе на крыше рядом с минами.",
       "access": "Дополнение «Нука-Уорлд»; включи питание парка или доберись на реактивном ранце.",
@@ -4284,7 +4477,9 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem XX02A9F7 1",
-      "commandNote": "XX — номер загрузки дополнения в твоём порядке модулей. Замени XX на двухзначный индекс «Фар-Харбор» или «Нука-Уорлд» из своей игры; он может отличаться при модах и дополнительный контент."
+      "commandNote": "XX — номер загрузки дополнения в твоём порядке модулей. Замени XX на двухзначный индекс «Фар-Харбор» или «Нука-Уорлд» из своей игры; он может отличаться при модах и дополнительный контент.",
+      "description": "Сила и Выносливость повышаются в зависимости от количества крышек: +1 при запасе до 10 000, +2 при запасе до 1 000 и +3 при запасе до 100 крышек.",
+      "effectSource": "https://fallout-wiki.com/R%C3%89CUP_!"
     },
     {
       "id": "mag-131",
@@ -4313,7 +4508,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": null,
-      "commandNote": "Подтверждённый Form ID для этой версии контента не найден. Открой консоль на ПК и выполни поиск: help \"Руководство Анклава: укрепления — EC 20-01. Полевое укрепление\" 4. Не подставляй случайный индекс дополнения."
+      "commandNote": "Подтверждённый Form ID для этой версии контента не найден. Открой консоль на ПК и выполни поиск: help \"Руководство Анклава: укрепления — EC 20-01. Полевое укрепление\" 4. Не подставляй случайный индекс дополнения.",
+      "description": "Открывает укрепления, турели и оформление Анклава для поселений."
     },
     {
       "id": "mag-132",
@@ -4342,7 +4538,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": null,
-      "commandNote": "Подтверждённый Form ID для этой версии контента не найден. Открой консоль на ПК и выполни поиск: help \"Руководство Анклава: укрепления — EC 20-02. Технологическое превосходство\" 4. Не подставляй случайный индекс дополнения."
+      "commandNote": "Подтверждённый Form ID для этой версии контента не найден. Открой консоль на ПК и выполни поиск: help \"Руководство Анклава: укрепления — EC 20-02. Технологическое превосходство\" 4. Не подставляй случайный индекс дополнения.",
+      "description": "Открывает укрепления, турели и оформление Анклава для поселений."
     },
     {
       "id": "mag-133",
@@ -4371,7 +4568,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": null,
-      "commandNote": "Подтверждённый Form ID для этой версии контента не найден. Открой консоль на ПК и выполни поиск: help \"Руководство Анклава: укрепления — EC 20-03. Защита от дружественного огня\" 4. Не подставляй случайный индекс дополнения."
+      "commandNote": "Подтверждённый Form ID для этой версии контента не найден. Открой консоль на ПК и выполни поиск: help \"Руководство Анклава: укрепления — EC 20-03. Защита от дружественного огня\" 4. Не подставляй случайный индекс дополнения.",
+      "description": "Открывает укрепления, турели и оформление Анклава для поселений."
     },
     {
       "id": "mag-134",
@@ -4400,7 +4598,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": null,
-      "commandNote": "Подтверждённый Form ID для этой версии контента не найден. Открой консоль на ПК и выполни поиск: help \"Частоколы: особые выпуски — Специальный выпуск к Хэллоуину\" 4. Не подставляй случайный индекс дополнения."
+      "commandNote": "Подтверждённый Form ID для этой версии контента не найден. Открой консоль на ПК и выполни поиск: help \"Частоколы: особые выпуски — Специальный выпуск к Хэллоуину\" 4. Не подставляй случайный индекс дополнения.",
+      "description": "Открывает праздничные и тематические декорации для поселения."
     },
     {
       "id": "mag-135",
@@ -4429,7 +4628,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": null,
-      "commandNote": "Подтверждённый Form ID для этой версии контента не найден. Открой консоль на ПК и выполни поиск: help \"Частоколы: особые выпуски — Праздничный выпуск\" 4. Не подставляй случайный индекс дополнения."
+      "commandNote": "Подтверждённый Form ID для этой версии контента не найден. Открой консоль на ПК и выполни поиск: help \"Частоколы: особые выпуски — Праздничный выпуск\" 4. Не подставляй случайный индекс дополнения.",
+      "description": "Открывает праздничные и тематические декорации для поселения."
     },
     {
       "id": "mag-136",
@@ -4458,7 +4658,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": null,
-      "commandNote": "Подтверждённый Form ID для этой версии контента не найден. Открой консоль на ПК и выполни поиск: help \"Хот-роддер: гоночные полосы — Гоночные полосы!\" 4. Не подставляй случайный индекс дополнения."
+      "commandNote": "Подтверждённый Form ID для этой версии контента не найден. Открой консоль на ПК и выполни поиск: help \"Хот-роддер: гоночные полосы — Гоночные полосы!\" 4. Не подставляй случайный индекс дополнения.",
+      "description": "Открывает раскраску «Гоночные полосы» для силовой брони."
     },
     {
       "id": "mag-137",
@@ -4487,7 +4688,8 @@
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": null,
-      "commandNote": "Подтверждённый Form ID для этой версии контента не найден. Открой консоль на ПК и выполни поиск: help \"Франшиза «Слокумс Джо» — Набор франшизы\" 4. Не подставляй случайный индекс дополнения."
+      "commandNote": "Подтверждённый Form ID для этой версии контента не найден. Открой консоль на ПК и выполни поиск: help \"Франшиза «Слокумс Джо» — Набор франшизы\" 4. Не подставляй случайный индекс дополнения.",
+      "description": "Открывает предметы сети «Слокумс Джо» для поселений."
     },
     {
       "id": "holotape-red-menace",
@@ -4515,7 +4717,8 @@
         "x": 14,
         "y": 10
       },
-      "source": "https://playtested.guide/fallout-4/guides/magazines/"
+      "source": "https://playtested.guide/fallout-4/guides/magazines/",
+      "description": "Открывает мини-игру «Красная угроза» на Пип-Бое."
     }
   ],
   "companions": [
