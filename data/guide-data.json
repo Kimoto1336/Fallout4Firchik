@@ -31,7 +31,10 @@
       "region": "Масс Фьюжн",
       "source": "https://playtested.guide/fallout-4/guides/bobbleheads/",
       "description": "+1 к силе",
-      "effectSource": "https://fallout-wiki.com/Figurines_Vault-Tec_de_Fallout_4"
+      "effectSource": "https://fallout-wiki.com/Figurines_Vault-Tec_de_Fallout_4",
+      "imagePath": "./assets/images/collectibles/bobble-strength.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Figurine_Force_%28Fallout_4%29.png",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "bobble-perception",
@@ -58,7 +61,10 @@
       "region": "Музей свободы",
       "source": "https://playtested.guide/fallout-4/guides/bobbleheads/",
       "description": "+1 к восприятию",
-      "effectSource": "https://fallout-wiki.com/Figurines_Vault-Tec_de_Fallout_4"
+      "effectSource": "https://fallout-wiki.com/Figurines_Vault-Tec_de_Fallout_4",
+      "imagePath": "./assets/images/collectibles/bobble-perception.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Poup%C3%A9e_Perception_%28Fallout_4%29.png",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "bobble-endurance",
@@ -85,7 +91,10 @@
       "region": "Энергетическая станция «Посейдон»",
       "source": "https://playtested.guide/fallout-4/guides/bobbleheads/",
       "description": "+1 к выносливости",
-      "effectSource": "https://fallout-wiki.com/Figurines_Vault-Tec_de_Fallout_4"
+      "effectSource": "https://fallout-wiki.com/Figurines_Vault-Tec_de_Fallout_4",
+      "imagePath": "./assets/images/collectibles/bobble-endurance.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Figurine_Endurance_%28Fallout_4%29.png",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "bobble-charisma",
@@ -112,7 +121,10 @@
       "region": "Лечебница «Парсонс»",
       "source": "https://playtested.guide/fallout-4/guides/bobbleheads/",
       "description": "+1 к харизме",
-      "effectSource": "https://fallout-wiki.com/Figurines_Vault-Tec_de_Fallout_4"
+      "effectSource": "https://fallout-wiki.com/Figurines_Vault-Tec_de_Fallout_4",
+      "imagePath": "./assets/images/collectibles/bobble-charisma.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Figurine_Charisme_%28Fallout_4%29.png",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "bobble-intelligence",
@@ -139,7 +151,10 @@
       "region": "Бостонская публичная библиотека",
       "source": "https://playtested.guide/fallout-4/guides/bobbleheads/",
       "description": "+1 к интеллекту",
-      "effectSource": "https://fallout-wiki.com/Figurines_Vault-Tec_de_Fallout_4"
+      "effectSource": "https://fallout-wiki.com/Figurines_Vault-Tec_de_Fallout_4",
+      "imagePath": "./assets/images/collectibles/bobble-intelligence.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Figurine_Intelligence_%28Fallout_4%29.png",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "bobble-agility",
@@ -166,7 +181,10 @@
       "region": "Корабль «Северная звезда»",
       "source": "https://playtested.guide/fallout-4/guides/bobbleheads/",
       "description": "+1 к ловкости",
-      "effectSource": "https://fallout-wiki.com/Figurines_Vault-Tec_de_Fallout_4"
+      "effectSource": "https://fallout-wiki.com/Figurines_Vault-Tec_de_Fallout_4",
+      "imagePath": "./assets/images/collectibles/bobble-agility.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Figurine_Agilit%C3%A9_%28Fallout_4%29.png",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "bobble-luck",
@@ -193,7 +211,10 @@
       "region": "Остров Спектакл",
       "source": "https://playtested.guide/fallout-4/guides/bobbleheads/",
       "description": "+1 к удаче",
-      "effectSource": "https://fallout-wiki.com/Figurines_Vault-Tec_de_Fallout_4"
+      "effectSource": "https://fallout-wiki.com/Figurines_Vault-Tec_de_Fallout_4",
+      "imagePath": "./assets/images/collectibles/bobble-luck.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Figurine_Chance_%28Fallout_4%29.png",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "bobble-barter",
@@ -221,7 +242,10 @@
       "source": "https://playtested.guide/fallout-4/guides/bobbleheads/",
       "effect": "Цены у торговцев выгоднее на 10% (постоянная скидка на покупки и более выгодные продажи).",
       "description": "Цены у торговцев выгоднее на 10% (постоянная скидка на покупки и более выгодные продажи).",
-      "effectSource": "https://fallout-wiki.com/Figurines_Vault-Tec_de_Fallout_4"
+      "effectSource": "https://fallout-wiki.com/Figurines_Vault-Tec_de_Fallout_4",
+      "imagePath": "./assets/images/collectibles/bobble-barter.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Figurine_Troc_%28Fallout_4%29.png",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "bobble-lockpicking",
@@ -248,7 +272,10 @@
       "region": "Галерея Пикмана",
       "source": "https://playtested.guide/fallout-4/guides/bobbleheads/",
       "description": "Окно взлома замков становится шире",
-      "effectSource": "https://fallout-wiki.com/Figurines_Vault-Tec_de_Fallout_4"
+      "effectSource": "https://fallout-wiki.com/Figurines_Vault-Tec_de_Fallout_4",
+      "imagePath": "./assets/images/collectibles/bobble-lockpicking.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Figurine_Crochetage_%28Fallout_4%29.png",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "bobble-medicine",
@@ -275,7 +302,10 @@
       "region": "Убежище 81",
       "source": "https://playtested.guide/fallout-4/guides/bobbleheads/",
       "description": "Аптечки восстанавливают на 10% больше здоровья",
-      "effectSource": "https://fallout-wiki.com/Figurines_Vault-Tec_de_Fallout_4"
+      "effectSource": "https://fallout-wiki.com/Figurines_Vault-Tec_de_Fallout_4",
+      "imagePath": "./assets/images/collectibles/bobble-medicine.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Figurine_M%C3%A9decine_%28Fallout_4%29.png",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "bobble-repair",
@@ -302,7 +332,10 @@
       "region": "Сборочный цех «Корвега»",
       "source": "https://playtested.guide/fallout-4/guides/bobbleheads/",
       "description": "Ядерные блоки работают на 10% дольше",
-      "effectSource": "https://fallout-wiki.com/Figurines_Vault-Tec_de_Fallout_4"
+      "effectSource": "https://fallout-wiki.com/Figurines_Vault-Tec_de_Fallout_4",
+      "imagePath": "./assets/images/collectibles/bobble-repair.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Figurine_R%C3%A9paration_%28Fallout_4%29.png",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "bobble-science",
@@ -329,7 +362,10 @@
       "region": "Убежище 75",
       "source": "https://playtested.guide/fallout-4/guides/bobbleheads/",
       "description": "+1 дополнительная попытка при взломе терминалов",
-      "effectSource": "https://fallout-wiki.com/Figurines_Vault-Tec_de_Fallout_4"
+      "effectSource": "https://fallout-wiki.com/Figurines_Vault-Tec_de_Fallout_4",
+      "imagePath": "./assets/images/collectibles/bobble-science.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Figurine_Sciences_%28Fallout_4%29.png",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "bobble-sneak",
@@ -356,7 +392,10 @@
       "region": "Карьер «Данвич Борерс»",
       "source": "https://playtested.guide/fallout-4/guides/bobbleheads/",
       "description": "Обнаружить персонажа в режиме скрытности на 10% сложнее",
-      "effectSource": "https://fallout-wiki.com/Figurines_Vault-Tec_de_Fallout_4"
+      "effectSource": "https://fallout-wiki.com/Figurines_Vault-Tec_de_Fallout_4",
+      "imagePath": "./assets/images/collectibles/bobble-sneak.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Figurine_Furtivit%C3%A9_%28Fallout_4%29.png",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "bobble-speech",
@@ -383,7 +422,10 @@
       "region": "Убежище 114",
       "source": "https://playtested.guide/fallout-4/guides/bobbleheads/",
       "description": "У всех торговцев постоянно на 100 крышек больше",
-      "effectSource": "https://fallout-wiki.com/Figurines_Vault-Tec_de_Fallout_4"
+      "effectSource": "https://fallout-wiki.com/Figurines_Vault-Tec_de_Fallout_4",
+      "imagePath": "./assets/images/collectibles/bobble-speech-original.svg",
+      "imageSourcePage": "https://fallout-wiki.com/Figurines_Vault-Tec_de_Fallout_4",
+      "imageArtworkType": "original_vector_fallback"
     },
     {
       "id": "bobble-big-guns",
@@ -410,7 +452,10 @@
       "region": "Убежище 95",
       "source": "https://playtested.guide/fallout-4/guides/bobbleheads/",
       "description": "+25% критического урона тяжёлым оружием",
-      "effectSource": "https://fallout-wiki.com/Figurines_Vault-Tec_de_Fallout_4"
+      "effectSource": "https://fallout-wiki.com/Figurines_Vault-Tec_de_Fallout_4",
+      "imagePath": "./assets/images/collectibles/bobble-big-guns.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Figurine_Armes_lourdes_%28Fallout_4%29.png",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "bobble-energy-weapons",
@@ -437,7 +482,10 @@
       "region": "Форт-Хаген",
       "source": "https://playtested.guide/fallout-4/guides/bobbleheads/",
       "description": "+25% критического урона энергетическим оружием",
-      "effectSource": "https://fallout-wiki.com/Figurines_Vault-Tec_de_Fallout_4"
+      "effectSource": "https://fallout-wiki.com/Figurines_Vault-Tec_de_Fallout_4",
+      "imagePath": "./assets/images/collectibles/bobble-energy-weapons.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Figurine_Armes_%C3%A0_%C3%A9nergie_%28Fallout_4%29.png",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "bobble-explosives",
@@ -464,7 +512,10 @@
       "region": "Литейный завод «Согас»",
       "source": "https://playtested.guide/fallout-4/guides/bobbleheads/",
       "description": "+15% урона от взрывчатки",
-      "effectSource": "https://fallout-wiki.com/Figurines_Vault-Tec_de_Fallout_4"
+      "effectSource": "https://fallout-wiki.com/Figurines_Vault-Tec_de_Fallout_4",
+      "imagePath": "./assets/images/collectibles/bobble-explosives.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Figurine_Explosif_%28Fallout_4%29.png",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "bobble-melee",
@@ -491,7 +542,10 @@
       "region": "Башня Тринити",
       "source": "https://playtested.guide/fallout-4/guides/bobbleheads/",
       "description": "+25% критического урона оружием ближнего боя",
-      "effectSource": "https://fallout-wiki.com/Figurines_Vault-Tec_de_Fallout_4"
+      "effectSource": "https://fallout-wiki.com/Figurines_Vault-Tec_de_Fallout_4",
+      "imagePath": "./assets/images/collectibles/bobble-melee.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Figurine_Corps_%C3%A0_corps_%28Fallout_4%29.png",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "bobble-small-guns",
@@ -518,7 +572,10 @@
       "region": "Плаза стрелков",
       "source": "https://playtested.guide/fallout-4/guides/bobbleheads/",
       "description": "+25% критического урона баллистическим оружием",
-      "effectSource": "https://fallout-wiki.com/Figurines_Vault-Tec_de_Fallout_4"
+      "effectSource": "https://fallout-wiki.com/Figurines_Vault-Tec_de_Fallout_4",
+      "imagePath": "./assets/images/collectibles/bobble-small-guns.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Figurine_Armes_l%C3%A9g%C3%A8res_%28Fallout_4%29.png",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "bobble-unarmed",
@@ -545,7 +602,10 @@
       "region": "Гараж «Атомных котов»",
       "source": "https://playtested.guide/fallout-4/guides/bobbleheads/",
       "description": "+25% критического урона безоружными атаками",
-      "effectSource": "https://fallout-wiki.com/Figurines_Vault-Tec_de_Fallout_4"
+      "effectSource": "https://fallout-wiki.com/Figurines_Vault-Tec_de_Fallout_4",
+      "imagePath": "./assets/images/collectibles/bobble-unarmed.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Figurine_Mains_nues_%28Fallout_4%29.png",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-000",
@@ -576,7 +636,10 @@
       "command": "player.additem 0016969F 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
       "description": "Постоянно восстанавливает 1 единицу здоровья в минуту.",
-      "effectSource": "https://fallout-wiki.com/Histoire_%C3%A0_dormir_debout"
+      "effectSource": "https://fallout-wiki.com/Histoire_%C3%A0_dormir_debout",
+      "imagePath": "./assets/images/collectibles/mag-000.webp",
+      "imageSourcePage": "https://fallout-wiki.com/wiki/Histoires_%C3%A0_dormir_debout",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-001",
@@ -607,7 +670,10 @@
       "command": "player.additem 001696A7 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
       "description": "Урон из оптического прицела увеличивается на 5%.",
-      "effectSource": "https://fallout-wiki.com/Histoire_%C3%A0_dormir_debout"
+      "effectSource": "https://fallout-wiki.com/Histoire_%C3%A0_dormir_debout",
+      "imagePath": "./assets/images/collectibles/mag-001.webp",
+      "imageSourcePage": "https://fallout-wiki.com/wiki/Histoires_%C3%A0_dormir_debout",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-002",
@@ -637,7 +703,10 @@
       "command": "player.additem 001696A0 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
       "description": "Получаемый урон от роботов снижается на 5%.",
-      "effectSource": "https://fallout-wiki.com/Histoire_%C3%A0_dormir_debout"
+      "effectSource": "https://fallout-wiki.com/Histoire_%C3%A0_dormir_debout",
+      "imagePath": "./assets/images/collectibles/mag-002.webp",
+      "imageSourcePage": "https://fallout-wiki.com/wiki/Histoires_%C3%A0_dormir_debout",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-003",
@@ -668,7 +737,10 @@
       "command": "player.additem 0016969D 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
       "description": "Урон из инопланетного бластера увеличивается на 5%.",
-      "effectSource": "https://fallout-wiki.com/Histoire_%C3%A0_dormir_debout"
+      "effectSource": "https://fallout-wiki.com/Histoire_%C3%A0_dormir_debout",
+      "imagePath": "./assets/images/collectibles/mag-003.webp",
+      "imageSourcePage": "https://fallout-wiki.com/wiki/Histoires_%C3%A0_dormir_debout",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-004",
@@ -698,7 +770,10 @@
       "command": "player.additem 001696A2 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
       "description": "Сопротивление яду увеличивается на 5 единиц.",
-      "effectSource": "https://fallout-wiki.com/Histoire_%C3%A0_dormir_debout"
+      "effectSource": "https://fallout-wiki.com/Histoire_%C3%A0_dormir_debout",
+      "imagePath": "./assets/images/collectibles/mag-004.webp",
+      "imageSourcePage": "https://fallout-wiki.com/wiki/Histoires_%C3%A0_dormir_debout",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-005",
@@ -729,7 +804,10 @@
       "command": "player.additem 0016969A 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
       "description": "Урон болотникам увеличивается на 5%.",
-      "effectSource": "https://fallout-wiki.com/Histoire_%C3%A0_dormir_debout"
+      "effectSource": "https://fallout-wiki.com/Histoire_%C3%A0_dormir_debout",
+      "imagePath": "./assets/images/collectibles/mag-005.webp",
+      "imageSourcePage": "https://fallout-wiki.com/wiki/Histoires_%C3%A0_dormir_debout",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-006",
@@ -760,7 +838,10 @@
       "command": "player.additem 001696A1 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
       "description": "Урон, наносимый ночью, увеличивается на 5%.",
-      "effectSource": "https://fallout-wiki.com/Histoire_%C3%A0_dormir_debout"
+      "effectSource": "https://fallout-wiki.com/Histoire_%C3%A0_dormir_debout",
+      "imagePath": "./assets/images/collectibles/mag-006.webp",
+      "imageSourcePage": "https://fallout-wiki.com/wiki/Histoires_%C3%A0_dormir_debout",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-007",
@@ -790,7 +871,10 @@
       "command": "player.additem 0016969C 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
       "description": "Максимум очков действия увеличивается на 5.",
-      "effectSource": "https://fallout-wiki.com/Histoire_%C3%A0_dormir_debout"
+      "effectSource": "https://fallout-wiki.com/Histoire_%C3%A0_dormir_debout",
+      "imagePath": "./assets/images/collectibles/mag-007.webp",
+      "imageSourcePage": "https://fallout-wiki.com/wiki/Histoires_%C3%A0_dormir_debout",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-008",
@@ -821,7 +905,10 @@
       "command": "player.additem 001696A5 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
       "description": "Урон криолятором увеличивается на 5%.",
-      "effectSource": "https://fallout-wiki.com/Histoire_%C3%A0_dormir_debout"
+      "effectSource": "https://fallout-wiki.com/Histoire_%C3%A0_dormir_debout",
+      "imagePath": "./assets/images/collectibles/mag-008.webp",
+      "imageSourcePage": "https://fallout-wiki.com/wiki/Histoires_%C3%A0_dormir_debout",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-009",
@@ -852,7 +939,10 @@
       "command": "player.additem 0016969E 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
       "description": "Сопротивление радиации увеличивается на 5 единиц.",
-      "effectSource": "https://fallout-wiki.com/Histoire_%C3%A0_dormir_debout"
+      "effectSource": "https://fallout-wiki.com/Histoire_%C3%A0_dormir_debout",
+      "imagePath": "./assets/images/collectibles/mag-009.webp",
+      "imageSourcePage": "https://fallout-wiki.com/wiki/Histoires_%C3%A0_dormir_debout",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-010",
@@ -883,7 +973,10 @@
       "command": "player.additem 0016969B 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
       "description": "«Антирадин» дополнительно выводит 5% радиации.",
-      "effectSource": "https://fallout-wiki.com/Histoire_%C3%A0_dormir_debout"
+      "effectSource": "https://fallout-wiki.com/Histoire_%C3%A0_dormir_debout",
+      "imagePath": "./assets/images/collectibles/mag-010.webp",
+      "imageSourcePage": "https://fallout-wiki.com/wiki/Histoires_%C3%A0_dormir_debout",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-011",
@@ -914,7 +1007,10 @@
       "command": "player.additem 001696A6 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
       "description": "Псина получает на 10% меньше урона.",
-      "effectSource": "https://fallout-wiki.com/Histoire_%C3%A0_dormir_debout"
+      "effectSource": "https://fallout-wiki.com/Histoire_%C3%A0_dormir_debout",
+      "imagePath": "./assets/images/collectibles/mag-011.webp",
+      "imageSourcePage": "https://fallout-wiki.com/wiki/Histoires_%C3%A0_dormir_debout",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-012",
@@ -945,7 +1041,10 @@
       "command": "player.additem 001696A3 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
       "description": "Урон гулям увеличивается на 5%.",
-      "effectSource": "https://fallout-wiki.com/Histoire_%C3%A0_dormir_debout"
+      "effectSource": "https://fallout-wiki.com/Histoire_%C3%A0_dormir_debout",
+      "imagePath": "./assets/images/collectibles/mag-012.webp",
+      "imageSourcePage": "https://fallout-wiki.com/wiki/Histoires_%C3%A0_dormir_debout",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-013",
@@ -976,7 +1075,10 @@
       "command": "player.additem 001696A4 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
       "description": "Урон супермутантам увеличивается на 5%.",
-      "effectSource": "https://fallout-wiki.com/Histoire_%C3%A0_dormir_debout"
+      "effectSource": "https://fallout-wiki.com/Histoire_%C3%A0_dormir_debout",
+      "imagePath": "./assets/images/collectibles/mag-013.webp",
+      "imageSourcePage": "https://fallout-wiki.com/wiki/Histoires_%C3%A0_dormir_debout",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-014",
@@ -1006,7 +1108,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 0008E741 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "+5% критического урона безоружными атаками и оружием ближнего боя за каждый выпуск."
+      "description": "+5% критического урона безоружными атаками и оружием ближнего боя за каждый выпуск.",
+      "imagePath": "./assets/images/collectibles/mag-014.webp",
+      "imageSourcePage": "https://fallout-wiki.com/wiki/Grognak_le_Barbare_(Fallout_4)",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-015",
@@ -1036,7 +1141,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 0008E742 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "+5% критического урона безоружными атаками и оружием ближнего боя за каждый выпуск."
+      "description": "+5% критического урона безоружными атаками и оружием ближнего боя за каждый выпуск.",
+      "imagePath": "./assets/images/collectibles/mag-015.webp",
+      "imageSourcePage": "https://fallout-wiki.com/wiki/Grognak_le_Barbare_(Fallout_4)",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-016",
@@ -1065,7 +1173,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 0008E743 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "+5% критического урона безоружными атаками и оружием ближнего боя за каждый выпуск."
+      "description": "+5% критического урона безоружными атаками и оружием ближнего боя за каждый выпуск.",
+      "imagePath": "./assets/images/collectibles/mag-016.webp",
+      "imageSourcePage": "https://fallout-wiki.com/wiki/Grognak_le_Barbare_(Fallout_4)",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-017",
@@ -1095,7 +1206,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 0008E744 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "+5% критического урона безоружными атаками и оружием ближнего боя за каждый выпуск."
+      "description": "+5% критического урона безоружными атаками и оружием ближнего боя за каждый выпуск.",
+      "imagePath": "./assets/images/collectibles/mag-017.webp",
+      "imageSourcePage": "https://fallout-wiki.com/wiki/Grognak_le_Barbare_(Fallout_4)",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-018",
@@ -1125,7 +1239,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 0008E745 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "+5% критического урона безоружными атаками и оружием ближнего боя за каждый выпуск."
+      "description": "+5% критического урона безоружными атаками и оружием ближнего боя за каждый выпуск.",
+      "imagePath": "./assets/images/collectibles/mag-018.webp",
+      "imageSourcePage": "https://fallout-wiki.com/wiki/Grognak_le_Barbare_(Fallout_4)",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-019",
@@ -1154,7 +1271,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 0008E746 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "+5% критического урона безоружными атаками и оружием ближнего боя за каждый выпуск."
+      "description": "+5% критического урона безоружными атаками и оружием ближнего боя за каждый выпуск.",
+      "imagePath": "./assets/images/collectibles/mag-019.webp",
+      "imageSourcePage": "https://fallout-wiki.com/wiki/Grognak_le_Barbare_(Fallout_4)",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-020",
@@ -1184,7 +1304,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 0008E747 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "+5% критического урона безоружными атаками и оружием ближнего боя за каждый выпуск."
+      "description": "+5% критического урона безоружными атаками и оружием ближнего боя за каждый выпуск.",
+      "imagePath": "./assets/images/collectibles/mag-020.webp",
+      "imageSourcePage": "https://fallout-wiki.com/wiki/Grognak_le_Barbare_(Fallout_4)",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-021",
@@ -1213,7 +1336,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 0008E748 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "+5% критического урона безоружными атаками и оружием ближнего боя за каждый выпуск."
+      "description": "+5% критического урона безоружными атаками и оружием ближнего боя за каждый выпуск.",
+      "imagePath": "./assets/images/collectibles/mag-021.webp",
+      "imageSourcePage": "https://fallout-wiki.com/wiki/Grognak_le_Barbare_(Fallout_4)",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-022",
@@ -1243,7 +1369,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 0008E749 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "+5% критического урона безоружными атаками и оружием ближнего боя за каждый выпуск."
+      "description": "+5% критического урона безоружными атаками и оружием ближнего боя за каждый выпуск.",
+      "imagePath": "./assets/images/collectibles/mag-022.webp",
+      "imageSourcePage": "https://fallout-wiki.com/wiki/Grognak_le_Barbare_(Fallout_4)",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-023",
@@ -1273,7 +1402,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 0008E74A 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "+5% критического урона безоружными атаками и оружием ближнего боя за каждый выпуск."
+      "description": "+5% критического урона безоружными атаками и оружием ближнего боя за каждый выпуск.",
+      "imagePath": "./assets/images/collectibles/mag-023.webp",
+      "imageSourcePage": "https://fallout-wiki.com/wiki/Grognak_le_Barbare_(Fallout_4)",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-024",
@@ -1303,7 +1435,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00092A83 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "+5% критического урона баллистическим оружием за каждый выпуск."
+      "description": "+5% критического урона баллистическим оружием за каждый выпуск.",
+      "imagePath": "./assets/images/collectibles/mag-024.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_Armes_et_munitions_01.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-025",
@@ -1332,7 +1467,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00092A87 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "+5% критического урона баллистическим оружием за каждый выпуск."
+      "description": "+5% критического урона баллистическим оружием за каждый выпуск.",
+      "imagePath": "./assets/images/collectibles/mag-025.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_Armes_et_munitions_02.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-026",
@@ -1362,7 +1500,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00092A88 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "+5% критического урона баллистическим оружием за каждый выпуск."
+      "description": "+5% критического урона баллистическим оружием за каждый выпуск.",
+      "imagePath": "./assets/images/collectibles/mag-026.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_Armes_et_munitions_03.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-027",
@@ -1392,7 +1533,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00092A89 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "+5% критического урона баллистическим оружием за каждый выпуск."
+      "description": "+5% критического урона баллистическим оружием за каждый выпуск.",
+      "imagePath": "./assets/images/collectibles/mag-027.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_Armes_et_munitions_04.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-028",
@@ -1421,7 +1565,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00092A8A 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "+5% критического урона баллистическим оружием за каждый выпуск."
+      "description": "+5% критического урона баллистическим оружием за каждый выпуск.",
+      "imagePath": "./assets/images/collectibles/mag-028.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_Armes_et_munitions_05.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-029",
@@ -1451,7 +1598,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00092A8B 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "+5% критического урона баллистическим оружием за каждый выпуск."
+      "description": "+5% критического урона баллистическим оружием за каждый выпуск.",
+      "imagePath": "./assets/images/collectibles/mag-029.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_Armes_et_munitions_06.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-030",
@@ -1481,7 +1631,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00092A8C 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "+5% критического урона баллистическим оружием за каждый выпуск."
+      "description": "+5% критического урона баллистическим оружием за каждый выпуск.",
+      "imagePath": "./assets/images/collectibles/mag-030.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_Armes_et_munitions_07.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-031",
@@ -1511,7 +1664,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00092A8D 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "+5% критического урона баллистическим оружием за каждый выпуск."
+      "description": "+5% критического урона баллистическим оружием за каждый выпуск.",
+      "imagePath": "./assets/images/collectibles/mag-031.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_Armes_et_munitions_08.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-032",
@@ -1541,7 +1697,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00092A8E 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "+5% критического урона баллистическим оружием за каждый выпуск."
+      "description": "+5% критического урона баллистическим оружием за каждый выпуск.",
+      "imagePath": "./assets/images/collectibles/mag-032.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_Armes_et_munitions_09.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-033",
@@ -1571,7 +1730,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00092A8F 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "+5% критического урона баллистическим оружием за каждый выпуск."
+      "description": "+5% критического урона баллистическим оружием за каждый выпуск.",
+      "imagePath": "./assets/images/collectibles/mag-033.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_Armes_et_munitions_10.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-034",
@@ -1601,7 +1763,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 0008E74B 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "+2% урона по конечностям всеми видами оружия за каждый выпуск."
+      "description": "+2% урона по конечностям всеми видами оружия за каждый выпуск.",
+      "imagePath": "./assets/images/collectibles/mag-034.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_chirurgien_du_Massachusetts_01.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-035",
@@ -1631,7 +1796,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 0008E74C 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "+2% урона по конечностям всеми видами оружия за каждый выпуск."
+      "description": "+2% урона по конечностям всеми видами оружия за каждый выпуск.",
+      "imagePath": "./assets/images/collectibles/mag-035.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_chirurgien_du_Massachusetts_02.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-036",
@@ -1661,7 +1829,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 0008E74D 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "+2% урона по конечностям всеми видами оружия за каждый выпуск."
+      "description": "+2% урона по конечностям всеми видами оружия за каждый выпуск.",
+      "imagePath": "./assets/images/collectibles/mag-036.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_chirurgien_du_Massachusetts_03.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-037",
@@ -1691,7 +1862,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 0008E74E 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "+2% урона по конечностям всеми видами оружия за каждый выпуск."
+      "description": "+2% урона по конечностям всеми видами оружия за каждый выпуск.",
+      "imagePath": "./assets/images/collectibles/mag-037.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_chirurgien_du_Massachusetts_04.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-038",
@@ -1720,7 +1894,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 0008E74F 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "+2% урона по конечностям всеми видами оружия за каждый выпуск."
+      "description": "+2% урона по конечностям всеми видами оружия за каждый выпуск.",
+      "imagePath": "./assets/images/collectibles/mag-038.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_chirurgien_du_Massachusetts_05.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-039",
@@ -1750,7 +1927,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 0008E750 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "+2% урона по конечностям всеми видами оружия за каждый выпуск."
+      "description": "+2% урона по конечностям всеми видами оружия за каждый выпуск.",
+      "imagePath": "./assets/images/collectibles/mag-039.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_chirurgien_du_Massachusetts_06.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-040",
@@ -1780,7 +1960,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 0008E751 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "+2% урона по конечностям всеми видами оружия за каждый выпуск."
+      "description": "+2% урона по конечностям всеми видами оружия за каждый выпуск.",
+      "imagePath": "./assets/images/collectibles/mag-040.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_chirurgien_du_Massachusetts_07.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-041",
@@ -1810,7 +1993,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 001D1F53 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "+2% урона по конечностям всеми видами оружия за каждый выпуск."
+      "description": "+2% урона по конечностям всеми видами оружия за каждый выпуск.",
+      "imagePath": "./assets/images/collectibles/mag-041.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_chirurgien_du_Massachusetts_08.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-042",
@@ -1840,7 +2026,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 001D1F55 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "+2% урона по конечностям всеми видами оружия за каждый выпуск."
+      "description": "+2% урона по конечностям всеми видами оружия за каждый выпуск.",
+      "imagePath": "./assets/images/collectibles/mag-042.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_chirurgien_du_Massachusetts_09.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-043",
@@ -1869,7 +2058,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00092A63 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "Цены у торговцев выгоднее на 3% за каждый выпуск."
+      "description": "Цены у торговцев выгоднее на 3% за каждый выпуск.",
+      "imagePath": "./assets/images/collectibles/mag-043.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_vendeur_viande_s%C3%A9ch%C3%A9e_Junktown_01.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-044",
@@ -1899,7 +2091,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00092A64 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "Цены у торговцев выгоднее на 3% за каждый выпуск."
+      "description": "Цены у торговцев выгоднее на 3% за каждый выпуск.",
+      "imagePath": "./assets/images/collectibles/mag-044.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_vendeur_viande_s%C3%A9ch%C3%A9e_Junktown_02.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-045",
@@ -1929,7 +2124,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00092A65 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "Цены у торговцев выгоднее на 3% за каждый выпуск."
+      "description": "Цены у торговцев выгоднее на 3% за каждый выпуск.",
+      "imagePath": "./assets/images/collectibles/mag-045.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_vendeur_viande_s%C3%A9ch%C3%A9e_Junktown_03.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-046",
@@ -1959,7 +2157,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00092A66 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "Цены у торговцев выгоднее на 3% за каждый выпуск."
+      "description": "Цены у торговцев выгоднее на 3% за каждый выпуск.",
+      "imagePath": "./assets/images/collectibles/mag-046.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_vendeur_viande_s%C3%A9ch%C3%A9e_Junktown_04.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-047",
@@ -1989,7 +2190,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00092A67 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "Цены у торговцев выгоднее на 3% за каждый выпуск."
+      "description": "Цены у торговцев выгоднее на 3% за каждый выпуск.",
+      "imagePath": "./assets/images/collectibles/mag-047.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_vendeur_viande_s%C3%A9ch%C3%A9e_Junktown_05.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-048",
@@ -2019,7 +2223,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00092A68 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "Цены у торговцев выгоднее на 3% за каждый выпуск."
+      "description": "Цены у торговцев выгоднее на 3% за каждый выпуск.",
+      "imagePath": "./assets/images/collectibles/mag-048.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_vendeur_viande_s%C3%A9ch%C3%A9e_Junktown_06.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-049",
@@ -2049,7 +2256,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00092A69 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "Цены у торговцев выгоднее на 3% за каждый выпуск."
+      "description": "Цены у торговцев выгоднее на 3% за каждый выпуск.",
+      "imagePath": "./assets/images/collectibles/mag-049.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_vendeur_viande_s%C3%A9ch%C3%A9e_Junktown_07.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-050",
@@ -2079,7 +2289,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00092A6A 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "Цены у торговцев выгоднее на 3% за каждый выпуск."
+      "description": "Цены у торговцев выгоднее на 3% за каждый выпуск.",
+      "imagePath": "./assets/images/collectibles/mag-050.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_vendeur_viande_s%C3%A9ch%C3%A9e_Junktown_08.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-051",
@@ -2109,7 +2322,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00092A78 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "+5% критического урона энергетическим оружием за каждый выпуск."
+      "description": "+5% критического урона энергетическим оружием за каждый выпуск.",
+      "imagePath": "./assets/images/collectibles/mag-051.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_Science_Tesla_01.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-052",
@@ -2139,7 +2355,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00092A79 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "+5% критического урона энергетическим оружием за каждый выпуск."
+      "description": "+5% критического урона энергетическим оружием за каждый выпуск.",
+      "imagePath": "./assets/images/collectibles/mag-052.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_Science_Tesla_02.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-053",
@@ -2169,7 +2388,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00092A7A 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "+5% критического урона энергетическим оружием за каждый выпуск."
+      "description": "+5% критического урона энергетическим оружием за каждый выпуск.",
+      "imagePath": "./assets/images/collectibles/mag-053.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_Science_Tesla_03.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-054",
@@ -2199,7 +2421,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00092A7B 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "+5% критического урона энергетическим оружием за каждый выпуск."
+      "description": "+5% критического урона энергетическим оружием за каждый выпуск.",
+      "imagePath": "./assets/images/collectibles/mag-054.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_Science_Tesla_04.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-055",
@@ -2228,7 +2453,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00092A7C 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "+5% критического урона энергетическим оружием за каждый выпуск."
+      "description": "+5% критического урона энергетическим оружием за каждый выпуск.",
+      "imagePath": "./assets/images/collectibles/mag-055.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_Science_Tesla_05.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-056",
@@ -2258,7 +2486,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00092A7D 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "+5% критического урона энергетическим оружием за каждый выпуск."
+      "description": "+5% критического урона энергетическим оружием за каждый выпуск.",
+      "imagePath": "./assets/images/collectibles/mag-056.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_Science_Tesla_06.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-057",
@@ -2288,7 +2519,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00092A7E 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "+5% критического урона энергетическим оружием за каждый выпуск."
+      "description": "+5% критического урона энергетическим оружием за каждый выпуск.",
+      "imagePath": "./assets/images/collectibles/mag-057.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_Science_Tesla_07.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-058",
@@ -2318,7 +2552,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00092A7F 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "+5% критического урона энергетическим оружием за каждый выпуск."
+      "description": "+5% критического урона энергетическим оружием за каждый выпуск.",
+      "imagePath": "./assets/images/collectibles/mag-058.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_Science_Tesla_08.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-059",
@@ -2348,7 +2585,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00092A80 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "+5% критического урона энергетическим оружием за каждый выпуск."
+      "description": "+5% критического урона энергетическим оружием за каждый выпуск.",
+      "imagePath": "./assets/images/collectibles/mag-059.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_Science_Tesla_09.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-060",
@@ -2378,7 +2618,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00092A6D 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "Окно для взлома замков становится шире за каждый выпуск."
+      "description": "Окно для взлома замков становится шире за каждый выпуск.",
+      "imagePath": "./assets/images/collectibles/mag-060.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_Gorges_%26_Penes_01.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-061",
@@ -2408,7 +2651,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00092A6F 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "Окно для взлома замков становится шире за каждый выпуск."
+      "description": "Окно для взлома замков становится шире за каждый выпуск.",
+      "imagePath": "./assets/images/collectibles/mag-061.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_Gorges_%26_Penes_02.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-062",
@@ -2438,7 +2684,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00092A70 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "Окно для взлома замков становится шире за каждый выпуск."
+      "description": "Окно для взлома замков становится шире за каждый выпуск.",
+      "imagePath": "./assets/images/collectibles/mag-062.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_Gorges_%26_Penes_03.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-063",
@@ -2468,7 +2717,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00092A71 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "Окно для взлома замков становится шире за каждый выпуск."
+      "description": "Окно для взлома замков становится шире за каждый выпуск.",
+      "imagePath": "./assets/images/collectibles/mag-063.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_Gorges_%26_Penes_04.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-064",
@@ -2498,7 +2750,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00092A72 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "Окно для взлома замков становится шире за каждый выпуск."
+      "description": "Окно для взлома замков становится шире за каждый выпуск.",
+      "imagePath": "./assets/images/collectibles/mag-064.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_Gorges_%26_Penes_05.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-065",
@@ -2528,7 +2783,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 0008E737 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "Персонажа сложнее обнаружить в режиме скрытности; эффект усиливается за каждый выпуск."
+      "description": "Персонажа сложнее обнаружить в режиме скрытности; эффект усиливается за каждый выпуск.",
+      "imagePath": "./assets/images/collectibles/mag-065.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_Manuel_OS_US_Army_01.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-066",
@@ -2558,7 +2816,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 0008E738 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "Персонажа сложнее обнаружить в режиме скрытности; эффект усиливается за каждый выпуск."
+      "description": "Персонажа сложнее обнаружить в режиме скрытности; эффект усиливается за каждый выпуск.",
+      "imagePath": "./assets/images/collectibles/mag-066.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_Manuel_OS_US_Army_02.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-067",
@@ -2588,7 +2849,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 0008E739 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "Персонажа сложнее обнаружить в режиме скрытности; эффект усиливается за каждый выпуск."
+      "description": "Персонажа сложнее обнаружить в режиме скрытности; эффект усиливается за каждый выпуск.",
+      "imagePath": "./assets/images/collectibles/mag-067.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_Manuel_OS_US_Army_03.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-068",
@@ -2618,7 +2882,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 0008E73A 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "Персонажа сложнее обнаружить в режиме скрытности; эффект усиливается за каждый выпуск."
+      "description": "Персонажа сложнее обнаружить в режиме скрытности; эффект усиливается за каждый выпуск.",
+      "imagePath": "./assets/images/collectibles/mag-068.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_Manuel_OS_US_Army_04.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-069",
@@ -2648,7 +2915,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 0008E73B 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "Персонажа сложнее обнаружить в режиме скрытности; эффект усиливается за каждый выпуск."
+      "description": "Персонажа сложнее обнаружить в режиме скрытности; эффект усиливается за каждый выпуск.",
+      "imagePath": "./assets/images/collectibles/mag-069.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_Manuel_OS_US_Army_05.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-070",
@@ -2677,7 +2947,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 0008E73C 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "Персонажа сложнее обнаружить в режиме скрытности; эффект усиливается за каждый выпуск."
+      "description": "Персонажа сложнее обнаружить в режиме скрытности; эффект усиливается за каждый выпуск.",
+      "imagePath": "./assets/images/collectibles/mag-070.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_Manuel_OS_US_Army_06.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-071",
@@ -2707,7 +2980,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 0008E73D 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "Персонажа сложнее обнаружить в режиме скрытности; эффект усиливается за каждый выпуск."
+      "description": "Персонажа сложнее обнаружить в режиме скрытности; эффект усиливается за каждый выпуск.",
+      "imagePath": "./assets/images/collectibles/mag-071.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_Manuel_OS_US_Army_07.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-072",
@@ -2737,7 +3013,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 0008E73E 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "Персонажа сложнее обнаружить в режиме скрытности; эффект усиливается за каждый выпуск."
+      "description": "Персонажа сложнее обнаружить в режиме скрытности; эффект усиливается за каждый выпуск.",
+      "imagePath": "./assets/images/collectibles/mag-072.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_Manuel_OS_US_Army_08.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-073",
@@ -2767,7 +3046,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 0008E73F 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "Персонажа сложнее обнаружить в режиме скрытности; эффект усиливается за каждый выпуск."
+      "description": "Персонажа сложнее обнаружить в режиме скрытности; эффект усиливается за каждый выпуск.",
+      "imagePath": "./assets/images/collectibles/mag-073.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_Manuel_OS_US_Army_09.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-074",
@@ -2797,7 +3079,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 0008E740 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "Персонажа сложнее обнаружить в режиме скрытности; эффект усиливается за каждый выпуск."
+      "description": "Персонажа сложнее обнаружить в режиме скрытности; эффект усиливается за каждый выпуск.",
+      "imagePath": "./assets/images/collectibles/mag-074.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_Manuel_OS_US_Army_10.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-075",
@@ -2827,7 +3112,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00135F03 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "+1% вероятности полностью избежать урона от атаки за каждый выпуск."
+      "description": "+1% вероятности полностью избежать урона от атаки за каждый выпуск.",
+      "imagePath": "./assets/images/collectibles/mag-075.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_Les_Increvables_01.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-076",
@@ -2857,7 +3145,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00135F04 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "+1% вероятности полностью избежать урона от атаки за каждый выпуск."
+      "description": "+1% вероятности полностью избежать урона от атаки за каждый выпуск.",
+      "imagePath": "./assets/images/collectibles/mag-076.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_Les_Increvables_02.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-077",
@@ -2887,7 +3178,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00135F05 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "+1% вероятности полностью избежать урона от атаки за каждый выпуск."
+      "description": "+1% вероятности полностью избежать урона от атаки за каждый выпуск.",
+      "imagePath": "./assets/images/collectibles/mag-077.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_Les_Increvables_03.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-078",
@@ -2917,7 +3211,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00135F06 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "+1% вероятности полностью избежать урона от атаки за каждый выпуск."
+      "description": "+1% вероятности полностью избежать урона от атаки за каждый выпуск.",
+      "imagePath": "./assets/images/collectibles/mag-078.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_Les_Increvables_04.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-079",
@@ -2947,7 +3244,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00135F07 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "+1% вероятности полностью избежать урона от атаки за каждый выпуск."
+      "description": "+1% вероятности полностью избежать урона от атаки за каждый выпуск.",
+      "imagePath": "./assets/images/collectibles/mag-079.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_Les_Increvables_05.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-080",
@@ -2978,7 +3278,10 @@
       "command": "player.additem 00184DA7 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
       "description": "Здоровье всех компаньонов +10.",
-      "effectSource": "https://fallout-wiki.com/Vie_et_amour"
+      "effectSource": "https://fallout-wiki.com/Vie_et_amour",
+      "imagePath": "./assets/images/collectibles/mag-080.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_Vie_et_amour_01.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-081",
@@ -3009,7 +3312,10 @@
       "command": "player.additem 00184DB9 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
       "description": "Компаньоны наносят на 5% больше урона.",
-      "effectSource": "https://fallout-wiki.com/Vie_et_amour"
+      "effectSource": "https://fallout-wiki.com/Vie_et_amour",
+      "imagePath": "./assets/images/collectibles/mag-081.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_Vie_et_amour_02.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-082",
@@ -3040,7 +3346,10 @@
       "command": "player.additem 00184DC6 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
       "description": "Максимальный переносимый вес компаньонов +10.",
-      "effectSource": "https://fallout-wiki.com/Vie_et_amour"
+      "effectSource": "https://fallout-wiki.com/Vie_et_amour",
+      "imagePath": "./assets/images/collectibles/mag-082.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_Vie_et_amour_03.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-083",
@@ -3071,7 +3380,10 @@
       "command": "player.additem 00185CC2 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
       "description": "+25% опыта за успешное убеждение женщины.",
-      "effectSource": "https://fallout-wiki.com/Vie_et_amour"
+      "effectSource": "https://fallout-wiki.com/Vie_et_amour",
+      "imagePath": "./assets/images/collectibles/mag-083.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_Vie_et_amour_04.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-084",
@@ -3102,7 +3414,10 @@
       "command": "player.additem 00185CCD 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
       "description": "Удача +1, когда персонаж пьёт алкоголь, путешествуя с компаньоном.",
-      "effectSource": "https://fallout-wiki.com/Vie_et_amour"
+      "effectSource": "https://fallout-wiki.com/Vie_et_amour",
+      "imagePath": "./assets/images/collectibles/mag-084.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_Vie_et_amour_05.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-085",
@@ -3133,7 +3448,10 @@
       "command": "player.additem 001C2E24 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
       "description": "Компаньоны получают +5 к сопротивлению обычному и энергетическому урону.",
-      "effectSource": "https://fallout-wiki.com/Vie_et_amour"
+      "effectSource": "https://fallout-wiki.com/Vie_et_amour",
+      "imagePath": "./assets/images/collectibles/mag-085.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_Vie_et_amour_06.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-086",
@@ -3164,7 +3482,10 @@
       "command": "player.additem 001C2E26 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
       "description": "+25% опыта за успешное убеждение мужчины.",
-      "effectSource": "https://fallout-wiki.com/Vie_et_amour"
+      "effectSource": "https://fallout-wiki.com/Vie_et_amour",
+      "imagePath": "./assets/images/collectibles/mag-086.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_Vie_et_amour_07.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-087",
@@ -3195,7 +3516,10 @@
       "command": "player.additem 001C2E28 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
       "description": "+5% опыта за путешествие с компаньоном.",
-      "effectSource": "https://fallout-wiki.com/Vie_et_amour"
+      "effectSource": "https://fallout-wiki.com/Vie_et_amour",
+      "imagePath": "./assets/images/collectibles/mag-087.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_Vie_et_amour_08.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-088",
@@ -3226,7 +3550,10 @@
       "command": "player.additem 001D1CD6 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
       "description": "Роботы-компаньоны наносят на 5% больше урона.",
-      "effectSource": "https://fallout-wiki.com/Vie_et_amour"
+      "effectSource": "https://fallout-wiki.com/Vie_et_amour",
+      "imagePath": "./assets/images/collectibles/mag-088.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_Vie_et_amour_09.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-089",
@@ -3257,7 +3584,10 @@
       "command": "player.additem 0008E75E 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
       "description": "Лечение от фруктов и овощей увеличивается на 50%.",
-      "effectSource": "https://fallout-wiki.com/Guide_de_survie_des_Terres_d%C3%A9sol%C3%A9es_(Fallout_4)"
+      "effectSource": "https://fallout-wiki.com/Guide_de_survie_des_Terres_d%C3%A9sol%C3%A9es_(Fallout_4)",
+      "imagePath": "./assets/images/collectibles/mag-089.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_Guide_de_survie_des_Terres_d%C3%A9sol%C3%A9es_01.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-090",
@@ -3288,7 +3618,10 @@
       "command": "player.additem 00135F0A 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
       "description": "Получаемый от насекомых урон снижается на 5%.",
-      "effectSource": "https://fallout-wiki.com/Guide_de_survie_des_Terres_d%C3%A9sol%C3%A9es_(Fallout_4)"
+      "effectSource": "https://fallout-wiki.com/Guide_de_survie_des_Terres_d%C3%A9sol%C3%A9es_(Fallout_4)",
+      "imagePath": "./assets/images/collectibles/mag-090.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_Guide_de_survie_des_Terres_d%C3%A9sol%C3%A9es_02.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-091",
@@ -3319,7 +3652,10 @@
       "command": "player.additem 00135F0D 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
       "description": "Лечение от упакованной еды и напитков с радиацией увеличивается на 50%.",
-      "effectSource": "https://fallout-wiki.com/Guide_de_survie_des_Terres_d%C3%A9sol%C3%A9es_(Fallout_4)"
+      "effectSource": "https://fallout-wiki.com/Guide_de_survie_des_Terres_d%C3%A9sol%C3%A9es_(Fallout_4)",
+      "imagePath": "./assets/images/collectibles/mag-091.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_Guide_de_survie_des_Terres_d%C3%A9sol%C3%A9es_03.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-092",
@@ -3350,7 +3686,10 @@
       "command": "player.additem 00135F0E 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
       "description": "Открывает новые предметы декора для мастерских поселений.",
-      "effectSource": "https://fallout-wiki.com/Guide_de_survie_des_Terres_d%C3%A9sol%C3%A9es_(Fallout_4)"
+      "effectSource": "https://fallout-wiki.com/Guide_de_survie_des_Terres_d%C3%A9sol%C3%A9es_(Fallout_4)",
+      "imagePath": "./assets/images/collectibles/mag-092.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_Guide_de_survie_des_Terres_d%C3%A9sol%C3%A9es_04.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-093",
@@ -3381,7 +3720,10 @@
       "command": "player.additem 00185CBA 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
       "description": "Даймонд-сити навсегда отмечается на карте.",
-      "effectSource": "https://fallout-wiki.com/Guide_de_survie_des_Terres_d%C3%A9sol%C3%A9es_(Fallout_4)"
+      "effectSource": "https://fallout-wiki.com/Guide_de_survie_des_Terres_d%C3%A9sol%C3%A9es_(Fallout_4)",
+      "imagePath": "./assets/images/collectibles/mag-093.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_Guide_de_survie_des_Terres_d%C3%A9sol%C3%A9es_05.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-094",
@@ -3412,7 +3754,10 @@
       "command": "player.additem 00185CBD 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
       "description": "Цены у торговцев едой и напитками снижаются на 10%.",
-      "effectSource": "https://fallout-wiki.com/Guide_de_survie_des_Terres_d%C3%A9sol%C3%A9es_(Fallout_4)"
+      "effectSource": "https://fallout-wiki.com/Guide_de_survie_des_Terres_d%C3%A9sol%C3%A9es_(Fallout_4)",
+      "imagePath": "./assets/images/collectibles/mag-094.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_Guide_de_survie_des_Terres_d%C3%A9sol%C3%A9es_06.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-095",
@@ -3443,7 +3788,10 @@
       "command": "player.additem 00185CC4 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
       "description": "Скорость плавания увеличивается на 25%.",
-      "effectSource": "https://fallout-wiki.com/Guide_de_survie_des_Terres_d%C3%A9sol%C3%A9es_(Fallout_4)"
+      "effectSource": "https://fallout-wiki.com/Guide_de_survie_des_Terres_d%C3%A9sol%C3%A9es_(Fallout_4)",
+      "imagePath": "./assets/images/collectibles/mag-095.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_Guide_de_survie_des_Terres_d%C3%A9sol%C3%A9es_07.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-096",
@@ -3474,7 +3822,10 @@
       "command": "player.additem 00185CCA 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
       "description": "Получаемый урон в ближнем бою снижается на 5%.",
-      "effectSource": "https://fallout-wiki.com/Guide_de_survie_des_Terres_d%C3%A9sol%C3%A9es_(Fallout_4)"
+      "effectSource": "https://fallout-wiki.com/Guide_de_survie_des_Terres_d%C3%A9sol%C3%A9es_(Fallout_4)",
+      "imagePath": "./assets/images/collectibles/mag-096.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_Guide_de_survie_des_Terres_d%C3%A9sol%C3%A9es_08.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-097",
@@ -3505,7 +3856,10 @@
       "command": "player.additem 00185CD8 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
       "description": "С убитых животных можно собирать больше мяса.",
-      "effectSource": "https://fallout-wiki.com/Guide_de_survie_des_Terres_d%C3%A9sol%C3%A9es_(Fallout_4)"
+      "effectSource": "https://fallout-wiki.com/Guide_de_survie_des_Terres_d%C3%A9sol%C3%A9es_(Fallout_4)",
+      "imagePath": "./assets/images/collectibles/mag-097.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_Guide_de_survie_des_Terres_d%C3%A9sol%C3%A9es_09.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-098",
@@ -3534,7 +3888,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 001A62D4 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "+1 к любой характеристике семи основных характеристик на выбор игрока."
+      "description": "+1 к любой характеристике семи основных характеристик на выбор игрока.",
+      "imagePath": "./assets/images/collectibles/mag-098-original.svg",
+      "imageSourcePage": "https://fallout-wiki.com/Fallout_4",
+      "imageArtworkType": "original_vector_fallback"
     },
     {
       "id": "mag-099",
@@ -3564,7 +3921,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00180A24 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "Открывает новые раскраски для силовой брони."
+      "description": "Открывает новые раскраски для силовой брони.",
+      "imagePath": "./assets/images/collectibles/mag-099.webp",
+      "imageSourcePage": "https://fallout-wiki.com/wiki/Bolides_en_furie",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-100",
@@ -3593,7 +3953,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00185CBF 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "Открывает новые раскраски для силовой брони."
+      "description": "Открывает новые раскраски для силовой брони.",
+      "imagePath": "./assets/images/collectibles/mag-100.webp",
+      "imageSourcePage": "https://fallout-wiki.com/wiki/Bolides_en_furie",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-101",
@@ -3623,7 +3986,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00185CD1 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "Открывает новые раскраски для силовой брони."
+      "description": "Открывает новые раскраски для силовой брони.",
+      "imagePath": "./assets/images/collectibles/mag-101.webp",
+      "imageSourcePage": "https://fallout-wiki.com/wiki/Bolides_en_furie",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-102",
@@ -3653,7 +4019,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 0009473E 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "Открывает новые варианты причёсок у парикмахера."
+      "description": "Открывает новые варианты причёсок у парикмахера.",
+      "imagePath": "./assets/images/collectibles/mag-102-original.svg",
+      "imageSourcePage": "https://fallout-wiki.com/Magazines_de_Fallout_4",
+      "imageArtworkType": "original_vector_fallback"
     },
     {
       "id": "mag-103",
@@ -3683,7 +4052,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 001C63ED 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "Открывает новые варианты причёсок у парикмахера."
+      "description": "Открывает новые варианты причёсок у парикмахера.",
+      "imagePath": "./assets/images/collectibles/mag-103-original.svg",
+      "imageSourcePage": "https://fallout-wiki.com/Magazines_de_Fallout_4",
+      "imageArtworkType": "original_vector_fallback"
     },
     {
       "id": "mag-104",
@@ -3713,7 +4085,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00184D8B 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "Открывает для поселений заборы-пикеты и ворота."
+      "description": "Открывает для поселений заборы-пикеты и ворота.",
+      "imagePath": "./assets/images/collectibles/mag-104-original.svg",
+      "imageSourcePage": "https://fallout-wiki.com/Magazines_de_Fallout_4",
+      "imageArtworkType": "original_vector_fallback"
     },
     {
       "id": "mag-105",
@@ -3743,7 +4118,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00184DB7 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "Открывает высокотехнологичные светильники для мастерских поселений."
+      "description": "Открывает высокотехнологичные светильники для мастерских поселений.",
+      "imagePath": "./assets/images/collectibles/mag-105-original.svg",
+      "imageSourcePage": "https://fallout-wiki.com/Magazines_de_Fallout_4",
+      "imageArtworkType": "original_vector_fallback"
     },
     {
       "id": "mag-106",
@@ -3772,7 +4150,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00180A36 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "Открывает новые статуи для мастерских поселений."
+      "description": "Открывает новые статуи для мастерских поселений.",
+      "imagePath": "./assets/images/collectibles/mag-106-original.svg",
+      "imageSourcePage": "https://fallout-wiki.com/Magazines_de_Fallout_4",
+      "imageArtworkType": "original_vector_fallback"
     },
     {
       "id": "mag-107",
@@ -3802,7 +4183,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00185CDD 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "Открывает горшечные растения для мастерских поселений."
+      "description": "Открывает горшечные растения для мастерских поселений.",
+      "imagePath": "./assets/images/collectibles/mag-107-original.svg",
+      "imageSourcePage": "https://fallout-wiki.com/Magazines_de_Fallout_4",
+      "imageArtworkType": "original_vector_fallback"
     },
     {
       "id": "mag-108",
@@ -3832,7 +4216,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00185CEE 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "Открывает мебель для патио для мастерских поселений."
+      "description": "Открывает мебель для патио для мастерских поселений.",
+      "imagePath": "./assets/images/collectibles/mag-108-original.svg",
+      "imageSourcePage": "https://fallout-wiki.com/Magazines_de_Fallout_4",
+      "imageArtworkType": "original_vector_fallback"
     },
     {
       "id": "mag-109",
@@ -3861,7 +4248,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00184DA1 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "Открывает голоигру «Атомная команда» для Пип-Боя."
+      "description": "Открывает голоигру «Атомная команда» для Пип-Боя.",
+      "imagePath": "./assets/images/collectibles/mag-109-original.svg",
+      "imageSourcePage": "https://fallout-wiki.com/Magazines_de_Fallout_4",
+      "imageArtworkType": "original_vector_fallback"
     },
     {
       "id": "mag-110",
@@ -3891,7 +4281,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00184DB2 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "Открывает голоигру «Грогнак-варвар» для Пип-Боя."
+      "description": "Открывает голоигру «Грогнак-варвар» для Пип-Боя.",
+      "imagePath": "./assets/images/collectibles/mag-110-original.svg",
+      "imageSourcePage": "https://fallout-wiki.com/Magazines_de_Fallout_4",
+      "imageArtworkType": "original_vector_fallback"
     },
     {
       "id": "mag-111",
@@ -3920,7 +4313,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00184DC4 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "Открывает голоигру «Пип-Падение» для Пип-Боя."
+      "description": "Открывает голоигру «Пип-Падение» для Пип-Боя.",
+      "imagePath": "./assets/images/collectibles/mag-111-original.svg",
+      "imageSourcePage": "https://fallout-wiki.com/Magazines_de_Fallout_4",
+      "imageArtworkType": "original_vector_fallback"
     },
     {
       "id": "mag-112",
@@ -3950,7 +4346,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 001C1418 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "Открывает голоигру «Зета-захватчики» для Пип-Боя."
+      "description": "Открывает голоигру «Зета-захватчики» для Пип-Боя.",
+      "imagePath": "./assets/images/collectibles/mag-112-original.svg",
+      "imageSourcePage": "https://fallout-wiki.com/Magazines_de_Fallout_4",
+      "imageArtworkType": "original_vector_fallback"
     },
     {
       "id": "mag-113",
@@ -3980,7 +4379,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00184D9B 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "Открывает варианты татуировок лица в салоне."
+      "description": "Открывает варианты татуировок лица в салоне.",
+      "imagePath": "./assets/images/collectibles/mag-113-original.svg",
+      "imageSourcePage": "https://fallout-wiki.com/Magazines_de_Fallout_4",
+      "imageArtworkType": "original_vector_fallback"
     },
     {
       "id": "mag-114",
@@ -4010,7 +4412,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00184DA5 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "Открывает варианты татуировок лица в салоне."
+      "description": "Открывает варианты татуировок лица в салоне.",
+      "imagePath": "./assets/images/collectibles/mag-114-original.svg",
+      "imageSourcePage": "https://fallout-wiki.com/Magazines_de_Fallout_4",
+      "imageArtworkType": "original_vector_fallback"
     },
     {
       "id": "mag-115",
@@ -4040,7 +4445,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00184DC0 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "Открывает варианты татуировок лица в салоне."
+      "description": "Открывает варианты татуировок лица в салоне.",
+      "imagePath": "./assets/images/collectibles/mag-115-original.svg",
+      "imageSourcePage": "https://fallout-wiki.com/Magazines_de_Fallout_4",
+      "imageArtworkType": "original_vector_fallback"
     },
     {
       "id": "mag-116",
@@ -4070,7 +4478,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00180A2A 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "Открывает варианты татуировок лица в салоне."
+      "description": "Открывает варианты татуировок лица в салоне.",
+      "imagePath": "./assets/images/collectibles/mag-116-original.svg",
+      "imageSourcePage": "https://fallout-wiki.com/Magazines_de_Fallout_4",
+      "imageArtworkType": "original_vector_fallback"
     },
     {
       "id": "mag-117",
@@ -4099,7 +4510,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00185CE2 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "Открывает варианты татуировок лица в салоне."
+      "description": "Открывает варианты татуировок лица в салоне.",
+      "imagePath": "./assets/images/collectibles/mag-117-original.svg",
+      "imageSourcePage": "https://fallout-wiki.com/Magazines_de_Fallout_4",
+      "imageArtworkType": "original_vector_fallback"
     },
     {
       "id": "mag-118",
@@ -4129,7 +4543,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00094734 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "Открывает управление роботами через терминалы."
+      "description": "Открывает управление роботами через терминалы.",
+      "imagePath": "./assets/images/collectibles/mag-118-original.svg",
+      "imageSourcePage": "https://fallout-wiki.com/Magazines_de_Fallout_4",
+      "imageArtworkType": "original_vector_fallback"
     },
     {
       "id": "mag-119",
@@ -4159,7 +4576,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00094735 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "Открывает управление прожекторами через терминалы."
+      "description": "Открывает управление прожекторами через терминалы.",
+      "imagePath": "./assets/images/collectibles/mag-119-original.svg",
+      "imageSourcePage": "https://fallout-wiki.com/Magazines_de_Fallout_4",
+      "imageArtworkType": "original_vector_fallback"
     },
     {
       "id": "mag-120",
@@ -4189,7 +4609,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": "player.additem 00094736 1",
       "commandNote": "Подтверждённый Form ID базовой игры. Команда работает в ПК-версии; перед применением лучше создать отдельное сохранение.",
-      "description": "Открывает управление турелями через терминалы."
+      "description": "Открывает управление турелями через терминалы.",
+      "imagePath": "./assets/images/collectibles/mag-120-original.svg",
+      "imageSourcePage": "https://fallout-wiki.com/Magazines_de_Fallout_4",
+      "imageArtworkType": "original_vector_fallback"
     },
     {
       "id": "mag-121",
@@ -4220,7 +4643,10 @@
       "command": "player.additem XX04EF8B 1",
       "commandNote": "XX — номер загрузки дополнения в твоём порядке модулей. Замени XX на двухзначный индекс «Фар-Харбор» или «Нука-Уорлд» из своей игры; он может отличаться при модах и дополнительный контент.",
       "description": "Получаемый урон от атак болотников в ближнем бою снижается на 5%.",
-      "effectSource": "https://fallout-wiki.com/Almanach_des_insulaires"
+      "effectSource": "https://fallout-wiki.com/Almanach_des_insulaires",
+      "imagePath": "./assets/images/collectibles/mag-121-original.svg",
+      "imageSourcePage": "https://fallout-wiki.com/Magazines_de_Fallout_4",
+      "imageArtworkType": "original_vector_fallback"
     },
     {
       "id": "mag-122",
@@ -4251,7 +4677,10 @@
       "command": "player.additem XX04EF8D 1",
       "commandNote": "XX — номер загрузки дополнения в твоём порядке модулей. Замени XX на двухзначный индекс «Фар-Харбор» или «Нука-Уорлд» из своей игры; он может отличаться при модах и дополнительный контент.",
       "description": "Вероятность попадания в режиме V.A.T.S. по животным увеличивается на 5%.",
-      "effectSource": "https://fallout-wiki.com/Almanach_des_insulaires"
+      "effectSource": "https://fallout-wiki.com/Almanach_des_insulaires",
+      "imagePath": "./assets/images/collectibles/mag-122-original.svg",
+      "imageSourcePage": "https://fallout-wiki.com/Magazines_de_Fallout_4",
+      "imageArtworkType": "original_vector_fallback"
     },
     {
       "id": "mag-123",
@@ -4282,7 +4711,10 @@
       "command": "player.additem XX04EF8F 1",
       "commandNote": "XX — номер загрузки дополнения в твоём порядке модулей. Замени XX на двухзначный индекс «Фар-Харбор» или «Нука-Уорлд» из своей игры; он может отличаться при модах и дополнительный контент.",
       "description": "На карте острова Фар-Харбор открываются отметки ключевых мест.",
-      "effectSource": "https://fallout-wiki.com/Almanach_des_insulaires"
+      "effectSource": "https://fallout-wiki.com/Almanach_des_insulaires",
+      "imagePath": "./assets/images/collectibles/mag-123-original.svg",
+      "imageSourcePage": "https://fallout-wiki.com/Magazines_de_Fallout_4",
+      "imageArtworkType": "original_vector_fallback"
     },
     {
       "id": "mag-124",
@@ -4312,7 +4744,10 @@
       "command": "player.additem XX04EF92 1",
       "commandNote": "XX — номер загрузки дополнения в твоём порядке модулей. Замени XX на двухзначный индекс «Фар-Харбор» или «Нука-Уорлд» из своей игры; он может отличаться при модах и дополнительный контент.",
       "description": "Урон от радиационных атак снижается на 10%.",
-      "effectSource": "https://fallout-wiki.com/Almanach_des_insulaires"
+      "effectSource": "https://fallout-wiki.com/Almanach_des_insulaires",
+      "imagePath": "./assets/images/collectibles/mag-124-original.svg",
+      "imageSourcePage": "https://fallout-wiki.com/Magazines_de_Fallout_4",
+      "imageArtworkType": "original_vector_fallback"
     },
     {
       "id": "mag-125",
@@ -4343,7 +4778,10 @@
       "command": "player.additem XX04EF94 1",
       "commandNote": "XX — номер загрузки дополнения в твоём порядке модулей. Замени XX на двухзначный индекс «Фар-Харбор» или «Нука-Уорлд» из своей игры; он может отличаться при модах и дополнительный контент.",
       "description": "Открываются рецепты на основе ила на химической станции.",
-      "effectSource": "https://fallout-wiki.com/Almanach_des_insulaires"
+      "effectSource": "https://fallout-wiki.com/Almanach_des_insulaires",
+      "imagePath": "./assets/images/collectibles/mag-125-original.svg",
+      "imageSourcePage": "https://fallout-wiki.com/Magazines_de_Fallout_4",
+      "imageArtworkType": "original_vector_fallback"
     },
     {
       "id": "mag-126",
@@ -4374,7 +4812,10 @@
       "command": "player.additem XX02A9F3 1",
       "commandNote": "XX — номер загрузки дополнения в твоём порядке модулей. Замени XX на двухзначный индекс «Фар-Харбор» или «Нука-Уорлд» из своей игры; он может отличаться при модах и дополнительный контент.",
       "description": "Успешные проверки убеждения проходят на 10% чаще.",
-      "effectSource": "https://fallout-wiki.com/R%C3%89CUP_!"
+      "effectSource": "https://fallout-wiki.com/R%C3%89CUP_!",
+      "imagePath": "./assets/images/collectibles/mag-126.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_R%C3%89CUP_01.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-127",
@@ -4405,7 +4846,10 @@
       "command": "player.additem XX02A9F4 1",
       "commandNote": "XX — номер загрузки дополнения в твоём порядке модулей. Замени XX на двухзначный индекс «Фар-Харбор» или «Нука-Уорлд» из своей игры; он может отличаться при модах и дополнительный контент.",
       "description": "Урон боевых ножей и выкидных ножей увеличивается на 25%.",
-      "effectSource": "https://fallout-wiki.com/R%C3%89CUP_!"
+      "effectSource": "https://fallout-wiki.com/R%C3%89CUP_!",
+      "imagePath": "./assets/images/collectibles/mag-127.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_R%C3%89CUP_02.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-128",
@@ -4436,7 +4880,10 @@
       "command": "player.additem XX02A9F5 1",
       "commandNote": "XX — номер загрузки дополнения в твоём порядке модулей. Замени XX на двухзначный индекс «Фар-Харбор» или «Нука-Уорлд» из своей игры; он может отличаться при модах и дополнительный контент.",
       "description": "Урон безоружных атак увеличивается на 10%.",
-      "effectSource": "https://fallout-wiki.com/R%C3%89CUP_!"
+      "effectSource": "https://fallout-wiki.com/R%C3%89CUP_!",
+      "imagePath": "./assets/images/collectibles/mag-128.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_R%C3%89CUP_03.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-129",
@@ -4467,7 +4914,10 @@
       "command": "player.additem XX02A9F6 1",
       "commandNote": "XX — номер загрузки дополнения в твоём порядке модулей. Замени XX на двухзначный индекс «Фар-Харбор» или «Нука-Уорлд» из своей игры; он может отличаться при модах и дополнительный контент.",
       "description": "Урон от взрывчатки увеличивается на 5%.",
-      "effectSource": "https://fallout-wiki.com/R%C3%89CUP_!"
+      "effectSource": "https://fallout-wiki.com/R%C3%89CUP_!",
+      "imagePath": "./assets/images/collectibles/mag-129.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_R%C3%89CUP_04.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-130",
@@ -4498,7 +4948,10 @@
       "command": "player.additem XX02A9F7 1",
       "commandNote": "XX — номер загрузки дополнения в твоём порядке модулей. Замени XX на двухзначный индекс «Фар-Харбор» или «Нука-Уорлд» из своей игры; он может отличаться при модах и дополнительный контент.",
       "description": "Сила и Выносливость повышаются в зависимости от количества крышек: +1 при запасе до 10 000, +2 при запасе до 1 000 и +3 при запасе до 100 крышек.",
-      "effectSource": "https://fallout-wiki.com/R%C3%89CUP_!"
+      "effectSource": "https://fallout-wiki.com/R%C3%89CUP_!",
+      "imagePath": "./assets/images/collectibles/mag-130.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_R%C3%89CUP_05.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-131",
@@ -4528,7 +4981,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": null,
       "commandNote": "Подтверждённый Form ID для этой версии контента не найден. Открой консоль на ПК и выполни поиск: help \"Руководство Анклава: укрепления — EC 20-01. Полевое укрепление\" 4. Не подставляй случайный индекс дополнения.",
-      "description": "Открывает укрепления, турели и оформление Анклава для поселений."
+      "description": "Открывает укрепления, турели и оформление Анклава для поселений.",
+      "imagePath": "./assets/images/collectibles/mag-131-original.svg",
+      "imageSourcePage": "https://fallout-wiki.com/Magazines_de_Fallout_4",
+      "imageArtworkType": "original_vector_fallback"
     },
     {
       "id": "mag-132",
@@ -4558,7 +5014,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": null,
       "commandNote": "Подтверждённый Form ID для этой версии контента не найден. Открой консоль на ПК и выполни поиск: help \"Руководство Анклава: укрепления — EC 20-02. Технологическое превосходство\" 4. Не подставляй случайный индекс дополнения.",
-      "description": "Открывает укрепления, турели и оформление Анклава для поселений."
+      "description": "Открывает укрепления, турели и оформление Анклава для поселений.",
+      "imagePath": "./assets/images/collectibles/mag-132-original.svg",
+      "imageSourcePage": "https://fallout-wiki.com/Magazines_de_Fallout_4",
+      "imageArtworkType": "original_vector_fallback"
     },
     {
       "id": "mag-133",
@@ -4588,7 +5047,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": null,
       "commandNote": "Подтверждённый Form ID для этой версии контента не найден. Открой консоль на ПК и выполни поиск: help \"Руководство Анклава: укрепления — EC 20-03. Защита от дружественного огня\" 4. Не подставляй случайный индекс дополнения.",
-      "description": "Открывает укрепления, турели и оформление Анклава для поселений."
+      "description": "Открывает укрепления, турели и оформление Анклава для поселений.",
+      "imagePath": "./assets/images/collectibles/mag-133-original.svg",
+      "imageSourcePage": "https://fallout-wiki.com/Magazines_de_Fallout_4",
+      "imageArtworkType": "original_vector_fallback"
     },
     {
       "id": "mag-134",
@@ -4618,7 +5080,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": null,
       "commandNote": "Подтверждённый Form ID для этой версии контента не найден. Открой консоль на ПК и выполни поиск: help \"Частоколы: особые выпуски — Специальный выпуск к Хэллоуину\" 4. Не подставляй случайный индекс дополнения.",
-      "description": "Открывает праздничные и тематические декорации для поселения."
+      "description": "Открывает праздничные и тематические декорации для поселения.",
+      "imagePath": "./assets/images/collectibles/mag-134-original.svg",
+      "imageSourcePage": "https://fallout-wiki.com/Magazines_de_Fallout_4",
+      "imageArtworkType": "original_vector_fallback"
     },
     {
       "id": "mag-135",
@@ -4648,7 +5113,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": null,
       "commandNote": "Подтверждённый Form ID для этой версии контента не найден. Открой консоль на ПК и выполни поиск: help \"Частоколы: особые выпуски — Праздничный выпуск\" 4. Не подставляй случайный индекс дополнения.",
-      "description": "Открывает праздничные и тематические декорации для поселения."
+      "description": "Открывает праздничные и тематические декорации для поселения.",
+      "imagePath": "./assets/images/collectibles/mag-135-original.svg",
+      "imageSourcePage": "https://fallout-wiki.com/Magazines_de_Fallout_4",
+      "imageArtworkType": "original_vector_fallback"
     },
     {
       "id": "mag-136",
@@ -4678,7 +5146,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": null,
       "commandNote": "Подтверждённый Form ID для этой версии контента не найден. Открой консоль на ПК и выполни поиск: help \"Хот-роддер: гоночные полосы — Гоночные полосы!\" 4. Не подставляй случайный индекс дополнения.",
-      "description": "Открывает раскраску «Гоночные полосы» для силовой брони."
+      "description": "Открывает раскраску «Гоночные полосы» для силовой брони.",
+      "imagePath": "./assets/images/collectibles/mag-136.webp",
+      "imageSourcePage": "https://fallout-wiki.com/wiki/Bolides_en_furie",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-137",
@@ -4708,7 +5179,10 @@
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
       "command": null,
       "commandNote": "Подтверждённый Form ID для этой версии контента не найден. Открой консоль на ПК и выполни поиск: help \"Франшиза «Слокумс Джо» — Набор франшизы\" 4. Не подставляй случайный индекс дополнения.",
-      "description": "Открывает предметы сети «Слокумс Джо» для поселений."
+      "description": "Открывает предметы сети «Слокумс Джо» для поселений.",
+      "imagePath": "./assets/images/collectibles/mag-137-original.svg",
+      "imageSourcePage": "https://fallout-wiki.com/Magazines_de_Fallout_4",
+      "imageArtworkType": "original_vector_fallback"
     },
     {
       "id": "holotape-red-menace",
@@ -4737,7 +5211,10 @@
         "y": 10
       },
       "source": "https://playtested.guide/fallout-4/guides/magazines/",
-      "description": "Открывает мини-игру «Красная угроза» на Пип-Бое."
+      "description": "Открывает мини-игру «Красная угроза» на Пип-Бое.",
+      "imagePath": "./assets/images/collectibles/holotape-red-menace-original.svg",
+      "imageSourcePage": "https://fallout-wiki.com/Menace_rouge",
+      "imageArtworkType": "original_vector_fallback"
     }
   ],
   "companions": [
