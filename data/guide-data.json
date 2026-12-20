@@ -4645,7 +4645,7 @@
       "description": "Получаемый урон от атак болотников в ближнем бою снижается на 5%.",
       "effectSource": "https://fallout-wiki.com/Almanach_des_insulaires",
       "imagePath": "./assets/images/collectibles/mag-121-original.svg",
-      "imageSourcePage": "https://fallout-wiki.com/Magazines_de_Fallout_4",
+      "imageSourcePage": "https://fallout-wiki.com/Catégorie:Image_de_magazine_de_Far_Harbor",
       "imageArtworkType": "original_vector_fallback"
     },
     {
@@ -4679,7 +4679,7 @@
       "description": "Вероятность попадания в режиме V.A.T.S. по животным увеличивается на 5%.",
       "effectSource": "https://fallout-wiki.com/Almanach_des_insulaires",
       "imagePath": "./assets/images/collectibles/mag-122-original.svg",
-      "imageSourcePage": "https://fallout-wiki.com/Magazines_de_Fallout_4",
+      "imageSourcePage": "https://fallout-wiki.com/Catégorie:Image_de_magazine_de_Far_Harbor",
       "imageArtworkType": "original_vector_fallback"
     },
     {
@@ -4713,7 +4713,7 @@
       "description": "На карте острова Фар-Харбор открываются отметки ключевых мест.",
       "effectSource": "https://fallout-wiki.com/Almanach_des_insulaires",
       "imagePath": "./assets/images/collectibles/mag-123-original.svg",
-      "imageSourcePage": "https://fallout-wiki.com/Magazines_de_Fallout_4",
+      "imageSourcePage": "https://fallout-wiki.com/Catégorie:Image_de_magazine_de_Far_Harbor",
       "imageArtworkType": "original_vector_fallback"
     },
     {
@@ -4746,7 +4746,7 @@
       "description": "Урон от радиационных атак снижается на 10%.",
       "effectSource": "https://fallout-wiki.com/Almanach_des_insulaires",
       "imagePath": "./assets/images/collectibles/mag-124-original.svg",
-      "imageSourcePage": "https://fallout-wiki.com/Magazines_de_Fallout_4",
+      "imageSourcePage": "https://fallout-wiki.com/Catégorie:Image_de_magazine_de_Far_Harbor",
       "imageArtworkType": "original_vector_fallback"
     },
     {
@@ -4780,7 +4780,7 @@
       "description": "Открываются рецепты на основе ила на химической станции.",
       "effectSource": "https://fallout-wiki.com/Almanach_des_insulaires",
       "imagePath": "./assets/images/collectibles/mag-125-original.svg",
-      "imageSourcePage": "https://fallout-wiki.com/Magazines_de_Fallout_4",
+      "imageSourcePage": "https://fallout-wiki.com/Catégorie:Image_de_magazine_de_Far_Harbor",
       "imageArtworkType": "original_vector_fallback"
     },
     {
