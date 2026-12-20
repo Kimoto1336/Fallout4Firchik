@@ -45,53 +45,32 @@
   };
 
 
-  // Загружаем настоящие игровые изображения из того же локального манифеста, что и оружие/броня.
-  const mountCompanionArtwork = (root) => {
+  // Игровые изображения уже лежат в assets/images/companions и подключаются прямым локальным путём.
+  const companionImage = (item, eager = false) => {
+    const path = item.imagePath || '';
+    if (!path) return '';
+    return '<img class="guide-character-image" src="' + escapeHtml(path) + '" alt="' + escapeHtml(item.name || 'Компаньон Fallout 4') + '" loading="' + (eager ? 'eager' : 'lazy') + '" decoding="async">';
+  };
+  const wireCompanionImages = (root) => {
     if (!root) return;
-    root.querySelectorAll('[data-companion-artwork]').forEach((container) => {
-      if (container.dataset.companionArtworkLoaded === 'yes') return;
-      container.dataset.companionArtworkLoaded = 'yes';
-      const ready = window.F4_IMAGE_MANIFEST_READY ||
-        (typeof window.F4_LOAD_IMAGE_MANIFEST === 'function' ? window.F4_LOAD_IMAGE_MANIFEST() : Promise.resolve());
-      Promise.resolve(ready).then(async () => {
-        if (!container.isConnected) return;
-        const result = typeof window.F4_GET_STATIC_IMAGE === 'function'
-          ? window.F4_GET_STATIC_IMAGE('companions', container.dataset.companionArtwork)
-          : null;
-        if (!result) {
-          container.classList.add('companion-artwork-missing');
-          return;
-        }
-        const candidates = (result.candidates || [result.url]).filter(Boolean);
-        for (const src of candidates) {
-          const image = document.createElement('img');
-          image.className = 'guide-character-image';
-          image.alt = container.dataset.companionAlt || 'Персонаж Fallout 4';
-          image.loading = 'lazy';
-          image.decoding = 'async';
-          image.referrerPolicy = 'no-referrer';
-          image.src = src;
-          container.prepend(image);
-          try {
-            await image.decode();
-            if (!image.naturalWidth || !container.isConnected) throw new Error('Изображение не загрузилось');
-            container.classList.add('has-character-image');
-            if (container.classList.contains('guide-detail-visual') && result.pageUrl) {
-              const link = document.createElement('a');
-              link.className = 'guide-character-source';
-              link.href = result.pageUrl;
-              link.target = '_blank';
-              link.rel = 'noopener noreferrer';
-              link.textContent = 'ИСТОЧНИК ИЗОБРАЖЕНИЯ ↗';
-              container.appendChild(link);
-            }
-            return;
-          } catch (error) {
-            image.remove();
-          }
-        }
+    root.querySelectorAll('.guide-character-image').forEach((image) => {
+      const container = image.closest('.guide-companion-art, .guide-companion-visual');
+      if (!container || image.dataset.imageEventsBound === 'yes') return;
+      image.dataset.imageEventsBound = 'yes';
+      const loaded = () => {
+        container.classList.add('has-character-image');
+        container.classList.remove('companion-artwork-missing');
+      };
+      const failed = () => {
+        image.remove();
         container.classList.add('companion-artwork-missing');
-      }).catch(() => container.classList.add('companion-artwork-missing'));
+      };
+      image.addEventListener('load', loaded, { once: true });
+      image.addEventListener('error', failed, { once: true });
+      if (image.complete) {
+        if (image.naturalWidth > 0) loaded();
+        else failed();
+      }
     });
   };
 
@@ -148,13 +127,14 @@
     const dislikes = (item.dislikes || []).map((x) => '<li>' + escapeHtml(x) + '</li>').join('');
     return '<div class="page-wrap guide-page">' +
       '<div class="detail-topline"><a class="back-link" href="#companions"><span>←</span> НАЗАД К КОМПАНЬОНАМ</a><span class="detail-kicker">КОМПАНЬОН / ' + escapeHtml(item.dlc || 'Базовая игра') + '</span></div>' +
-      '<div class="detail-layout guide-detail-layout"><div class="guide-detail-visual guide-companion-visual" data-companion-artwork="' + escapeHtml(item.originalName || item.name) + '" data-companion-alt="' + escapeHtml(item.name) + '"><span class="guide-detail-stamp">СПУТНИК / 2287</span></div>' +
+      '<div class="detail-layout guide-detail-layout"><div class="guide-detail-visual guide-companion-visual">' + companionImage(item, true) + '<span class="guide-detail-stamp">СПУТНИК / 2287</span></div>' +
       '<div class="detail-info"><h1>' + escapeHtml(item.name) + '</h1><p class="detail-description">' + escapeHtml(item.detail || '') + '</p>' +
       '<section class="data-panel"><div class="panel-heading"><span>ГДЕ НАЙТИ</span><span>' + escapeHtml(item.dlc || 'БАЗОВАЯ ИГРА').toLocaleUpperCase('ru') + '</span></div><div class="command-panel"><h3 class="guide-section-subtitle">' + escapeHtml(item.location) + '</h3><p class="command-help">' + escapeHtml(item.access || '') + '</p></div></section>' +
       '<section class="data-panel"><div class="panel-heading"><span>ОТНОШЕНИЯ</span><span>ПРЕДПОЧТЕНИЯ</span></div><div class="guide-like-columns"><div><h3>НРАВИТСЯ</h3><ul>' + likes + '</ul></div><div><h3>НЕ НРАВИТСЯ</h3><ul>' + dislikes + '</ul></div></div><p class="command-help guide-affinity-note">' + escapeHtml(item.affinity || '') + '</p></section>' +
       '<section class="data-panel"><div class="panel-heading"><span>ЛИЧНЫЙ ПЕРК</span><span>НАГРАДА</span></div><div class="command-panel"><p class="guide-large-effect">' + escapeHtml(item.perk || 'Отдельный перк не предусмотрен.') + '</p></div></section>' +
       '<section class="data-panel"><div class="panel-heading"><span>ЛИЧНОЕ ЗАДАНИЕ</span><span>ИСТОРИЯ</span></div><div class="command-panel"><p class="command-help">' + escapeHtml(item.quest || 'Отдельного личного задания нет.') + '</p></div></section>' +
-      '<div class="source-line">Источники: <a href="' + escapeHtml(item.source || '#') + '" target="_blank" rel="noopener noreferrer">сведения о компаньонах и отношениях ↗</a></div>' +
+      '<div class="source-line">Источник изображения: <a href="' + escapeHtml(item.imageSourcePage || '#') + '" target="_blank" rel="noopener noreferrer">игровой файл Fallout Wiki ↗</a></div>' +
+      '<div class="source-line">Источники сведений: <a href="' + escapeHtml(item.source || '#') + '" target="_blank" rel="noopener noreferrer">компаньоны и отношения ↗</a></div>' +
       '</div></div>' + getMapPanel(item.map, item.name) +
       '<div class="note-strip"><span class="note-symbol">i</span><div>Предпочтения повышают или снижают близость, когда компаньон сопровождает героя. У некоторых персонажей, включая Псину, Аду и собранных автоматронов, обычной шкалы близости нет.</div></div>' +
       '</div>';
@@ -173,7 +153,7 @@
 
   const companionCard = (item) => {
     return '<a class="guide-card" href="#companions/' + encodeURIComponent(item.id) + '">' +
-      '<div class="guide-card-art guide-companion-art" data-companion-artwork="' + escapeHtml(item.originalName || item.name) + '" data-companion-alt="' + escapeHtml(item.name) + '"><span>' + escapeHtml(item.dlc || 'БАЗОВАЯ ИГРА').toLocaleUpperCase('ru') + '</span></div>' +
+      '<div class="guide-card-art guide-companion-art">' + companionImage(item) + '<span>' + escapeHtml(item.dlc || 'БАЗОВАЯ ИГРА').toLocaleUpperCase('ru') + '</span></div>' +
       '<div class="guide-card-body"><div class="guide-card-kicker">' + escapeHtml(sourceNames[item.type] || 'Компаньон') + ' · ' + escapeHtml(item.dlc || '') + '</div>' +
       '<h3>' + escapeHtml(item.name) + '</h3><p>' + escapeHtml(item.perk || 'Особого перка отношений нет.') + '</p>' +
       '<div class="guide-card-location"><span>⌖</span>' + escapeHtml(item.location || 'Место встречи уточняется') + '</div>' +
@@ -270,10 +250,10 @@
         return;
       }
       appRoot.innerHTML = isCollectibles ? collectibleDetail(item) : companionDetail(item);
-      if (!isCollectibles) mountCompanionArtwork(appRoot);
+      if (!isCollectibles) wireCompanionImages(appRoot);
       return;
     }
     renderList(db,page);
-    if (!isCollectibles) mountCompanionArtwork(appRoot);
+    if (!isCollectibles) wireCompanionImages(appRoot);
   };
 })();
