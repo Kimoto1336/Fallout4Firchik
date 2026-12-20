@@ -6371,7 +6371,7 @@
       "local": "./assets/images/armor/robes-of-atom-s-devoted-original.svg",
       "source_file": "curated direct item artwork",
       "source_category": "curated item-specific source",
-      "source_match_score": 1.0,
+      "source_match_score": 1,
       "artwork_type": "original_vector",
       "artwork_note": "Оригинальная схематичная иллюстрация Fallout4Firchik; не скриншот, не игровая модель и не официальный арт.",
       "artwork_author": "Fallout4Firchik"
@@ -7075,6 +7075,193 @@
       "artwork_type": "original_vector",
       "artwork_note": "Оригинальная схематичная иллюстрация Fallout4Firchik; не скриншот, не игровая модель и не официальный арт.",
       "artwork_author": "Fallout4Firchik"
+    },
+    {
+      "type": "companions",
+      "name": "Cait",
+      "sources": [],
+      "source_page": "https://fallout-wiki.com/Catégorie:Image_de_personnage_de_Fallout_4",
+      "source_category": "Catégorie:Image de personnage de Fallout 4",
+      "source_file": "FO4 Cait.jpg",
+      "local": null,
+      "artwork_type": "in_game_character_image",
+      "description": "Изображение персонажа из Fallout 4; исходная страница файла указана отдельно."
+    },
+    {
+      "type": "companions",
+      "name": "Codsworth",
+      "sources": [],
+      "source_page": "https://fallout-wiki.com/Catégorie:Image_de_personnage_de_Fallout_4",
+      "source_category": "Catégorie:Image de personnage de Fallout 4",
+      "source_file": "FO4 Codsworth.jpg",
+      "local": null,
+      "artwork_type": "in_game_character_image",
+      "description": "Изображение персонажа из Fallout 4; исходная страница файла указана отдельно."
+    },
+    {
+      "type": "companions",
+      "name": "Curie",
+      "sources": [],
+      "source_page": "https://fallout-wiki.com/Catégorie:Image_de_personnage_de_Fallout_4",
+      "source_category": "Catégorie:Image de personnage de Fallout 4",
+      "source_file": "FO4 Curie 01.jpg",
+      "local": null,
+      "artwork_type": "in_game_character_image",
+      "description": "Изображение персонажа из Fallout 4; исходная страница файла указана отдельно."
+    },
+    {
+      "type": "companions",
+      "name": "Paladin Danse",
+      "sources": [],
+      "source_page": "https://fallout-wiki.com/Catégorie:Image_de_personnage_de_Fallout_4",
+      "source_category": "Catégorie:Image de personnage de Fallout 4",
+      "source_file": "Fo4 Paladin Danse.jpg",
+      "local": null,
+      "artwork_type": "in_game_character_image",
+      "description": "Изображение персонажа из Fallout 4; исходная страница файла указана отдельно."
+    },
+    {
+      "type": "companions",
+      "name": "Deacon",
+      "sources": [],
+      "source_page": "https://fallout-wiki.com/Catégorie:Image_de_personnage_de_Fallout_4",
+      "source_category": "Catégorie:Image de personnage de Fallout 4",
+      "source_file": "Fo4 Deacon.jpg",
+      "local": null,
+      "artwork_type": "in_game_character_image",
+      "description": "Изображение персонажа из Fallout 4; исходная страница файла указана отдельно."
+    },
+    {
+      "type": "companions",
+      "name": "Dogmeat",
+      "sources": [],
+      "source_page": "https://fallout-wiki.com/Catégorie:Image_de_personnage_de_Fallout_4",
+      "source_category": "Catégorie:Image de personnage de Fallout 4",
+      "source_file": "Fo4 Canigou.png",
+      "local": null,
+      "artwork_type": "in_game_character_image",
+      "description": "Изображение персонажа из Fallout 4; исходная страница файла указана отдельно."
+    },
+    {
+      "type": "companions",
+      "name": "John Hancock",
+      "sources": [],
+      "source_page": "https://fallout-wiki.com/Catégorie:Image_de_personnage_de_Fallout_4",
+      "source_category": "Catégorie:Image de personnage de Fallout 4",
+      "source_file": "Fo4 Hancock.jpg",
+      "local": null,
+      "artwork_type": "in_game_character_image",
+      "description": "Изображение персонажа из Fallout 4; исходная страница файла указана отдельно."
+    },
+    {
+      "type": "companions",
+      "name": "Robert MacCready",
+      "sources": [],
+      "source_page": "https://fallout-wiki.com/Catégorie:Image_de_personnage_de_Fallout_4",
+      "source_category": "Catégorie:Image de personnage de Fallout 4",
+      "source_file": "Fo4 Maccready.png",
+      "local": null,
+      "artwork_type": "in_game_character_image",
+      "description": "Изображение персонажа из Fallout 4; исходная страница файла указана отдельно."
+    },
+    {
+      "type": "companions",
+      "name": "Nick Valentine",
+      "sources": [],
+      "source_page": "https://fallout-wiki.com/Catégorie:Image_de_personnage_de_Fallout_4",
+      "source_category": "Catégorie:Image de personnage de Fallout 4",
+      "source_file": "Fo4 Nick Valentine.png",
+      "local": null,
+      "artwork_type": "in_game_character_image",
+      "description": "Изображение персонажа из Fallout 4; исходная страница файла указана отдельно."
+    },
+    {
+      "type": "companions",
+      "name": "Piper Wright",
+      "sources": [],
+      "source_page": "https://fallout-wiki.com/Catégorie:Image_de_personnage_de_Fallout_4",
+      "source_category": "Catégorie:Image de personnage de Fallout 4",
+      "source_file": "FO4 Piper Wright.jpg",
+      "local": null,
+      "artwork_type": "in_game_character_image",
+      "description": "Изображение персонажа из Fallout 4; исходная страница файла указана отдельно."
+    },
+    {
+      "type": "companions",
+      "name": "Preston Garvey",
+      "sources": [],
+      "source_page": "https://fallout-wiki.com/Catégorie:Image_de_personnage_de_Fallout_4",
+      "source_category": "Catégorie:Image de personnage de Fallout 4",
+      "source_file": "Fo4 Preston Garvey.jpg",
+      "local": null,
+      "artwork_type": "in_game_character_image",
+      "description": "Изображение персонажа из Fallout 4; исходная страница файла указана отдельно."
+    },
+    {
+      "type": "companions",
+      "name": "Strong",
+      "sources": [],
+      "source_page": "https://fallout-wiki.com/Catégorie:Image_de_personnage_de_Fallout_4",
+      "source_category": "Catégorie:Image de personnage de Fallout 4",
+      "source_file": "FO4 Strong.jpg",
+      "local": null,
+      "artwork_type": "in_game_character_image",
+      "description": "Изображение персонажа из Fallout 4; исходная страница файла указана отдельно."
+    },
+    {
+      "type": "companions",
+      "name": "X6-88",
+      "sources": [],
+      "source_page": "https://fallout-wiki.com/Catégorie:Image_de_personnage_de_Fallout_4",
+      "source_category": "Catégorie:Image de personnage de Fallout 4",
+      "source_file": "Fo4 X6-88.jpg",
+      "local": null,
+      "artwork_type": "in_game_character_image",
+      "description": "Изображение персонажа из Fallout 4; исходная страница файла указана отдельно."
+    },
+    {
+      "type": "companions",
+      "name": "Ada",
+      "sources": [],
+      "source_page": "https://fallout-wiki.com/Catégorie:Image_de_personnage_de_Fallout_4",
+      "source_category": "Catégorie:Image de personnage de Fallout 4",
+      "source_file": "FO4AM Ada.png",
+      "local": null,
+      "artwork_type": "in_game_character_image",
+      "description": "Изображение персонажа из Fallout 4; исходная страница файла указана отдельно."
+    },
+    {
+      "type": "companions",
+      "name": "Old Longfellow",
+      "sources": [],
+      "source_page": "https://fallout-wiki.com/Catégorie:Image_de_personnage_de_Fallout_4",
+      "source_category": "Catégorie:Image de personnage de Fallout 4",
+      "source_file": "FO4FH Vieux Longfellow.png",
+      "local": null,
+      "artwork_type": "in_game_character_image",
+      "description": "Изображение персонажа из Fallout 4; исходная страница файла указана отдельно."
+    },
+    {
+      "type": "companions",
+      "name": "Porter Gage",
+      "sources": [],
+      "source_page": "https://fallout-wiki.com/Catégorie:Image_de_personnage_de_Fallout_4",
+      "source_category": "Catégorie:Image de personnage de Fallout 4",
+      "source_file": "FO4NW Porter Gage.png",
+      "local": null,
+      "artwork_type": "in_game_character_image",
+      "description": "Изображение персонажа из Fallout 4; исходная страница файла указана отдельно."
+    },
+    {
+      "type": "companions",
+      "name": "Custom Automatron",
+      "sources": [],
+      "source_page": "https://fallout-wiki.com/Catégorie:Image_de_personnage_de_Fallout_4",
+      "source_category": "Catégorie:Image de personnage de Fallout 4",
+      "source_file": "FO4AM Automatron compagnon.jpg",
+      "local": null,
+      "artwork_type": "in_game_character_image",
+      "description": "Изображение персонажа из Fallout 4; исходная страница файла указана отдельно."
     }
   ],
   "import_requested_at": "2026-12-19T11:50:00Z"
