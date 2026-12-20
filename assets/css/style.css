@@ -1056,3 +1056,55 @@ button { color: inherit; }
   letter-spacing:.08em;
 }
 .guide-detail-visual.companion-artwork-missing::before { position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); }
+
+
+/* Fallout 4 collectible covers and Vault-Tec bobblehead artwork. */
+.guide-card-art .guide-collectible-image {
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  padding:7px;
+  object-fit:contain;
+  object-position:center;
+  background:#101914;
+}
+.guide-card-art.has-collectible-image { background:#101914; }
+.guide-card-art.guide-collectible-art > span {
+  z-index:2;
+  padding:3px 5px;
+  border-radius:3px;
+  background:rgba(8,13,10,.78);
+  color:#efe1c4;
+}
+.guide-detail-visual .guide-collectible-image {
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  padding:20px;
+  object-fit:contain;
+  object-position:center;
+  background:#101914;
+}
+.guide-detail-visual.has-collectible-image { background:#101914; }
+.guide-detail-visual.has-collectible-image .guide-detail-stamp {
+  z-index:2;
+  padding:5px;
+  border-radius:3px;
+  background:rgba(8,13,10,.7);
+}
+.guide-detail-visual.collectible-artwork-missing::before,
+.guide-card-art.collectible-artwork-missing::before {
+  content:'ИЗОБРАЖЕНИЕ НЕ НАЙДЕНО';
+  display:block;
+  color:var(--quiet);
+  font:500 8px var(--mono);
+  letter-spacing:.08em;
+}
+.guide-detail-visual.collectible-artwork-missing::before {
+  position:absolute;
+  top:50%;
+  left:50%;
+  transform:translate(-50%,-50%);
+}
