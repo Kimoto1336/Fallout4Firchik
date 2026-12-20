@@ -44,7 +44,7 @@
     return { url: external || fallback, candidates: [external, fallback].filter(Boolean),
       detailCandidates: [...new Set([row.display_detail_url, external, fallback].filter(Boolean))],
       localUrl: local, localPageUrl: row.source_page || '',
-      localBounds: row.local_bounds || null, displayBounds: row.display_bounds || null, detailBounds: row.display_detail_bounds || null, detailUrl: row.display_detail_url || '',
+      localBounds: row.local_focus || row.local_bounds || null, displayBounds: row.display_focus || row.display_bounds || null, detailBounds: row.display_detail_bounds || null, detailUrl: row.display_detail_url || '',
       sourceReferencePage: row.source_reference_pages?.[0] || '', localKind: row.local_kind || '', localNote: row.local_note || '',
       pageUrl: row.display_source_page || row.source_page || '',
       displayKind: row.display_kind || '', displayCredit: row.display_credit || '', displayNote: row.display_note || '',

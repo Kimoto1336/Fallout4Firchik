@@ -45,6 +45,7 @@ def main():
             counts['external'] += bool(override.get('display_image_url'))
             counts['hidden_incorrect'] += bool(override.get('local_hide')) and not override.get('display_image_url')
             counts['remote_framed'] += bool(override.get('display_bounds'))
+            counts['manual_focus'] += bool(override.get('local_focus') or override.get('display_focus'))
             counts['set_or_analogue'] += override.get('display_kind',override.get('local_kind')) in ('set','analogue')
             if not override.get('display_image_url') and row.get('source_used'):
                 shared[row['source_used']].append(row['name'])

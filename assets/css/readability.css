@@ -188,7 +188,7 @@ body {
   filter: none;
   background: transparent;
 }
-/* Only remove measured transparent borders, never crop opaque artwork. */
+/* Trim measured transparent borders or use a manually reviewed screenshot subject frame. */
 @supports (width: 1cqw) {
   .item-art .art-picture > img.art-trimmed,
   .detail-visual .art-picture > img.art-trimmed {

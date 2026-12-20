@@ -25,7 +25,7 @@ def fail(message):
     raise SystemExit(message)
 
 DISPLAY_FIELDS = ('display_image_url', 'display_detail_url', 'display_source_page',
-                  'display_credit', 'display_kind', 'display_note', 'local_kind', 'local_note', 'local_bounds', 'local_hide', 'display_bounds', 'display_detail_bounds')
+                  'display_credit', 'display_kind', 'display_note', 'local_kind', 'local_note', 'local_bounds', 'local_hide', 'display_bounds', 'display_detail_bounds', 'local_focus', 'display_focus')
 
 def merge_art(manifest):
     rows = {(row['type'],row['name']): row for row in manifest['assets']}
@@ -39,8 +39,16 @@ def merge_art(manifest):
             fail(f'Invalid local artwork classification: {key}')
         if art.get('local_kind') and not art.get('local_note'):
             fail(f'Missing local artwork description: {key}')
+        for field in ('local_focus', 'display_focus'):
+            if field in art:
+                frame = art[field]
+                if not isinstance(frame,list) or len(frame)!=6 or not all(isinstance(v,int) for v in frame):
+                    fail(f'Invalid manual subject frame: {key}/{field}')
+                w,h,x,y,bw,bh = frame
+                if min(w,h,bw,bh)<=0 or min(x,y)<0 or x+bw>w or y+bh>h:
+                    fail(f'Out of bounds subject frame: {key}/{field}')
         if not art.get('display_image_url'):
-            if not art.get('local_kind') and not art.get('local_hide'):
+            if not art.get('local_kind') and not art.get('local_hide') and not art.get('local_focus'):
                 fail(f'Artwork override has no display change: {key}')
             rows[key].update({field: art[field] for field in DISPLAY_FIELDS if art.get(field)})
             continue
