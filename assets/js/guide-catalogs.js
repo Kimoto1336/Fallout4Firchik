@@ -129,12 +129,13 @@
 
   const collectibleDetail = (item) => {
     const icon = iconMarkup(item.imageKey || 'magazine');
+    const artwork = collectibleImage(item, true) || icon;
     const isBobble = item.type === 'bobblehead';
     return '<div class="page-wrap guide-page">' +
       '<div class="detail-topline"><a class="back-link" href="#collectibles"><span>←</span> НАЗАД К КОЛЛЕКЦИИ</a><span class="detail-kicker">КОЛЛЕКЦИЯ / ' + escapeHtml(item.category || '') + '</span></div>' +
-      '<div class="detail-layout guide-detail-layout"><div class="guide-detail-visual guide-icon-' + escapeHtml(item.imageKey || item.type) + '">' + icon + '<span class="guide-detail-stamp">' + escapeHtml(item.idLabel || item.type) + '</span></div>' +
+      '<div class="detail-layout guide-detail-layout"><div class="guide-detail-visual guide-collectible-visual guide-icon-' + escapeHtml(item.imageKey || item.type) + '">' + artwork + '<span class="guide-detail-stamp">' + escapeHtml(item.idLabel || item.type) + '</span></div>' +
       '<div class="detail-info"><div class="detail-title-row"><h1>' + escapeHtml(item.name) + '</h1></div>' +
-      '<p class="detail-description">' + escapeHtml(item.bonus || item.effect || 'Коллекционная запись Fallout 4.') + '</p>' +
+      '<p class="detail-description">' + escapeHtml(item.description || item.bonus || item.effect || 'Коллекционная запись Fallout 4.') + '</p>' +
       '<div class="guide-fact-grid">' +
       '<div class="guide-fact"><span>МЕСТО</span><strong>' + escapeHtml(item.location) + '</strong></div>' +
       '<div class="guide-fact"><span>ТИП</span><strong>' + escapeHtml(sourceNames[item.type] || item.type) + '</strong></div>' +
@@ -145,6 +146,7 @@
       '<section class="data-panel"><div class="panel-heading"><span>КАК НАЙТИ</span><span>' + (isBobble ? 'ПУПС' : 'ВЫПУСК') + '</span></div><div class="command-panel"><h3 class="guide-section-subtitle">' + escapeHtml(item.location) + '</h3><p class="command-help">' + escapeHtml(item.detail || '') + '</p><div class="guide-access"><strong>УСЛОВИЕ ДОСТУПА</strong><p>' + escapeHtml(item.access || 'Свободный доступ.') + '</p></div></div></section>' +
       commandPanel(item) +
       '<div class="source-line">Источник данных: <a href="' + escapeHtml(item.source || '#') + '" target="_blank" rel="noopener noreferrer">открыть руководство ↗</a></div>' +
+      '<div class="source-line">Источник изображения: <a href="' + escapeHtml(item.imageSourcePage || 'https://fallout-wiki.com/Magazines_de_Fallout_4') + '" target="_blank" rel="noopener noreferrer">открыть Fallout Wiki ↗</a></div>' +
       '</div></div>' + getMapPanel(item.map, item.name) +
       '<div class="note-strip"><span class="note-symbol">i</span><div>Схема показывает ориентировочный район, а не точное положение предмета внутри здания. Для DLC-кодов с префиксом XX нужно подставить фактический индекс плагина в твоей игре.</div></div>' +
       '</div>';
