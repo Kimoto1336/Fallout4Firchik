@@ -285,6 +285,7 @@
       return;
     }
     renderList(db,page);
-    if (!isCollectibles) wireCompanionImages(appRoot);
+    if (isCollectibles) wireCollectibleImages(appRoot);
+    else wireCompanionImages(appRoot);
   };
 })();
