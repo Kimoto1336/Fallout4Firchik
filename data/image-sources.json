@@ -10532,60 +10532,115 @@
       "name": "mag-121",
       "catalog_name": "Альманах островитянина — Уклонение от клешней",
       "original_name": "Islander’s Almanac — Уклонение от клешней",
-      "sources": [],
+      "sources": [
+        "https://fallout-wiki.com/images/2/2e/Fo4FH_Almanach_des_insulaires01.jpg"
+      ],
       "source_file_title": "Fichier:Fo4FH Almanach des insulaires01.jpg",
       "reference_page": "https://fallout-wiki.com/Catégorie:Image_de_magazine_de_Far_Harbor",
       "catalog_type": "magazine",
       "catalog_category": "Альманах островитянина",
-      "source_page_title": "Almanach des insulaires"
+      "source_page_title": "Almanach des insulaires",
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fo4FH_Almanach_des_insulaires01.jpg",
+      "source_file": "Fichier:Fo4FH Almanach des insulaires01.jpg",
+      "source_category": "Fallout Wiki collectible media file",
+      "source_match_score": 1.0,
+      "local": "./assets/images/collectibles/mag-121.webp",
+      "width": 506,
+      "height": 640,
+      "bytes": 40632,
+      "source_used": "https://fallout-wiki.com/images/2/2e/Fo4FH_Almanach_des_insulaires01.jpg"
     },
     {
       "type": "collectibles",
       "name": "mag-122",
       "catalog_name": "Альманах островитянина — Точная охота",
       "original_name": "Islander’s Almanac — Точная охота",
-      "sources": [],
+      "sources": [
+        "https://fallout-wiki.com/images/1/12/Fo4FH_Almanach_des_insulaires02.jpg"
+      ],
       "source_file_title": "Fichier:Fo4FH Almanach des insulaires02.jpg",
       "reference_page": "https://fallout-wiki.com/Catégorie:Image_de_magazine_de_Far_Harbor",
       "catalog_type": "magazine",
       "catalog_category": "Альманах островитянина",
-      "source_page_title": "Almanach des insulaires"
+      "source_page_title": "Almanach des insulaires",
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fo4FH_Almanach_des_insulaires02.jpg",
+      "source_file": "Fichier:Fo4FH Almanach des insulaires02.jpg",
+      "source_category": "Fallout Wiki collectible media file",
+      "source_match_score": 1.0,
+      "local": "./assets/images/collectibles/mag-122.webp",
+      "width": 497,
+      "height": 640,
+      "bytes": 43218,
+      "source_used": "https://fallout-wiki.com/images/1/12/Fo4FH_Almanach_des_insulaires02.jpg"
     },
     {
       "type": "collectibles",
       "name": "mag-123",
       "catalog_name": "Альманах островитянина — Путеводитель по Фар-Харбору",
       "original_name": "Islander’s Almanac — Путеводитель по Фар-Харбору",
-      "sources": [],
+      "sources": [
+        "https://fallout-wiki.com/images/1/16/Fo4FH_Almanach_des_insulaires03.jpg"
+      ],
       "source_file_title": "Fichier:Fo4FH Almanach des insulaires03.jpg",
       "reference_page": "https://fallout-wiki.com/Catégorie:Image_de_magazine_de_Far_Harbor",
       "catalog_type": "magazine",
       "catalog_category": "Альманах островитянина",
-      "source_page_title": "Almanach des insulaires"
+      "source_page_title": "Almanach des insulaires",
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fo4FH_Almanach_des_insulaires03.jpg",
+      "source_file": "Fichier:Fo4FH Almanach des insulaires03.jpg",
+      "source_category": "Fallout Wiki collectible media file",
+      "source_match_score": 1.0,
+      "local": "./assets/images/collectibles/mag-123.webp",
+      "width": 497,
+      "height": 640,
+      "bytes": 48744,
+      "source_used": "https://fallout-wiki.com/images/1/16/Fo4FH_Almanach_des_insulaires03.jpg"
     },
     {
       "type": "collectibles",
       "name": "mag-124",
       "catalog_name": "Альманах островитянина — Разоблачение Детей Атома",
       "original_name": "Islander’s Almanac — Разоблачение Детей Атома",
-      "sources": [],
+      "sources": [
+        "https://fallout-wiki.com/images/c/c4/Fo4FH_Almanach_des_insulaires04.jpg"
+      ],
       "source_file_title": "Fichier:Fo4FH Almanach des insulaires04.jpg",
       "reference_page": "https://fallout-wiki.com/Catégorie:Image_de_magazine_de_Far_Harbor",
       "catalog_type": "magazine",
       "catalog_category": "Альманах островитянина",
-      "source_page_title": "Almanach des insulaires"
+      "source_page_title": "Almanach des insulaires",
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fo4FH_Almanach_des_insulaires04.jpg",
+      "source_file": "Fichier:Fo4FH Almanach des insulaires04.jpg",
+      "source_category": "Fallout Wiki collectible media file",
+      "source_match_score": 1.0,
+      "local": "./assets/images/collectibles/mag-124.webp",
+      "width": 504,
+      "height": 640,
+      "bytes": 60298,
+      "source_used": "https://fallout-wiki.com/images/c/c4/Fo4FH_Almanach_des_insulaires04.jpg"
     },
     {
       "type": "collectibles",
       "name": "mag-125",
       "catalog_name": "Альманах островитянина — Подборка рецептов",
       "original_name": "Islander’s Almanac — Подборка рецептов",
-      "sources": [],
+      "sources": [
+        "https://fallout-wiki.com/images/7/73/Fo4FH_Almanach_des_insulaires05.jpg"
+      ],
       "source_file_title": "Fichier:Fo4FH Almanach des insulaires05.jpg",
       "reference_page": "https://fallout-wiki.com/Catégorie:Image_de_magazine_de_Far_Harbor",
       "catalog_type": "magazine",
       "catalog_category": "Альманах островитянина",
-      "source_page_title": "Almanach des insulaires"
+      "source_page_title": "Almanach des insulaires",
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fo4FH_Almanach_des_insulaires05.jpg",
+      "source_file": "Fichier:Fo4FH Almanach des insulaires05.jpg",
+      "source_category": "Fallout Wiki collectible media file",
+      "source_match_score": 1.0,
+      "local": "./assets/images/collectibles/mag-125.webp",
+      "width": 506,
+      "height": 640,
+      "bytes": 47282,
+      "source_used": "https://fallout-wiki.com/images/7/73/Fo4FH_Almanach_des_insulaires05.jpg"
     },
     {
       "type": "collectibles",

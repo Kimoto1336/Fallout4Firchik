@@ -4644,9 +4644,9 @@
       "commandNote": "XX — номер загрузки дополнения в твоём порядке модулей. Замени XX на двухзначный индекс «Фар-Харбор» или «Нука-Уорлд» из своей игры; он может отличаться при модах и дополнительный контент.",
       "description": "Получаемый урон от атак болотников в ближнем бою снижается на 5%.",
       "effectSource": "https://fallout-wiki.com/Almanach_des_insulaires",
-      "imagePath": "./assets/images/collectibles/mag-121-original.svg",
-      "imageSourcePage": "https://fallout-wiki.com/Catégorie:Image_de_magazine_de_Far_Harbor",
-      "imageArtworkType": "original_vector_fallback"
+      "imagePath": "./assets/images/collectibles/mag-121.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4FH_Almanach_des_insulaires01.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-122",
@@ -4678,9 +4678,9 @@
       "commandNote": "XX — номер загрузки дополнения в твоём порядке модулей. Замени XX на двухзначный индекс «Фар-Харбор» или «Нука-Уорлд» из своей игры; он может отличаться при модах и дополнительный контент.",
       "description": "Вероятность попадания в режиме V.A.T.S. по животным увеличивается на 5%.",
       "effectSource": "https://fallout-wiki.com/Almanach_des_insulaires",
-      "imagePath": "./assets/images/collectibles/mag-122-original.svg",
-      "imageSourcePage": "https://fallout-wiki.com/Catégorie:Image_de_magazine_de_Far_Harbor",
-      "imageArtworkType": "original_vector_fallback"
+      "imagePath": "./assets/images/collectibles/mag-122.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4FH_Almanach_des_insulaires02.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-123",
@@ -4712,9 +4712,9 @@
       "commandNote": "XX — номер загрузки дополнения в твоём порядке модулей. Замени XX на двухзначный индекс «Фар-Харбор» или «Нука-Уорлд» из своей игры; он может отличаться при модах и дополнительный контент.",
       "description": "На карте острова Фар-Харбор открываются отметки ключевых мест.",
       "effectSource": "https://fallout-wiki.com/Almanach_des_insulaires",
-      "imagePath": "./assets/images/collectibles/mag-123-original.svg",
-      "imageSourcePage": "https://fallout-wiki.com/Catégorie:Image_de_magazine_de_Far_Harbor",
-      "imageArtworkType": "original_vector_fallback"
+      "imagePath": "./assets/images/collectibles/mag-123.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4FH_Almanach_des_insulaires03.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-124",
@@ -4745,9 +4745,9 @@
       "commandNote": "XX — номер загрузки дополнения в твоём порядке модулей. Замени XX на двухзначный индекс «Фар-Харбор» или «Нука-Уорлд» из своей игры; он может отличаться при модах и дополнительный контент.",
       "description": "Урон от радиационных атак снижается на 10%.",
       "effectSource": "https://fallout-wiki.com/Almanach_des_insulaires",
-      "imagePath": "./assets/images/collectibles/mag-124-original.svg",
-      "imageSourcePage": "https://fallout-wiki.com/Catégorie:Image_de_magazine_de_Far_Harbor",
-      "imageArtworkType": "original_vector_fallback"
+      "imagePath": "./assets/images/collectibles/mag-124.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4FH_Almanach_des_insulaires04.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-125",
@@ -4779,9 +4779,9 @@
       "commandNote": "XX — номер загрузки дополнения в твоём порядке модулей. Замени XX на двухзначный индекс «Фар-Харбор» или «Нука-Уорлд» из своей игры; он может отличаться при модах и дополнительный контент.",
       "description": "Открываются рецепты на основе ила на химической станции.",
       "effectSource": "https://fallout-wiki.com/Almanach_des_insulaires",
-      "imagePath": "./assets/images/collectibles/mag-125-original.svg",
-      "imageSourcePage": "https://fallout-wiki.com/Catégorie:Image_de_magazine_de_Far_Harbor",
-      "imageArtworkType": "original_vector_fallback"
+      "imagePath": "./assets/images/collectibles/mag-125.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4FH_Almanach_des_insulaires05.jpg",
+      "imageArtworkType": "game_artwork"
     },
     {
       "id": "mag-126",
