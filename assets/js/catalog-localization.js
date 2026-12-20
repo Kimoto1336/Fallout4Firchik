@@ -70,7 +70,7 @@
   window.displayName = (type,item) => translateName(type,item);
   window.dlcLabel = translateDlcItem;
 
-  const imageManifest = { url: './data/image-sources.json?v=20261219.4', promise: null, entries: new Map() };
+  const imageManifest = { url: './data/image-sources.json?v=20261220.2', promise: null, entries: new Map() };
   async function loadImageManifest() {
     if (!imageManifest.promise) {
       imageManifest.promise = fetch(imageManifest.url, { cache: 'force-cache' })
