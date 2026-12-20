@@ -74,6 +74,34 @@
     });
   };
 
+  const collectibleImage = (item, eager = false) => {
+    const path = item.imagePath || '';
+    if (!path) return '';
+    return '<img class="guide-collectible-image" src="' + escapeHtml(path) + '" alt="' + escapeHtml(item.name || 'Коллекционный предмет Fallout 4') + '" loading="' + (eager ? 'eager' : 'lazy') + '" decoding="async">';
+  };
+  const wireCollectibleImages = (root) => {
+    if (!root) return;
+    root.querySelectorAll('.guide-collectible-image').forEach((image) => {
+      const container = image.closest('.guide-collectible-art, .guide-collectible-visual');
+      if (!container || image.dataset.imageEventsBound === 'yes') return;
+      image.dataset.imageEventsBound = 'yes';
+      const loaded = () => {
+        container.classList.add('has-collectible-image');
+        container.classList.remove('collectible-artwork-missing');
+      };
+      const failed = () => {
+        image.remove();
+        container.classList.add('collectible-artwork-missing');
+      };
+      image.addEventListener('load', loaded, { once: true });
+      image.addEventListener('error', failed, { once: true });
+      if (image.complete) {
+        if (image.naturalWidth > 0) loaded();
+        else failed();
+      }
+    });
+  };
+
   const getMapPanel = (map, title) => {
     if (!map) return '';
     const region = regionNames[map.region] || 'Регион';
