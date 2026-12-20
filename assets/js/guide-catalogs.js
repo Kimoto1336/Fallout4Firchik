@@ -45,29 +45,54 @@
   };
 
 
-  // Персональные эмблемы компаньонов: силуэт и характерная деталь каждого персонажа.
-  const companionPortraits = {
-    cait: '<path d="M30 31 22 15l13 8 5-16 8 14 10-12 3 17 11-7-7 18\"/><path d="M30 35c0-12 8-19 18-19s18 7 18 19v13c0 12-8 21-18 21S30 60 30 48z\"/><path d="M36 43h5m14 0h5M40 56q8 5 16 0M39 69l-5 11m28-11 5 11M25 84q2-13 15-15h16q13 2 15 15\"/><path d="M25 27 16 35l9 5\"/>',
-    codsworth: '<circle cx="48" cy="42" r="24\"/><path d="M48 18V9m-5 0h10M24 34 14 29m58 5 10-5M24 52 13 58m59-6 11 6M35 38h5m16 0h5\"/><circle cx="48" cy="43" r="5\"/><path d="M39 53q9 7 18 0M38 66l-9 12m29-12 9 12M33 78h30M40 70l8 6 8-6\"/>',
-    curie: '<path d="M30 28q-1-12 10-16 13-6 24 4l7 14M27 28q-9-8-2-16 8-8 16-2M66 25q12-8 15 4l-8 8\"/><path d="M30 36q0-15 18-15t18 15v13q0 13-18 18-18-5-18-18z\"/><circle cx="39" cy="42" r="6\"/><circle cx="57" cy="42" r="6\"/><path d="M45 42h6M42 56q6 4 12 0M38 68l-7 13m27-13 7 13M29 82h38M35 72l13 7 13-7\"/>',
-    danse: '<path d="M22 40 27 20l13-8h16l13 8 5 20-7 7v12l-19 11-19-11V47z\"/><path d="M30 32h36l-4 16H34zM38 39h6m8 0h6M48 12V5m-8 64-6 13m18-13 6 13M22 82h52\"/><path d="m27 20-9-5 2 14m49-9 9-5-2 14\"/>',
-    deacon: '<path d="M18 28q4-16 30-17 26 1 30 17l-9 4H27zM13 32h70M30 35q0-8 18-8t18 8v15q0 16-18 21-18-5-18-21z\"/><circle cx="40" cy="44" r="5\"/><circle cx="56" cy="44" r="5\"/><path d="M45 44h6m-9 13q6-4 12 0M33 65l-8 17m38-17 8 17M25 82h46M35 59l-5 8m31-8 5 8\"/>',
-    dogmeat: '<path d="M23 35 13 18l20 7q15-9 31 0l18-7-7 20q4 12-5 20l7 13H62l-8-13H39l-8 13H19l8-17q-8-8-4-19z\"/><circle cx="39" cy="39" r="2\"/><circle cx="57" cy="39" r="2\"/><path d="M43 51q5 5 10 0M29 27l-6-7m44 7 6-7\"/>',
-    hancock: '<path d="M27 27 22 13q26-8 52 0l-5 14M18 28h60M31 34q0-12 17-12t17 12v15q0 15-17 21-17-6-17-21z\"/><path d="m37 42 6 2m16-2-6 2M40 57l8-5 8 5M35 48l-5 8m31-8 5 8M29 69l-8 13m46-13 8 13M22 82h52\"/><path d="m28 38-5 5 6 4m39-9 5 5-6 4\"/>',
-    maccready: '<path d="M25 31q2-19 23-20 21 1 23 20l-8 3H33zM20 34h56\"/><path d="M31 38q0-12 17-12t17 12v12q0 14-17 20-17-6-17-20z\"/><path d="M36 43h6m12 0h6M41 56q7 3 14 0M33 68l-6 14m38-14 6 14M26 82h44M61 28l12-8\"/><path d="M67 22h12v7H67z\"/>',
-    nick: '<path d="M19 28q4-17 29-18 25 1 29 18l-8 4H27zM13 33h70\"/><path d="M30 36q0-12 18-12t18 12v14q0 14-18 20-18-6-18-20z\"/><path d="M34 43h10m8 0h10M43 56l5-3 5 3M29 47l-5 6 7 5m35-11 5 6-7 5M34 68l-8 14m36-14 8 14M24 82h48\"/><path d="m55 26 8 6-6 8 8 8-7 8\"/>',
-    piper: '<path d="M25 30q-1-16 23-19 24 3 23 19l-8 3H33zM20 33h56\"/><path d="M31 37q0-12 17-12t17 12v13q0 14-17 20-17-6-17-20z\"/><path d="M36 43h6m12 0h6M41 57q7 4 14 0M31 31 23 42l4 20-8 18m46-49 8 11-4 20 8 18M25 82h46\"/><path d="M25 47q-8 10-3 22m49-22q8 10 3 22\"/>',
-    preston: '<path d="M21 29 27 13l12 7 9-11 9 11 12-7 6 16-9 4H30zM17 34h62\"/><path d="M31 38q0-12 17-12t17 12v12q0 14-17 20-17-6-17-20z\"/><path d="M37 43h5m12 0h5M41 56q7 4 14 0M34 68l-8 14m44-14 8 14M24 82h48M42 65l6 5 6-5\"/><path d="M44 31h8v6h-8z\"/>',
-    strong: '<path d="M29 27 18 11l18 8 12-12 12 12 18-8-11 16\"/><path d="M22 35q0-17 26-17t26 17v16q-6 20-26 20T22 51z\"/><path d="M32 40h9m14 0h9M37 55l11-5 11 5M28 67l-10 15m60-15 10 15M36 68v14m24-14v14M18 82h60\"/><path d="m32 29-6 6m38-6 6 6\"/>',
-    x688: '<path d="M27 32q0-19 21-19t21 19v17q0 15-21 21-21-6-21-21z\"/><path d="M31 35h34v12H31zM37 41h7m8 0h7M40 58h16M32 67l-7 15m46-15 7 15M25 82h46\"/><path d="M18 38h9m42 0h9M48 13V6m-6 0h12\"/><circle cx="48" cy="53" r="2\"/>',
-    ada: '<path d="M25 28 37 15h22l12 13v30L58 71H38L25 58z\"/><circle cx="48" cy="42" r="10\"/><path d="M48 10V4m-5 0h10M25 38H13m70 0H71M38 71l-8 12m28-12 8 12M22 83h52M25 50l-12 8 6 12m52-20 12 8-6 12\"/><path d="M41 42h14m-7-7v14\"/>',
-    longfellow: '<path d="M13 31q8-19 35-19t35 19l-8 4H21zM9 36h78\"/><path d="M31 39q0-12 17-12t17 12v12q0 14-17 22-17-8-17-22z\"/><path d="M36 44h6m12 0h6M39 58l9 7 9-7M35 67l-9 15m44-15 9 15M25 82h46M32 31l-8 7m40-7 8 7\"/>',
-    gage: '<path d="M21 34 17 19l12 6 7-12 12 10 12-10 7 12 12-6-4 15\"/><path d="M27 37q0-13 21-13t21 13v14q0 13-21 20-21-7-21-20z\"/><path d="M31 41h34v10H31zM37 46h6m10 0h6M41 59l7-4 7 4M34 70l-8 12m44-12 8 12M24 82h48\"/><path d="m27 36-8-6m50 6 8-6\"/>',
-    automatron: '<rect x="25" y="23" width="46" height="44" rx="8\"/><path d="M48 12v11m-7-11h14M34 36h8m12 0h8M38 49h20M40 67l-5 15m26-15 5 15M24 82h48M25 30l-10-7m56 7 10-7\"/><circle cx="48" cy="43" r="5\"/><path d="M17 48h8m46 0h8\"/>'
-  };
-  const companionIconMarkup = (item) => {
-    const portrait = companionPortraits[item.id] || '<circle cx="48" cy="31" r="15"/><path d="M20 82V68c0-15 12-25 28-25s28 10 28 25v14z"/>';
-    return '<svg viewBox="0 0 96 96" role="img" aria-label="' + escapeHtml(item.name || 'Компаньон') + '"><g fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">' + portrait + '</g></svg>';
+  // Загружаем настоящие игровые изображения из того же локального манифеста, что и оружие/броня.
+  const mountCompanionArtwork = (root) => {
+    if (!root) return;
+    root.querySelectorAll('[data-companion-artwork]').forEach((container) => {
+      if (container.dataset.companionArtworkLoaded === 'yes') return;
+      container.dataset.companionArtworkLoaded = 'yes';
+      const ready = window.F4_IMAGE_MANIFEST_READY ||
+        (typeof window.F4_LOAD_IMAGE_MANIFEST === 'function' ? window.F4_LOAD_IMAGE_MANIFEST() : Promise.resolve());
+      Promise.resolve(ready).then(async () => {
+        if (!container.isConnected) return;
+        const result = typeof window.F4_GET_STATIC_IMAGE === 'function'
+          ? window.F4_GET_STATIC_IMAGE('companions', container.dataset.companionArtwork)
+          : null;
+        if (!result) {
+          container.classList.add('companion-artwork-missing');
+          return;
+        }
+        const candidates = (result.candidates || [result.url]).filter(Boolean);
+        for (const src of candidates) {
+          const image = document.createElement('img');
+          image.className = 'guide-character-image';
+          image.alt = container.dataset.companionAlt || 'Персонаж Fallout 4';
+          image.loading = 'lazy';
+          image.decoding = 'async';
+          image.referrerPolicy = 'no-referrer';
+          image.src = src;
+          container.prepend(image);
+          try {
+            await image.decode();
+            if (!image.naturalWidth || !container.isConnected) throw new Error('Изображение не загрузилось');
+            container.classList.add('has-character-image');
+            if (container.classList.contains('guide-detail-visual') && result.pageUrl) {
+              const link = document.createElement('a');
+              link.className = 'guide-character-source';
+              link.href = result.pageUrl;
+              link.target = '_blank';
+              link.rel = 'noopener noreferrer';
+              link.textContent = 'ИСТОЧНИК ИЗОБРАЖЕНИЯ ↗';
+              container.appendChild(link);
+            }
+            return;
+          } catch (error) {
+            image.remove();
+          }
+        }
+        container.classList.add('companion-artwork-missing');
+      }).catch(() => container.classList.add('companion-artwork-missing'));
+    });
   };
 
   const getMapPanel = (map, title) => {
@@ -123,7 +148,7 @@
     const dislikes = (item.dislikes || []).map((x) => '<li>' + escapeHtml(x) + '</li>').join('');
     return '<div class="page-wrap guide-page">' +
       '<div class="detail-topline"><a class="back-link" href="#companions"><span>←</span> НАЗАД К КОМПАНЬОНАМ</a><span class="detail-kicker">КОМПАНЬОН / ' + escapeHtml(item.dlc || 'Базовая игра') + '</span></div>' +
-      '<div class="detail-layout guide-detail-layout"><div class="guide-detail-visual guide-icon-' + escapeHtml(item.type) + '">' + companionIconMarkup(item) + '<span class="guide-detail-stamp">СПУТНИК / 2287</span></div>' +
+      '<div class="detail-layout guide-detail-layout"><div class="guide-detail-visual guide-companion-visual" data-companion-artwork="' + escapeHtml(item.originalName || item.name) + '" data-companion-alt="' + escapeHtml(item.name) + '"><span class="guide-detail-stamp">СПУТНИК / 2287</span></div>' +
       '<div class="detail-info"><h1>' + escapeHtml(item.name) + '</h1><p class="detail-description">' + escapeHtml(item.detail || '') + '</p>' +
       '<section class="data-panel"><div class="panel-heading"><span>ГДЕ НАЙТИ</span><span>' + escapeHtml(item.dlc || 'БАЗОВАЯ ИГРА').toLocaleUpperCase('ru') + '</span></div><div class="command-panel"><h3 class="guide-section-subtitle">' + escapeHtml(item.location) + '</h3><p class="command-help">' + escapeHtml(item.access || '') + '</p></div></section>' +
       '<section class="data-panel"><div class="panel-heading"><span>ОТНОШЕНИЯ</span><span>ПРЕДПОЧТЕНИЯ</span></div><div class="guide-like-columns"><div><h3>НРАВИТСЯ</h3><ul>' + likes + '</ul></div><div><h3>НЕ НРАВИТСЯ</h3><ul>' + dislikes + '</ul></div></div><p class="command-help guide-affinity-note">' + escapeHtml(item.affinity || '') + '</p></section>' +
@@ -148,7 +173,7 @@
 
   const companionCard = (item) => {
     return '<a class="guide-card" href="#companions/' + encodeURIComponent(item.id) + '">' +
-      '<div class="guide-card-art guide-icon-' + escapeHtml(item.type) + '">' + companionIconMarkup(item) + '<span>' + escapeHtml(item.dlc || 'БАЗОВАЯ ИГРА').toLocaleUpperCase('ru') + '</span></div>' +
+      '<div class="guide-card-art guide-companion-art" data-companion-artwork="' + escapeHtml(item.originalName || item.name) + '" data-companion-alt="' + escapeHtml(item.name) + '"><span>' + escapeHtml(item.dlc || 'БАЗОВАЯ ИГРА').toLocaleUpperCase('ru') + '</span></div>' +
       '<div class="guide-card-body"><div class="guide-card-kicker">' + escapeHtml(sourceNames[item.type] || 'Компаньон') + ' · ' + escapeHtml(item.dlc || '') + '</div>' +
       '<h3>' + escapeHtml(item.name) + '</h3><p>' + escapeHtml(item.perk || 'Особого перка отношений нет.') + '</p>' +
       '<div class="guide-card-location"><span>⌖</span>' + escapeHtml(item.location || 'Место встречи уточняется') + '</div>' +
@@ -245,8 +270,10 @@
         return;
       }
       appRoot.innerHTML = isCollectibles ? collectibleDetail(item) : companionDetail(item);
+      if (!isCollectibles) mountCompanionArtwork(appRoot);
       return;
     }
     renderList(db,page);
+    if (!isCollectibles) mountCompanionArtwork(appRoot);
   };
 })();
