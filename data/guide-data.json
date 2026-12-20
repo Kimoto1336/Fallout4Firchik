@@ -4555,7 +4555,9 @@
         "precision": "приблизительная",
         "note": "Ориентировочная отметка района; точное положение персонажа внутри здания не обозначается."
       },
-      "source": "https://www.carls-fallout-4-guide.com/companions/perks-likes-dislikes.php"
+      "source": "https://www.carls-fallout-4-guide.com/companions/perks-likes-dislikes.php",
+      "imagePath": "./assets/images/companions/cait.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:FO4_Cait.jpg"
     },
     {
       "id": "codsworth",
@@ -4592,7 +4594,9 @@
         "pin": true,
         "precision": "районная"
       },
-      "source": "https://www.carls-fallout-4-guide.com/companions/perks-likes-dislikes.php"
+      "source": "https://www.carls-fallout-4-guide.com/companions/perks-likes-dislikes.php",
+      "imagePath": "./assets/images/companions/codsworth.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:FO4_Codsworth.jpg"
     },
     {
       "id": "curie",
@@ -4627,7 +4631,9 @@
         "pin": true,
         "precision": "районная"
       },
-      "source": "https://www.carls-fallout-4-guide.com/companions/perks-likes-dislikes.php"
+      "source": "https://www.carls-fallout-4-guide.com/companions/perks-likes-dislikes.php",
+      "imagePath": "./assets/images/companions/curie.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:FO4_Curie.jpg"
     },
     {
       "id": "danse",
@@ -4663,7 +4669,9 @@
         "precision": "приблизительная",
         "note": "Ориентировочная отметка района; точное положение персонажа внутри здания не обозначается."
       },
-      "source": "https://www.carls-fallout-4-guide.com/companions/perks-likes-dislikes.php"
+      "source": "https://www.carls-fallout-4-guide.com/companions/perks-likes-dislikes.php",
+      "imagePath": "./assets/images/companions/paladin-danse.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_Paladin_Danse.jpg"
     },
     {
       "id": "deacon",
@@ -4700,7 +4708,9 @@
         "precision": "приблизительная",
         "note": "Ориентировочная отметка района; точное положение персонажа внутри здания не обозначается."
       },
-      "source": "https://www.carls-fallout-4-guide.com/companions/perks-likes-dislikes.php"
+      "source": "https://www.carls-fallout-4-guide.com/companions/perks-likes-dislikes.php",
+      "imagePath": "./assets/images/companions/deacon.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:FO4_Deacon.jpg"
     },
     {
       "id": "dogmeat",
@@ -4729,7 +4739,9 @@
         "label": "Заправка «Красная ракета»",
         "pin": true
       },
-      "source": "https://www.carls-fallout-4-guide.com/companions/perks-likes-dislikes.php"
+      "source": "https://www.carls-fallout-4-guide.com/companions/perks-likes-dislikes.php",
+      "imagePath": "./assets/images/companions/dogmeat.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_Canigou.png"
     },
     {
       "id": "hancock",
@@ -4763,7 +4775,9 @@
         "pin": true,
         "precision": "районная"
       },
-      "source": "https://www.carls-fallout-4-guide.com/companions/perks-likes-dislikes.php"
+      "source": "https://www.carls-fallout-4-guide.com/companions/perks-likes-dislikes.php",
+      "imagePath": "./assets/images/companions/john-hancock.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_Hancock.jpg"
     },
     {
       "id": "maccready",
@@ -4798,7 +4812,9 @@
         "pin": true,
         "precision": "районная"
       },
-      "source": "https://www.carls-fallout-4-guide.com/companions/perks-likes-dislikes.php"
+      "source": "https://www.carls-fallout-4-guide.com/companions/perks-likes-dislikes.php",
+      "imagePath": "./assets/images/companions/robert-maccready.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_Maccready.png"
     },
     {
       "id": "nick",
@@ -4832,7 +4848,9 @@
         "pin": true,
         "precision": "районная"
       },
-      "source": "https://www.carls-fallout-4-guide.com/companions/perks-likes-dislikes.php"
+      "source": "https://www.carls-fallout-4-guide.com/companions/perks-likes-dislikes.php",
+      "imagePath": "./assets/images/companions/nick-valentine.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_Nick_Valentine.png"
     },
     {
       "id": "piper",
@@ -4867,7 +4885,9 @@
         "pin": true,
         "precision": "районная"
       },
-      "source": "https://www.carls-fallout-4-guide.com/companions/perks-likes-dislikes.php"
+      "source": "https://www.carls-fallout-4-guide.com/companions/perks-likes-dislikes.php",
+      "imagePath": "./assets/images/companions/piper-wright.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:FO4_Piper_Wright.jpg"
     },
     {
       "id": "preston",
@@ -4902,7 +4922,9 @@
         "pin": true,
         "precision": "районная"
       },
-      "source": "https://www.carls-fallout-4-guide.com/companions/perks-likes-dislikes.php"
+      "source": "https://www.carls-fallout-4-guide.com/companions/perks-likes-dislikes.php",
+      "imagePath": "./assets/images/companions/preston-garvey.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:FO4_Preston_Garvey.jpg"
     },
     {
       "id": "strong",
@@ -4937,7 +4959,9 @@
         "pin": true,
         "precision": "районная"
       },
-      "source": "https://www.carls-fallout-4-guide.com/companions/perks-likes-dislikes.php"
+      "source": "https://www.carls-fallout-4-guide.com/companions/perks-likes-dislikes.php",
+      "imagePath": "./assets/images/companions/strong.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:FO4_Strong.jpg"
     },
     {
       "id": "x688",
@@ -4971,7 +4995,9 @@
         "label": "Институт",
         "pin": true
       },
-      "source": "https://www.carls-fallout-4-guide.com/companions/perks-likes-dislikes.php"
+      "source": "https://www.carls-fallout-4-guide.com/companions/perks-likes-dislikes.php",
+      "imagePath": "./assets/images/companions/x6-88.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_X6-88.jpg"
     },
     {
       "id": "ada",
@@ -4999,7 +5025,9 @@
         "label": "Магазин электроники «Уоттс»",
         "pin": true
       },
-      "source": "https://eip.gg/fallout4/guides/companions/"
+      "source": "https://eip.gg/fallout4/guides/companions/",
+      "imagePath": "./assets/images/companions/ada.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:Ada.jpg"
     },
     {
       "id": "longfellow",
@@ -5034,7 +5062,9 @@
         "label": "Фар-Харбор",
         "pin": true
       },
-      "source": "https://www.carls-fallout-4-guide.com/companions/perks-likes-dislikes.php"
+      "source": "https://www.carls-fallout-4-guide.com/companions/perks-likes-dislikes.php",
+      "imagePath": "./assets/images/companions/old-longfellow.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:FO4FH_Vieux_Longfellow.png"
     },
     {
       "id": "gage",
@@ -5070,7 +5100,9 @@
         "label": "Нука-Таун, США",
         "pin": true
       },
-      "source": "https://www.carls-fallout-4-guide.com/companions/perks-likes-dislikes.php"
+      "source": "https://www.carls-fallout-4-guide.com/companions/perks-likes-dislikes.php",
+      "imagePath": "./assets/images/companions/porter-gage.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:FO4_Porter_Gage.jpg"
     },
     {
       "id": "automatron",
@@ -5096,7 +5128,9 @@
         "label": "Любое поселение с верстаком роботов",
         "pin": false
       },
-      "source": "https://eip.gg/fallout4/guides/companions/"
+      "source": "https://eip.gg/fallout4/guides/companions/",
+      "imagePath": "./assets/images/companions/custom-automatron.webp",
+      "imageSourcePage": "https://fallout-wiki.com/index.php?title=Fichier:FO4AM_Automatron_compagnon.jpg"
     }
   ],
   "sources": [
