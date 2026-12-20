@@ -1,7 +1,7 @@
 'use strict';
 
 const DATA_URL = './data/db.json?v=20261219.10';
-const GUIDE_DATA_URL = './data/guide-data.json?v=20261220.5';
+const GUIDE_DATA_URL = './data/guide-data.json?v=20261220.6';
 const PAGE_SIZE = 24;
 
 const state = {
