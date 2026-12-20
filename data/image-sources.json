@@ -7079,189 +7079,308 @@
     {
       "type": "companions",
       "name": "Cait",
-      "sources": [],
-      "source_page": "https://fallout-wiki.com/Catégorie:Image_de_personnage_de_Fallout_4",
+      "sources": [
+        "https://fallout-wiki.com/thumb.php?f=FO4_Cait.jpg&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:FO4_Cait.jpg",
       "source_category": "Catégorie:Image de personnage de Fallout 4",
-      "source_file": "FO4 Cait.jpg",
-      "local": null,
+      "source_file": "Fichier:FO4 Cait.jpg",
+      "local": "./assets/images/companions/cait.webp",
       "artwork_type": "in_game_character_image",
-      "description": "Изображение персонажа из Fallout 4; исходная страница файла указана отдельно."
+      "description": "Изображение персонажа из Fallout 4; исходная страница файла указана отдельно.",
+      "source_match_score": 1.0,
+      "width": 640,
+      "height": 400,
+      "bytes": 62506,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=FO4_Cait.jpg&width=960"
     },
     {
       "type": "companions",
       "name": "Codsworth",
-      "sources": [],
-      "source_page": "https://fallout-wiki.com/Catégorie:Image_de_personnage_de_Fallout_4",
+      "sources": [
+        "https://fallout-wiki.com/thumb.php?f=FO4_Codsworth.jpg&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:FO4_Codsworth.jpg",
       "source_category": "Catégorie:Image de personnage de Fallout 4",
-      "source_file": "FO4 Codsworth.jpg",
-      "local": null,
+      "source_file": "Fichier:FO4 Codsworth.jpg",
+      "local": "./assets/images/companions/codsworth.webp",
       "artwork_type": "in_game_character_image",
-      "description": "Изображение персонажа из Fallout 4; исходная страница файла указана отдельно."
+      "description": "Изображение персонажа из Fallout 4; исходная страница файла указана отдельно.",
+      "source_match_score": 1.0,
+      "width": 640,
+      "height": 400,
+      "bytes": 63484,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=FO4_Codsworth.jpg&width=960"
     },
     {
       "type": "companions",
       "name": "Curie",
-      "sources": [],
-      "source_page": "https://fallout-wiki.com/Catégorie:Image_de_personnage_de_Fallout_4",
+      "sources": [
+        "https://fallout-wiki.com/images/8/84/FO4_Curie.jpg"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:FO4_Curie.jpg",
       "source_category": "Catégorie:Image de personnage de Fallout 4",
-      "source_file": "FO4 Curie 01.jpg",
-      "local": null,
+      "source_file": "Fichier:FO4 Curie.jpg",
+      "local": "./assets/images/companions/curie.webp",
       "artwork_type": "in_game_character_image",
-      "description": "Изображение персонажа из Fallout 4; исходная страница файла указана отдельно."
+      "description": "Изображение персонажа из Fallout 4; исходная страница файла указана отдельно.",
+      "source_match_score": 1.0,
+      "width": 640,
+      "height": 457,
+      "bytes": 34076,
+      "source_used": "https://fallout-wiki.com/images/8/84/FO4_Curie.jpg"
     },
     {
       "type": "companions",
       "name": "Paladin Danse",
-      "sources": [],
-      "source_page": "https://fallout-wiki.com/Catégorie:Image_de_personnage_de_Fallout_4",
-      "source_category": "Catégorie:Image de personnage de Fallout 4",
-      "source_file": "Fo4 Paladin Danse.jpg",
-      "local": null,
+      "sources": [
+        "https://fallout-wiki.com/thumb.php?f=Fo4_Paladin_Danse.jpg&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_Paladin_Danse.jpg",
+      "source_category": "Fallout Wiki character media file",
+      "source_file": "File:Fo4 Paladin Danse.jpg",
+      "local": "./assets/images/companions/paladin-danse.webp",
       "artwork_type": "in_game_character_image",
-      "description": "Изображение персонажа из Fallout 4; исходная страница файла указана отдельно."
+      "description": "Изображение персонажа из Fallout 4; исходная страница файла указана отдельно.",
+      "source_match_score": 1.0,
+      "width": 640,
+      "height": 360,
+      "bytes": 15584,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=Fo4_Paladin_Danse.jpg&width=960"
     },
     {
       "type": "companions",
       "name": "Deacon",
-      "sources": [],
-      "source_page": "https://fallout-wiki.com/Catégorie:Image_de_personnage_de_Fallout_4",
+      "sources": [
+        "https://fallout-wiki.com/thumb.php?f=FO4_Deacon.jpg&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:FO4_Deacon.jpg",
       "source_category": "Catégorie:Image de personnage de Fallout 4",
-      "source_file": "Fo4 Deacon.jpg",
-      "local": null,
+      "source_file": "Fichier:FO4 Deacon.jpg",
+      "local": "./assets/images/companions/deacon.webp",
       "artwork_type": "in_game_character_image",
-      "description": "Изображение персонажа из Fallout 4; исходная страница файла указана отдельно."
+      "description": "Изображение персонажа из Fallout 4; исходная страница файла указана отдельно.",
+      "source_match_score": 1.0,
+      "width": 621,
+      "height": 640,
+      "bytes": 24346,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=FO4_Deacon.jpg&width=960"
     },
     {
       "type": "companions",
       "name": "Dogmeat",
-      "sources": [],
-      "source_page": "https://fallout-wiki.com/Catégorie:Image_de_personnage_de_Fallout_4",
-      "source_category": "Catégorie:Image de personnage de Fallout 4",
-      "source_file": "Fo4 Canigou.png",
-      "local": null,
+      "sources": [
+        "https://fallout-wiki.com/thumb.php?f=Fo4_Canigou.png&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_Canigou.png",
+      "source_category": "Fallout Wiki character media file",
+      "source_file": "File:Fo4 Canigou.png",
+      "local": "./assets/images/companions/dogmeat.webp",
       "artwork_type": "in_game_character_image",
-      "description": "Изображение персонажа из Fallout 4; исходная страница файла указана отдельно."
+      "description": "Изображение персонажа из Fallout 4; исходная страница файла указана отдельно.",
+      "source_match_score": 1.0,
+      "width": 640,
+      "height": 360,
+      "bytes": 45866,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=Fo4_Canigou.png&width=960"
     },
     {
       "type": "companions",
       "name": "John Hancock",
-      "sources": [],
-      "source_page": "https://fallout-wiki.com/Catégorie:Image_de_personnage_de_Fallout_4",
-      "source_category": "Catégorie:Image de personnage de Fallout 4",
-      "source_file": "Fo4 Hancock.jpg",
-      "local": null,
+      "sources": [
+        "https://fallout-wiki.com/thumb.php?f=Fo4_Hancock.jpg&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_Hancock.jpg",
+      "source_category": "Fallout Wiki character media file",
+      "source_file": "File:Fo4 Hancock.jpg",
+      "local": "./assets/images/companions/john-hancock.webp",
       "artwork_type": "in_game_character_image",
-      "description": "Изображение персонажа из Fallout 4; исходная страница файла указана отдельно."
+      "description": "Изображение персонажа из Fallout 4; исходная страница файла указана отдельно.",
+      "source_match_score": 1.0,
+      "width": 640,
+      "height": 360,
+      "bytes": 25980,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=Fo4_Hancock.jpg&width=960"
     },
     {
       "type": "companions",
       "name": "Robert MacCready",
-      "sources": [],
-      "source_page": "https://fallout-wiki.com/Catégorie:Image_de_personnage_de_Fallout_4",
-      "source_category": "Catégorie:Image de personnage de Fallout 4",
-      "source_file": "Fo4 Maccready.png",
-      "local": null,
+      "sources": [
+        "https://fallout-wiki.com/thumb.php?f=Fo4_Maccready.png&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_Maccready.png",
+      "source_category": "Fallout Wiki character media file",
+      "source_file": "File:Fo4 Maccready.png",
+      "local": "./assets/images/companions/robert-maccready.webp",
       "artwork_type": "in_game_character_image",
-      "description": "Изображение персонажа из Fallout 4; исходная страница файла указана отдельно."
+      "description": "Изображение персонажа из Fallout 4; исходная страница файла указана отдельно.",
+      "source_match_score": 1.0,
+      "width": 640,
+      "height": 467,
+      "bytes": 23456,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=Fo4_Maccready.png&width=960"
     },
     {
       "type": "companions",
       "name": "Nick Valentine",
-      "sources": [],
-      "source_page": "https://fallout-wiki.com/Catégorie:Image_de_personnage_de_Fallout_4",
+      "sources": [
+        "https://fallout-wiki.com/images/4/4a/Fo4_Nick_Valentine.png"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_Nick_Valentine.png",
       "source_category": "Catégorie:Image de personnage de Fallout 4",
-      "source_file": "Fo4 Nick Valentine.png",
-      "local": null,
+      "source_file": "Fichier:Fo4 Nick Valentine.png",
+      "local": "./assets/images/companions/nick-valentine.webp",
       "artwork_type": "in_game_character_image",
-      "description": "Изображение персонажа из Fallout 4; исходная страница файла указана отдельно."
+      "description": "Изображение персонажа из Fallout 4; исходная страница файла указана отдельно.",
+      "source_match_score": 1.0,
+      "width": 491,
+      "height": 640,
+      "bytes": 35226,
+      "source_used": "https://fallout-wiki.com/images/4/4a/Fo4_Nick_Valentine.png"
     },
     {
       "type": "companions",
       "name": "Piper Wright",
-      "sources": [],
-      "source_page": "https://fallout-wiki.com/Catégorie:Image_de_personnage_de_Fallout_4",
+      "sources": [
+        "https://fallout-wiki.com/thumb.php?f=FO4_Piper_Wright.jpg&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:FO4_Piper_Wright.jpg",
       "source_category": "Catégorie:Image de personnage de Fallout 4",
-      "source_file": "FO4 Piper Wright.jpg",
-      "local": null,
+      "source_file": "Fichier:FO4 Piper Wright.jpg",
+      "local": "./assets/images/companions/piper-wright.webp",
       "artwork_type": "in_game_character_image",
-      "description": "Изображение персонажа из Fallout 4; исходная страница файла указана отдельно."
+      "description": "Изображение персонажа из Fallout 4; исходная страница файла указана отдельно.",
+      "source_match_score": 1.0,
+      "width": 640,
+      "height": 427,
+      "bytes": 19468,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=FO4_Piper_Wright.jpg&width=960"
     },
     {
       "type": "companions",
       "name": "Preston Garvey",
-      "sources": [],
-      "source_page": "https://fallout-wiki.com/Catégorie:Image_de_personnage_de_Fallout_4",
+      "sources": [
+        "https://fallout-wiki.com/thumb.php?f=FO4_Preston_Garvey.jpg&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:FO4_Preston_Garvey.jpg",
       "source_category": "Catégorie:Image de personnage de Fallout 4",
-      "source_file": "Fo4 Preston Garvey.jpg",
-      "local": null,
+      "source_file": "Fichier:FO4 Preston Garvey.jpg",
+      "local": "./assets/images/companions/preston-garvey.webp",
       "artwork_type": "in_game_character_image",
-      "description": "Изображение персонажа из Fallout 4; исходная страница файла указана отдельно."
+      "description": "Изображение персонажа из Fallout 4; исходная страница файла указана отдельно.",
+      "source_match_score": 1.0,
+      "width": 640,
+      "height": 360,
+      "bytes": 14466,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=FO4_Preston_Garvey.jpg&width=960"
     },
     {
       "type": "companions",
       "name": "Strong",
-      "sources": [],
-      "source_page": "https://fallout-wiki.com/Catégorie:Image_de_personnage_de_Fallout_4",
+      "sources": [
+        "https://fallout-wiki.com/thumb.php?f=FO4_Strong.jpg&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:FO4_Strong.jpg",
       "source_category": "Catégorie:Image de personnage de Fallout 4",
-      "source_file": "FO4 Strong.jpg",
-      "local": null,
+      "source_file": "Fichier:FO4 Strong.jpg",
+      "local": "./assets/images/companions/strong.webp",
       "artwork_type": "in_game_character_image",
-      "description": "Изображение персонажа из Fallout 4; исходная страница файла указана отдельно."
+      "description": "Изображение персонажа из Fallout 4; исходная страница файла указана отдельно.",
+      "source_match_score": 1.0,
+      "width": 640,
+      "height": 400,
+      "bytes": 41148,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=FO4_Strong.jpg&width=960"
     },
     {
       "type": "companions",
       "name": "X6-88",
-      "sources": [],
-      "source_page": "https://fallout-wiki.com/Catégorie:Image_de_personnage_de_Fallout_4",
-      "source_category": "Catégorie:Image de personnage de Fallout 4",
-      "source_file": "Fo4 X6-88.jpg",
-      "local": null,
+      "sources": [
+        "https://fallout-wiki.com/thumb.php?f=Fo4_X6-88.jpg&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Fo4_X6-88.jpg",
+      "source_category": "Fallout Wiki character media file",
+      "source_file": "File:Fo4 X6-88.jpg",
+      "local": "./assets/images/companions/x6-88.webp",
       "artwork_type": "in_game_character_image",
-      "description": "Изображение персонажа из Fallout 4; исходная страница файла указана отдельно."
+      "description": "Изображение персонажа из Fallout 4; исходная страница файла указана отдельно.",
+      "source_match_score": 1.0,
+      "width": 640,
+      "height": 457,
+      "bytes": 22312,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=Fo4_X6-88.jpg&width=960"
     },
     {
       "type": "companions",
       "name": "Ada",
-      "sources": [],
-      "source_page": "https://fallout-wiki.com/Catégorie:Image_de_personnage_de_Fallout_4",
+      "sources": [
+        "https://fallout-wiki.com/thumb.php?f=Ada.jpg&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:Ada.jpg",
       "source_category": "Catégorie:Image de personnage de Fallout 4",
-      "source_file": "FO4AM Ada.png",
-      "local": null,
+      "source_file": "Fichier:Ada.jpg",
+      "local": "./assets/images/companions/ada.webp",
       "artwork_type": "in_game_character_image",
-      "description": "Изображение персонажа из Fallout 4; исходная страница файла указана отдельно."
+      "description": "Изображение персонажа из Fallout 4; исходная страница файла указана отдельно.",
+      "source_match_score": 1.0,
+      "width": 640,
+      "height": 531,
+      "bytes": 66014,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=Ada.jpg&width=960"
     },
     {
       "type": "companions",
       "name": "Old Longfellow",
-      "sources": [],
-      "source_page": "https://fallout-wiki.com/Catégorie:Image_de_personnage_de_Fallout_4",
-      "source_category": "Catégorie:Image de personnage de Fallout 4",
-      "source_file": "FO4FH Vieux Longfellow.png",
-      "local": null,
+      "sources": [
+        "https://fallout-wiki.com/thumb.php?f=FO4FH_Vieux_Longfellow.png&width=960"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:FO4FH_Vieux_Longfellow.png",
+      "source_category": "Fallout Wiki character media file",
+      "source_file": "File:FO4FH Vieux Longfellow.png",
+      "local": "./assets/images/companions/old-longfellow.webp",
       "artwork_type": "in_game_character_image",
-      "description": "Изображение персонажа из Fallout 4; исходная страница файла указана отдельно."
+      "description": "Изображение персонажа из Fallout 4; исходная страница файла указана отдельно.",
+      "source_match_score": 1.0,
+      "width": 640,
+      "height": 360,
+      "bytes": 10160,
+      "source_used": "https://fallout-wiki.com/thumb.php?f=FO4FH_Vieux_Longfellow.png&width=960"
     },
     {
       "type": "companions",
       "name": "Porter Gage",
-      "sources": [],
-      "source_page": "https://fallout-wiki.com/Catégorie:Image_de_personnage_de_Fallout_4",
+      "sources": [
+        "https://fallout-wiki.com/images/6/65/FO4_Porter_Gage.jpg"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:FO4_Porter_Gage.jpg",
       "source_category": "Catégorie:Image de personnage de Fallout 4",
-      "source_file": "FO4NW Porter Gage.png",
-      "local": null,
+      "source_file": "Fichier:FO4 Porter Gage.jpg",
+      "local": "./assets/images/companions/porter-gage.webp",
       "artwork_type": "in_game_character_image",
-      "description": "Изображение персонажа из Fallout 4; исходная страница файла указана отдельно."
+      "description": "Изображение персонажа из Fallout 4; исходная страница файла указана отдельно.",
+      "source_match_score": 1.0,
+      "width": 640,
+      "height": 640,
+      "bytes": 41992,
+      "source_used": "https://fallout-wiki.com/images/6/65/FO4_Porter_Gage.jpg"
     },
     {
       "type": "companions",
       "name": "Custom Automatron",
-      "sources": [],
-      "source_page": "https://fallout-wiki.com/Catégorie:Image_de_personnage_de_Fallout_4",
-      "source_category": "Catégorie:Image de personnage de Fallout 4",
-      "source_file": "FO4AM Automatron compagnon.jpg",
-      "local": null,
+      "sources": [
+        "https://fallout-wiki.com/images/7/75/FO4AM_Automatron_compagnon.jpg"
+      ],
+      "source_page": "https://fallout-wiki.com/index.php?title=Fichier:FO4AM_Automatron_compagnon.jpg",
+      "source_category": "Fallout Wiki character media file",
+      "source_file": "File:FO4AM Automatron compagnon.jpg",
+      "local": "./assets/images/companions/custom-automatron.webp",
       "artwork_type": "in_game_character_image",
-      "description": "Изображение персонажа из Fallout 4; исходная страница файла указана отдельно."
+      "description": "Изображение персонажа из Fallout 4; исходная страница файла указана отдельно.",
+      "source_match_score": 1.0,
+      "width": 418,
+      "height": 343,
+      "bytes": 28310,
+      "source_used": "https://fallout-wiki.com/images/7/75/FO4AM_Automatron_compagnon.jpg"
     }
   ],
   "import_requested_at": "2026-12-19T11:50:00Z"
