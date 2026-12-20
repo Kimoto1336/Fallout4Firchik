@@ -1,0 +1,447 @@
+{
+  "description": "Verified external game artwork with local schematic fallbacks. Images remain hosted by their sources.",
+  "assets": [
+    {
+      "type": "weapons",
+      "name": "Deliverer",
+      "display_image_url": "https://img.eso-ui.com/3/3d/Fallout_4_Deliverer.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Fallout_4:Deliverer",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в игровом справочнике Fallout 4."
+    },
+    {
+      "type": "weapons",
+      "name": "December's Child",
+      "display_image_url": "https://img.eso-ui.com/6/64/Fallout_4_December%27s_Child.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в игровом справочнике Fallout 4."
+    },
+    {
+      "type": "weapons",
+      "name": "Hunting Rifle",
+      "display_image_url": "https://img.eso-ui.com/7/7d/Fallout_4_Hunting_Rifle.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в игровом справочнике Fallout 4."
+    },
+    {
+      "type": "weapons",
+      "name": "Reba",
+      "display_image_url": "https://img.eso-ui.com/f/fd/Fallout_4_Reba.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в игровом справочнике Fallout 4."
+    },
+    {
+      "type": "weapons",
+      "name": "Justice",
+      "display_image_url": "https://img.eso-ui.com/7/7a/Fallout_4_Justice.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в игровом справочнике Fallout 4."
+    },
+    {
+      "type": "weapons",
+      "name": "Admiral's Friend",
+      "display_image_url": "https://img.eso-ui.com/9/9f/Fallout_4_Admirals_Friend.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в игровом справочнике Fallout 4."
+    },
+    {
+      "type": "weapons",
+      "name": "Broadsider",
+      "display_image_url": "https://img.eso-ui.com/f/fc/Fallout_4_Broadsider.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в игровом справочнике Fallout 4."
+    },
+    {
+      "type": "weapons",
+      "name": "Death From Above",
+      "display_image_url": "https://img.eso-ui.com/1/1f/Fallout_4_Death_From_Above.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в игровом справочнике Fallout 4."
+    },
+    {
+      "type": "weapons",
+      "name": "Defender's Harpoon Gun",
+      "display_image_url": "https://img.eso-ui.com/8/83/Fallout_4_Defenders_Harpoon_Gun.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в игровом справочнике Fallout 4."
+    },
+    {
+      "type": "weapons",
+      "name": "Flamer",
+      "display_image_url": "https://img.eso-ui.com/c/c3/Fallout_4_Flamer.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в игровом справочнике Fallout 4."
+    },
+    {
+      "type": "weapons",
+      "name": "Partystarter",
+      "display_image_url": "https://img.eso-ui.com/7/7f/Fallout_4_Partystarter.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в игровом справочнике Fallout 4."
+    },
+    {
+      "type": "weapons",
+      "name": "Sergeant Ash",
+      "display_image_url": "https://img.eso-ui.com/2/2f/Fallout_4_Sergeant_Ash.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в игровом справочнике Fallout 4."
+    },
+    {
+      "type": "weapons",
+      "name": "Skipper's Last Stand",
+      "display_image_url": "https://img.eso-ui.com/5/5c/Fallout_4_Skippers_Last_Stand.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в игровом справочнике Fallout 4."
+    },
+    {
+      "type": "weapons",
+      "name": "Aeternus",
+      "display_image_url": "https://img.eso-ui.com/4/49/Fallout_4_Aeternus.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в игровом справочнике Fallout 4."
+    },
+    {
+      "type": "weapons",
+      "name": "Hub's Alien Blaster",
+      "display_image_url": "https://img.eso-ui.com/8/8d/Fallout_4_Hubs_Alien_Blaster.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в игровом справочнике Fallout 4."
+    },
+    {
+      "type": "weapons",
+      "name": "Thirst Zapper",
+      "display_image_url": "https://img.eso-ui.com/9/98/Fallout_4_Thirst_Zapper.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в игровом справочнике Fallout 4."
+    },
+    {
+      "type": "weapons",
+      "name": "Reckoning",
+      "display_image_url": "https://img.eso-ui.com/f/f1/Fallout_4_Reckoning.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в игровом справочнике Fallout 4."
+    },
+    {
+      "type": "weapons",
+      "name": "Shishkebab",
+      "display_image_url": "https://img.eso-ui.com/0/03/Fallout_4_Shishkebab.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в игровом справочнике Fallout 4."
+    },
+    {
+      "type": "weapons",
+      "name": "The Harvester",
+      "display_image_url": "https://img.eso-ui.com/7/70/Fallout_4_The_Harvester.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в игровом справочнике Fallout 4."
+    },
+    {
+      "type": "weapons",
+      "name": "Swatter",
+      "display_image_url": "https://img.eso-ui.com/2/20/Fallout_4_Swatter.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в игровом справочнике Fallout 4."
+    },
+    {
+      "type": "weapons",
+      "name": "Fury Grenade",
+      "display_image_url": "https://img.eso-ui.com/e/e5/Fallout_4_Fury_Grenade.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в игровом справочнике Fallout 4."
+    },
+    {
+      "type": "weapons",
+      "name": "Persuasion Grenade",
+      "display_image_url": "https://img.eso-ui.com/4/46/Fallout_4_Persuasion_Grenade.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в игровом справочнике Fallout 4."
+    },
+    {
+      "type": "weapons",
+      "name": "Predator Grenade",
+      "display_image_url": "https://img.eso-ui.com/6/6d/Fallout_4_Predator_Grenade.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в игровом справочнике Fallout 4."
+    },
+    {
+      "type": "armor",
+      "name": "T-51 Helm",
+      "display_image_url": "https://andraste.info/g/fallout_4/img/08-technologies-03-power_armor-01-set-03-t_51_power_armor.jpg",
+      "display_source_page": "https://andraste.info/g/fallout_4/08-technologies-03-power_armor-01-set-03-t_51_power_armor.html",
+      "display_credit": "Andraste",
+      "display_kind": "set",
+      "display_note": "Игровой вид полного комплекта Т-51; отдельная деталь не показана изолированно."
+    },
+    {
+      "type": "armor",
+      "name": "X-01 Helm",
+      "display_image_url": "https://andraste.info/g/fallout_4/img/08-technologies-03-power_armor-01-set-05-x_01_power_armor.jpg",
+      "display_source_page": "https://andraste.info/g/fallout_4/08-technologies-03-power_armor-01-set-05-x_01_power_armor.html",
+      "display_credit": "Andraste",
+      "display_kind": "set",
+      "display_note": "Игровой вид полного комплекта X-01; отдельная деталь не показана изолированно."
+    },
+    {
+      "type": "armor",
+      "name": "T-51 Chest Piece",
+      "display_image_url": "https://andraste.info/g/fallout_4/img/08-technologies-03-power_armor-01-set-03-t_51_power_armor.jpg",
+      "display_source_page": "https://andraste.info/g/fallout_4/08-technologies-03-power_armor-01-set-03-t_51_power_armor.html",
+      "display_credit": "Andraste",
+      "display_kind": "set",
+      "display_note": "Игровой вид полного комплекта Т-51; отдельная деталь не показана изолированно."
+    },
+    {
+      "type": "armor",
+      "name": "X-01 Torso",
+      "display_image_url": "https://andraste.info/g/fallout_4/img/08-technologies-03-power_armor-01-set-05-x_01_power_armor.jpg",
+      "display_source_page": "https://andraste.info/g/fallout_4/08-technologies-03-power_armor-01-set-05-x_01_power_armor.html",
+      "display_credit": "Andraste",
+      "display_kind": "set",
+      "display_note": "Игровой вид полного комплекта X-01; отдельная деталь не показана изолированно."
+    },
+    {
+      "type": "armor",
+      "name": "T-51 Left Arm",
+      "display_image_url": "https://andraste.info/g/fallout_4/img/08-technologies-03-power_armor-01-set-03-t_51_power_armor.jpg",
+      "display_source_page": "https://andraste.info/g/fallout_4/08-technologies-03-power_armor-01-set-03-t_51_power_armor.html",
+      "display_credit": "Andraste",
+      "display_kind": "set",
+      "display_note": "Игровой вид полного комплекта Т-51; отдельная деталь не показана изолированно."
+    },
+    {
+      "type": "armor",
+      "name": "X-01 Left Arm",
+      "display_image_url": "https://andraste.info/g/fallout_4/img/08-technologies-03-power_armor-01-set-05-x_01_power_armor.jpg",
+      "display_source_page": "https://andraste.info/g/fallout_4/08-technologies-03-power_armor-01-set-05-x_01_power_armor.html",
+      "display_credit": "Andraste",
+      "display_kind": "set",
+      "display_note": "Игровой вид полного комплекта X-01; отдельная деталь не показана изолированно."
+    },
+    {
+      "type": "armor",
+      "name": "T-51 Right Arm",
+      "display_image_url": "https://andraste.info/g/fallout_4/img/08-technologies-03-power_armor-01-set-03-t_51_power_armor.jpg",
+      "display_source_page": "https://andraste.info/g/fallout_4/08-technologies-03-power_armor-01-set-03-t_51_power_armor.html",
+      "display_credit": "Andraste",
+      "display_kind": "set",
+      "display_note": "Игровой вид полного комплекта Т-51; отдельная деталь не показана изолированно."
+    },
+    {
+      "type": "armor",
+      "name": "X-01 Right Arm",
+      "display_image_url": "https://andraste.info/g/fallout_4/img/08-technologies-03-power_armor-01-set-05-x_01_power_armor.jpg",
+      "display_source_page": "https://andraste.info/g/fallout_4/08-technologies-03-power_armor-01-set-05-x_01_power_armor.html",
+      "display_credit": "Andraste",
+      "display_kind": "set",
+      "display_note": "Игровой вид полного комплекта X-01; отдельная деталь не показана изолированно."
+    },
+    {
+      "type": "armor",
+      "name": "T-51 Left Leg",
+      "display_image_url": "https://andraste.info/g/fallout_4/img/08-technologies-03-power_armor-01-set-03-t_51_power_armor.jpg",
+      "display_source_page": "https://andraste.info/g/fallout_4/08-technologies-03-power_armor-01-set-03-t_51_power_armor.html",
+      "display_credit": "Andraste",
+      "display_kind": "set",
+      "display_note": "Игровой вид полного комплекта Т-51; отдельная деталь не показана изолированно."
+    },
+    {
+      "type": "armor",
+      "name": "X-01 Left Leg",
+      "display_image_url": "https://andraste.info/g/fallout_4/img/08-technologies-03-power_armor-01-set-05-x_01_power_armor.jpg",
+      "display_source_page": "https://andraste.info/g/fallout_4/08-technologies-03-power_armor-01-set-05-x_01_power_armor.html",
+      "display_credit": "Andraste",
+      "display_kind": "set",
+      "display_note": "Игровой вид полного комплекта X-01; отдельная деталь не показана изолированно."
+    },
+    {
+      "type": "armor",
+      "name": "T-51 Right Leg",
+      "display_image_url": "https://andraste.info/g/fallout_4/img/08-technologies-03-power_armor-01-set-03-t_51_power_armor.jpg",
+      "display_source_page": "https://andraste.info/g/fallout_4/08-technologies-03-power_armor-01-set-03-t_51_power_armor.html",
+      "display_credit": "Andraste",
+      "display_kind": "set",
+      "display_note": "Игровой вид полного комплекта Т-51; отдельная деталь не показана изолированно."
+    },
+    {
+      "type": "armor",
+      "name": "X-01 Right Leg",
+      "display_image_url": "https://andraste.info/g/fallout_4/img/08-technologies-03-power_armor-01-set-05-x_01_power_armor.jpg",
+      "display_source_page": "https://andraste.info/g/fallout_4/08-technologies-03-power_armor-01-set-05-x_01_power_armor.html",
+      "display_credit": "Andraste",
+      "display_kind": "set",
+      "display_note": "Игровой вид полного комплекта X-01; отдельная деталь не показана изолированно."
+    },
+    {
+      "type": "armor",
+      "name": "Atom's Bulwark",
+      "display_image_url": "https://andraste.info/g/fallout_4/img/41-dlc-far_harbor-12-unique_armor-02-atoms_bulwark.jpg",
+      "display_source_page": "https://andraste.info/g/fallout_4/41-dlc-far_harbor-12-unique_armor-02-atoms_bulwark.html",
+      "display_credit": "Andraste",
+      "display_kind": "exact",
+      "display_note": "Скриншот соответствующего предмета в Fallout 4."
+    },
+    {
+      "type": "armor",
+      "name": "Robes of Atom's Devoted",
+      "display_image_url": "https://andraste.info/g/fallout_4/img/41-dlc-far_harbor-10-outfit-05-robes_of_atoms_devoted.jpg",
+      "display_source_page": "https://andraste.info/g/fallout_4/41-dlc-far_harbor-10-outfit-05-robes_of_atoms_devoted.html",
+      "display_credit": "Andraste",
+      "display_kind": "exact",
+      "display_note": "Скриншот соответствующего предмета в Fallout 4."
+    },
+    {
+      "type": "armor",
+      "name": "Acadia's Shield",
+      "display_image_url": "https://andraste.info/g/fallout_4/img/41-dlc-far_harbor-12-unique_armor-01-acadias_shield.jpg",
+      "display_source_page": "https://andraste.info/g/fallout_4/41-dlc-far_harbor-12-unique_armor-01-acadias_shield.html",
+      "display_credit": "Andraste",
+      "display_kind": "exact",
+      "display_note": "Скриншот соответствующего предмета в Fallout 4."
+    },
+    {
+      "type": "armor",
+      "name": "Yao-guai Finger Necklace",
+      "display_image_url": "https://fallout-wiki.com/thumb.php?f=FO4_Collier_avec_phalange_de_yao_guai.png&width=360",
+      "display_source_page": "https://fallout-wiki.com/Collier_avec_phalange_de_yao_guai",
+      "display_credit": "Archives de Vault-Tec",
+      "display_kind": "exact",
+      "display_note": "Игровая модель ожерелья из фаланг яо-гая."
+    },
+    {
+      "type": "armor",
+      "name": "Kid's Baseball Cap",
+      "display_image_url": "https://fallout-wiki.com/thumb.php?f=Fo4_baseball_cap.png&width=320",
+      "display_source_page": "https://fallout-wiki.com/Fichier:Fo4_baseball_cap.png",
+      "display_credit": "Archives de Vault-Tec",
+      "display_kind": "analogue",
+      "display_note": "Бейсболка из Fallout 4; детский вариант отдельно не найден."
+    },
+    {
+      "type": "armor",
+      "name": "Nat's Dress",
+      "display_image_url": "https://andraste.info/g/fallout_4/img/11-creatures_and_machines-03-people-73-natalie_wright.jpg",
+      "display_source_page": "https://andraste.info/g/fallout_4/11-creatures_and_machines-03-people-73-natalie_wright.html",
+      "display_credit": "Andraste",
+      "display_kind": "exact",
+      "display_note": "Платье Нэт Райт на самой Нэт в Fallout 4."
+    },
+    {
+      "type": "armor",
+      "name": "Vault 81 Jumpsuit",
+      "display_image_url": "https://andraste.info/g/fallout_4/img/11-creatures_and_machines-03-people-263-austin_engill.jpg",
+      "display_source_page": "https://andraste.info/g/fallout_4/11-creatures_and_machines-03-people-263-austin_engill.html",
+      "display_credit": "Andraste",
+      "display_kind": "exact",
+      "display_note": "Детский комбинезон Убежища 81 на Остине Энгилле."
+    },
+    {
+      "type": "armor",
+      "name": "Kid's Dress",
+      "display_image_url": "https://andraste.info/g/fallout_4/img/11-creatures_and_machines-03-people-73-natalie_wright.jpg",
+      "display_source_page": "https://andraste.info/g/fallout_4/11-creatures_and_machines-03-people-73-natalie_wright.html",
+      "display_credit": "Andraste",
+      "display_kind": "analogue",
+      "display_note": "Детское платье Нэт Райт, близкий игровой аналог; не точная модель Kid’s Dress."
+    },
+    {
+      "type": "armor",
+      "name": "Kid's Shirt and Jeans",
+      "display_image_url": "https://www.gamerguides.com/images/markup-img-full/17/107/fo4_bunker_hill_meg_tour.png.jpeg",
+      "display_source_page": "https://www.gamerguides.com/fallout-4/guide/walkthrough/charlestown/bunker-hill",
+      "display_credit": "Gamer Guides",
+      "display_kind": "analogue",
+      "display_note": "Детская рубашка и джинсы на Мэг; точный идентификатор одежды не подтверждён."
+    },
+    {
+      "type": "armor",
+      "name": "Street Urchin Rags",
+      "display_image_url": "https://andraste.info/g/fallout_4/img/11-creatures_and_machines-02-merchants-36-sheng_kawolski.jpg",
+      "display_source_page": "https://andraste.info/g/fallout_4/11-creatures_and_machines-02-merchants-36-sheng_kawolski.html",
+      "display_credit": "Andraste",
+      "display_kind": "analogue",
+      "display_note": "Потрёпанная детская одежда Шена Кавольски; точный идентификатор не подтверждён."
+    },
+    {
+      "type": "armor",
+      "name": "Child Uniform",
+      "display_image_url": "https://andraste.info/g/fallout_4/img/11-creatures_and_machines-03-people-233-shaun.jpg",
+      "display_source_page": "https://andraste.info/g/fallout_4/11-creatures_and_machines-03-people-233-shaun.html",
+      "display_credit": "Andraste",
+      "display_kind": "analogue",
+      "display_note": "Детская униформа Института на Шоне; точный идентификатор одежды не подтверждён."
+    },
+    {
+      "type": "armor",
+      "name": "Squire's Uniform",
+      "display_image_url": "https://www.gamepressure.com/fallout4/gfx/word/82613340.jpg",
+      "display_source_page": "https://www.gamepressure.com/fallout4/leading-by-example/z0823c",
+      "display_credit": "Gamepressure",
+      "display_kind": "exact",
+      "display_note": "Униформа на оруженосце Братства Стали во время задания Leading by Example."
+    },
+    {
+      "type": "armor",
+      "name": "Pip-Boy Glove",
+      "display_image_url": "https://www.modsfallout4.com/wp-content/uploads/2024/04/The-Pip-Boy-Glove-4-768x416.jpg",
+      "display_source_page": "https://www.modsfallout4.com/the-pip-boy-glove/",
+      "display_credit": "QwibQwib",
+      "display_kind": "analogue",
+      "display_note": "Скриншот модификации The Pip-Boy Glove для Fallout 4 — визуальный аналог, не оригинальная модель из базовой игры.",
+      "display_detail_url": "https://www.modsfallout4.com/wp-content/uploads/2024/04/The-Pip-Boy-Glove-4.jpg"
+    },
+    {
+      "type": "armor",
+      "name": "Watcher's Bandage",
+      "display_image_url": "https://i.ytimg.com/vi/KsqxvkfRrSY/hqdefault.jpg",
+      "display_source_page": "https://www.youtube.com/watch?v=KsqxvkfRrSY",
+      "display_credit": "Twothless",
+      "display_kind": "exact",
+      "display_note": "Крупный план повязки Мёртвого Глаза на превью видео с игровым процессом Fallout 4."
+    }
+  ]
+}

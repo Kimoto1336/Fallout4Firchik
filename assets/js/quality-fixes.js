@@ -82,37 +82,55 @@
     const result = await window.getWikiImage(name, type);
     if (!result || !container.isConnected) return;
     const detail = container.classList.contains('detail-visual');
-    for (const src of (result.candidates || [result.url]).filter(Boolean)) {
+    const candidates = detail ? result.detailCandidates : result.candidates;
+    for (const src of (candidates || [result.url]).filter(Boolean)) {
+      if (!container.isConnected) return;
+      const remote = src !== result.localUrl && /^https:\/\//.test(src);
+      const schematic = !remote && result.isSchematic;
+      const kind = remote ? result.displayKind : '';
+      const label = schematic ? 'СХЕМА' : kind === 'set' ? 'КОМПЛЕКТ' : kind === 'analogue' ? 'АНАЛОГ' : '';
       const image = document.createElement('img');
-      image.src = window.F4_ASSET_URL(src);
-      image.alt = container.dataset.localImageAlt || container.dataset.imageAlt || name;
+      image.alt = (container.dataset.localImageAlt || container.dataset.imageAlt || name) + (label ? ' (' + label.toLowerCase() + ')' : '');
       image.className = detail ? 'detail-image' : '';
       image.loading = 'eager';
       image.decoding = 'async';
-      container.appendChild(image);
+      if (remote) image.referrerPolicy = 'no-referrer';
+      let timer;
       try {
-        if (typeof image.decode === 'function') await image.decode();
-        else if (!image.complete) await new Promise((resolve, reject) => { image.onload = resolve; image.onerror = reject; });
+        const loaded = new Promise((resolve, reject) => {
+          image.onload = resolve;
+          image.onerror = reject;
+          image.src = remote ? src : window.F4_ASSET_URL(src);
+          if (image.complete && image.naturalWidth) resolve();
+        });
+        const decoded = typeof image.decode === 'function' ? loaded.then(() => image.decode()) : loaded;
+        await Promise.race([decoded, new Promise((_, reject) => { timer = setTimeout(() => reject(new Error('Image timeout')), remote ? 6000 : 10000); })]);
         if (!container.isConnected) return;
         if (!image.naturalWidth || !image.naturalHeight) throw new Error('Empty image');
+        container.appendChild(image);
         container.classList.add('has-image');
-        if (result.isSchematic && !detail) {
-          const badge = document.createElement('span'); badge.className = 'art-code schematic-label'; badge.textContent = 'СХЕМА'; container.appendChild(badge);
+        if (label && !detail) {
+          const badge = document.createElement('span'); badge.className = 'art-code schematic-label'; badge.textContent = label;
+          badge.title = remote ? result.displayNote : 'Не точная игровая модель'; container.appendChild(badge);
         }
-        if (detail && (result.pageUrl || result.isSchematic)) {
-          const link = document.createElement('a');
-          link.href = result.pageUrl || '#home';
-          link.target = '_blank';
-          link.rel = 'noopener noreferrer';
+        if (detail) {
+          const page = remote ? result.pageUrl : result.localPageUrl;
+          const link = document.createElement(page && !schematic ? 'a' : 'span');
+          if (page && !schematic) { link.href = page; link.target = '_blank'; link.rel = 'noopener noreferrer'; }
           link.className = 'detail-visual-corner';
-          link.textContent = result.isSchematic ? 'СХЕМАТИЧНАЯ ИЛЛЮСТРАЦИЯ' : 'ИСТОЧНИК ИЗОБРАЖЕНИЯ ↗';
-          link.title = result.isSchematic ? 'Не точная игровая модель' : 'Страница источника изображения';
-          if (result.isSchematic) { link.removeAttribute('href'); link.removeAttribute('target'); }
+          link.textContent = schematic ? 'СХЕМАТИЧНАЯ ИЛЛЮСТРАЦИЯ' : remote ? (label || 'ИГРОВОЕ ИЗОБРАЖЕНИЕ') + ' · ' + result.displayCredit + ' ↗' : 'ИСТОЧНИК ИЗОБРАЖЕНИЯ ↗';
+          link.title = schematic ? 'Не точная игровая модель' : remote ? result.displayNote || 'Страница источника изображения' : 'Страница источника изображения';
           container.querySelector('.detail-visual-corner')?.replaceWith(link);
+          if (remote) {
+            container.closest('.detail-layout')?.querySelector('.artwork-reference-note')?.remove();
+          }
         }
         return;
       } catch (error) {
         image.remove();
+        image.removeAttribute('src');
+      } finally {
+        clearTimeout(timer);
       }
     }
   };
@@ -164,7 +182,7 @@
     const description = item.description || 'Подробное описание для этой записи пока не добавлено.';
     const questGuide = item.questName ? `<section class="data-panel"><div class="panel-heading"><span>КАК ПОЛУЧИТЬ</span><span>${item.questOnly === false ? 'ЗАДАНИЕ НЕ ОБЯЗАТЕЛЬНО' : 'КВЕСТОВЫЙ СПОСОБ'}</span></div><div class="command-panel"><p class="command-help"><strong>Задание:</strong> ${escapeHtml(item.questNameRu || quest(item.questName))}</p><p class="command-help"><strong>Как открыть:</strong> ${escapeHtml(item.questStart || 'Начни задание у указанного персонажа или по маркеру журнала.')}</p><p class="command-help"><strong>Условие получения:</strong> ${escapeHtml(item.questCondition || 'Выполни связанный этап и проверь указанное место или награду.')}</p>${(item.questSources || []).length ? `<p class="command-help"><strong>Источники:</strong> ${item.questSources.map((url,index) => `<a class="inline-link" href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer">источник ${index+1} ↗</a>`).join(' · ')}</p>` : ''}</div></section>` : '';
     const locationMapGuide = renderLocationMap(item.locationMap);
-    const artworkNotice = item.artworkReference ? `<div class="note-strip"><span class="note-symbol">i</span><div>${escapeHtml(item.artworkReferenceNote || 'Внешняя иллюстрация-аналог, не точная модель Fallout 4.')} Внешний аналог — по ссылке. Автор: ${escapeHtml(item.artworkReferenceCreator || '')}. Лицензия: ${escapeHtml(item.artworkReferenceLicense || '')}. <a class="inline-link" href="${escapeHtml(item.artworkReferencePage || '#')}" target="_blank" rel="noopener noreferrer">страница файла ↗</a></div></div>` : '';
+    const artworkNotice = item.artworkReference ? `<div class="note-strip artwork-reference-note"><span class="note-symbol">i</span><div>${escapeHtml(item.artworkReferenceNote || 'Внешняя иллюстрация-аналог, не точная модель Fallout 4.')} Внешний аналог — по ссылке. Автор: ${escapeHtml(item.artworkReferenceCreator || '')}. Лицензия: ${escapeHtml(item.artworkReferenceLicense || '')}. <a class="inline-link" href="${escapeHtml(item.artworkReferencePage || '#')}" target="_blank" rel="noopener noreferrer">страница файла ↗</a></div></div>` : '';
     const noStats = type !== 'ammo' && !rows.length;
     const title = ru(type, item);
     app.innerHTML = `

@@ -90,6 +90,9 @@
       for (const asset of manifest.assets || []) {
         const name = asset.name || 'Предмет каталога';
         remember(pages, asset.source_page, name);
+        remember(pages, asset.display_source_page, name);
+        remember(files, asset.display_image_url, name);
+        remember(files, asset.display_detail_url, name);
         for (const referencePage of asset.source_reference_pages || []) remember(pages, referencePage, name);
         if (asset.source_used) remember(files, asset.source_used, name);
         else for (const source of asset.sources || []) remember(files, source, name);

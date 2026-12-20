@@ -21,8 +21,12 @@
     if (requests.has('all')) return requests.get('all');
     if (!requests.has(section)) {
       const path = section === 'all' ? './data/image-sources.json' : './data/art-' + section + '.json';
-      const promise = window.F4_FETCH_JSON(path).then(data => {
+      const promise = Promise.all([window.F4_FETCH_JSON(path), window.F4_SITE_VERSION === 'dev' ? window.F4_FETCH_JSON('./data/art-overrides.json') : null]).then(([data, overrides]) => {
         if (!Array.isArray(data.assets)) throw new Error('Некорректный реестр изображений.');
+        if (overrides) {
+          const replacements = new Map(overrides.assets.map(row => [row.type + ':' + row.name, row]));
+          data.assets = data.assets.map(row => ({...row, ...replacements.get(row.type + ':' + row.name)}));
+        }
         for (const row of data.assets) entries.set(row.type + ':' + row.name, row);
         return data;
       }).catch(error => { requests.delete(section); throw error; });
@@ -35,8 +39,12 @@
     if (!row || !row.local) return null;
     const local = row.local;
     const reference = row.reference_image_url;
-    // Prefer the local illustration; external analogues remain available as credited links.
-    return { url: local, candidates: [local], pageUrl: row.source_page || '',
+    const external = row.display_image_url;
+    return { url: external || local, candidates: [external, local].filter(Boolean),
+      detailCandidates: [...new Set([row.display_detail_url, external, local].filter(Boolean))],
+      localUrl: local, localPageUrl: row.source_page || '',
+      pageUrl: row.display_source_page || row.source_page || '',
+      displayKind: row.display_kind || '', displayCredit: row.display_credit || '', displayNote: row.display_note || '',
       referenceUrl: reference || '', referencePage: row.reference_source_page || '',
       referenceCreator: row.reference_creator || '', referenceLicense: row.reference_license || '',
       referenceNote: row.reference_note || '', isSchematic: local.endsWith('.svg') };

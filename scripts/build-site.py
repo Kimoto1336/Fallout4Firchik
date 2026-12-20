@@ -7,6 +7,7 @@ import shutil
 import sys
 from pathlib import Path
 from html.parser import HTMLParser
+from urllib.parse import urlparse
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / 'data'
@@ -20,6 +21,29 @@ def compact(value):
 
 def fail(message):
     raise SystemExit(message)
+
+DISPLAY_FIELDS = ('display_image_url', 'display_detail_url', 'display_source_page',
+                  'display_credit', 'display_kind', 'display_note')
+
+def merge_art(manifest):
+    rows = {(row['type'],row['name']): row for row in manifest['assets']}
+    seen = set()
+    for art in read('art-overrides.json')['assets']:
+        key = (art['type'], art['name'])
+        if key in seen or key not in rows or key[0] not in ('weapons', 'armor'):
+            fail(f'Unknown or duplicate artwork override: {key}')
+        seen.add(key)
+        if art.get('display_kind') not in ('exact', 'set', 'analogue'):
+            fail(f'Invalid artwork classification: {key}')
+        for field in ('display_image_url','display_source_page','display_detail_url'):
+            if field == 'display_detail_url' and not art.get(field): continue
+            url = urlparse(art.get(field,''))
+            if url.scheme != 'https' or not url.hostname or url.username or url.password:
+                fail(f'Invalid artwork URL: {key}/{field}')
+        if not art.get('display_credit') or not art.get('display_note'):
+            fail(f'Missing attribution or description: {key}')
+        rows[key].update({field: art[field] for field in DISPLAY_FIELDS if art.get(field)})
+    print(f'ART_OVERRIDES_OK: {len(seen)}')
 
 def summary(db, guide):
     counts = {key: len(db[key]) for key in ('weapons', 'armor', 'ammo', 'commands')}
@@ -67,6 +91,7 @@ class LocalLinks(HTMLParser):
 def main():
     db, guide, manifest = (read(name) for name in ('db.json','guide-data.json','image-sources.json'))
     validate(db,guide,manifest)
+    merge_art(manifest)
     meta = 'window.F4_SITE_META = ' + compact(summary(db,guide)) + ';\n'
     if '--update-meta' in sys.argv:
         (DATA/'site-meta.js').write_text(meta,encoding='utf-8')
@@ -80,7 +105,7 @@ def main():
     for name, value in [('db.json',db),('guide-data.json',guide),('image-sources.json',manifest)]:
         (DIST/'data'/name).write_text(compact(value),encoding='utf-8')
     for section in ('weapons','armor','ammo'):
-        fields = ('type','name','local','source_page','reference_image_url','reference_source_page','reference_creator','reference_license','reference_note')
+        fields = ('type','name','local','source_page','reference_image_url','reference_source_page','reference_creator','reference_license','reference_note') + DISPLAY_FIELDS
         rows = [{key: row[key] for key in fields if row.get(key)} for row in manifest['assets'] if row['type']==section]
         (DIST/'data'/f'art-{section}.json').write_text(compact({'assets':rows}),encoding='utf-8')
     (DIST/'data'/'site-meta.js').write_text(meta,encoding='utf-8')
