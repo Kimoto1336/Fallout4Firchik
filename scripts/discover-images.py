@@ -433,12 +433,13 @@ def add_manual_sources(rows: list[dict]) -> int:
             row["source_match_score"]=1.0
             count+=1
 
-    pending=[row for row in rows if not row.get("local") and item_key_for(row) in MANUAL_FILE_TITLES]
+    pending=[row for row in rows if not row.get("local") and (item_key_for(row) in MANUAL_FILE_TITLES or row.get("source_file_title"))]
     title_to_rows={}
     titles=[]
     for row in pending:
         key=item_key_for(row)
-        for title in MANUAL_FILE_TITLES[key]:
+        file_titles = [row["source_file_title"]] if row.get("source_file_title") else MANUAL_FILE_TITLES[key]
+        for title in file_titles:
             title_to_rows.setdefault(title,[]).append(row)
             titles.append(title)
     if titles:
@@ -455,7 +456,7 @@ def add_manual_sources(rows: list[dict]) -> int:
                     row["sources"]=[url]+[candidate for candidate in current if candidate!=url]
                     row["source_page"]=info["page"]
                     row["source_file"]=title
-                    row["source_category"]="Fallout Wiki character media file" if row.get("type") == "companions" else "Fallout Wiki ammo media file"
+                    row["source_category"] = ("Fallout Wiki character media file" if row.get("type") == "companions" else ("Fallout Wiki collectible media file" if row.get("type") == "collectibles" else "Fallout Wiki ammo media file"))
                     row["source_match_score"]=1.0
                     count+=1
         except Exception as error:
@@ -472,14 +473,17 @@ def discover_page_thumbnails(rows: list[dict]) -> int:
         if row.get("local"):
             continue
         name = row.get("name","")
-        variants = [PAGE_ALIASES[name]] if name in PAGE_ALIASES else []
-        variants.extend([name + " (Fallout 4)", name])
+        page_title = row.get("source_page_title")
+        variants = [page_title] if page_title else ([PAGE_ALIASES[name]] if name in PAGE_ALIASES else [])
+        if not page_title:
+            variants.extend([name + " (Fallout 4)", name])
         for title in dict.fromkeys(variants):
             title_rows.setdefault(norm(title), []).append(row)
     query_titles = list(dict.fromkeys(
-        [PAGE_ALIASES[row["name"]] for row in rows if not row.get("local") and row["name"] in PAGE_ALIASES] +
-        [row["name"] + " (Fallout 4)" for row in rows if not row.get("local")] +
-        [row["name"] for row in rows if not row.get("local")]
+        [row["source_page_title"] for row in rows if not row.get("local") and row.get("source_page_title")] +
+        [PAGE_ALIASES[row["name"]] for row in rows if not row.get("local") and not row.get("source_page_title") and row["name"] in PAGE_ALIASES] +
+        [row["name"] + " (Fallout 4)" for row in rows if not row.get("local") and not row.get("source_page_title")] +
+        [row["name"] for row in rows if not row.get("local") and not row.get("source_page_title")]
     ))
     discovered = 0
     for offset in range(0, len(query_titles), 35):
