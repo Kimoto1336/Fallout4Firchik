@@ -15,6 +15,11 @@ def slug(value):
 
 def kind_for(row):
     n=row["name"].lower(); t=row["type"]
+    if t=="collectibles":
+        if n.startswith("bobble-"): return "vault-boy"
+        if n=="holotape-red-menace": return "holotape"
+        if n=="mag-098": return "book"
+        return "magazine"
     if t=="weapons":
         if n=="hub's alien blaster": return "alien"
         if n=="thirst zapper": return "water"
@@ -63,6 +68,10 @@ def art(k,row):
     main='<g class="main">'
     accent='<g class="accent">'
     m={
+    "magazine":'<path d="M26 12h61v92H26zM35 22h43v51H35zM35 82h43M43 32h27M43 43h27M43 54h18M43 91h27"/><path d="M20 18v88h61"/>',
+    "book":'<path d="M18 20q18-8 46 3 24-11 46-3v82q-22-9-46 2-28-11-46-2zM64 23v80M28 34q15-5 27 2M28 47q15-5 27 2M100 34q-15-5-27 2M100 47q-15-5-27 2"/>',
+    "holotape":'<rect x="14" y="22" width="100" height="74" rx="8"/><rect x="24" y="32" width="80" height="34" rx="3"/><circle cx="43" cy="79" r="7"/><circle cx="85" cy="79" r="7"/><path d="M52 79h24M42 16h44"/>',
+    "vault-boy":'<circle cx="64" cy="34" r="22"/><path d="M44 28q4-23 20-17 17-7 21 17M56 34h4m12 0h4M57 46q7 8 14 0M45 58l-15 19 12 8 22-17 22 17 12-8-15-19M50 63l-8 38h44l-8-38M55 101l-5 14h-9m27-14 5 14h9"/>',
     "pistol":'<path d="M19 46h75l11 8-7 10H67l-5 10H44l-4-12H19zM47 62l-7 31h19l8-31M66 72q13-2 14 8v5M23 42h65"/>',
     "alien":'<path d="M20 54q6-15 23-15h26q16 0 19 15l15 8-10 9H70l-7 13H43l4-14H26zM46 69l-6 25h21l8-25"/><circle cx="68" cy="53" r="11"/>',
     "water":'<path d="M22 50h62l14 8-8 10H63l-6 12H39l3-18H22zM44 65l-4 28h19l7-28M70 44v-9h22v9"/>',
@@ -135,6 +144,8 @@ def art(k,row):
     "harpoon-ammo":'<path d="M42 54h44"/>',
     "bowling":'<circle cx="52" cy="45" r="5"/><circle cx="77" cy="44" r="5"/><circle cx="67" cy="63" r="5"/>'
     }
+    if k=="vault-boy":
+        return '<circle cx="64" cy="34" r="22" fill="#e7c28d" stroke="#d4b36b" stroke-width="3"/><path d="M43 28q4-23 21-17 17-7 21 17" fill="#e1b94f" stroke="#d4b36b" stroke-width="3"/><circle cx="56" cy="35" r="2.5" fill="#17211c"/><circle cx="72" cy="35" r="2.5" fill="#17211c"/><path d="M56 46q8 8 16 0M45 61l-15 20 12 8 22-17 22 17 12-8-15-20M50 65l-8 36h44l-8-36M55 101l-5 14h-9m27-14 5 14h9" fill="none" stroke="#d4b36b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M49 65h30" stroke="#85bba5" stroke-width="4"/>'
     if k=="paintball":
         n=row["name"].lower()
         color=next((v for key,v in {"blue":"#5ca7d4","green":"#86bf79","red":"#d66c63","orange":"#dc9658","glow":"#b8e08e","white":"#e1e1d4","yellow":"#d9bf65"}.items() if key in n),"#d9bf65")
@@ -158,7 +169,7 @@ def main():
     generated=0
     for index,row in enumerate(rows):
         if row.get("local"): continue
-        if row.get("type") not in {"weapons","armor","ammo"}: continue
+        if row.get("type") not in {"weapons","armor","ammo","collectibles"}: continue
         target=OUT/row["type"]/(slug(row["name"])+"-original.svg")
         target.parent.mkdir(parents=True,exist_ok=True)
         target.write_text(render(row,index),encoding="utf-8")
