@@ -87,7 +87,7 @@
       if (!container.isConnected) return;
       const remote = src !== result.localUrl && /^https:\/\//.test(src);
       const schematic = !remote && result.isSchematic;
-      const kind = remote ? result.displayKind : '';
+      const kind = remote ? result.displayKind : result.localKind;
       const label = schematic ? 'СХЕМА' : kind === 'set' ? 'КОМПЛЕКТ' : kind === 'analogue' ? 'АНАЛОГ' : '';
       const image = document.createElement('img');
       image.alt = (container.dataset.localImageAlt || container.dataset.imageAlt || name) + (label ? ' (' + label.toLowerCase() + ')' : '');
@@ -107,20 +107,43 @@
         await Promise.race([decoded, new Promise((_, reject) => { timer = setTimeout(() => reject(new Error('Image timeout')), remote ? 6000 : 10000); })]);
         if (!container.isConnected) return;
         if (!image.naturalWidth || !image.naturalHeight) throw new Error('Empty image');
-        container.appendChild(image);
+        const frame = document.createElement('div');
+        frame.className = 'art-picture';
+        const bounds = remote ? (src === result.detailUrl ? result.detailBounds : result.displayBounds) : result.localBounds;
+        if (Array.isArray(bounds) && bounds.length === 6 && bounds[0] === image.naturalWidth && bounds[1] === image.naturalHeight) {
+          const [width,height,x,y,w,h] = bounds;
+          if (w > 0 && h > 0 && x >= 0 && y >= 0 && x+w <= width && y+h <= height) {
+            image.className += ' art-trimmed';
+            image.style.setProperty('--trim-width', width/w);
+            image.style.setProperty('--trim-height', width/h);
+            image.style.setProperty('--trim-x', -(x+w/2)/width*100 + '%');
+            image.style.setProperty('--trim-y', -(y+h/2)/height*100 + '%');
+          }
+        }
+        frame.appendChild(image);
+        container.appendChild(frame);
         container.classList.add('has-image');
+        if (label) container.classList.add('has-art-caption');
         if (label && !detail) {
           const badge = document.createElement('span'); badge.className = 'art-code schematic-label'; badge.textContent = label;
-          badge.title = remote ? result.displayNote : 'Не точная игровая модель'; container.appendChild(badge);
+          badge.title = remote ? result.displayNote : result.localNote || 'Не точная игровая модель'; container.appendChild(badge);
         }
         if (detail) {
-          const page = remote ? result.pageUrl : result.localPageUrl;
-          const link = document.createElement(page && !schematic ? 'a' : 'span');
-          if (page && !schematic) { link.href = page; link.target = '_blank'; link.rel = 'noopener noreferrer'; }
+          const page = remote ? result.pageUrl : schematic ? result.sourceReferencePage : result.localPageUrl;
+          const link = document.createElement(page ? 'a' : 'span');
+          if (page) { link.href = page; link.target = '_blank'; link.rel = 'noopener noreferrer'; }
           link.className = 'detail-visual-corner';
-          link.textContent = schematic ? 'СХЕМАТИЧНАЯ ИЛЛЮСТРАЦИЯ' : remote ? (label || 'ИГРОВОЕ ИЗОБРАЖЕНИЕ') + ' · ' + result.displayCredit + ' ↗' : 'ИСТОЧНИК ИЗОБРАЖЕНИЯ ↗';
-          link.title = schematic ? 'Не точная игровая модель' : remote ? result.displayNote || 'Страница источника изображения' : 'Страница источника изображения';
+          link.textContent = schematic ? (page ? 'СХЕМА · ФОТО В ИСТОЧНИКЕ ↗' : 'СХЕМАТИЧНАЯ ИЛЛЮСТРАЦИЯ') : remote ? (label || 'ИГРОВОЕ ИЗОБРАЖЕНИЕ') + ' · ' + result.displayCredit + ' ↗' : (label ? label + ' · ' : '') + 'ИСТОЧНИК ↗';
+          link.title = schematic ? 'Не точная игровая модель' : remote ? result.displayNote || 'Страница источника изображения' : result.localNote || 'Страница источника изображения';
           container.querySelector('.detail-visual-corner')?.replaceWith(link);
+          const full = document.createElement('a');
+          full.href = image.src;
+          full.target = '_blank';
+          full.rel = 'noopener noreferrer';
+          full.className = 'art-open';
+          full.textContent = 'Увеличить ↗';
+          full.setAttribute('aria-label','Открыть изображение в полном размере');
+          container.appendChild(full);
           if (remote) {
             container.closest('.detail-layout')?.querySelector('.artwork-reference-note')?.remove();
           }
@@ -132,6 +155,14 @@
       } finally {
         clearTimeout(timer);
       }
+    }
+    // Do not substitute an unrelated model when no accurate artwork is available.
+    if (container.isConnected) {
+      const badge = document.createElement('span');
+      badge.className = detail ? 'detail-visual-corner' : 'art-code schematic-label';
+      badge.textContent = 'НЕТ ФОТО';
+      if (detail) container.querySelector('.detail-visual-corner')?.replaceWith(badge);
+      else container.appendChild(badge);
     }
   };
 

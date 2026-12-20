@@ -41,11 +41,16 @@ for(const path of ['data/site-meta.js','assets/js/ru-names.js','assets/js/catalo
   const cap = ctx.F4_GET_STATIC_IMAGE('armor',"Kid's Baseball Cap");
   assert.equal(cap.displayKind,'analogue');
   assert.equal(ctx.F4_GET_STATIC_IMAGE('armor',"Acadia's Shield").displayKind,'exact');
+  assert.equal(ctx.F4_GET_STATIC_IMAGE('armor','Combat Armor Chest Piece').localKind,'set');
+  assert.equal(ctx.F4_GET_STATIC_IMAGE('armor','Raider Power Helm').displayKind,'set');
+  assert.equal(ctx.F4_GET_STATIC_IMAGE('armor','Raider Power Helm').candidates.length,1,'never show ordinary Raider armor for power armor');
+  assert.match(ctx.F4_GET_STATIC_IMAGE('weapons','Lucky Eddy').url,/Lucky_Eddy/);
+  assert.equal(ctx.F4_GET_STATIC_IMAGE('weapons','Lucky Eddy').candidates.length,1,'do not fall back to a revolver');
   // Exercise the actual image loader with a successful source and a broken CDN.
   const loadedPaths = [];
   let breakRemote = false;
   ctx.document.createElement = tag => {
-    if(tag !== 'img') return {tag};
+    if(tag !== 'img') return {tag,children:[],appendChild(el){this.children.push(el);}};
     const image = {tag,naturalWidth:0,naturalHeight:0,complete:false,remove(){},removeAttribute(){}};
     Object.defineProperty(image,'src',{set(src){
       loadedPaths.push(src);
@@ -61,6 +66,7 @@ for(const path of ['data/site-meta.js','assets/js/ru-names.js','assets/js/catalo
   const good = makeCard('T-51 Helm','armor'); await ctx.loadImageInto(good);
   assert.equal(good.children[1].textContent,'КОМПЛЕКТ');
   assert.ok(loadedPaths[0].startsWith('https://'));
+  assert.equal(good.children[0].children[0].tag,'img');
   assert.ok(!loadedPaths[0].includes('v=test-version'),'no cache busting of external URLs');
   breakRemote = true;
   const failed = makeCard('Hunting Rifle','weapons'); await ctx.loadImageInto(failed);

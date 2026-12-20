@@ -8,6 +8,8 @@ import sys
 from pathlib import Path
 from html.parser import HTMLParser
 from urllib.parse import urlparse
+from importlib import import_module
+artwork = import_module("audit-artwork")
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / 'data'
@@ -23,16 +25,25 @@ def fail(message):
     raise SystemExit(message)
 
 DISPLAY_FIELDS = ('display_image_url', 'display_detail_url', 'display_source_page',
-                  'display_credit', 'display_kind', 'display_note')
+                  'display_credit', 'display_kind', 'display_note', 'local_kind', 'local_note', 'local_bounds', 'local_hide', 'display_bounds', 'display_detail_bounds')
 
 def merge_art(manifest):
     rows = {(row['type'],row['name']): row for row in manifest['assets']}
     seen = set()
     for art in read('art-overrides.json')['assets']:
         key = (art['type'], art['name'])
-        if key in seen or key not in rows or key[0] not in ('weapons', 'armor'):
+        if key in seen or key not in rows or key[0] not in ('weapons', 'armor', 'ammo'):
             fail(f'Unknown or duplicate artwork override: {key}')
         seen.add(key)
+        if art.get('local_kind') and art['local_kind'] not in ('set', 'analogue'):
+            fail(f'Invalid local artwork classification: {key}')
+        if art.get('local_kind') and not art.get('local_note'):
+            fail(f'Missing local artwork description: {key}')
+        if not art.get('display_image_url'):
+            if not art.get('local_kind') and not art.get('local_hide'):
+                fail(f'Artwork override has no display change: {key}')
+            rows[key].update({field: art[field] for field in DISPLAY_FIELDS if art.get(field)})
+            continue
         if art.get('display_kind') not in ('exact', 'set', 'analogue'):
             fail(f'Invalid artwork classification: {key}')
         for field in ('display_image_url','display_source_page','display_detail_url'):
@@ -40,10 +51,20 @@ def merge_art(manifest):
             url = urlparse(art.get(field,''))
             if url.scheme != 'https' or not url.hostname or url.username or url.password:
                 fail(f'Invalid artwork URL: {key}/{field}')
+        for field in ('display_bounds','display_detail_bounds'):
+            if field in art:
+                frame = art[field]
+                if not isinstance(frame,list) or len(frame)!=6 or not all(isinstance(v,int) for v in frame):
+                    fail(f'Invalid artwork framing: {key}/{field}')
+                w,h,x,y,bw,bh = frame
+                if min(w,h,bw,bh)<=0 or min(x,y)<0 or x+bw>w or y+bh>h:
+                    fail(f'Out of bounds artwork framing: {key}/{field}')
         if not art.get('display_credit') or not art.get('display_note'):
             fail(f'Missing attribution or description: {key}')
         rows[key].update({field: art[field] for field in DISPLAY_FIELDS if art.get(field)})
-    print(f'ART_OVERRIDES_OK: {len(seen)}')
+    bounds = artwork.framing(manifest)
+    for key, frame in bounds.items(): rows[key]['local_bounds'] = frame
+    print(f'ART_OVERRIDES_OK: {len(seen)}; FRAMED: {len(bounds)}')
 
 def summary(db, guide):
     counts = {key: len(db[key]) for key in ('weapons', 'armor', 'ammo', 'commands')}
@@ -105,7 +126,7 @@ def main():
     for name, value in [('db.json',db),('guide-data.json',guide),('image-sources.json',manifest)]:
         (DIST/'data'/name).write_text(compact(value),encoding='utf-8')
     for section in ('weapons','armor','ammo'):
-        fields = ('type','name','local','source_page','reference_image_url','reference_source_page','reference_creator','reference_license','reference_note') + DISPLAY_FIELDS
+        fields = ('type','name','local','source_page','reference_image_url','reference_source_page','reference_creator','reference_license','reference_note','source_reference_pages') + DISPLAY_FIELDS
         rows = [{key: row[key] for key in fields if row.get(key)} for row in manifest['assets'] if row['type']==section]
         (DIST/'data'/f'art-{section}.json').write_text(compact({'assets':rows}),encoding='utf-8')
     (DIST/'data'/'site-meta.js').write_text(meta,encoding='utf-8')

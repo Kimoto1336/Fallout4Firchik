@@ -1,5 +1,5 @@
 {
-  "description": "Verified external game artwork with local schematic fallbacks. Images remain hosted by their sources.",
+  "description": "Verified game artwork, external links with attributed local fallbacks; source images are not redistributed.",
   "assets": [
     {
       "type": "weapons",
@@ -26,7 +26,15 @@
       "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
       "display_credit": "ESO-UI",
       "display_kind": "exact",
-      "display_note": "Изображение соответствующего предмета в игровом справочнике Fallout 4."
+      "display_note": "Изображение соответствующего предмета в игровом справочнике Fallout 4.",
+      "display_bounds": [
+        512,
+        178,
+        3,
+        44,
+        507,
+        90
+      ]
     },
     {
       "type": "weapons",
@@ -35,7 +43,15 @@
       "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
       "display_credit": "ESO-UI",
       "display_kind": "exact",
-      "display_note": "Изображение соответствующего предмета в игровом справочнике Fallout 4."
+      "display_note": "Изображение соответствующего предмета в игровом справочнике Fallout 4.",
+      "display_bounds": [
+        512,
+        178,
+        3,
+        44,
+        507,
+        90
+      ]
     },
     {
       "type": "weapons",
@@ -44,7 +60,15 @@
       "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
       "display_credit": "ESO-UI",
       "display_kind": "exact",
-      "display_note": "Изображение соответствующего предмета в игровом справочнике Fallout 4."
+      "display_note": "Изображение соответствующего предмета в игровом справочнике Fallout 4.",
+      "display_bounds": [
+        512,
+        165,
+        4,
+        28,
+        504,
+        108
+      ]
     },
     {
       "type": "weapons",
@@ -53,7 +77,15 @@
       "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
       "display_credit": "ESO-UI",
       "display_kind": "exact",
-      "display_note": "Изображение соответствующего предмета в игровом справочнике Fallout 4."
+      "display_note": "Изображение соответствующего предмета в игровом справочнике Fallout 4.",
+      "display_bounds": [
+        512,
+        177,
+        11,
+        0,
+        491,
+        153
+      ]
     },
     {
       "type": "weapons",
@@ -62,7 +94,15 @@
       "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
       "display_credit": "ESO-UI",
       "display_kind": "exact",
-      "display_note": "Изображение соответствующего предмета в игровом справочнике Fallout 4."
+      "display_note": "Изображение соответствующего предмета в игровом справочнике Fallout 4.",
+      "display_bounds": [
+        512,
+        250,
+        11,
+        36,
+        473,
+        167
+      ]
     },
     {
       "type": "weapons",
@@ -71,7 +111,15 @@
       "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
       "display_credit": "ESO-UI",
       "display_kind": "exact",
-      "display_note": "Изображение соответствующего предмета в игровом справочнике Fallout 4."
+      "display_note": "Изображение соответствующего предмета в игровом справочнике Fallout 4.",
+      "display_bounds": [
+        512,
+        190,
+        4,
+        30,
+        492,
+        136
+      ]
     },
     {
       "type": "weapons",
@@ -80,7 +128,15 @@
       "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
       "display_credit": "ESO-UI",
       "display_kind": "exact",
-      "display_note": "Изображение соответствующего предмета в игровом справочнике Fallout 4."
+      "display_note": "Изображение соответствующего предмета в игровом справочнике Fallout 4.",
+      "display_bounds": [
+        512,
+        177,
+        11,
+        0,
+        491,
+        153
+      ]
     },
     {
       "type": "weapons",
@@ -89,7 +145,15 @@
       "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
       "display_credit": "ESO-UI",
       "display_kind": "exact",
-      "display_note": "Изображение соответствующего предмета в игровом справочнике Fallout 4."
+      "display_note": "Изображение соответствующего предмета в игровом справочнике Fallout 4.",
+      "display_bounds": [
+        512,
+        302,
+        14,
+        27,
+        472,
+        265
+      ]
     },
     {
       "type": "weapons",
@@ -98,7 +162,15 @@
       "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
       "display_credit": "ESO-UI",
       "display_kind": "exact",
-      "display_note": "Изображение соответствующего предмета в игровом справочнике Fallout 4."
+      "display_note": "Изображение соответствующего предмета в игровом справочнике Fallout 4.",
+      "display_bounds": [
+        512,
+        190,
+        4,
+        30,
+        492,
+        136
+      ]
     },
     {
       "type": "weapons",
@@ -107,7 +179,15 @@
       "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
       "display_credit": "ESO-UI",
       "display_kind": "exact",
-      "display_note": "Изображение соответствующего предмета в игровом справочнике Fallout 4."
+      "display_note": "Изображение соответствующего предмета в игровом справочнике Fallout 4.",
+      "display_bounds": [
+        512,
+        302,
+        14,
+        27,
+        472,
+        265
+      ]
     },
     {
       "type": "weapons",
@@ -116,7 +196,15 @@
       "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
       "display_credit": "ESO-UI",
       "display_kind": "exact",
-      "display_note": "Изображение соответствующего предмета в игровом справочнике Fallout 4."
+      "display_note": "Изображение соответствующего предмета в игровом справочнике Fallout 4.",
+      "display_bounds": [
+        512,
+        177,
+        11,
+        0,
+        491,
+        153
+      ]
     },
     {
       "type": "weapons",
@@ -125,7 +213,15 @@
       "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
       "display_credit": "ESO-UI",
       "display_kind": "exact",
-      "display_note": "Изображение соответствующего предмета в игровом справочнике Fallout 4."
+      "display_note": "Изображение соответствующего предмета в игровом справочнике Fallout 4.",
+      "display_bounds": [
+        512,
+        242,
+        9,
+        25,
+        494,
+        191
+      ]
     },
     {
       "type": "weapons",
@@ -188,7 +284,15 @@
       "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
       "display_credit": "ESO-UI",
       "display_kind": "exact",
-      "display_note": "Изображение соответствующего предмета в игровом справочнике Fallout 4."
+      "display_note": "Изображение соответствующего предмета в игровом справочнике Fallout 4.",
+      "display_bounds": [
+        271,
+        304,
+        61,
+        12,
+        149,
+        279
+      ]
     },
     {
       "type": "weapons",
@@ -197,7 +301,15 @@
       "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
       "display_credit": "ESO-UI",
       "display_kind": "exact",
-      "display_note": "Изображение соответствующего предмета в игровом справочнике Fallout 4."
+      "display_note": "Изображение соответствующего предмета в игровом справочнике Fallout 4.",
+      "display_bounds": [
+        327,
+        395,
+        71,
+        17,
+        185,
+        360
+      ]
     },
     {
       "type": "weapons",
@@ -206,7 +318,15 @@
       "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
       "display_credit": "ESO-UI",
       "display_kind": "exact",
-      "display_note": "Изображение соответствующего предмета в игровом справочнике Fallout 4."
+      "display_note": "Изображение соответствующего предмета в игровом справочнике Fallout 4.",
+      "display_bounds": [
+        377,
+        431,
+        52,
+        16,
+        273,
+        399
+      ]
     },
     {
       "type": "armor",
@@ -359,7 +479,15 @@
       "display_source_page": "https://fallout-wiki.com/Fichier:Fo4_baseball_cap.png",
       "display_credit": "Archives de Vault-Tec",
       "display_kind": "analogue",
-      "display_note": "Бейсболка из Fallout 4; детский вариант отдельно не найден."
+      "display_note": "Бейсболка из Fallout 4; детский вариант отдельно не найден.",
+      "display_bounds": [
+        320,
+        224,
+        23,
+        23,
+        274,
+        178
+      ]
     },
     {
       "type": "armor",
@@ -387,15 +515,6 @@
       "display_credit": "Andraste",
       "display_kind": "analogue",
       "display_note": "Детское платье Нэт Райт, близкий игровой аналог; не точная модель Kid’s Dress."
-    },
-    {
-      "type": "armor",
-      "name": "Kid's Shirt and Jeans",
-      "display_image_url": "https://www.gamerguides.com/images/markup-img-full/17/107/fo4_bunker_hill_meg_tour.png.jpeg",
-      "display_source_page": "https://www.gamerguides.com/fallout-4/guide/walkthrough/charlestown/bunker-hill",
-      "display_credit": "Gamer Guides",
-      "display_kind": "analogue",
-      "display_note": "Детская рубашка и джинсы на Мэг; точный идентификатор одежды не подтверждён."
     },
     {
       "type": "armor",
@@ -442,6 +561,2026 @@
       "display_credit": "Twothless",
       "display_kind": "exact",
       "display_note": "Крупный план повязки Мёртвого Глаза на превью видео с игровым процессом Fallout 4."
+    },
+    {
+      "type": "weapons",
+      "name": ".44 Pistol",
+      "display_image_url": "https://img.eso-ui.com/c/c2/Fallout_4_.44_Pistol.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Fallout_4:.44_Pistol",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в Fallout 4."
+    },
+    {
+      "type": "weapons",
+      "name": "Eddie's Peace",
+      "display_image_url": "https://img.eso-ui.com/d/d5/Fallout_4_Eddie%27s_Peace.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Fallout_4:Eddie%27s_Peace",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в Fallout 4.",
+      "local_kind": "analogue",
+      "local_note": "На локальной иллюстрации представлена похожая игровая модель, не обязательно точный вариант."
+    },
+    {
+      "type": "weapons",
+      "name": "Kellogg's Pistol",
+      "display_image_url": "https://img.eso-ui.com/8/84/Fallout_4_Kellogg%27s_Pistol.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Fallout_4:Kellogg%27s_Pistol",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в Fallout 4.",
+      "local_kind": "analogue",
+      "local_note": "На локальной иллюстрации представлена похожая игровая модель, не обязательно точный вариант."
+    },
+    {
+      "type": "weapons",
+      "name": "The Gainer",
+      "display_image_url": "https://img.eso-ui.com/e/e9/Fallout_4_The_Gainer.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Fallout_4:The_Gainer",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в Fallout 4.",
+      "local_kind": "analogue",
+      "local_note": "На локальной иллюстрации представлена похожая игровая модель, не обязательно точный вариант."
+    },
+    {
+      "type": "weapons",
+      "name": "10mm Pistol",
+      "display_image_url": "https://img.eso-ui.com/b/bd/Fallout_4_10mm_Pistol.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Fallout_4:10mm_Pistol",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в Fallout 4."
+    },
+    {
+      "type": "weapons",
+      "name": "Wastelander's Friend",
+      "display_image_url": "https://img.eso-ui.com/1/16/Fallout_4_Wastelander%27s_Friend.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Fallout_4:Wastelander%27s_Friend",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в Fallout 4.",
+      "local_kind": "analogue",
+      "local_note": "На локальной иллюстрации представлена похожая игровая модель, не обязательно точный вариант.",
+      "display_bounds": [
+        512,
+        444,
+        41,
+        15,
+        430,
+        414
+      ]
+    },
+    {
+      "type": "weapons",
+      "name": "Lucky Eddy",
+      "display_image_url": "https://img.eso-ui.com/2/24/Fallout_4_Lucky_Eddy.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в Fallout 4.",
+      "local_hide": true
+    },
+    {
+      "type": "weapons",
+      "name": "Radium Rifle",
+      "display_image_url": "https://img.eso-ui.com/5/59/Fallout_4_Radium_Rifle.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в Fallout 4.",
+      "display_bounds": [
+        512,
+        209,
+        4,
+        28,
+        504,
+        154
+      ]
+    },
+    {
+      "type": "weapons",
+      "name": "Kiloton Radium Rifle",
+      "display_image_url": "https://img.eso-ui.com/6/6b/Fallout_4_Kiloton_Radium_Rifle.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в Fallout 4.",
+      "local_kind": "analogue",
+      "local_note": "На локальной иллюстрации представлена похожая игровая модель, не обязательно точный вариант.",
+      "display_bounds": [
+        512,
+        209,
+        4,
+        28,
+        504,
+        154
+      ]
+    },
+    {
+      "type": "weapons",
+      "name": "Radical Conversion",
+      "display_image_url": "https://img.eso-ui.com/3/35/Fallout_4_Radical_Conversion.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в Fallout 4.",
+      "local_kind": "analogue",
+      "local_note": "На локальной иллюстрации представлена похожая игровая модель, не обязательно точный вариант.",
+      "display_bounds": [
+        512,
+        209,
+        4,
+        28,
+        504,
+        154
+      ]
+    },
+    {
+      "type": "weapons",
+      "name": "Combat Shotgun",
+      "display_image_url": "https://img.eso-ui.com/3/37/Fallout_4_Combat_Shotgun.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в Fallout 4.",
+      "display_bounds": [
+        512,
+        191,
+        4,
+        18,
+        504,
+        155
+      ]
+    },
+    {
+      "type": "weapons",
+      "name": "Le Fusil Terribles",
+      "display_image_url": "https://img.eso-ui.com/5/58/Fallout_4_Le_Fusil_Terribles.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в Fallout 4.",
+      "local_kind": "analogue",
+      "local_note": "На локальной иллюстрации представлена похожая игровая модель, не обязательно точный вариант.",
+      "display_bounds": [
+        512,
+        182,
+        10,
+        23,
+        492,
+        136
+      ]
+    },
+    {
+      "type": "weapons",
+      "name": "Fat Man",
+      "display_image_url": "https://img.eso-ui.com/7/73/Fallout_4_Fat_Man.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в Fallout 4."
+    },
+    {
+      "type": "weapons",
+      "name": "Big Boy",
+      "display_image_url": "https://img.eso-ui.com/7/71/Fallout_4_Big_Boy.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в Fallout 4.",
+      "local_kind": "analogue",
+      "local_note": "На локальной иллюстрации представлена похожая игровая модель, не обязательно точный вариант."
+    },
+    {
+      "type": "weapons",
+      "name": "The Striker",
+      "display_image_url": "https://img.eso-ui.com/d/d1/Fallout_4_The_Striker.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в Fallout 4.",
+      "local_kind": "analogue",
+      "local_note": "На локальной иллюстрации представлена похожая игровая модель, не обязательно точный вариант.",
+      "display_bounds": [
+        512,
+        206,
+        9,
+        25,
+        503,
+        181
+      ]
+    },
+    {
+      "type": "weapons",
+      "name": "Minigun",
+      "display_image_url": "https://img.eso-ui.com/b/bb/Fallout_4_Minigun.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в Fallout 4."
+    },
+    {
+      "type": "weapons",
+      "name": "Ashmaker",
+      "display_image_url": "https://img.eso-ui.com/a/a4/Fallout_4_Ashmaker.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в Fallout 4.",
+      "local_kind": "analogue",
+      "local_note": "На локальной иллюстрации представлена похожая игровая модель, не обязательно точный вариант."
+    },
+    {
+      "type": "weapons",
+      "name": "Institute Laser",
+      "display_image_url": "https://img.eso-ui.com/8/82/Fallout_4_Institute_Laser.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в Fallout 4.",
+      "local_hide": true
+    },
+    {
+      "type": "weapons",
+      "name": "Old Faithful",
+      "display_image_url": "https://img.eso-ui.com/8/87/Fallout_4_Old_Faithful.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в Fallout 4.",
+      "local_kind": "analogue",
+      "local_note": "На локальной иллюстрации представлена похожая игровая модель, не обязательно точный вариант.",
+      "display_bounds": [
+        512,
+        324,
+        14,
+        42,
+        487,
+        257
+      ]
+    },
+    {
+      "type": "weapons",
+      "name": "Good Intentions",
+      "display_image_url": "https://img.eso-ui.com/c/c4/Fallout_4_Good_Intentions.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в Fallout 4.",
+      "display_bounds": [
+        512,
+        214,
+        9,
+        52,
+        495,
+        110
+      ]
+    },
+    {
+      "type": "weapons",
+      "name": "Prototype Up77 \"Limitless Potential\"",
+      "display_image_url": "https://img.eso-ui.com/b/b1/Fallout_4_Prototype_UP77.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в Fallout 4.",
+      "local_kind": "analogue",
+      "local_note": "На локальной иллюстрации представлена похожая игровая модель, не обязательно точный вариант.",
+      "display_bounds": [
+        512,
+        210,
+        10,
+        28,
+        493,
+        155
+      ]
+    },
+    {
+      "type": "weapons",
+      "name": "Righteous Authority",
+      "display_image_url": "https://img.eso-ui.com/1/1c/Fallout_4_Righteous_Authority.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в Fallout 4.",
+      "local_kind": "analogue",
+      "local_note": "На локальной иллюстрации представлена похожая игровая модель, не обязательно точный вариант.",
+      "display_bounds": [
+        512,
+        210,
+        10,
+        28,
+        493,
+        155
+      ]
+    },
+    {
+      "type": "weapons",
+      "name": "Wazer Wifle",
+      "display_image_url": "https://img.eso-ui.com/d/d1/Fallout_4_Wazer_Wifle.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в Fallout 4.",
+      "local_kind": "analogue",
+      "local_note": "На локальной иллюстрации представлена похожая игровая модель, не обязательно точный вариант.",
+      "display_bounds": [
+        512,
+        210,
+        10,
+        28,
+        493,
+        155
+      ]
+    },
+    {
+      "type": "weapons",
+      "name": "Gatling Laser",
+      "display_image_url": "https://img.eso-ui.com/7/73/Fallout_4_Gatling_Laser.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в Fallout 4.",
+      "display_bounds": [
+        512,
+        242,
+        9,
+        25,
+        494,
+        191
+      ]
+    },
+    {
+      "type": "weapons",
+      "name": "Final Judgment",
+      "display_image_url": "https://img.eso-ui.com/c/c8/Fallout_4_Final_Judgment.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в Fallout 4.",
+      "local_kind": "analogue",
+      "local_note": "На локальной иллюстрации представлена похожая игровая модель, не обязательно точный вариант.",
+      "display_bounds": [
+        512,
+        242,
+        9,
+        25,
+        494,
+        191
+      ]
+    },
+    {
+      "type": "weapons",
+      "name": "Experiment 18-A",
+      "display_image_url": "https://img.eso-ui.com/2/28/Fallout_4_Experiment_18-A.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в Fallout 4.",
+      "display_bounds": [
+        512,
+        201,
+        0,
+        40,
+        512,
+        124
+      ]
+    },
+    {
+      "type": "weapons",
+      "name": "Sentinel's Plasmacaster",
+      "display_image_url": "https://img.eso-ui.com/5/58/Fallout_4_Sentinels_Plasmacaster.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в Fallout 4.",
+      "local_kind": "analogue",
+      "local_note": "На локальной иллюстрации представлена похожая игровая модель, не обязательно точный вариант.",
+      "display_bounds": [
+        512,
+        308,
+        13,
+        29,
+        485,
+        250
+      ]
+    },
+    {
+      "type": "weapons",
+      "name": "Gamma Gun",
+      "display_image_url": "https://img.eso-ui.com/8/83/Fallout_4_Gamma_Gun.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в Fallout 4.",
+      "display_bounds": [
+        512,
+        391,
+        33,
+        15,
+        445,
+        362
+      ]
+    },
+    {
+      "type": "weapons",
+      "name": "Lorenzo's Artifact Gun",
+      "display_image_url": "https://img.eso-ui.com/4/4a/Fallout_4_Lorenzos_Artifact_Gun.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в Fallout 4.",
+      "local_kind": "analogue",
+      "local_note": "На локальной иллюстрации представлена похожая игровая модель, не обязательно точный вариант."
+    },
+    {
+      "type": "weapons",
+      "name": "Zeta Gun",
+      "display_image_url": "https://img.eso-ui.com/2/27/Fallout_4_Zeta_Gun.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в Fallout 4.",
+      "local_kind": "analogue",
+      "local_note": "На локальной иллюстрации представлена похожая игровая модель, не обязательно точный вариант.",
+      "display_bounds": [
+        512,
+        391,
+        33,
+        15,
+        445,
+        362
+      ]
+    },
+    {
+      "type": "weapons",
+      "name": "Fragmentation Grenade",
+      "display_image_url": "https://img.eso-ui.com/d/db/Fallout_4_Fragmentation_Grenade.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в Fallout 4.",
+      "display_bounds": [
+        491,
+        512,
+        94,
+        22,
+        278,
+        461
+      ]
+    },
+    {
+      "type": "weapons",
+      "name": "Fragmentation Grenade MIRV",
+      "display_image_url": "https://img.eso-ui.com/0/0f/Fallout_4_Fragmentation_Grenade_MIRV.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в Fallout 4.",
+      "local_kind": "analogue",
+      "local_note": "На локальной иллюстрации представлена похожая игровая модель, не обязательно точный вариант.",
+      "display_bounds": [
+        278,
+        336,
+        32,
+        17,
+        214,
+        301
+      ]
+    },
+    {
+      "type": "weapons",
+      "name": "Smart Fragmentation Grenade",
+      "display_image_url": "https://img.eso-ui.com/0/04/Fallout_4_Smart_Fragmentation_Grenade.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в Fallout 4.",
+      "local_kind": "analogue",
+      "local_note": "На локальной иллюстрации представлена похожая игровая модель, не обязательно точный вариант.",
+      "display_bounds": [
+        369,
+        431,
+        62,
+        23,
+        245,
+        386
+      ]
+    },
+    {
+      "type": "weapons",
+      "name": "Homing Beacon",
+      "display_image_url": "https://img.eso-ui.com/8/88/Fallout_4_Homing_Beacon.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в Fallout 4.",
+      "display_bounds": [
+        512,
+        499,
+        160,
+        19,
+        192,
+        462
+      ]
+    },
+    {
+      "type": "weapons",
+      "name": "Nuka Grenade",
+      "display_image_url": "https://img.eso-ui.com/f/ff/Fallout_4_Nuka_Grenade.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в Fallout 4.",
+      "display_bounds": [
+        512,
+        512,
+        178,
+        17,
+        164,
+        462
+      ]
+    },
+    {
+      "type": "weapons",
+      "name": "Nuka Cherry Grenade",
+      "display_image_url": "https://img.eso-ui.com/d/df/Fallout_4_Nuka_Cherry_Grenade.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в Fallout 4.",
+      "local_kind": "analogue",
+      "local_note": "На локальной иллюстрации представлена похожая игровая модель, не обязательно точный вариант.",
+      "display_bounds": [
+        372,
+        418,
+        120,
+        17,
+        132,
+        384
+      ]
+    },
+    {
+      "type": "weapons",
+      "name": "Nuka Quantum Grenade",
+      "display_image_url": "https://img.eso-ui.com/a/a3/Fallout_4_Nuka_Quantum_Grenade.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в Fallout 4.",
+      "local_kind": "analogue",
+      "local_note": "На локальной иллюстрации представлена похожая игровая модель, не обязательно точный вариант.",
+      "display_bounds": [
+        418,
+        512,
+        124,
+        13,
+        170,
+        487
+      ]
+    },
+    {
+      "type": "weapons",
+      "name": "Synth Relay Grenade",
+      "display_image_url": "https://img.eso-ui.com/b/bf/Fallout_4_Synth_Relay_Grenade.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в Fallout 4.",
+      "local_kind": "analogue",
+      "local_note": "На локальной иллюстрации представлена похожая игровая модель, не обязательно точный вариант."
+    },
+    {
+      "type": "weapons",
+      "name": "Vertibird Signal Grenade",
+      "display_image_url": "https://img.eso-ui.com/1/17/Fallout_4_Vertibird_Signal_Grenade.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в Fallout 4.",
+      "local_kind": "analogue",
+      "local_note": "На локальной иллюстрации представлена похожая игровая модель, не обязательно точный вариант.",
+      "display_bounds": [
+        512,
+        306,
+        38,
+        38,
+        436,
+        230
+      ]
+    },
+    {
+      "type": "weapons",
+      "name": "Bear Trap",
+      "display_image_url": "https://img.eso-ui.com/3/32/Fallout_4_Bear_Trap.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в Fallout 4.",
+      "display_bounds": [
+        512,
+        281,
+        4,
+        18,
+        503,
+        245
+      ]
+    },
+    {
+      "type": "weapons",
+      "name": "Bleeding Bear Trap",
+      "display_image_url": "https://img.eso-ui.com/7/77/Fallout_4_Bleeding_Bear_Trap.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в Fallout 4.",
+      "local_kind": "analogue",
+      "local_note": "На локальной иллюстрации представлена похожая игровая модель, не обязательно точный вариант."
+    },
+    {
+      "type": "weapons",
+      "name": "Sword of Wonders",
+      "display_image_url": "https://img.eso-ui.com/b/b6/Fallout_4_Sword_of_Wonders.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в Fallout 4.",
+      "display_bounds": [
+        512,
+        159,
+        6,
+        51,
+        501,
+        53
+      ]
+    },
+    {
+      "type": "weapons",
+      "name": "Zao's Sword",
+      "display_image_url": "https://img.eso-ui.com/b/bb/Fallout_4_Zaos_Sword.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в Fallout 4.",
+      "local_kind": "analogue",
+      "local_note": "На локальной иллюстрации представлена похожая игровая модель, не обязательно точный вариант.",
+      "display_bounds": [
+        512,
+        159,
+        6,
+        51,
+        501,
+        53
+      ]
+    },
+    {
+      "type": "weapons",
+      "name": "Combat Knife",
+      "display_image_url": "https://img.eso-ui.com/8/81/Fallout_4_Combat_Knife.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в Fallout 4.",
+      "display_bounds": [
+        512,
+        143,
+        18,
+        19,
+        475,
+        101
+      ]
+    },
+    {
+      "type": "weapons",
+      "name": "Pickman's Blade",
+      "display_image_url": "https://img.eso-ui.com/4/45/Fallout_4_Pickmans_Blade.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в Fallout 4.",
+      "local_kind": "analogue",
+      "local_note": "На локальной иллюстрации представлена похожая игровая модель, не обязательно точный вариант.",
+      "display_bounds": [
+        512,
+        153,
+        15,
+        26,
+        480,
+        97
+      ]
+    },
+    {
+      "type": "weapons",
+      "name": "Disciples Blade",
+      "display_image_url": "https://img.eso-ui.com/4/49/Fallout_4_Disciples_Blade.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в Fallout 4.",
+      "display_bounds": [
+        512,
+        201,
+        0,
+        74,
+        507,
+        67
+      ]
+    },
+    {
+      "type": "weapons",
+      "name": "Throatslicer",
+      "display_image_url": "https://img.eso-ui.com/6/6b/Fallout_4_Throatslicer.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в Fallout 4.",
+      "local_kind": "analogue",
+      "local_note": "На локальной иллюстрации представлена похожая игровая модель, не обязательно точный вариант.",
+      "display_bounds": [
+        512,
+        201,
+        0,
+        74,
+        507,
+        67
+      ]
+    },
+    {
+      "type": "weapons",
+      "name": "Baseball Bat",
+      "display_image_url": "https://img.eso-ui.com/d/dc/Fallout_4_Baseball_Bat.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в Fallout 4."
+    },
+    {
+      "type": "weapons",
+      "name": "2076 World Series Baseball Bat",
+      "display_image_url": "https://img.eso-ui.com/7/72/Fallout_4_2076_World_Series_Baseball_Bat.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в Fallout 4.",
+      "local_kind": "analogue",
+      "local_note": "На локальной иллюстрации представлена похожая игровая модель, не обязательно точный вариант.",
+      "display_bounds": [
+        512,
+        139,
+        20,
+        44,
+        472,
+        51
+      ]
+    },
+    {
+      "type": "weapons",
+      "name": "Cito's Shiny Slugger",
+      "display_image_url": "https://img.eso-ui.com/0/0c/Fallout_4_Citos_Shiny_Slugger.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в Fallout 4.",
+      "local_kind": "analogue",
+      "local_note": "На локальной иллюстрации представлена похожая игровая модель, не обязательно точный вариант.",
+      "display_bounds": [
+        512,
+        192,
+        6,
+        12,
+        504,
+        158
+      ]
+    },
+    {
+      "type": "weapons",
+      "name": "Fencebuster",
+      "display_image_url": "https://img.eso-ui.com/6/63/Fallout_4_Fencebuster.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в Fallout 4.",
+      "local_kind": "analogue",
+      "local_note": "На локальной иллюстрации представлена похожая игровая модель, не обязательно точный вариант.",
+      "display_bounds": [
+        512,
+        140,
+        0,
+        40,
+        512,
+        59
+      ]
+    },
+    {
+      "type": "weapons",
+      "name": "Board",
+      "display_image_url": "https://img.eso-ui.com/8/82/Fallout_4_Board.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в Fallout 4."
+    },
+    {
+      "type": "weapons",
+      "name": "Commie Whacker",
+      "display_image_url": "https://img.eso-ui.com/1/10/Fallout_4_Commie_Whacker.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в Fallout 4.",
+      "local_kind": "analogue",
+      "local_note": "На локальной иллюстрации представлена похожая игровая модель, не обязательно точный вариант.",
+      "display_bounds": [
+        512,
+        280,
+        14,
+        35,
+        483,
+        210
+      ]
+    },
+    {
+      "type": "weapons",
+      "name": "Pipe Wrench",
+      "display_image_url": "https://img.eso-ui.com/2/25/Fallout_4_Pipe_Wrench.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в Fallout 4.",
+      "display_bounds": [
+        512,
+        161,
+        11,
+        23,
+        489,
+        115
+      ]
+    },
+    {
+      "type": "weapons",
+      "name": "Big Jim",
+      "display_image_url": "https://img.eso-ui.com/5/5c/Fallout_4_Big_Jim.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в Fallout 4.",
+      "local_kind": "analogue",
+      "local_note": "На локальной иллюстрации представлена похожая игровая модель, не обязательно точный вариант.",
+      "display_bounds": [
+        512,
+        161,
+        11,
+        23,
+        489,
+        115
+      ]
+    },
+    {
+      "type": "weapons",
+      "name": "Pole Hook",
+      "display_image_url": "https://img.eso-ui.com/4/47/Fallout_4_Pole_Hook.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в Fallout 4.",
+      "display_bounds": [
+        512,
+        121,
+        11,
+        22,
+        488,
+        81
+      ]
+    },
+    {
+      "type": "weapons",
+      "name": "Bloodletter",
+      "display_image_url": "https://img.eso-ui.com/3/32/Fallout_4_Bloodletter.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в Fallout 4.",
+      "local_kind": "analogue",
+      "local_note": "На локальной иллюстрации представлена похожая игровая модель, не обязательно точный вариант.",
+      "display_bounds": [
+        512,
+        121,
+        11,
+        22,
+        488,
+        81
+      ]
+    },
+    {
+      "type": "weapons",
+      "name": "The Fish Catcher",
+      "display_image_url": "https://img.eso-ui.com/7/73/Fallout_4_The_Fish_Catcher.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в Fallout 4.",
+      "local_kind": "analogue",
+      "local_note": "На локальной иллюстрации представлена похожая игровая модель, не обязательно точный вариант.",
+      "display_bounds": [
+        512,
+        121,
+        11,
+        22,
+        488,
+        81
+      ]
+    },
+    {
+      "type": "weapons",
+      "name": "Meat Hook",
+      "display_image_url": "https://img.eso-ui.com/3/39/Fallout_4_Meat_Hook.webp",
+      "display_source_page": "https://wiki.eso-ui.com/index.php/Category:Fallout_4_-_Weapons",
+      "display_credit": "ESO-UI",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в Fallout 4.",
+      "display_bounds": [
+        512,
+        286,
+        5,
+        36,
+        502,
+        213
+      ]
+    },
+    {
+      "type": "armor",
+      "name": "Pack Moose Helmet",
+      "display_image_url": "https://fallout-wiki.com/thumb.php?f=Fo4_Casque_d%27%C3%A9lan_de_la_Meute.png&width=640",
+      "display_source_page": "https://fallout-wiki.com/Fichier:Fo4_Casque_d%27%C3%A9lan_de_la_Meute.png",
+      "display_credit": "Archives de Vault-Tec",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в Fallout 4.",
+      "local_hide": true
+    },
+    {
+      "type": "armor",
+      "name": "Pack Moose Helmet (Nuka-World)",
+      "display_image_url": "https://fallout-wiki.com/thumb.php?f=Fo4_Casque_d%27%C3%A9lan_de_la_Meute.png&width=640",
+      "display_source_page": "https://fallout-wiki.com/Fichier:Fo4_Casque_d%27%C3%A9lan_de_la_Meute.png",
+      "display_credit": "Archives de Vault-Tec",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в Fallout 4.",
+      "local_hide": true
+    },
+    {
+      "type": "armor",
+      "name": "Pack Helmet",
+      "display_image_url": "https://fallout-wiki.com/thumb.php?f=Fo4_Casque_de_la_Meute.png&width=640",
+      "display_source_page": "https://fallout-wiki.com/Fichier:Fo4_Casque_de_la_Meute.png",
+      "display_credit": "Archives de Vault-Tec",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в Fallout 4.",
+      "local_hide": true
+    },
+    {
+      "type": "armor",
+      "name": "Pack Horned Helm",
+      "display_image_url": "https://fallout-wiki.com/thumb.php?f=Fo4_Casque_%C3%A0_corne_de_la_Meute.png&width=640",
+      "display_source_page": "https://fallout-wiki.com/Fichier:Fo4_Casque_%C3%A0_corne_de_la_Meute.png",
+      "display_credit": "Archives de Vault-Tec",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в Fallout 4.",
+      "local_hide": true
+    },
+    {
+      "type": "armor",
+      "name": "Pack Jaguar Helmet",
+      "display_image_url": "https://fallout-wiki.com/thumb.php?f=Fo4_Casque_de_jaguar_de_la_Meute.png&width=640",
+      "display_source_page": "https://fallout-wiki.com/Fichier:Fo4_Casque_de_jaguar_de_la_Meute.png",
+      "display_credit": "Archives de Vault-Tec",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в Fallout 4.",
+      "local_hide": true
+    },
+    {
+      "type": "armor",
+      "name": "Pack Masked Helm",
+      "display_image_url": "https://fallout-wiki.com/thumb.php?f=FO4_Casque_masqu%C3%A9_de_la_Meute.png&width=640",
+      "display_source_page": "https://fallout-wiki.com/Fichier:FO4_Casque_masqu%C3%A9_de_la_Meute.png",
+      "display_credit": "Archives de Vault-Tec",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в Fallout 4.",
+      "local_hide": true
+    },
+    {
+      "type": "armor",
+      "name": "Super Mutant Bladed Helmet",
+      "display_image_url": "https://fallout-wiki.com/thumb.php?f=Fo4_bladed_helmet.png&width=640",
+      "display_source_page": "https://fallout-wiki.com/Fichier:Fo4_bladed_helmet.png",
+      "display_credit": "Archives de Vault-Tec",
+      "display_kind": "exact",
+      "display_note": "Изображение соответствующего предмета в Fallout 4.",
+      "local_hide": true,
+      "display_bounds": [
+        640,
+        692,
+        45,
+        45,
+        550,
+        603
+      ]
+    },
+    {
+      "type": "armor",
+      "name": "Raider Power Helm",
+      "display_image_url": "https://andraste.info/g/fallout_4/img/08-technologies-03-power_armor-01-set-01-raider_power_armor.jpg",
+      "display_source_page": "https://andraste.info/g/fallout_4/08-technologies-03-power_armor-01-set-01-raider_power_armor.html",
+      "display_credit": "Andraste",
+      "display_kind": "set",
+      "display_note": "Полный комплект силовой брони рейдеров, не изолированная деталь.",
+      "local_hide": true
+    },
+    {
+      "type": "armor",
+      "name": "Raider Power Chest Piece",
+      "display_image_url": "https://andraste.info/g/fallout_4/img/08-technologies-03-power_armor-01-set-01-raider_power_armor.jpg",
+      "display_source_page": "https://andraste.info/g/fallout_4/08-technologies-03-power_armor-01-set-01-raider_power_armor.html",
+      "display_credit": "Andraste",
+      "display_kind": "set",
+      "display_note": "Полный комплект силовой брони рейдеров, не изолированная деталь.",
+      "local_hide": true
+    },
+    {
+      "type": "armor",
+      "name": "Raider Power Left Arm",
+      "display_image_url": "https://andraste.info/g/fallout_4/img/08-technologies-03-power_armor-01-set-01-raider_power_armor.jpg",
+      "display_source_page": "https://andraste.info/g/fallout_4/08-technologies-03-power_armor-01-set-01-raider_power_armor.html",
+      "display_credit": "Andraste",
+      "display_kind": "set",
+      "display_note": "Полный комплект силовой брони рейдеров, не изолированная деталь.",
+      "local_hide": true
+    },
+    {
+      "type": "armor",
+      "name": "Raider Power Right Arm",
+      "display_image_url": "https://andraste.info/g/fallout_4/img/08-technologies-03-power_armor-01-set-01-raider_power_armor.jpg",
+      "display_source_page": "https://andraste.info/g/fallout_4/08-technologies-03-power_armor-01-set-01-raider_power_armor.html",
+      "display_credit": "Andraste",
+      "display_kind": "set",
+      "display_note": "Полный комплект силовой брони рейдеров, не изолированная деталь.",
+      "local_hide": true
+    },
+    {
+      "type": "armor",
+      "name": "Raider Power Left Leg",
+      "display_image_url": "https://andraste.info/g/fallout_4/img/08-technologies-03-power_armor-01-set-01-raider_power_armor.jpg",
+      "display_source_page": "https://andraste.info/g/fallout_4/08-technologies-03-power_armor-01-set-01-raider_power_armor.html",
+      "display_credit": "Andraste",
+      "display_kind": "set",
+      "display_note": "Полный комплект силовой брони рейдеров, не изолированная деталь.",
+      "local_hide": true
+    },
+    {
+      "type": "armor",
+      "name": "Raider Power Right Leg",
+      "display_image_url": "https://andraste.info/g/fallout_4/img/08-technologies-03-power_armor-01-set-01-raider_power_armor.jpg",
+      "display_source_page": "https://andraste.info/g/fallout_4/08-technologies-03-power_armor-01-set-01-raider_power_armor.html",
+      "display_credit": "Andraste",
+      "display_kind": "set",
+      "display_note": "Полный комплект силовой брони рейдеров, не изолированная деталь.",
+      "local_hide": true
+    },
+    {
+      "type": "weapons",
+      "name": "Laser Gun",
+      "local_kind": "analogue",
+      "local_note": "На локальной иллюстрации представлена похожая игровая модель, не обязательно точный вариант."
+    },
+    {
+      "type": "weapons",
+      "name": "Institute Beacon",
+      "local_kind": "analogue",
+      "local_note": "На локальной иллюстрации представлена похожая игровая модель, не обязательно точный вариант."
+    },
+    {
+      "type": "weapons",
+      "name": "Butcher's Hook",
+      "local_kind": "analogue",
+      "local_note": "На локальной иллюстрации представлена похожая игровая модель, не обязательно точный вариант."
+    },
+    {
+      "type": "armor",
+      "name": "Raider Chest Piece",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Raider Left Arm",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Raider Right Arm",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Raider Left Leg",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Raider Right Leg",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Tessa's Fist",
+      "local_hide": true,
+      "display_image_url": "https://game-maps.com/fallout4/pic/tessa.webp",
+      "display_source_page": "https://game-maps.com/fallout4/fallout-4-unique-items",
+      "display_credit": "GAME-MAPS",
+      "display_kind": "exact",
+      "display_note": "Игровой экран осмотра уникального правого элемента силовой брони."
+    },
+    {
+      "type": "armor",
+      "name": "Leather Chest Piece",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Leather Left Arm",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Leather Right Arm",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Leather Left Leg",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Leather Right Leg",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Metal Chest Piece",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Metal Left Arm",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Metal Right Arm",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Metal Left Leg",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Metal Right Leg",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Combat Armor Chest Piece",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Combat Armor Left Arm",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Combat Armor Right Arm",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Combat Armor Left Leg",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Combat Armor Right Leg",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Synth Chest Piece",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Synth Left Arm",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Synth Right Arm",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Synth Left Leg",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Synth Right Leg",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "DC Guard Helm",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "DC Guard Heavy Helmet",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "DC Guard Umpire's Pads",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "DC Guard Left Arm Armor",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "DC Guard Right Arm Armor",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "DC Guard Left Shoulder",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "DC Guard Right Shoulder",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "DC Guard Left Forearm",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "DC Guard Right Forearm",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Vault-Tec Security Helmet (Dirty)",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Vault-Tec Security Helmet",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Robot Chest Piece",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Robot Left Arm",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Robot Right Arm",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Robot Left Leg",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Robot Right Leg",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Trapper Chest Piece",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Trapper Left Arm",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Trapper Right Arm",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Trapper Left Leg",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Trapper Right Leg",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Disciples Spiked Helmet",
+      "local_hide": true
+    },
+    {
+      "type": "armor",
+      "name": "Disciples Bladed Helmet",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Disciples Metal Chest Piece",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Disciples Metal Left Arm",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Disciples Metal Right Arm",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Disciples Metal Left Leg",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Disciples Metal Right Leg",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Disciples Strapped Chest Piece",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Disciples Strapped Left Arm",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Disciples Strapped Right Arm",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Disciples Strapped Left Leg",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Disciples Strapped Right Leg",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Disciples Spiked Left Arm",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Disciples Spiked Right Arm",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Disciples Spiked Left Leg",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Disciples Spiked Right Leg",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Disciples Wrapped Left Arm",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Disciples Wrapped Right Arm",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Disciples Wrapped Left Leg",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Disciples Wrapped Right Leg",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Operators Belted Chest Piece",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Operators Chest Piece",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Operators Left Arm",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Operators Right Arm",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Operators Left Armband",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Operators Right Armband",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Operators Left Leg",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Operators Right Leg",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Operators Heavy Chest Piece",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Operators Heavy Left Arm",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Operators Heavy Right Arm",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Operators Heavy Left Bracer",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Operators Heavy Right Bracer",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Operators Heavy Left Leg",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Operators Heavy Right Leg",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Operators Heavy Left Leg Guard",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Operators Heavy Right Leg Guard",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Pack Feather Necklace",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Pack Necklace",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Pack Shawl",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Pack Chest Armor",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Pack Left Bracer",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Pack Right Bracer",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Pack Left Arm",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Pack Right Arm",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Pack Bone Left Leg",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Pack Right Bone Leg",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Pack Carnival Mask",
+      "local_hide": true,
+      "display_image_url": "https://fallout-wiki.com/images/a/a1/Fo4_Masque_de_carnaval_de_la_Meute.png",
+      "display_source_page": "https://fallout-wiki.com/Fichier:Fo4_Masque_de_carnaval_de_la_Meute.png",
+      "display_credit": "Archives de Vault-Tec",
+      "display_kind": "exact",
+      "display_note": "Игровая модель карнавальной маски Стаи.",
+      "display_bounds": [
+        510,
+        401,
+        18,
+        42,
+        476,
+        323
+      ]
+    },
+    {
+      "type": "armor",
+      "name": "Pack Deer Mask",
+      "local_hide": true,
+      "display_image_url": "https://fallout-wiki.com/images/2/2f/Fo4_Masque_de_cerf_de_la_Meute.png",
+      "display_source_page": "https://fallout-wiki.com/Fichier:Fo4_Masque_de_cerf_de_la_Meute.png",
+      "display_credit": "Archives de Vault-Tec",
+      "display_kind": "exact",
+      "display_note": "Игровая модель маски оленя Стаи.",
+      "display_bounds": [
+        554,
+        679,
+        66,
+        9,
+        443,
+        654
+      ]
+    },
+    {
+      "type": "armor",
+      "name": "Pack Stuffed Chest Piece",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Pack Stuffed Left Leg",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Pack Stuffed Right Leg",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Pack Beanie and Crow Mask",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Pack Crow Mask",
+      "local_hide": true,
+      "display_image_url": "https://fallout-wiki.com/images/d/d4/Fo4_Masque_de_corbeau_de_la_Meute.png",
+      "display_source_page": "https://fallout-wiki.com/Fichier:Fo4_Masque_de_corbeau_de_la_Meute.png",
+      "display_credit": "Archives de Vault-Tec",
+      "display_kind": "exact",
+      "display_note": "Игровая модель маски ворона Стаи.",
+      "display_bounds": [
+        471,
+        471,
+        37,
+        11,
+        391,
+        451
+      ]
+    },
+    {
+      "type": "armor",
+      "name": "T-45 Helm",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "T-45 Chest Piece",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "T-45 Left Arm",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "T-45 Right Arm",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "T-45 Left Leg",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "T-45 Right Leg",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "T-60 Helm",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "T-60 Chest Piece",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "T-60 Left Arm",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "T-60 Right Arm",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "T-60 Left Leg",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "T-60 Right Leg",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Tesla T-60 Torso",
+      "local_kind": "analogue",
+      "local_note": "На локальной иллюстрации представлена похожая игровая модель, не обязательно точный вариант."
+    },
+    {
+      "type": "armor",
+      "name": "Tesla T-60 Left Arm",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Tesla T-60 Right Arm",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Vengeance",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Dog Armor",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Heavy Dog Armor",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Super Mutant Helmet",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Super Mutant Chains",
+      "local_kind": "analogue",
+      "local_note": "На локальной иллюстрации представлена похожая игровая модель, не обязательно точный вариант."
+    },
+    {
+      "type": "armor",
+      "name": "Super Mutant Chest Harness",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Super Mutant Heavy Armor",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Super Mutant Bearskin Outfit",
+      "local_hide": true
+    },
+    {
+      "type": "armor",
+      "name": "Rescue Diver Suit",
+      "local_hide": true,
+      "display_image_url": "https://andraste.info/g/fallout_4/img/41-dlc-far_harbor-10-outfit-04-rescue_diver_suit.jpg",
+      "display_source_page": "https://andraste.info/g/fallout_4/41-dlc-far_harbor-10-outfit-04-rescue_diver_suit.html",
+      "display_credit": "Andraste",
+      "display_kind": "exact",
+      "display_note": "Игровой скриншот соответствующей экипировки."
+    },
+    {
+      "type": "armor",
+      "name": "Marine Armor Chest Piece",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Marine Armor Left Arm",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Marine Armor Right Arm",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Marine Armor Left Leg",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Marine Armor Right Leg",
+      "local_kind": "set",
+      "local_note": "На локальной иллюстрации представлен комплект, а не отдельная деталь."
+    },
+    {
+      "type": "armor",
+      "name": "Marine Wetsuit",
+      "local_hide": true,
+      "display_image_url": "https://andraste.info/g/fallout_4/img/41-dlc-far_harbor-10-outfit-15-marine_wetsuit.jpg",
+      "display_source_page": "https://andraste.info/g/fallout_4/41-dlc-far_harbor-10-outfit-15-marine_wetsuit.html",
+      "display_credit": "Andraste",
+      "display_kind": "exact",
+      "display_note": "Игровой скриншот соответствующей экипировки."
+    },
+    {
+      "type": "ammo",
+      "name": ".45-70",
+      "display_image_url": "https://fallout-wiki.com/images/e/e6/FO4FH_calibre_45-70.png",
+      "display_source_page": "https://fallout-wiki.com/Fichier:FO4FH_calibre_45-70.png",
+      "display_credit": "Archives de Vault-Tec",
+      "display_kind": "exact",
+      "display_note": "Игровое изображение патрона из Far Harbor.",
+      "display_bounds": [
+        751,
+        482,
+        61,
+        46,
+        638,
+        386
+      ]
+    },
+    {
+      "type": "ammo",
+      "name": "Harpoon",
+      "display_image_url": "https://fallout-wiki.com/images/5/5b/FO4FH_harpon.png",
+      "display_source_page": "https://fallout-wiki.com/Fichier:FO4FH_harpon.png",
+      "display_credit": "Archives de Vault-Tec",
+      "display_kind": "exact",
+      "display_note": "Игровое изображение гарпуна из Far Harbor.",
+      "display_bounds": [
+        1006,
+        1093,
+        92,
+        92,
+        821,
+        908
+      ]
+    },
+    {
+      "type": "ammo",
+      "name": "Modified Bowling Ball",
+      "display_image_url": "https://fallout-wiki.com/images/e/e4/FO4FH_boule_de_bowling_modifiee.png",
+      "display_source_page": "https://fallout-wiki.com/Fichier:FO4FH_boule_de_bowling_modifiee.png",
+      "display_credit": "Archives de Vault-Tec",
+      "display_kind": "exact",
+      "display_note": "Игровое изображение модифицированного шара из Far Harbor.",
+      "display_bounds": [
+        662,
+        638,
+        48,
+        48,
+        566,
+        542
+      ]
+    },
+    {
+      "type": "ammo",
+      "name": "Syringer Ammo",
+      "display_image_url": "https://fallout-wiki.com/images/1/1d/Fo4_Seringue.png",
+      "display_source_page": "https://fallout-wiki.com/Fichier:Fo4_Seringue.png",
+      "display_credit": "Archives de Vault-Tec",
+      "display_kind": "exact",
+      "display_note": "Игровое изображение шприца; отдельные разновидности боеприпаса имеют общий внешний вид.",
+      "display_bounds": [
+        465,
+        311,
+        16,
+        21,
+        433,
+        270
+      ]
+    },
+    {
+      "type": "ammo",
+      "name": "Gamma Round",
+      "display_image_url": "https://fallout-wiki.com/images/3/35/FO76_Cartouche_Gamma.png",
+      "display_source_page": "https://fallout-wiki.com/Fichier:FO76_Cartouche_Gamma.png",
+      "display_credit": "Archives de Vault-Tec",
+      "display_kind": "analogue",
+      "display_note": "Внешне похожая гамма-картушка из Fallout 76; точное изображение Fallout 4 не подтверждено.",
+      "display_bounds": [
+        418,
+        406,
+        35,
+        26,
+        349,
+        354
+      ]
     }
   ]
 }
