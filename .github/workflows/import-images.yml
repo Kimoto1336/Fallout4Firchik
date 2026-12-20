@@ -48,6 +48,9 @@ jobs:
       - name: Generate original schematic fallbacks
         run: python scripts/generate-schematic-images.py
 
+      - name: Sync collectible artwork into guide data
+        run: python scripts/sync-guide-images.py
+
       - name: Verify WebP and full catalog manifest
         run: python scripts/verify-webp.py
 
