@@ -394,8 +394,7 @@ MANUAL_FILE_TITLES = {
     ("ammo","40mm Fragmentation Grenade"): ["Fichier:40mm fragmentation grenade.png","File:40mm fragmentation grenade.png"],
     ("ammo","Modified Bowling Ball"): ["Fichier:Modified bowling ball.png","File:Modified bowling ball.png"],
     ("ammo","Syringer Ammo"): ["Fichier:Syringer ammo.png","File:Syringer ammo.png"],
-    ("ammo","5mm"): ["Fichier:5mm round.png","File:5mm round.png","Fichier:Fo4 5mm round.png"]
-
+    ("ammo","5mm"): ["Fichier:5mm round.png","File:5mm round.png","Fichier:Fo4 5mm round.png"],
     ("companions","Cait"): ["Fichier:FO4 Cait.jpg","File:FO4 Cait.jpg"],
     ("companions","Codsworth"): ["Fichier:FO4 Codsworth.jpg","File:FO4 Codsworth.jpg"],
     ("companions","Curie"): ["Fichier:FO4 Curie 01.jpg","File:FO4 Curie 01.jpg"],
