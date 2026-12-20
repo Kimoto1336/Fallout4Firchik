@@ -238,7 +238,7 @@
       applyView();
     };
 
-    root.addEventListener('click', (event) => {
+    root.firstElementChild.addEventListener('click', (event) => {
       const regionButton = event.target.closest('[data-map-region]');
       if (regionButton) {
         filters.region = regionButton.dataset.mapRegion;
@@ -365,5 +365,6 @@
 
     window.addEventListener('resize', applyView);
     renderMapContent();
+    return () => window.removeEventListener('resize', applyView);
   };
 })();

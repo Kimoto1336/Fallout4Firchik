@@ -47,19 +47,6 @@
     return `<svg viewBox="0 0 96 96" role="presentation" focusable="false"><g fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">${path}</g></svg>`;
   };
 
-  window.filteredItems = (type) => {
-    let items = [...state.db[type]];
-    if (state.search) {
-      items = items.filter((item) => `${ru(type, item)} ${item.name} ${item.idLabel || ''} ${label(item.dlcName || '')} ${item.description || ''}`.toLocaleLowerCase('ru').includes(state.search));
-    }
-    if (state.category !== 'all') items = items.filter((item) => categoryLabel(type, item) === state.category);
-    if (state.dlc !== 'all') items = items.filter((item) => window.dlcLabel(item) === state.dlc);
-    if (state.sort === 'quest') items.sort((a, b) => Number(Boolean(b.questReward)) - Number(Boolean(a.questReward)) || ru(type, a).localeCompare(ru(type, b), 'ru'));
-    else if (state.sort === 'id') items.sort((a, b) => (a.idLabel || '').localeCompare(b.idLabel || ''));
-    else items.sort((a, b) => ru(type, a).localeCompare(ru(type, b), 'ru'));
-    return items;
-  };
-
   window.cardTemplate = (type, item) => {
     const category = categoryLabel(type, item);
     const code = item.idLabel || 'ID уточняется';
@@ -67,7 +54,7 @@
     return `
       <a class="item-card" href="#${type}/${encodeURIComponent(item.id)}" aria-label="Открыть ${escapeHtml(title)}">
         <div class="item-art" data-local-image-name="${escapeHtml(item.name)}" data-local-image-type="${type}" data-local-image-alt="${escapeHtml(title)}">
-          <span class="art-code">${escapeHtml(code)}</span>${item.artworkReference ? '<span class="art-code" style="top:auto;right:8px;bottom:8px;left:auto;color:#d4b36b">ВИЗУАЛЬНЫЙ АНАЛОГ</span>' : ''}
+          <span class="art-code">${escapeHtml(code)}</span>
           <span class="art-fallback" aria-hidden="true">${window.iconFor(type)}</span>
         </div>
         <div class="item-card-body">
@@ -79,12 +66,12 @@
   };
 
   window.getWikiImage = async (searchName, type = 'weapons') => {
-    if (typeof window.F4_LOAD_IMAGE_MANIFEST === 'function') await window.F4_LOAD_IMAGE_MANIFEST();
-    else if (window.F4_IMAGE_MANIFEST_READY) await window.F4_IMAGE_MANIFEST_READY;
-    const normalized = String(searchName || '').replace(/\s+Fallout 4$/i, '').trim();
-    return typeof window.F4_GET_STATIC_IMAGE === 'function'
-      ? window.F4_GET_STATIC_IMAGE(type, normalized)
-      : null;
+    try {
+      await window.F4_LOAD_IMAGE_MANIFEST(type);
+      return window.F4_GET_STATIC_IMAGE(type, String(searchName || '').trim());
+    } catch (error) {
+      return null;
+    }
   };
 
   window.loadImageInto = async (container) => {
@@ -97,27 +84,30 @@
     const detail = container.classList.contains('detail-visual');
     for (const src of (result.candidates || [result.url]).filter(Boolean)) {
       const image = document.createElement('img');
-      image.src = src;
+      image.src = window.F4_ASSET_URL(src);
       image.alt = container.dataset.localImageAlt || container.dataset.imageAlt || name;
       image.className = detail ? 'detail-image' : '';
       image.loading = 'eager';
       image.decoding = 'async';
       container.appendChild(image);
       try {
-        await image.decode();
+        if (typeof image.decode === 'function') await image.decode();
+        else if (!image.complete) await new Promise((resolve, reject) => { image.onload = resolve; image.onerror = reject; });
+        if (!container.isConnected) return;
         if (!image.naturalWidth || !image.naturalHeight) throw new Error('Empty image');
         container.classList.add('has-image');
-        if (detail && result.pageUrl) {
+        if (result.isSchematic && !detail) {
+          const badge = document.createElement('span'); badge.className = 'art-code schematic-label'; badge.textContent = 'СХЕМА'; container.appendChild(badge);
+        }
+        if (detail && (result.pageUrl || result.isSchematic)) {
           const link = document.createElement('a');
-          link.href = result.pageUrl;
+          link.href = result.pageUrl || '#home';
           link.target = '_blank';
           link.rel = 'noopener noreferrer';
           link.className = 'detail-visual-corner';
-          const usingReference = Boolean(result.referenceUrl && src === result.referenceUrl);
-          link.textContent = usingReference
-            ? `АНАЛОГ · ${result.referenceCreator} · ${result.referenceLicense} ↗`
-            : 'ИСТОЧНИК ИЗОБРАЖЕНИЯ ↗';
-          link.title = usingReference ? result.referenceNote : 'Страница источника изображения';
+          link.textContent = result.isSchematic ? 'СХЕМАТИЧНАЯ ИЛЛЮСТРАЦИЯ' : 'ИСТОЧНИК ИЗОБРАЖЕНИЯ ↗';
+          link.title = result.isSchematic ? 'Не точная игровая модель' : 'Страница источника изображения';
+          if (result.isSchematic) { link.removeAttribute('href'); link.removeAttribute('target'); }
           container.querySelector('.detail-visual-corner')?.replaceWith(link);
         }
         return;
@@ -174,7 +164,7 @@
     const description = item.description || 'Подробное описание для этой записи пока не добавлено.';
     const questGuide = item.questName ? `<section class="data-panel"><div class="panel-heading"><span>КАК ПОЛУЧИТЬ</span><span>${item.questOnly === false ? 'ЗАДАНИЕ НЕ ОБЯЗАТЕЛЬНО' : 'КВЕСТОВЫЙ СПОСОБ'}</span></div><div class="command-panel"><p class="command-help"><strong>Задание:</strong> ${escapeHtml(item.questNameRu || quest(item.questName))}</p><p class="command-help"><strong>Как открыть:</strong> ${escapeHtml(item.questStart || 'Начни задание у указанного персонажа или по маркеру журнала.')}</p><p class="command-help"><strong>Условие получения:</strong> ${escapeHtml(item.questCondition || 'Выполни связанный этап и проверь указанное место или награду.')}</p>${(item.questSources || []).length ? `<p class="command-help"><strong>Источники:</strong> ${item.questSources.map((url,index) => `<a class="inline-link" href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer">источник ${index+1} ↗</a>`).join(' · ')}</p>` : ''}</div></section>` : '';
     const locationMapGuide = renderLocationMap(item.locationMap);
-    const artworkNotice = item.artworkReference ? `<div class="note-strip"><span class="note-symbol">i</span><div>${escapeHtml(item.artworkReferenceNote || 'Иллюстрация-аналог, не точная модель Fallout 4.')} Автор: ${escapeHtml(item.artworkReferenceCreator || '')}. Лицензия: ${escapeHtml(item.artworkReferenceLicense || '')}. <a class="inline-link" href="${escapeHtml(item.artworkReferencePage || '#')}" target="_blank" rel="noopener noreferrer">страница файла ↗</a></div></div>` : '';
+    const artworkNotice = item.artworkReference ? `<div class="note-strip"><span class="note-symbol">i</span><div>${escapeHtml(item.artworkReferenceNote || 'Внешняя иллюстрация-аналог, не точная модель Fallout 4.')} Внешний аналог — по ссылке. Автор: ${escapeHtml(item.artworkReferenceCreator || '')}. Лицензия: ${escapeHtml(item.artworkReferenceLicense || '')}. <a class="inline-link" href="${escapeHtml(item.artworkReferencePage || '#')}" target="_blank" rel="noopener noreferrer">страница файла ↗</a></div></div>` : '';
     const noStats = type !== 'ammo' && !rows.length;
     const title = ru(type, item);
     app.innerHTML = `
@@ -211,30 +201,10 @@
     observeImages(app);
   };
 
-  const originalRender = window.render;
-  window.render = (...args) => {
-    const ready = window.F4_LOCALIZATION_READY;
-    if (!window.F4_LOCALIZATION_LOADED && ready && typeof ready.then === 'function') {
-      let timeoutId;
-      const fallback = new Promise((resolve) => {
-        timeoutId = window.setTimeout(resolve, 2500);
-      });
-      const localization = Promise.resolve(ready).catch((error) => {
-        console.warn('Continuing without optional localization:', error);
-      });
-      Promise.race([localization, fallback]).then(() => {
-        window.clearTimeout(timeoutId);
-        originalRender(...args);
-      });
-      return;
-    }
-    return originalRender(...args);
-  };
-
   const originalHome = window.renderHome;
   window.renderHome = () => {
     originalHome();
-    const rows = state.db.meta.officialDlc || [];
+    const rows = window.F4_SITE_META.officialDlc || [];
     document.querySelectorAll('.dlc-chip').forEach((chip, index) => {
       const data = rows[index];
       const strong = chip.querySelector('b');

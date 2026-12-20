@@ -1,0 +1,102 @@
+#!/usr/bin/env python3
+"""Validate the data graph and assemble static assets with a content-based version."""
+import hashlib
+import json
+import re
+import shutil
+import sys
+from pathlib import Path
+from html.parser import HTMLParser
+
+ROOT = Path(__file__).resolve().parents[1]
+DATA = ROOT / 'data'
+DIST = ROOT / 'dist'
+
+def read(name):
+    return json.loads((DATA / name).read_text(encoding='utf-8'))
+
+def compact(value):
+    return json.dumps(value, ensure_ascii=False, separators=(',', ':'))
+
+def fail(message):
+    raise SystemExit(message)
+
+def summary(db, guide):
+    counts = {key: len(db[key]) for key in ('weapons', 'armor', 'ammo', 'commands')}
+    counts.update({key: len(guide[key]) for key in ('collectibles', 'companions')})
+    counts['map'] = sum(bool(item.get('locationMap')) for key in ('weapons', 'armor') for item in db[key])
+    counts['bats'] = len([p for p in (ROOT / 'downloads/console-batches').glob('*.txt') if p.name != 'README_RU.txt'])
+    return {'counts': counts, 'officialDlc': db['meta']['officialDlc']}
+
+def validate(db, guide, manifest):
+    for key, source in [(k, db) for k in ('weapons','armor','ammo')] + [(k, guide) for k in ('collectibles','companions')]:
+        ids = [item.get('id') for item in source[key]]
+        if len(ids) != len(set(ids)) or not all(isinstance(i,str) and re.fullmatch(r'[a-z0-9][a-z0-9-]*', i) for i in ids):
+            fail(f'{key}: duplicate or invalid IDs')
+    ammo = {i['id'] for i in db['ammo']}
+    for key, field in [('weapons','ammoLinkId'),('armor','requiresAmmoId')]:
+        for item in db[key]:
+            if item.get(field) and item[field] not in ammo:
+                fail(f'{key}/{item["id"]}: broken {field}')
+    rows = {(row['type'],row['name']): row for row in manifest['assets']}
+    for key in ('collectibles','companions'):
+        for item in guide[key]:
+            name = item['id'] if key == 'collectibles' else (item.get('originalName') or item['name'])
+            if rows.get((key,name),{}).get('local') != item.get('imagePath') or not item.get('imagePath'):
+                fail(f'{key}/{item["id"]}: guide image differs from manifest')
+    for row in manifest['assets']:
+        path = row.get('local','')
+        if not path.startswith('./assets/images/') or not (ROOT / path).is_file() or not (ROOT / path).resolve().is_relative_to(ROOT / 'assets/images'):
+            fail(f'Invalid local image path: {path}')
+    batch_script = (ROOT/'assets/js/console-batches.js').read_text(encoding='utf-8')
+    match = re.search(r'const groups=(\[.*?\]);', batch_script, re.S)
+    groups = json.loads(match.group(1))
+    names = [f['name'] for group in groups for f in group['files']]
+    actual = {p.name for p in (ROOT/'downloads/console-batches').glob('*.txt') if p.name != 'README_RU.txt'}
+    if set(names) != actual or len(names) != len(set(names)):
+        fail('Batch renderer does not match the downloadable files')
+    return rows
+
+class LocalLinks(HTMLParser):
+    def handle_starttag(self, tag, attrs):
+        for name,value in attrs:
+            if name in ('src','href') and value and value.startswith('./'):
+                path = value.split('?',1)[0]
+                if not (DIST / path).is_file(): fail(f'Missing published resource: {path}')
+
+def main():
+    db, guide, manifest = (read(name) for name in ('db.json','guide-data.json','image-sources.json'))
+    validate(db,guide,manifest)
+    meta = 'window.F4_SITE_META = ' + compact(summary(db,guide)) + ';\n'
+    if '--update-meta' in sys.argv:
+        (DATA/'site-meta.js').write_text(meta,encoding='utf-8')
+        return
+    # The deployed summary is always derived from the current inputs.
+    if DIST.exists(): shutil.rmtree(DIST)
+    DIST.mkdir()
+    shutil.copytree(ROOT/'assets',DIST/'assets')
+    shutil.copytree(ROOT/'downloads',DIST/'downloads')
+    (DIST/'data').mkdir()
+    for name, value in [('db.json',db),('guide-data.json',guide),('image-sources.json',manifest)]:
+        (DIST/'data'/name).write_text(compact(value),encoding='utf-8')
+    for section in ('weapons','armor','ammo'):
+        fields = ('type','name','local','source_page','reference_image_url','reference_source_page','reference_creator','reference_license','reference_note')
+        rows = [{key: row[key] for key in fields if row.get(key)} for row in manifest['assets'] if row['type']==section]
+        (DIST/'data'/f'art-{section}.json').write_text(compact({'assets':rows}),encoding='utf-8')
+    (DIST/'data'/'site-meta.js').write_text(meta,encoding='utf-8')
+    for obsolete in ('card-image-fix.js','translation-refinements.js'):
+        (DIST/'assets/js'/obsolete).unlink(missing_ok=True)
+    html = (ROOT/'index.html').read_text(encoding='utf-8')
+    digest = hashlib.sha256(html.encode())
+    for path in sorted(DIST.rglob('*')):
+        if path.is_file(): digest.update(str(path.relative_to(DIST)).encode()); digest.update(path.read_bytes())
+    version = digest.hexdigest()[:12]
+    html = html.replace('name="site-version" content="dev"',f'name="site-version" content="{version}"')
+    html = re.sub(r'((?:src|href)="\./[^"?]+\.(?:css|js))"',r'\1?v='+version+'"',html)
+    (DIST/'index.html').write_text(html,encoding='utf-8')
+    (DIST/'.nojekyll').touch()
+    LocalLinks().feed(html)
+    print(f'BUILD_OK version={version}; counts={summary(db,guide)["counts"]}')
+    for path in sorted((DIST/'data').iterdir()): print(path.name,path.stat().st_size)
+
+if __name__ == '__main__': main()

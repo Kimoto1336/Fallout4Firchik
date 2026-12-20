@@ -47,7 +47,7 @@
 
   // Игровые изображения уже лежат в assets/images/companions и подключаются прямым локальным путём.
   const companionImage = (item, eager = false) => {
-    const path = item.imagePath || '';
+    const path = item.imagePath ? window.F4_ASSET_URL(item.imagePath) : '';
     if (!path) return '';
     return '<img class="guide-character-image" src="' + escapeHtml(path) + '" alt="' + escapeHtml(item.name || 'Компаньон Fallout 4') + '" loading="' + (eager ? 'eager' : 'lazy') + '" decoding="async">';
   };
@@ -75,7 +75,7 @@
   };
 
   const collectibleImage = (item, eager = false) => {
-    const path = item.imagePath || '';
+    const path = item.imagePath ? window.F4_ASSET_URL(item.imagePath) : '';
     if (!path) return '';
     return '<img class="guide-collectible-image" src="' + escapeHtml(path) + '" alt="' + escapeHtml(item.name || 'Коллекционный предмет Fallout 4') + '" loading="' + (eager ? 'eager' : 'lazy') + '" decoding="async">';
   };
@@ -223,22 +223,27 @@
     const more = appRoot.querySelector('#guide-more');
     let quick = 'all';
     let visible = 36;
+    let searchTimer;
+    const sorted = [...records].sort((a,b) => a.name.localeCompare(b.name,'ru'));
+    const normalize = v => String(v || '').trim().toLocaleLowerCase('ru').replace(/ё/g,'е');
+    const searchIndex = new Map(sorted.map(item => [item, normalize([item.name,item.originalName,item.itemId,item.idLabel,item.category,item.series,item.location,item.detail,item.bonus,item.effect,item.access,item.perk,item.quest,item.dlc].join(' '))]));
 
     const filtered = () => {
-      const q = search.value.trim().toLocaleLowerCase('ru');
-      return records.filter((item) => {
+      const q = normalize(search.value);
+      return sorted.filter((item) => {
         const addon = item.addon || item.dlc || 'Базовая игра';
-        if (kind.value !== 'all' && item.type !== kind.value) return false;
+        if (kind.value !== 'all' && (kind.value === 'magazine' ? !['magazine','book'].includes(item.type) : item.type !== kind.value)) return false;
         if (dlc.value !== 'all' && addon !== dlc.value) return false;
         if (quick !== 'all' && (quick === 'magazine' ? !['magazine','book'].includes(item.type) : item.type !== quick)) return false;
         if (q) {
-          const haystack = [item.name,item.originalName,item.category,item.series,item.location,item.detail,item.bonus,item.effect,item.access,item.perk,item.quest,item.dlc].join(' ').toLocaleLowerCase('ru');
+          const haystack = searchIndex.get(item);
           if (!haystack.includes(q)) return false;
         }
         return true;
-      }).sort((a,b) => a.name.localeCompare(b.name,'ru'));
+      });
     };
 
+    const wireImages = () => isCollectibles ? wireCollectibleImages(grid) : wireCompanionImages(grid);
     const update = () => {
       const matches = filtered();
       const shown = matches.slice(0,visible);
@@ -247,11 +252,12 @@
         '<div class="empty-state"><div><strong>Ничего не найдено</strong><span>Измени запрос или сбрось фильтры.</span></div></div>';
       more.innerHTML = matches.length > visible ? '<button type="button" class="button" id="guide-show-all">Показать все найденные записи <span>↓</span></button>' : '';
       const all = more.querySelector('#guide-show-all');
-      if (all) all.addEventListener('click', () => { visible = matches.length; update(); });
+      if (all) all.addEventListener('click', () => { grid.insertAdjacentHTML('beforeend', matches.slice(shown.length).map(isCollectibles ? collectibleCard : companionCard).join('')); visible = matches.length; more.replaceChildren(); wireImages(); });
+      wireImages();
     };
 
-    search.addEventListener('input', () => { visible=36; update(); });
-    kind.addEventListener('change', () => { visible=36; update(); });
+    search.addEventListener('input', () => { visible=36; clearTimeout(searchTimer); searchTimer=setTimeout(() => { if (search.isConnected) update(); }, 85); });
+    kind.addEventListener('change', () => { quick='all'; appRoot.querySelectorAll('[data-quick]').forEach(x=>x.classList.toggle('active',x.dataset.quick==='all')); visible=36; update(); });
     dlc.addEventListener('change', () => { visible=36; update(); });
     appRoot.querySelectorAll('[data-quick]').forEach(button => button.addEventListener('click', () => {
       quick = button.dataset.quick;

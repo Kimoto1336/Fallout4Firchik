@@ -1,143 +1,44 @@
-/* Russian Fallout 4 item names and static artwork URLs.
-   English source names stay available for IDs, console commands and bilingual search. */
+/* Localized display names and reusable image manifests. */
 (() => {
   'use strict';
-  const weapons = {
-    ".44 Pistol":"Пистолет калибра .44","Eddie's Peace":"Мир Эдди","Kellogg's Pistol":"Пистолет Келлога","The Gainer":"Добытчик","10mm Pistol":"10-мм пистолет","Wastelander's Friend":"Друг Пустоши","Deliverer":"Спаситель","Classic 10mm Pistol":"Классический 10-мм пистолет","Flare Gun":"Сигнальный пистолет","Western Revolver":"Западный револьвер",
-    "Assault Rifle":"Штурмовой карабин","December's Child":"Дитя декабря","Overseer's Guardian":"Страж смотрителя","Combat Rifle":"Боевой карабин","Gauss Rifle":"Карабин Гаусса","The Last Minute":"В последнюю минуту","Handmade Rifle":"Самодельный карабин","Hunting Rifle":"Охотничий карабин","Reba":"Реба","Reba II":"Реба II","Tinker Tom Special":"Особый карабин Тинкера Тома","Lever-action Rifle":"Карабин с рычажным затвором","Lucky Eddy":"Счастливчик Эдди","Old Reliable":"Старый надёжный","Radium Rifle":"Радиевый карабин","Kiloton Radium Rifle":"Килотонный радиевый карабин","Radical Conversion":"Радикальное преобразование","Railway Rifle":"Гвоздемёт","Submachine Gun":"Пистолет-пулемёт","Silver Submachine Gun":"Серебряный пистолет-пулемёт","Spray N' Pray":"Жми и молись","Syringer":"Инъекционный карабин",
-    "Combat Shotgun":"Боевой дробовик","Justice":"Справедливость","Le Fusil Terribles":"Ужасный дробовик","Double-barrel Shotgun":"Двуствольный дробовик","Pipe Bolt-action":"Гладкоствольный карабин с затвором","Pipe Gun":"Гладкоствол","Pipe Revolver":"Гладкоствольный револьвер","Fat Man":"Толстяк","Big Boy":"Большой парень","The Striker":"Страйкер","Nuka-nuke Launcher":"Ядер-Мёт","Flamer":"Огнемёт","Sergeant Ash":"Сержант Эш","Harpoon Gun":"Гарпуномёт","Admiral's Friend":"Друг адмирала","Skipper's Last Stand":"Последний бой Шкипера","Defender's Harpoon Gun":"Гарпуномёт защитника","Junk Jet":"Мусорная пушка","Minigun":"Миниган","Ashmaker":"Испепелитель","Missile Launcher":"Ракетная установка","Partystarter":"Заводила","Death From Above":"Смерть с небес","Broadsider":"Залп","Institute Laser":"Институтский лазер","Virgil's Rifle":"Карабин Вирджила","Laser Musket":"Лазерный мушкет","Laser Gun":"Лазерное оружие","Old Faithful":"Старая верность","Survivor's Special":"Особое оружие выжившего","Good Intentions":"Добрые намерения","Prototype Up77 \"Limitless Potential\"":"Прототип UP77 «Неограниченный потенциал»","Righteous Authority":"Праведный властелин","Wazer Wifle":"Уазер-райфл","Gatling Laser":"Гатлинг-лазер","Final Judgment":"Последний приговор","Aeternus":"Этернус","Plasma Gun":"Плазменное оружие","Experiment 18-A":"Эксперимент 18-А","Sentinel's Plasmacaster":"Плазмакастер стража","Alien Blaster Pistol":"Пистолет пришельцев","Hub's Alien Blaster":"Пистолет пришельцев из Хаба","Cryolator":"Криолятор","Thirst Zapper":"Жаждоутолитель","Salvaged Assaultron Head":"Снятая голова штурмотрона","Tesla Rifle":"Тесла-карабин","Gamma Gun":"Гамма-пушка","Lorenzo's Artifact Gun":"Артефактная пушка Лоренцо","Zeta Gun":"Зета-пушка","Acid Soaker":"Кислоплюй",
-    "Baseball Grenade":"Бейсбольная граната","Cryogenic Grenade":"Криогенная граната","Fragmentation Grenade":"Осколочная граната","Fragmentation Grenade MIRV":"Осколочная граната MIRV","Smart Fragmentation Grenade":"Умная осколочная граната","Hallucigen Gas Grenade":"Газовая граната «Галлюциген»","Fury Grenade":"Граната ярости","Persuasion Grenade":"Граната убеждения","Predator Grenade":"Граната хищника","Homing Beacon":"Наводящий маяк","Institute EM Pulse Grenade":"ЭМИ-граната Института","Molotov Cocktail":"Коктейль Молотова","Nuka Grenade":"Ядер-граната","Nuka Cherry Grenade":"Граната «Ядер-Вишня»","Nuka Quantum Grenade":"Граната «Ядер-Квантум»","Plasma Grenade":"Плазменная граната","Pulse Grenade":"Импульсная граната","Bottlecap Mine":"Мина с крышками","Cryo Mine":"Криогенная мина","Fragmentation Mine":"Осколочная мина","Nuke Mine":"Ядерная мина","Plasma Mine":"Плазменная мина","Pulse Mine":"Импульсная мина","Artillery Smoke Grenade":"Дымовая граната для артиллерии","Institute Beacon":"Маяк Института","Synth Relay Grenade":"Граната вызова синтов","Vertibird Signal Grenade":"Сигнальная граната винтокрыла","Bear Trap":"Капкан","Bleeding Bear Trap":"Кровоточащий капкан","Caltrops":"Калтропы","Poisoned Caltrops":"Отравленные калтропы",
-    "Assaultron Blade":"Клинок штурмотрона","Sword of Wonders":"Меч чудес","Zao's Sword":"Меч Цзао","Combat Knife":"Боевой нож","Pickman's Blade":"Клинок Пикмана","Disciples Blade":"Нож Адептов","Throatslicer":"Горлорез","Grognak's Axe":"Топор Грогнака","Machete":"Тесак","Kremvh's Tooth":"Зуб Кремва","Mr. Handy Buzz Blade":"Циркулярный резак Мистера Помощника","Revolutionary Sword":"Меч революционера","Revolutionary's Sword":"Меч революционера","Shem Drowne Sword":"Меч Шема Драуна","Shem Drowne's Sword":"Меч Шема Драуна","Reckoning":"Страшный суд","The Harvester":"Жнец","Shishkebab":"Шиш-кебаб","Switchblade":"Выкидной нож","Baseball Bat":"Бейсбольный биток","2076 World Series Baseball Bat":"Бейсбольный биток Мировой серии 2076","Cito's Shiny Slugger":"Блестящая дубина Цито","Fencebuster":"Фенсбастер","Rockville Slugger":"Роквилльский боксер","Board":"Доска","Commie Whacker":"Молот для комми","Lead Pipe":"Свинцовая труба","Pipe Wrench":"Разводной ключ","Big Jim":"Большой Джим","Pole Hook":"Багор","Bloodletter":"Кровопускатель","The Fish Catcher":"Ловец рыбы","Pool Cue":"Бильярдный кий","Rolling Pin":"Скалка","Security Baton":"Дубинка охраны","Sledgehammer":"Кувалда","Super Sledge":"Супермолот","Atom's Judgement":"Атомное правосудие","Swatter":"Бейсбольная дубина","Tire Iron":"Монтировка","Walking Cane":"Трость","Boxing Glove":"Боксёрская перчатка","Deathclaw Gauntlet":"Перчатка когтя смерти","Knuckles":"Кастет","Meat Hook":"Крюк для мяса","Butcher's Hook":"Мясницкий крюк","Power Fist":"Силовой кастет","The Problem Solver":"Человек, который решает проблемы"
+  const names = window.F4_LOCALIZATION;
+  const translateName = (type, item) => {
+    const name = typeof item === 'string' ? item : item?.name || '';
+    return names[type]?.[name] || name;
   };
-  const ammo = {
-    "40mm Fragmentation Grenade":"40-мм осколочная граната",".308 Round":"Патрон калибра .308",".38 Round":"Патрон калибра .38",".44 Round":"Патрон калибра .44",".45 Round":"Патрон калибра .45",".45-70":"Патрон калибра .45-70",".50 Caliber":"Патрон калибра .50","5mm":"5-мм патрон","5.56mm":"Патрон калибра 5,56 мм","7.62mm":"Патрон калибра 7,62 мм","10mm":"10-мм патрон","Shotgun Shell":"Патрон дробовика","2mm EC":"2-мм электромагнитный картридж","Mini Nuke":"Ядерный мини-заряд","Missile":"Ракета","Cannonball":"Пушечное ядро","Plasma Cartridge":"Заряд плазмы","Fusion Cell":"Ядерная батарея","Gamma Round":"Патрон для гамма-пушки","Alien Blaster Round":"Боеприпас для бластера пришельцев","Cryo Cell":"Криогенный заряд","Flamer Fuel":"Топливо для огнемёта","Flare":"Сигнальная ракета","Junk":"Хлам","Syringer Ammo":"Шприцы","Railway Spike":"Железнодорожный гвоздь","Harpoon":"Гарпун","Modified Bowling Ball":"Модифицированный шар для боулинга","Fusion Core":"Ядерный блок","Blue Paintball":"Синий шарик для пейнтбола","Green Paintball":"Зелёный шарик для пейнтбола","Red Paintball":"Красный шарик для пейнтбола","Orange Paintball":"Оранжевый шарик для пейнтбола","Glow Paintball":"Светящийся шарик для пейнтбола","White Paintball":"Белый шарик для пейнтбола","Yellow Paintball":"Жёлтый шарик для пейнтбола"
-  };
-  const armorExact = {
-    "DC Guard Helm":"Шлем охраны Даймонд-сити","DC Guard Heavy Helmet":"Тяжёлый шлем охраны Даймонд-сити","DC Guard Umpire's Pads":"Защитные накладки судьи Даймонд-сити","DC Guard Left Arm Armor":"Броня левой руки охраны Даймонд-сити","DC Guard Right Arm Armor":"Броня правой руки охраны Даймонд-сити","DC Guard Left Shoulder":"Левый наплечник охраны Даймонд-сити","DC Guard Right Shoulder":"Правый наплечник охраны Даймонд-сити","DC Guard Left Forearm":"Левый наруч охраны Даймонд-сити","DC Guard Right Forearm":"Правый наруч охраны Даймонд-сити",
-    "Vault-Tec Security Helmet (Dirty)":"Грязный шлем охраны «Волт-Тек»","Vault 81 Security Armor (Dirty)":"Грязная броня охраны Убежища 81","Vault-Tec Security Armor (Vault 111 Dirty)":"Грязная броня охраны Убежища 111","Vault-Tec Security Armor (Vault 111 Clean)":"Чистая броня охраны Убежища 111","Covenant Security Armor":"Броня охраны «Ковенанта»",
-    "Assault Gas Mask":"Штурмовая противогазовая маска","Assault Marine Armor Helmet":"Шлем штурмовой брони морской пехоты","Assaultron Helmet":"Шлем штурмотрона","Brotherhood of Steel Hood":"Капюшон Братства Стали","Brown Flight Helmet":"Коричневый лётный шлем","Disciples Banded Helmet":"Полосатый шлем Адептов","Disciples Bladed Helmet":"Шлем Адептов с лезвиями","Disciples Cowl":"Клобук Адептов","Disciples Head Covering":"Головной убор Адептов","Eyebot Helmet":"Шлем эйбота","Flight Helmet":"Лётный шлем","Gas Mask":"Противогаз","Gas Mask with Goggles":"Противогаз с очками","Green Hood":"Зелёный капюшон","Inquisitor's Cowl":"Клобук инквизитора","Lobster Trap Helmet":"Шлем из ловушки для омаров","Marine Tactical Helmet":"Тактический шлем морской пехоты","Mechanist's Helmet":"Шлем Механиста",
-    "Pack Beanie and Crow Mask":"Шапка и маска ворона Стаи","Pack Buffalo Helmet":"Шлем буйвола Стаи","Pack Carnival Mask":"Карнавальная маска Стаи","Pack Crow Mask":"Маска ворона Стаи","Pack Deer Mask":"Маска оленя Стаи","Pack Elephant Helmet":"Шлем слона Стаи","Pack Helmet":"Шлем Стаи","Pack Horned Helm":"Рогатый шлем Стаи","Pack Jaguar Helmet":"Шлем ягуара Стаи","Pack Masked Helm":"Маскированный шлем Стаи","Pack Moose Helmet":"Шлем лося Стаи","Pack Moose Helmet (Nuka-World)":"Шлем лося Стаи (Ядер-Мир)",
-    "Red Flight Helmet":"Красный лётный шлем","Sack Hood":"Капюшон из мешка","Sack Hood with Hoses":"Капюшон из мешка со шлангами","Sack Hood with Straps":"Капюшон из мешка с ремнями","Security Helmet":"Шлем охраны","Sentry Bot Helmet":"Шлем робота-часового","Spacesuit Costume Helmet":"Шлем скафандра","Synth Field Helmet":"Полевой шлем синта","Synth Helmet":"Шлем синта","Vault-Tec Security Helmet":"Шлем охраны «Волт-Тек»","Yellow Flight Helmet":"Жёлтый лётный шлем",
-    "Tessa's Fist":"Кулак Тессы","Vengeance":"Возмездие","Pip-Boy Glove":"Перчатка Пип-Боя","Wedding Ring":"Обручальное кольцо","Shock Collar":"Электрошоковый ошейник","Spiked Muzzle":"Намордник с шипами","Dog Helmet":"Шлем Псины","Chain Dog Collar":"Цепной ошейник Псины","Dog Collar":"Ошейник Псины","Double Dog Collar":"Двойной ошейник Псины","Reinforced Dog Collar":"Усиленный ошейник Псины","Spiked Dog Collar":"Ошипованный ошейник Псины","Dog Armor":"Броня Псины","Heavy Dog Armor":"Тяжёлая броня Псины","Light Dog Armor":"Лёгкая броня Псины",
-    "Super Mutant Aviator Cap":"Лётная кепка супермутанта","Super Mutant Bladed Helmet":"Шлем супермутанта с лезвиями","Super Mutant Cage Helmet":"Клетчатый шлем супермутанта","Super Mutant Helmet":"Шлем супермутанта","Super Mutant Chains":"Цепи супермутанта","Super Mutant Chest Harness":"Нагрудная портупея супермутанта","Super Mutant Cowl Armor":"Броня-капюшон супермутанта","Super Mutant Heavy Armor":"Тяжёлая броня супермутанта","Super Mutant Light Body Armor":"Лёгкая броня супермутанта","Super Mutant Shoulder Rags":"Наплечные лоскуты супермутанта","Watcher's Bandage":"Повязка Смотрителя","Super Mutant Arm Guards":"Наручи супермутанта","Super Mutant Bracers":"Браслеты супермутанта","Super Mutant Heavy Gauntlets":"Тяжёлые перчатки супермутанта","Super Mutant Wrist Wraps":"Обмотки запястий супермутанта","Super Mutant Leg Armor":"Защита ног супермутанта","Super Mutant Leg Guards":"Наколенники супермутанта","Super Mutant Waistcloth":"Набедренная повязка супермутанта","Super Mutant Bearskin Outfit":"Одежда супермутанта из медвежьей шкуры",
-    "Child Uniform":"Детская форма","Kid's Baseball Cap":"Детская бейсболка","Kid's Dress":"Детское платье","Kid's Pajamas":"Детская пижама","Kid's Shirt and Jeans":"Детская рубашка и джинсы","Nat's Dress":"Платье Нэт","Street Urchin Rags":"Лохмотья уличного беспризорника","Squire's Uniform":"Форма оруженосца","Vault 81 Jumpsuit":"Комбинезон Убежища 81","Mechanist's Armor":"Броня Механиста","Acadia's Shield":"Щит Акадии","Atom's Bulwark":"Оплот Атома","Yao-guai Finger Necklace":"Ожерелье из пальцев яо-гая","The Captain's Hat":"Шляпа Капитана","Rescue Diver Suit":"Костюм водолаза-спасателя","Marine Wetsuit":"Гидрокостюм морской пехоты","Robes of Atom's Devoted":"Одеяния преданных Атома","Vault 88 Jumpsuit":"Комбинезон Убежища 88","Silver Shroud Costume":"Костюм Серебряного Плаща","Silver Shroud Hat":"Шляпа Серебряного Плаща"
-  };
-  const parts = [
-    [/^heavy left arm$/i,"тяжёлая левая рука"],[/^heavy right arm$/i,"тяжёлая правая рука"],[/^heavy left leg$/i,"тяжёлая левая нога"],[/^heavy right leg$/i,"тяжёлая правая нога"],[/^metal left arm$/i,"металлическая левая рука"],[/^metal right arm$/i,"металлическая правая рука"],[/^spiked left arm$/i,"левая рука с шипами"],[/^spiked right arm$/i,"правая рука с шипами"],[/^strapped left arm$/i,"левая рука с ремнями"],[/^strapped right arm$/i,"правая рука с ремнями"],[/^wrapped left arm$/i,"обмотанная левая рука"],[/^wrapped right arm$/i,"обмотанная правая рука"],[/^metal left leg$/i,"металлическая левая нога"],[/^metal right leg$/i,"металлическая правая нога"],[/^spiked left leg$/i,"левая нога с шипами"],[/^spiked right leg$/i,"правая нога с шипами"],[/^strapped left leg$/i,"левая нога с ремнями"],[/^strapped right leg$/i,"правая нога с ремнями"],[/^wrapped left leg$/i,"обмотанная левая нога"],[/^wrapped right leg$/i,"обмотанная правая нога"],[/^left arm$/i,"левая рука"],[/^right arm$/i,"правая рука"],[/^left leg$/i,"левая нога"],[/^right leg$/i,"правая нога"],
-    [/^left armband$/i,"повязка на левой руке"],[/^right armband$/i,"повязка на правой руке"],[/^left bracer$/i,"наруч на левой руке"],[/^right bracer$/i,"наруч на правой руке"],
-    [/^heavy left bracer$/i,"тяжёлый наруч на левой руке"],[/^heavy right bracer$/i,"тяжёлый наруч на правой руке"],[/^heavy left leg guard$/i,"тяжёлая защита левой ноги"],[/^heavy right leg guard$/i,"тяжёлая защита правой ноги"],
-    [/^left shoulder$/i,"левый наплечник"],[/^right shoulder$/i,"правый наплечник"],[/^left forearm$/i,"левый наруч"],[/^right forearm$/i,"правый наруч"],
-    [/^belted chest piece$/i,"нагрудник с ремнями"],[/^stuffed chest piece$/i,"мягкий нагрудник"],[/^chest armor$/i,"нагрудная броня"],[/^chest piece$/i,"нагрудник"],[/^heavy chest piece$/i,"тяжёлый нагрудник"],
-    [/^metal chest piece$/i,"металлический нагрудник"],[/^spiked helmet$/i,"шлем с шипами"],[/^hood$/i,"капюшон"],[/^helmet$/i,"шлем"],[/^helm$/i,"шлем"],[/^head covering$/i,"головной убор"],[/^cowl$/i,"клобук"],[/^mask$/i,"маска"],
-    [/^feather necklace$/i,"ожерелье из перьев"],[/^necklace$/i,"ожерелье"],[/^shawl$/i,"шаль"],[/^moose helmet$/i,"шлем лося"],[/^stuffed left leg$/i,"мягкая защита левой ноги"],[/^stuffed right leg$/i,"мягкая защита правой ноги"],[/^bone left leg$/i,"костяная защита левой ноги"],[/^right bone leg$/i,"костяная защита правой ноги"]
-  ];
-  function armorName(name) {
-    if (armorExact[name]) return armorExact[name];
-    const power = name.toUpperCase().match(/\b(T-45|T-51|T-60|X-01)\b/);
-    if (power) {
-      const tail = name.replace(new RegExp(power[1],"i"),"").replace(/^[\s-]+/,"").toLowerCase();
-      const part = parts.find(([re]) => re.test(tail));
-      return "Силовая броня " + power[1] + (part ? " — " + part[1] : "");
-    }
-    const families = [
-      [/^Marine Armor\s*/i,"Броня морской пехоты"],[/^Raider Power\s*/i,"Рейдерская силовая броня"],[/^Raider\s*/i,"Рейдерская броня"],[/^Leather\s*/i,"Кожаная броня"],[/^Metal\s*/i,"Металлическая броня"],[/^Combat Armor\s*/i,"Боевая броня"],[/^Synth\s*/i,"Броня синтов"],[/^Robot\s*/i,"Роботизированная броня"],[/^Trapper\s*/i,"Броня трапперов"],[/^Disciples\s*/i,"Броня Адептов"],[/^Operators\s*/i,"Броня Операторов"],[/^Pack\s*/i,"Броня Стаи"],[/^Super Mutant\s*/i,"Экипировка супермутанта"]
-    ];
-    for (const [re,label] of families) {
-      if (re.test(name)) {
-        const tail = name.replace(re,"");
-        const part = parts.find(([pattern]) => pattern.test(tail));
-        if (part) return label + " — " + part[1];
-        return label + (tail ? " — " + tail.replace(/Heavy/ig,"тяжёлая").replace(/Light/ig,"лёгкая").replace(/Spiked/ig,"с шипами").replace(/Metal/ig,"металлическая") : "");
-      }
-    }
-    return name.replace(/\bHelmet\b/gi,"шлем").replace(/\bHood\b/gi,"капюшон").replace(/\bMask\b/gi,"маска").replace(/\bArmor\b/gi,"броня").replace(/\bSuit\b/gi,"костюм").replace(/\bJumpsuit\b/gi,"комбинезон");
-  }
-  const externalNames = window.F4_LOCALIZATION || {};
-  function translateName(type,item) {
-    const name = typeof item === "string" ? item : (item && item.name) || "";
-    if (type === "weapons") return weapons[name] || (externalNames.weapons && externalNames.weapons[name]) || name;
-    if (type === "ammo") return ammo[name] || (externalNames.ammo && externalNames.ammo[name]) || name;
-    if (type === "armor") return armorExact[name] || (externalNames.armor && externalNames.armor[name]) || armorName(name);
-    return name;
-  }
-  const dlcNames = {"BASE GAME":"Основная игра","Base Game":"Основная игра","DLC":"Дополнение","Automatron":"Автоматрон","Wasteland Workshop":"Мастерская Пустоши","Far Harbor":"Фар-Харбор","Contraptions Workshop":"Мастерская изобретений","Vault-Tec Workshop":"Мастерская «Волт-Тек»","Nuka-World":"Ядер-Мир","Creation Club":"Creation Club"};
-  function translateDlc(value) { return dlcNames[value] || (externalNames.dlc && externalNames.dlc[value]) || value || "Основная игра"; }
-  function translateDlcItem(item) { return translateDlc(item.contentType || item.dlcName || (item.dlc ? "DLC" : "BASE GAME")); }
-
+  const translateDlc = (value) => names.dlc[value] || value || 'Основная игра';
+  const translateDlcItem = item => translateDlc(item.contentType || item.dlcName || (item.dlc ? 'DLC' : 'BASE GAME'));
   window.F4_TRANSLATE_NAME = translateName;
   window.F4_TRANSLATE_DLC = translateDlc;
   window.F4_TRANSLATE_DLC_ITEM = translateDlcItem;
-  window.displayName = (type,item) => translateName(type,item);
+  window.displayName = translateName;
   window.dlcLabel = translateDlcItem;
 
-  const imageManifest = { url: './data/image-sources.json?v=20261220.3', promise: null, entries: new Map() };
-  async function loadImageManifest() {
-    if (!imageManifest.promise) {
-      imageManifest.promise = fetch(imageManifest.url, { cache: 'force-cache' })
-        .then(response => {
-          if (!response.ok) throw new Error('Image manifest HTTP ' + response.status);
-          return response.json();
-        })
-        .then(data => {
-          window.F4_IMAGE_MANIFEST_DATA = data;
-          for (const row of data.assets || []) imageManifest.entries.set(row.type + ':' + row.name, row);
-          return imageManifest.entries;
-        })
-        .catch(error => {
-          imageManifest.promise = null;
-          console.warn('Fallout image manifest unavailable:', error);
-          return imageManifest.entries;
-        });
+  const requests = new Map();
+  const entries = new Map();
+  window.F4_LOAD_IMAGE_MANIFEST = (type) => {
+    const section = ['weapons', 'armor', 'ammo'].includes(type) && window.F4_SITE_VERSION !== 'dev' ? type : 'all';
+    if (requests.has('all')) return requests.get('all');
+    if (!requests.has(section)) {
+      const path = section === 'all' ? './data/image-sources.json' : './data/art-' + section + '.json';
+      const promise = window.F4_FETCH_JSON(path).then(data => {
+        if (!Array.isArray(data.assets)) throw new Error('Некорректный реестр изображений.');
+        for (const row of data.assets) entries.set(row.type + ':' + row.name, row);
+        return data;
+      }).catch(error => { requests.delete(section); throw error; });
+      requests.set(section, promise);
     }
-    return imageManifest.promise;
-  }
-
-  function imageFor(type, name) {
-    const row = imageManifest.entries.get(type + ':' + name);
-    if (!row) return null;
-    const reference = row.reference_image_url ? [row.reference_image_url] : [];
-    const local = row.local ? [row.local] : [];
-    const localIsExactWebP = Boolean(local[0] && /\\.webp$/i.test(local[0]));
-    const candidates = localIsExactWebP ? [...local, ...reference] : [...reference, ...local];
-    if (!candidates.length) return null;
-    return {
-      url: candidates[0],
-      candidates,
-      pageUrl: row.reference_source_page || row.source_page || '',
-      referenceUrl: row.reference_image_url || '',
-      referenceCreator: row.reference_creator || '',
-      referenceLicense: row.reference_license || '',
-      referenceNote: row.reference_note || '',
-      isReferenceAnalogue: Boolean(row.reference_image_url)
-    };
-  }
-
-  window.F4_GET_STATIC_IMAGE = imageFor;
-  window.F4_IMAGE_MANIFEST_DATA = { assets: [] };
-  window.F4_LOAD_IMAGE_MANIFEST = () => typeof fetch === 'function'
-    ? loadImageManifest()
-    : Promise.resolve(imageManifest.entries);
-  window.F4_IMAGE_MANIFEST_READY = typeof fetch === 'function'
-    ? loadImageManifest()
-    : Promise.resolve(imageManifest.entries);
-  window.filteredItems = (type) => {
-    let items = [...state.db[type]];
-    if (state.search) items = items.filter((item) => [translateName(type,item),item.name,item.idLabel || "",translateDlcItem(item),item.dlcName || "",item.description || ""].join(" ").toLocaleLowerCase("ru").includes(state.search));
-    if (state.category !== "all") items = items.filter((item) => categoryLabel(type,item) === state.category);
-    if (state.dlc !== "all") items = items.filter((item) => translateDlcItem(item) === state.dlc);
-    if (state.sort === "quest") items.sort((a,b) => Number(Boolean(b.questReward))-Number(Boolean(a.questReward)) || translateName(type,a).localeCompare(translateName(type,b),"ru"));
-    else if (state.sort === "id") items.sort((a,b) => (a.idLabel || "").localeCompare(b.idLabel || ""));
-    else items.sort((a,b) => translateName(type,a).localeCompare(translateName(type,b),"ru"));
-    return items;
+    return requests.get(section);
   };
-  window.cardTemplate = (type,item) => {
-    const title = translateName(type,item);
-    const code = item.idLabel || "ID уточняется";
-    return '<a class="item-card" href="#' + type + '/' + encodeURIComponent(item.id) + '" aria-label="Открыть ' + escapeHtml(title) + '">' +
-      '<div class="item-art" data-local-image-type="' + type + '" data-local-image-name="' + escapeHtml(item.name) + '" data-local-image-alt="' + escapeHtml(title) + '">' +
-      '<span class="art-code">' + escapeHtml(code) + '</span><span class="art-fallback" aria-hidden="true">' + window.iconFor(type) + '</span></div>' +
-      '<div class="item-card-body"><div class="item-card-title">' + (item.questReward ? '<span class="quest-star" title="Квестовый предмет">*</span>' : '') + '<span>' + escapeHtml(title) + '</span></div>' +
-      '<div class="item-card-meta"><span>' + escapeHtml(categoryLabel(type,item)) + '</span><span>' + escapeHtml(translateDlcItem(item)) + '</span></div>' +
-      '<div class="item-card-code ' + (item.dlc ? "dlc-code" : "") + '">' + escapeHtml(code) + '</div></div></a>';
+  window.F4_GET_STATIC_IMAGE = (type, name) => {
+    const row = entries.get(type + ':' + name);
+    if (!row || !row.local) return null;
+    const local = row.local;
+    const reference = row.reference_image_url;
+    // Prefer the local illustration; external analogues remain available as credited links.
+    return { url: local, candidates: [local], pageUrl: row.source_page || '',
+      referenceUrl: reference || '', referencePage: row.reference_source_page || '',
+      referenceCreator: row.reference_creator || '', referenceLicense: row.reference_license || '',
+      referenceNote: row.reference_note || '', isSchematic: local.endsWith('.svg') };
   };
 })();

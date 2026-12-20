@@ -57,24 +57,8 @@
   };
 
   const getData = async () => {
-    const dbPromise = window.F4_DB_READY || fetch('./data/db.json', { cache: 'default' }).then(response => {
-      if (!response.ok) throw new Error('Database HTTP ' + response.status);
-      return response.json();
-    });
-    let manifestPromise;
-    if (typeof window.F4_LOAD_IMAGE_MANIFEST === 'function') {
-      manifestPromise = window.F4_LOAD_IMAGE_MANIFEST().then(() => window.F4_IMAGE_MANIFEST_DATA);
-    } else if (window.F4_IMAGE_MANIFEST_READY) {
-      manifestPromise = window.F4_IMAGE_MANIFEST_READY.then(() => window.F4_IMAGE_MANIFEST_DATA);
-    } else {
-      manifestPromise = fetch('./data/image-sources.json', { cache: 'default' }).then(response => {
-        if (!response.ok) throw new Error('Image manifest HTTP ' + response.status);
-        return response.json();
-      });
-    }
-    const [db, manifest] = await Promise.all([dbPromise, manifestPromise]);
-    if (!db || !manifest) throw new Error('Реестр источников пока недоступен');
-    return { db, manifest };
+    const [db, guide, manifest] = await Promise.all([window.F4_LOAD_DB(), window.F4_LOAD_GUIDE(), window.F4_LOAD_IMAGE_MANIFEST()]);
+    return { db: { ...db, guideSources: guide.sources || [] }, manifest };
   };
 
   const run = async () => {

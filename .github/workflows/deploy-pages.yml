@@ -1,95 +1,63 @@
-name: Deploy Fallout4Firchik to GitHub Pages
+name: Validate and deploy Fallout4Firchik
 
 on:
   push:
     branches: [main]
+  pull_request:
+    branches: [main]
   workflow_dispatch:
+  workflow_run:
+    workflows: [Import Fallout 4 artwork as WebP]
+    types: [completed]
+    branches: [main]
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 concurrency:
-  group: github-pages
+  group: fallout-pages-${{ github.event_name == 'pull_request' && github.ref || 'production' }}
   cancel-in-progress: true
 
 jobs:
-  deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+  validate:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v6
-
-      - name: Restore committed WebP cache
-        uses: actions/cache@v4
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v5
         with:
-          path: assets/images
-          key: fallout4-webp-assets-v2
-          restore-keys: fallout4-webp-assets-v2
-
-      - name: Generate original schematic illustrations
-        run: python scripts/generate-schematic-images.py
-
-      - name: Validate project data and scripts
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate local assets and catalog
         run: |
-          python -m json.tool data/db.json > /dev/null
-          python -m json.tool data/guide-data.json > /dev/null
-          python -m json.tool data/image-sources.json > /dev/null
-          python -m pip install --disable-pip-version-check Pillow requests
+          python -m pip install --disable-pip-version-check Pillow
           python scripts/verify-webp.py
-          node --check assets/js/catalog-localization.js
-          node --check assets/js/source-footer.js
-          node scripts/validate-performance.cjs
-          node scripts/validate-localization.cjs
-          node --check assets/js/app.js
-          node --check assets/js/ru-names.js
-          node --check assets/js/translation-refinements.js
-          node --check assets/js/quality-fixes.js
-          node --check assets/js/card-image-fix.js
-          node --check assets/js/interactive-map.js
-          node --check assets/js/guide-catalogs.js
-          node --check assets/js/console-batches.js
           python scripts/validate-console-batches.py
-
-      - name: Configure GitHub Pages
-        uses: actions/configure-pages@v5
-
-      - name: Assemble static website
-        run: |
-          mkdir -p dist/assets dist/data dist/downloads
-          cp index.html dist/
-          cp -R assets/. dist/assets/
-          cp data/db.json data/image-sources.json data/guide-data.json dist/data/
-          cp -R downloads/console-batches dist/downloads/
-          touch dist/.nojekyll
-          test -s dist/index.html
-          test -s dist/assets/js/app.js
-          test -s dist/assets/js/ru-names.js
-          test -s dist/assets/js/translation-refinements.js
-          test -s dist/assets/js/quality-fixes.js
-          test -s dist/assets/js/card-image-fix.js
-          test -s dist/assets/js/interactive-map.js
-          test -s dist/assets/js/guide-catalogs.js
-          test -s dist/assets/js/console-batches.js
-          test -s dist/downloads/console-batches/materials.txt
-          test -s dist/downloads/console-batches/ammo.txt
-          test -s dist/assets/js/catalog-localization.js
-          test -s dist/assets/js/source-footer.js
-          test -s dist/assets/css/readability.css
-          test -s dist/data/db.json
-          test -s dist/data/guide-data.json
-          test -s dist/data/image-sources.json
-          test -d dist/assets/images
-
+          for file in assets/js/*.js data/site-meta.js; do node --check "$file"; done
+          node scripts/validate-localization.cjs
+          node scripts/validate-performance.cjs
+          node scripts/test-runtime.cjs
+      - name: Assemble versioned website
+        run: python scripts/build-site.py
       - name: Upload Pages artifact
+        if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v4
         with:
           path: dist
-
+  deploy:
+    needs: validate
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/configure-pages@v5
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4

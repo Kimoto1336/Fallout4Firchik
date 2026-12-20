@@ -1,11 +1,18 @@
 'use strict';
 
-const DATA_URL = './data/db.json?v=20261219.10';
-const GUIDE_DATA_URL = './data/guide-data.json?v=20261220.6';
+const DATA_URL = './data/db.json';
+const GUIDE_DATA_URL = './data/guide-data.json';
+const meta = window.F4_SITE_META;
+window.F4_SITE_VERSION = document.querySelector('meta[name=site-version]')?.content || 'dev';
+window.F4_ASSET_URL = (path) => window.F4_SITE_VERSION === 'dev' ? path : path + (path.includes('?') ? '&' : '?') + 'v=' + encodeURIComponent(window.F4_SITE_VERSION);
 const PAGE_SIZE = 24;
 
 const state = {
   db: null,
+  guide: null,
+  renderId: 0,
+  mapCleanup: null,
+  index: new Map(),
   route: { page: 'home', itemId: null },
   search: '',
   category: 'all',
@@ -51,16 +58,9 @@ function updateNavigation() {
     if (active) link.setAttribute('aria-current', 'page');
     else link.removeAttribute('aria-current');
   });
-  if (state.db) {
-    document.getElementById('weapons-count').textContent = state.db.weapons.length;
-    document.getElementById('armor-count').textContent = state.db.armor.length;
-    document.getElementById('ammo-count').textContent = state.db.ammo.length;
-    const mapCount = document.getElementById('map-count');
-    if (mapCount) mapCount.textContent = [...state.db.weapons, ...state.db.armor].filter((item) => item.locationMap).length;
-    const collectiblesCount = document.getElementById('collectibles-count');
-    if (collectiblesCount) collectiblesCount.textContent = (state.db.collectibles || []).length;
-    const companionsCount = document.getElementById('companions-count');
-    if (companionsCount) companionsCount.textContent = (state.db.companions || []).length;
+  for (const [key, count] of Object.entries(meta.counts)) {
+    const node = document.getElementById(key + '-count');
+    if (node) node.textContent = count;
   }
 }
 
@@ -168,14 +168,15 @@ function headerBlock(eyebrow, title, description, countText = '') {
         <h1>${escapeHtml(title)}</h1>
         <p>${escapeHtml(description)}</p>
       </div>
-      ${countText ? `<div class="heading-meta"><strong>${escapeHtml(countText)}</strong><span>·</span><span>DATABASE INDEX</span></div>` : ''}
+      ${countText ? `<div class="heading-meta"><strong>${escapeHtml(countText)}</strong></div>` : ''}
     </div>
     <div class="rule"></div>`;
 }
 
 function renderHome() {
-  const count = state.db.weapons.length + state.db.armor.length + state.db.ammo.length + (state.db.collectibles || []).length + (state.db.companions || []).length;
-  const officialDlc = (state.db.meta.officialDlc || []).map((dlc) => `<span class=\"dlc-chip\"><b>${escapeHtml(dlc.prefix)}</b>${escapeHtml(dlc.name)}</span>`).join('');
+  const { weapons, armor, ammo, collectibles, companions, commands, map, bats } = meta.counts;
+  const count = weapons + armor + ammo + collectibles + companions;
+  const officialDlc = meta.officialDlc.map((dlc) => `<span class=\"dlc-chip\"><b>${escapeHtml(dlc.prefix)}</b>${escapeHtml(dlc.name)}</span>`).join('');
   app.innerHTML = `
     <div class="page-wrap">
       <section class="hero">
@@ -194,15 +195,16 @@ function renderHome() {
         </div>
       </section>
 
-      <div class="section-row"><h2 class="section-title">РАЗДЕЛЫ АРХИВА</h2><span class="section-aside">${count} ЗАПИСЕЙ В БАЗЕ</span></div>
+      <div class="section-row"><h2 class="section-title">РАЗДЕЛЫ АРХИВА</h2><span class="section-aside">${count} ПРЕДМЕТОВ И ПРОФИЛЕЙ</span></div>
       <div class="category-grid">
-        <a class="category-card" href="#cheats"><span class="cat-count">23 CMD</span><span class="cat-icon">⌘</span><h3>Чит-коды</h3><p>Команды и консольные функции</p></a>
-        <a class="category-card" href="#weapons"><span class="cat-count">${state.db.weapons.length} ITEMS</span><span class="cat-icon">⌁</span><h3>Оружие</h3><p>Стволы, энергетика и ближний бой</p></a>
-        <a class="category-card" href="#armor"><span class="cat-count">${state.db.armor.length} ITEMS</span><span class="cat-icon">◈</span><h3>Броня</h3><p>Защита, одежда и силовые рамы</p></a>
-        <a class="category-card" href="#ammo"><span class="cat-count">${state.db.ammo.length} ПРЕДМ.</span><span class="cat-icon">▤</span><h3>Боеприпасы</h3><p>Патроны, топливо и ядерные блоки</p></a>
-        <a class="category-card" href="#collectibles"><span class="cat-count">${(state.db.collectibles || []).length} НАХОДОК</span><span class="cat-icon">✦</span><h3>Коллекция</h3><p>Пупсы, журналы, комиксы и игры для Пип-Боя</p></a>
-        <a class="category-card" href="#companions"><span class="cat-count">${(state.db.companions || []).length} СПУТНИКОВ</span><span class="cat-icon">♙</span><h3>Компаньоны</h3><p>Места встречи, предпочтения, отношения и задания</p></a>
-        <a class="category-card" href="#bats"><span class="cat-count">14 TXT</span><span class="cat-icon">⌁</span><h3>BAT / TXT файлы</h3><p>Материалы, патроны, медикаменты и прокачка персонажа</p></a>
+        <a class="category-card" href="#cheats"><span class="cat-count">${commands} КОМАНД</span><span class="cat-icon">⌘</span><h3>Чит-коды</h3><p>Команды и консольные функции</p></a>
+        <a class="category-card" href="#map"><span class="cat-count">${map} МЕСТ</span><span class="cat-icon">⌖</span><h3>Интерактивная карта</h3><p>Регионы и места находок</p></a>
+        <a class="category-card" href="#weapons"><span class="cat-count">${weapons} ПРЕДМ.</span><span class="cat-icon">⌁</span><h3>Оружие</h3><p>Стволы, энергетика и ближний бой</p></a>
+        <a class="category-card" href="#armor"><span class="cat-count">${armor} ПРЕДМ.</span><span class="cat-icon">◈</span><h3>Броня</h3><p>Защита, одежда и силовые рамы</p></a>
+        <a class="category-card" href="#ammo"><span class="cat-count">${ammo} ПРЕДМ.</span><span class="cat-icon">▤</span><h3>Боеприпасы</h3><p>Патроны, топливо и ядерные блоки</p></a>
+        <a class="category-card" href="#collectibles"><span class="cat-count">${collectibles} НАХОДОК</span><span class="cat-icon">✦</span><h3>Коллекция</h3><p>Пупсы, журналы, комиксы и игры для Пип-Боя</p></a>
+        <a class="category-card" href="#companions"><span class="cat-count">${companions} СПУТНИКОВ</span><span class="cat-icon">♙</span><h3>Компаньоны</h3><p>Места встречи, предпочтения, отношения и задания</p></a>
+        <a class="category-card" href="#bats"><span class="cat-count">${bats} TXT</span><span class="cat-icon">⌁</span><h3>BAT / TXT файлы</h3><p>Материалы, патроны, медикаменты и прокачка персонажа</p></a>
       </div>
 
       <div class="section-row"><h2 class="section-title">ОФИЦИАЛЬНЫЕ ДОПОЛНЕНИЯ</h2><span class="section-aside">6 / 6 В БАЗЕ</span></div>
@@ -222,9 +224,9 @@ function renderCatalog(type) {
   state.visibleCount = PAGE_SIZE;
   const info = PAGE_INFO[type];
   const records = state.db[type];
-  const categories = [...new Set(records.map((item) => categoryLabel(type, item)))].sort((a,b) => a.localeCompare(b, 'ru'));
+  const categories = [...new Set(catalogIndex(type).map(row => row.category))].sort((a,b) => a.localeCompare(b, 'ru'));
   const filterOptions = ['<option value="all">Все категории</option>', ...categories.map((category) => `<option value="${escapeHtml(category)}">${escapeHtml(category)}</option>`)].join('');
-  const dlcValues = [...new Set(records.map(dlcLabel))].sort((a,b) => a.localeCompare(b, 'ru'));
+  const dlcValues = [...new Set(catalogIndex(type).map(row => row.dlc))].sort((a,b) => a.localeCompare(b, 'ru'));
   const dlcOptions = ['<option value="all">Все дополнения</option>', ...dlcValues.map((value) => `<option value="${escapeHtml(value)}">${escapeHtml(value)}</option>`)].join('');
   app.innerHTML = `
     <div class="page-wrap" data-catalog="${type}">
@@ -248,10 +250,10 @@ function renderCatalog(type) {
   const dlcFilter = document.getElementById('catalog-dlc-filter');
   const sort = document.getElementById('catalog-sort');
   search.addEventListener('input', () => {
-    state.search = search.value.trim().toLocaleLowerCase('ru');
+    state.search = normalizeSearch(search.value);
     state.visibleCount = PAGE_SIZE;
     window.clearTimeout(state.searchTimer);
-    state.searchTimer = window.setTimeout(() => updateCatalog(type), 85);
+    state.searchTimer = window.setTimeout(() => { if (search.isConnected) updateCatalog(type); }, 85);
   });
   filter.addEventListener('change', () => { state.category = filter.value; state.visibleCount = PAGE_SIZE; updateCatalog(type); });
   dlcFilter.addEventListener('change', () => { state.dlc = dlcFilter.value; state.visibleCount = PAGE_SIZE; updateCatalog(type); });
@@ -259,35 +261,24 @@ function renderCatalog(type) {
   updateCatalog(type);
 }
 
-function filteredItems(type) {
-  let items = [...state.db[type]];
-  if (state.search) {
-    items = items.filter((item) => `${item.name} ${item.idLabel} ${item.dlcName || ''} ${item.description || ''}`.toLocaleLowerCase('ru').includes(state.search));
-  }
-  if (state.category !== 'all') items = items.filter((item) => categoryLabel(type, item) === state.category);
-  if (state.dlc !== 'all') items = items.filter((item) => dlcLabel(item) === state.dlc);
-  if (state.sort === 'quest') items.sort((a,b) => Number(Boolean(b.questReward)) - Number(Boolean(a.questReward)) || a.name.localeCompare(b.name));
-  else if (state.sort === 'id') items.sort((a,b) => (a.idLabel || '').localeCompare(b.idLabel || ''));
-  else items.sort((a,b) => a.name.localeCompare(b.name, 'ru'));
-  return items;
+function normalizeSearch(value) {
+  return String(value || '').trim().toLocaleLowerCase('ru').replace(/ё/g, 'е');
 }
-
-function cardTemplate(type, item) {
-  const category = categoryLabel(type, item);
-  const isDlc = Boolean(item.dlc);
-  const code = item.idLabel || 'ID уточняется';
-  return `
-    <a class="item-card" href="#${type}/${encodeURIComponent(item.id)}" data-image-name="${escapeHtml(item.imageQuery || item.name)}" data-image-type="${type}" aria-label="Открыть ${escapeHtml(item.name)}">
-      <div class="item-art">
-        <span class="art-code">${escapeHtml(code)}</span>
-        <span class="art-fallback" aria-hidden="true">${iconFor(type)}</span>
-      </div>
-      <div class="item-card-body">
-        <div class="item-card-title">${item.questReward ? '<span class="quest-star" title="Квестовый предмет">*</span>' : ''}<span>${escapeHtml(item.name)}</span></div>
-        <div class="item-card-meta"><span>${escapeHtml(category)}</span><span>${escapeHtml(dlcLabel(item))}</span></div>
-        <div class="item-card-code ${isDlc ? 'dlc-code' : ''}">${escapeHtml(code)}</div>
-      </div>
-    </a>`;
+function catalogIndex(type) {
+  if (!state.index.has(type)) {
+    const rows = state.db[type].map(item => {
+      const name = window.displayName(type, item);
+      const category = categoryLabel(type,item);
+      const dlc = window.dlcLabel(item);
+      return { item, name, category, dlc, search: normalizeSearch([name,item.name,item.idLabel,category,dlc,item.dlcName,item.description].join(' ')) };
+    });
+    const byName = (a,b) => a.name.localeCompare(b.name, 'ru');
+    state.index.set(type, { name: rows.sort(byName), quest: [...rows].sort((a,b) => Number(Boolean(b.item.questReward))-Number(Boolean(a.item.questReward)) || byName(a,b)), id: [...rows].sort((a,b) => (a.item.idLabel || '').localeCompare(b.item.idLabel || '') || byName(a,b)) });
+  }
+  return state.index.get(type)[state.sort] || state.index.get(type).name;
+}
+function filteredItems(type) {
+  return catalogIndex(type).filter(row => (!state.search || row.search.includes(state.search)) && (state.category === 'all' || row.category === state.category) && (state.dlc === 'all' || row.dlc === state.dlc)).map(row => row.item);
 }
 
 function updateCatalog(type) {
@@ -299,7 +290,7 @@ function updateCatalog(type) {
   if (!grid || !count || !more) return;
 
   count.innerHTML = `ПОКАЗАНО <strong>${visible.length}</strong> / ${filtered.length}`;
-  grid.innerHTML = visible.length ? visible.map((item) => cardTemplate(type, item)).join('') : `
+  grid.innerHTML = visible.length ? visible.map((item) => window.cardTemplate(type, item)).join('') : `
     <div class="empty-state"><div><strong>Ничего не найдено</strong><span>Измени запрос или сбрось выбранную категорию.</span></div></div>`;
   more.innerHTML = filtered.length > visible.length
     ? `<button class="button" id="show-all">Показать всё <span>↓</span></button>`
@@ -307,7 +298,10 @@ function updateCatalog(type) {
   const showAllButton = document.getElementById('show-all');
   if (showAllButton) showAllButton.addEventListener('click', () => {
     state.visibleCount = filtered.length;
-    updateCatalog(type);
+    grid.insertAdjacentHTML('beforeend', filtered.slice(visible.length).map(item => window.cardTemplate(type,item)).join(''));
+    count.innerHTML = `ПОКАЗАНО <strong>${filtered.length}</strong> / ${filtered.length}`;
+    more.replaceChildren();
+    observeImages(grid);
   });
   observeImages(grid);
 }
@@ -339,131 +333,52 @@ function updateCheats(query) {
     </article>`).join('') || '<div class="empty-state"><div><strong>Команда не найдена</strong><span>Попробуй другое название или часть синтаксиса.</span></div></div>';
 }
 
-function renderDetail(type, id) {
-  const item = state.db[type].find((entry) => entry.id === id);
-  if (!item) {
-    app.innerHTML = `<div class="page-wrap">${headerBlock('АРХИВ / ОШИБКА', 'Предмет не найден', 'Возможно, ссылка устарела или запись была удалена.')}<a class="button" href="#${type}">Вернуться в каталог</a></div>`;
-    return;
+const sectionScripts = { map: 'interactive-map.js', collectibles: 'guide-catalogs.js', companions: 'guide-catalogs.js', bats: 'console-batches.js' };
+const scriptRequests = new Map();
+function loadSectionScript(file) {
+  if (!file) return Promise.resolve();
+  if (!scriptRequests.has(file)) {
+    const promise = new Promise((resolve, reject) => {
+      const script = document.createElement('script');
+      script.src = window.F4_ASSET_URL('./assets/js/' + file);
+      script.onload = resolve;
+      script.onerror = () => { script.remove(); reject(new Error('Не удалось загрузить раздел.')); };
+      document.head.appendChild(script);
+    }).catch(error => { scriptRequests.delete(file); throw error; });
+    scriptRequests.set(file, promise);
   }
-  const command = getCommand(item, '1');
-  const stats = item.stats || {};
-  const statRows = [];
-  if (type === 'weapons') {
-    if (stats.damage != null) statRows.push(['Базовый урон', stats.damage]);
-    if (stats.fireRate != null) statRows.push(['Скорострельность', stats.fireRate]);
-    if (stats.magazine != null) statRows.push(['Магазин', stats.magazine]);
-    if (stats.range != null) statRows.push(['Дальность', stats.range]);
-    if (stats.accuracy != null) statRows.push(['Точность', stats.accuracy]);
-    if (stats.ammo) statRows.push(['Боеприпас', stats.ammo]);
-    if (stats.weight != null) statRows.push(['Вес', stats.weight]);
-    if (stats.value != null) statRows.push(['Стоимость', stats.value]);
-  } else if (type === 'armor') {
-    if (stats.damageResistance != null) statRows.push(['Сопр. урону', stats.damageResistance]);
-    if (stats.energyResistance != null) statRows.push(['Сопр. энергии', stats.energyResistance]);
-    if (stats.radiationResistance != null) statRows.push(['Сопр. радиации', stats.radiationResistance]);
-    if (stats.weight != null) statRows.push(['Вес', stats.weight]);
-    if (stats.value != null) statRows.push(['Стоимость', stats.value]);
-  } else if (type === 'ammo') {
-    statRows.push(['Тип', item.ammoType || 'Боеприпасы']);
-    statRows.push(['Form ID', item.idLabel]);
-  }
-
-  let relationship = '';
-  if (type === 'weapons' && item.ammoLinkId) {
-    const linkedAmmo = state.db.ammo.find((ammo) => ammo.id === item.ammoLinkId);
-    if (linkedAmmo) relationship = `<div class="command-help">Боеприпас: <a class="inline-link" href="#ammo/${encodeURIComponent(linkedAmmo.id)}">${escapeHtml(linkedAmmo.name)} ↗</a></div>`;
-  }
-  if (type === 'armor' && item.requiresAmmoId) {
-    const core = state.db.ammo.find((ammo) => ammo.id === item.requiresAmmoId);
-    if (core) relationship = `<div class="command-help">Питание силовой брони: <a class="inline-link" href="#ammo/${encodeURIComponent(core.id)}">${escapeHtml(core.name)} · ${escapeHtml(core.idLabel)} ↗</a></div>`;
-  }
-  const questTag = item.questReward ? `<span class="item-flag">* КВЕСТОВЫЙ ПРЕДМЕТ</span>` : '';
-  const description = item.description || 'Подробное описание для этой записи пока не добавлено.';
-  const noStats = type !== 'ammo' && !statRows.length;
-  const imageName = item.name;
-
-  app.innerHTML = `
-    <div class="page-wrap">
-      <div class="detail-topline"><a class="back-link" href="#${type}"><span>←</span> НАЗАД К СПИСКУ</a><span class="detail-kicker">${escapeHtml(type.toUpperCase())} / ${escapeHtml(dlcLabel(item))}</span></div>
-      <div class="detail-layout">
-        <div class="detail-visual" data-local-image-name="${escapeHtml(item.name)}" data-local-image-type="${type}" data-local-image-alt="${escapeHtml(item.name)}">
-          <span class="detail-visual-label">ARCHIVE PREVIEW / ${escapeHtml(item.idLabel)}</span>
-          <span class="art-fallback" aria-hidden="true">${iconFor(type)}</span>
-          <span class="detail-visual-corner">COMMONWEALTH · 2287</span>
-        </div>
-        <div class="detail-info">
-          <div class="detail-title-row"><h1>${escapeHtml(item.name)}</h1>${questTag}</div>
-          <p class="detail-description">${escapeHtml(description)}${item.specialEffect ? `<br><br><strong>Особенность:</strong> ${escapeHtml(item.specialEffect)}.` : ''}${item.questName ? `<br><br><strong>Связанное задание:</strong> ${escapeHtml(item.questName)}.` : ''}</p>
-          <section class="data-panel">
-            <div class="panel-heading"><span>ХАРАКТЕРИСТИКИ</span><span>${statRows.length ? 'БАЗОВЫЕ ДАННЫЕ' : 'НЕТ ПРОВЕРЕННЫХ ЧИСЕЛ'}</span></div>
-            ${statRows.length ? `<div class="stats-grid">${statRows.map(([label,value]) => `<div class="stat"><div class="stat-label">${escapeHtml(label)}</div><div class="stat-value">${escapeHtml(value)}</div></div>`).join('')}</div>` : `<div class="command-panel"><div class="command-help">Для этой записи числовые характеристики в текущей версии архива не подтверждены. Значения не подставляются автоматически, чтобы не показывать выдуманные цифры.</div></div>`}
-          </section>
-          ${noStats ? `<div class="note-strip"><span class="note-symbol">i</span><div>Уровень персонажа сам по себе не задаёт отдельную линейку характеристик для этого предмета. Урон и защита меняются от модификаций, ранга улучшения, легендарных эффектов и конкретного варианта экипировки.</div></div>` : ''}
-          <section class="data-panel">
-            <div class="panel-heading"><span>КОНСОЛЬ / ПОЛУЧИТЬ ПРЕДМЕТ</span><span>PC ONLY</span></div>
-            <div class="command-panel">
-              <div class="command-row"><code class="command-code">${escapeHtml(command || 'Form ID не указан')}</code>${command ? `<button class="copy-button" type="button" data-copy="${escapeHtml(command)}">КОПИРОВАТЬ</button>` : ''}</div>
-              <p class="command-help">${escapeHtml(commandHelp(item))}</p>
-              ${relationship}
-            </div>
-          </section>
-          <div class="source-line">Источник ID: <a href="${escapeHtml(item.sourceUrl || '#')}" target="_blank" rel="noopener noreferrer">открыть справочник ↗</a>${stats.source ? ` · Характеристики: <a href="${escapeHtml(stats.source)}" target="_blank" rel="noopener noreferrer">источник ↗</a>` : ''}</div>
-        </div>
-      </div>
-    </div>`;
-  observeImages(app);
+  return scriptRequests.get(file);
 }
-
-function render() {
+function decodeId(id) { try { return decodeURIComponent(id); } catch { return id; } }
+async function render() {
+  const renderId = ++state.renderId;
   if (state.searchTimer) { window.clearTimeout(state.searchTimer); state.searchTimer = null; }
   if (state.imageObserver) { state.imageObserver.disconnect(); state.imageObserver = null; }
-  state.route = getRoute();
+  if (state.mapCleanup) { state.mapCleanup(); state.mapCleanup = null; }
+  const route = state.route = getRoute();
   closeMobileMenu();
   updateNavigation();
-  if (!state.db) return;
-  if (state.route.itemId && ['weapons','armor','ammo'].includes(state.route.page)) {
-    renderDetail(state.route.page, decodeURIComponent(state.route.itemId));
-  } else if (state.route.page === 'home') {
-    renderHome();
-  } else if (state.route.page === 'cheats') {
-    renderCheats();
-  } else if (state.route.page === 'bats') {
-    if (typeof window.F4_RENDER_CONSOLE_BATCHES === 'function') window.F4_RENDER_CONSOLE_BATCHES();
-    else app.innerHTML = '<div class="page-wrap"><div class="empty-state"><div><strong>Раздел BAT / TXT не загрузился</strong><span>Обнови страницу.</span></div></div></div>';
-  } else if (state.route.page === 'map') {
-    if (typeof window.F4_RENDER_INTERACTIVE_MAP === 'function') window.F4_RENDER_INTERACTIVE_MAP(state.db, state.route.itemId);
-    else app.innerHTML = '<div class="page-wrap"><div class="empty-state"><div><strong>Карта не загрузилась</strong><span>Обнови страницу или открой каталог.</span></div></div></div>';
-  } else if (state.route.page === 'collectibles' || state.route.page === 'companions') {
-    if (typeof window.F4_RENDER_GUIDE_CATALOG === 'function') window.F4_RENDER_GUIDE_CATALOG(state.db, state.route.page, state.route.itemId);
-    else app.innerHTML = '<div class="page-wrap"><div class="empty-state"><div><strong>Раздел справочника не загрузился</strong><span>Обнови страницу.</span></div></div></div>';
-  } else {
-    renderCatalog(state.route.page);
+  const isGuide = route.page === 'collectibles' || route.page === 'companions';
+  const needsDb = ['weapons','armor','ammo','map','cheats'].includes(route.page);
+  if ((needsDb && !state.db) || (isGuide && !state.guide) || (sectionScripts[route.page] && !scriptRequests.has(sectionScripts[route.page]))) {
+    app.innerHTML = '<div class="loading-state"><div class="loader"></div><p>ЗАГРУЗКА РАЗДЕЛА…</p></div>';
   }
-  updateNavigation();
-  window.scrollTo({ top: 0, behavior: 'auto' });
-}
-
-async function getWikiImage(searchName, type = 'weapons') {
-  const normalized = String(searchName || '').replace(/\s+Fallout 4$/i, '').trim();
-  const cacheKey = `${type}:${normalized}`;
-  if (state.imageCache.has(cacheKey)) return state.imageCache.get(cacheKey);
-  const result = typeof window.F4_GET_STATIC_IMAGE === 'function'
-    ? window.F4_GET_STATIC_IMAGE(type, normalized)
-    : null;
-  state.imageCache.set(cacheKey, Promise.resolve(result));
-  return result;
-}
-
-function createImageElement(src, alt, className) {
-  const img = document.createElement('img');
-  img.src = src;
-  img.alt = alt;
-  img.className = className;
-  img.loading = 'eager';
-  img.decoding = 'async';
-  img.referrerPolicy = 'no-referrer';
-  img.addEventListener('error', () => img.remove(), { once: true });
-  return img;
+  try {
+    await Promise.all([needsDb ? window.F4_LOAD_DB() : null, isGuide ? window.F4_LOAD_GUIDE() : null, loadSectionScript(sectionScripts[route.page])]);
+    if (renderId !== state.renderId) return;
+    if (route.page === 'home') window.renderHome();
+    else if (route.page === 'cheats') renderCheats();
+    else if (route.page === 'bats') window.F4_RENDER_CONSOLE_BATCHES();
+    else if (route.page === 'map') state.mapCleanup = window.F4_RENDER_INTERACTIVE_MAP(state.db, route.itemId);
+    else if (isGuide) window.F4_RENDER_GUIDE_CATALOG(state.guide, route.page, route.itemId);
+    else if (route.itemId) window.renderDetail(route.page, decodeId(route.itemId));
+    else renderCatalog(route.page);
+    window.scrollTo({ top: 0, behavior: 'auto' });
+  } catch (error) {
+    if (renderId !== state.renderId) return;
+    app.innerHTML = `<div class="page-wrap"><div class="empty-state"><div><strong>Не удалось загрузить раздел</strong><span>${escapeHtml(error.message)}</span><button type="button" class="button" id="retry-section">Повторить</button></div></div></div>`;
+    document.getElementById('retry-section').addEventListener('click', render);
+  }
 }
 
 function observeImages(root) {
@@ -476,45 +391,13 @@ function observeImages(root) {
       entries.forEach((entry) => {
         if (entry.isIntersecting) {
           observer.unobserve(entry.target);
-          loadImageInto(entry.target);
+          window.loadImageInto(entry.target);
         }
       });
     }, { rootMargin: '360px 0px' });
-    targets.forEach((element) => state.imageObserver.observe(element));
+    targets.forEach((element) => { if (element.dataset.imageLoaded !== 'yes') state.imageObserver.observe(element); });
   } else {
-    targets.forEach(loadImageInto);
-  }
-}
-
-async function loadImageInto(container) {
-  const name = container.dataset.localImageName || container.dataset.imageName;
-  const type = container.dataset.localImageType || container.dataset.imageType || 'weapons';
-  if (!name || container.dataset.imageLoaded === 'yes') return;
-  container.dataset.imageLoaded = 'yes';
-  const result = await getWikiImage(name, type);
-  if (!result || !container.isConnected) return;
-  const isDetail = container.classList.contains('detail-visual');
-  const candidates = (result.candidates || [result.url]).filter(Boolean);
-  for (const src of candidates) {
-    const img = createImageElement(src, container.dataset.localImageAlt || container.dataset.imageAlt || name, isDetail ? 'detail-image' : '');
-    container.appendChild(img);
-    try {
-      await img.decode();
-      if (!img.naturalWidth || !img.naturalHeight) throw new Error('Image has empty dimensions');
-      container.classList.add('has-image');
-      if (isDetail && result.pageUrl) {
-        const link = document.createElement('a');
-        link.href = result.pageUrl;
-        link.target = '_blank';
-        link.rel = 'noopener noreferrer';
-        link.className = 'detail-visual-corner';
-        link.textContent = 'ИСТОЧНИК ИЗОБРАЖЕНИЯ ↗';
-        container.querySelector('.detail-visual-corner')?.replaceWith(link);
-      }
-      return;
-    } catch (error) {
-      img.remove();
-    }
+    targets.forEach(window.loadImageInto);
   }
 }
 
@@ -535,54 +418,31 @@ mobileMenuButton.addEventListener('click', () => {
 
 document.querySelectorAll('[data-nav]').forEach((link) => link.addEventListener('click', closeMobileMenu));
 
-async function fetchDatabase() {
+async function fetchJson(path) {
   const controller = typeof AbortController === 'function' ? new AbortController() : null;
   let timeoutId;
-  const load = async () => {
-    const options = { cache: 'default' };
-    if (controller) options.signal = controller.signal;
-    const [response, guideResponse] = await Promise.all([fetch(DATA_URL, options), fetch(GUIDE_DATA_URL, options)]);
-    if (!response.ok) throw new Error(`Не удалось загрузить основную базу: ${response.status}`);
-    if (!guideResponse.ok) throw new Error(`Не удалось загрузить справочники: ${guideResponse.status}`);
-    const [database, guideData] = await Promise.all([response.json(), guideResponse.json()]);
-    if (!database || !Array.isArray(database.weapons) || !Array.isArray(database.armor) || !Array.isArray(database.ammo)) {
-      throw new Error('Структура data/db.json повреждена.');
-    }
-    if (!guideData || !Array.isArray(guideData.collectibles) || !Array.isArray(guideData.companions)) {
-      throw new Error('Структура data/guide-data.json повреждена.');
-    }
-    database.collectibles = guideData.collectibles;
-    database.companions = guideData.companions;
-    database.guideSources = guideData.sources || [];
-    return database;
-  };
   try {
-    return await Promise.race([
-      load(),
-      new Promise((_, reject) => {
-        timeoutId = window.setTimeout(() => {
-          if (controller) controller.abort();
-          reject(new Error('База не ответила за 12 секунд. Проверь интернет-соединение и обнови страницу.'));
-        }, 12000);
-      })
-    ]);
-  } finally {
-    window.clearTimeout(timeoutId);
-  }
+    const load = async () => {
+      const response = await fetch(window.F4_ASSET_URL(path), { cache: 'default', ...(controller ? {signal: controller.signal} : {}) });
+      if (!response.ok) throw new Error('HTTP ' + response.status + ': ' + path);
+      return response.json();
+    };
+    return await Promise.race([load(), new Promise((_, reject) => {
+      timeoutId = window.setTimeout(() => { if (controller) controller.abort(); reject(new Error('Сервер не ответил за 12 секунд.')); }, 12000);
+    })]);
+  } finally { window.clearTimeout(timeoutId); }
 }
-
-window.F4_DB_READY = window.F4_DB_READY || fetchDatabase();
-
-async function init() {
-  try {
-    state.db = await window.F4_DB_READY;
-    render();
-  } catch (error) {
-    app.innerHTML = `
-      <div class="page-wrap">
-        <div class="empty-state"><div><strong>Не удалось загрузить архив</strong><span>${escapeHtml(error.message)}<br>Убедись, что сайт открыт через локальный веб-сервер или GitHub Pages, а файл data/db.json находится в репозитории.</span></div></div>
-      </div>`;
-  }
-}
-
-init();
+window.F4_FETCH_JSON = fetchJson;
+let dbPromise, guidePromise;
+window.F4_LOAD_DB = () => dbPromise ||= fetchJson(DATA_URL).then(data => {
+  if (!['weapons','armor','ammo','commands'].every(key => Array.isArray(data[key]))) throw new Error('Основная база повреждена.');
+  state.db = data; return data;
+}).catch(error => { dbPromise = null; throw error; });
+window.F4_LOAD_GUIDE = () => guidePromise ||= fetchJson(GUIDE_DATA_URL).then(data => {
+  if (!Array.isArray(data.collectibles) || !Array.isArray(data.companions)) throw new Error('Данные справочника повреждены.');
+  state.guide = data; return data;
+}).catch(error => { guidePromise = null; throw error; });
+// All deferred scripts must be initialized before the first render.
+if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', render, {once:true});
+else if (document.readyState === 'interactive') document.addEventListener('DOMContentLoaded', render, {once:true});
+else render();

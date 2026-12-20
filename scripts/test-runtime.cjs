@@ -1,0 +1,35 @@
+/* Behavioral checks for actual browser script loaders, without network or browser dependencies. */
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const vm = require('node:vm');
+const calls = [];
+const nodes = new Map();
+const eventListeners = new Map();
+const createNode = () => ({innerHTML:'',textContent:'',classList:{remove(){},toggle(){}},setAttribute(){},addEventListener(){},querySelectorAll(){return []}});
+const ctx = { console, AbortController, setTimeout, clearTimeout, location:{hash:'#home'}, scrollTo(){}, addEventListener(){}, document:{readyState:'loading',querySelector(){return {content:'test-version'}},querySelectorAll(){return []},getElementById(id){if(!nodes.has(id))nodes.set(id,createNode()); return nodes.get(id);},addEventListener(name,cb){eventListeners.set(name,cb);}}, fetch: async url => { calls.push(url); const path=url.split('?')[0]; const data=path.includes('art-')?{assets:JSON.parse(fs.readFileSync('data/image-sources.json')).assets.filter(x=>path.includes(x.type))}:JSON.parse(fs.readFileSync(path));return {ok:true,json:async()=>data}; } };
+ctx.window=ctx;
+vm.createContext(ctx);
+for(const path of ['data/site-meta.js','assets/js/ru-names.js','assets/js/catalog-localization.js','assets/js/app.js','assets/js/quality-fixes.js']) vm.runInContext(fs.readFileSync(path,'utf8'),ctx,{filename:path});
+(async()=>{
+  await eventListeners.get('DOMContentLoaded')();
+  assert.match(nodes.get('app').innerHTML,/Добро пожаловать/);
+  assert.match(nodes.get('app').innerHTML,/#map/);
+  assert.equal(calls.length,0,'home must not fetch any data');
+  assert.equal(ctx.F4_LOAD_DB(),ctx.F4_LOAD_DB(),'shared database request');
+  await ctx.F4_LOAD_DB();
+  assert.equal(calls.length,1);
+  assert.ok(calls[0].includes('db.json?v=test-version'));
+  assert.equal(vm.runInContext("state.search='10-мм'; filteredItems('weapons').some(x=>x.id==='10mm-pistol')",ctx),true);
+  assert.equal(vm.runInContext("state.search='10mm'; filteredItems('weapons').some(x=>x.id==='10mm-pistol')",ctx),true);
+  assert.equal(ctx.F4_LOAD_GUIDE(),ctx.F4_LOAD_GUIDE()); await ctx.F4_LOAD_GUIDE();
+  assert.equal(calls.length,2);
+  const p=ctx.F4_LOAD_IMAGE_MANIFEST('weapons'); assert.equal(p,ctx.F4_LOAD_IMAGE_MANIFEST('weapons'));await p;
+  assert.ok(calls[2].includes('art-weapons.json'));
+  assert.match(ctx.F4_GET_STATIC_IMAGE('weapons','10mm Pistol').url,/\.webp$/);
+  assert.match(ctx.F4_GET_STATIC_IMAGE('weapons','Hunting Rifle').url,/\.svg$/);
+  assert.equal(ctx.F4_GET_STATIC_IMAGE('armor','Combat Armor Chest Piece'),null);
+  await ctx.F4_LOAD_IMAGE_MANIFEST();
+  assert.equal(calls.length,4); assert.ok(calls[3].includes('image-sources.json'));
+  assert.doesNotThrow(()=>vm.runInContext("decodeId('%broken')", ctx));
+  console.log('RUNTIME_OK: zero eager data requests, shared lazy loading, bilingual search, local-first artwork, malformed hash safety');
+})().catch(e=>{console.error(e);process.exitCode=1});

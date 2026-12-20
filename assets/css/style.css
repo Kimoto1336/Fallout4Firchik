@@ -1144,3 +1144,5 @@ button { color: inherit; }
 .batch-source-links a:hover { color:#f0dba8; text-decoration:underline; }
 @media(max-width:850px) { .batch-install-steps { grid-template-columns:1fr; } .batch-step { border-right:0; border-bottom:1px solid rgba(213,173,105,.12); } .batch-step:last-child { border-bottom:0; } }
 @media(max-width:650px) { .batch-grid,.batch-source-links { grid-template-columns:1fr; } .batch-console-example { flex-wrap:wrap; } .batch-console-example>span { width:100%; } }
+
+.schematic-label { top:auto; right:8px; bottom:8px; left:auto; }

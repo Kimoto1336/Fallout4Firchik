@@ -8,7 +8,8 @@ ROOT=Path(__file__).resolve().parents[1]
 db=json.loads((ROOT/"data/db.json").read_text(encoding="utf-8"))
 guide=json.loads((ROOT/"data/guide-data.json").read_text(encoding="utf-8"))
 manifest=json.loads((ROOT/"data/image-sources.json").read_text(encoding="utf-8"))
-expected={"weapons":159,"armor":232,"ammo":36,"companions":17,"collectibles":159}
+expected={kind:len(db[kind]) for kind in ("weapons","armor","ammo")}
+expected.update({kind:len(guide[kind]) for kind in ("companions","collectibles")})
 catalog_names={kind:{item["name"] for item in db[kind]} for kind in ("weapons","armor","ammo")}
 catalog_names["companions"]={item.get("originalName") or item["name"] for item in guide.get("companions",[])}
 catalog_names["collectibles"]={item["id"] for item in guide.get("collectibles",[])}
@@ -59,6 +60,6 @@ for row in rows:
     except Exception as exc: errors.append(f"{row['type']}:{row['name']}: {exc}")
 print(f"LOCAL_ARTWORK webp={webp}; original_svg={svg}; total={webp+svg}; source-unresolved={remote}; manifest-records={len(rows)}")
 if errors:
-    print(*errors[:60],sep="\\n",file=sys.stderr)
+    print(*errors[:60],sep="\n",file=sys.stderr)
     sys.exit(1)
 if webp+svg != len(rows): sys.exit("Not every record has a local illustration")
