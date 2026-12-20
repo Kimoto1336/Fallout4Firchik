@@ -12,7 +12,8 @@ API = "https://fallout-wiki.com/api.php"
 USER_AGENT = "Fallout4Firchik-ArtworkIndexer/1.0 (public fan catalog)"
 CATEGORIES = {
     "weapons": "Catégorie:Image d'arme de Fallout 4",
-    "armor": "Catégorie:Image d'armure et vêtement de Fallout 4"
+    "armor": "Catégorie:Image d'armure et vêtement de Fallout 4",
+    "companions": "Catégorie:Image de personnage de Fallout 4"
 }
 JUNK_TOKENS = {"fallout", "fallout4", "fo4", "image", "default", "icon", "fallout4", "nw", "fh", "fallout4nw", "fallout4fh"}
 ALIASES = {
@@ -394,6 +395,24 @@ MANUAL_FILE_TITLES = {
     ("ammo","Modified Bowling Ball"): ["Fichier:Modified bowling ball.png","File:Modified bowling ball.png"],
     ("ammo","Syringer Ammo"): ["Fichier:Syringer ammo.png","File:Syringer ammo.png"],
     ("ammo","5mm"): ["Fichier:5mm round.png","File:5mm round.png","Fichier:Fo4 5mm round.png"]
+
+    ("companions","Cait"): ["Fichier:FO4 Cait.jpg","File:FO4 Cait.jpg"],
+    ("companions","Codsworth"): ["Fichier:FO4 Codsworth.jpg","File:FO4 Codsworth.jpg"],
+    ("companions","Curie"): ["Fichier:FO4 Curie 01.jpg","File:FO4 Curie 01.jpg"],
+    ("companions","Paladin Danse"): ["Fichier:Fo4 Paladin Danse.jpg","File:Fo4 Paladin Danse.jpg"],
+    ("companions","Deacon"): ["Fichier:Fo4 Deacon.jpg","File:Fo4 Deacon.jpg"],
+    ("companions","Dogmeat"): ["Fichier:Fo4 Canigou.png","File:Fo4 Canigou.png"],
+    ("companions","John Hancock"): ["Fichier:Fo4 Hancock.jpg","File:Fo4 Hancock.jpg"],
+    ("companions","Robert MacCready"): ["Fichier:Fo4 Maccready.png","File:Fo4 Maccready.png"],
+    ("companions","Nick Valentine"): ["Fichier:Fo4 Nick Valentine.png","File:Fo4 Nick Valentine.png"],
+    ("companions","Piper Wright"): ["Fichier:FO4 Piper Wright.jpg","File:FO4 Piper Wright.jpg"],
+    ("companions","Preston Garvey"): ["Fichier:Fo4 Preston Garvey.jpg","File:Fo4 Preston Garvey.jpg"],
+    ("companions","Strong"): ["Fichier:FO4 Strong.jpg","File:FO4 Strong.jpg"],
+    ("companions","X6-88"): ["Fichier:Fo4 X6-88.jpg","File:Fo4 X6-88.jpg"],
+    ("companions","Ada"): ["Fichier:FO4AM Ada.png","File:FO4AM Ada.png"],
+    ("companions","Old Longfellow"): ["Fichier:FO4FH Vieux Longfellow.png","File:FO4FH Vieux Longfellow.png"],
+    ("companions","Porter Gage"): ["Fichier:FO4NW Porter Gage.png","File:FO4NW Porter Gage.png"],
+    ("companions","Custom Automatron"): ["Fichier:FO4AM Automatron compagnon.jpg","File:FO4AM Automatron compagnon.jpg"],
 }
 
 def add_manual_sources(rows: list[dict]) -> int:
@@ -437,7 +456,7 @@ def add_manual_sources(rows: list[dict]) -> int:
                     row["sources"]=[url]+[candidate for candidate in current if candidate!=url]
                     row["source_page"]=info["page"]
                     row["source_file"]=title
-                    row["source_category"]="Fallout Wiki ammo media file"
+                    row["source_category"]="Fallout Wiki character media file" if row.get("type") == "companions" else "Fallout Wiki ammo media file"
                     row["source_match_score"]=1.0
                     count+=1
         except Exception as error:
@@ -667,7 +686,7 @@ def main() -> int:
     counts={"matched":0,"no-match":0,"existing":0}
     for row in data.get("assets",[]):
         kind=row.get("type")
-        if kind not in candidates or row.get("local"):
+        if kind not in candidates or row.get("local") or row.get("source_category") == "Fallout Wiki character media file":
             counts["existing"]+=1
             continue
         files=candidates[kind]
