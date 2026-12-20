@@ -174,9 +174,9 @@
     const typeLabel = sourceNames[item.type] || 'Коллекция';
     const commandStatus = item.command ? (item.itemId && item.itemId.startsWith('XX') ? 'КОД ДОПОЛНЕНИЯ · НУЖЕН ИНДЕКС' : 'КОД ПОДТВЕРЖДЁН') : 'КОД НЕ ПОДТВЕРЖДЁН';
     return '<a class="guide-card" href="#collectibles/' + encodeURIComponent(item.id) + '">' +
-      '<div class="guide-card-art guide-icon-' + escapeHtml(item.imageKey || item.type) + '">' + iconMarkup(item.imageKey || item.type) + '<span>' + escapeHtml(item.idLabel || item.type.toLocaleUpperCase('ru')) + '</span></div>' +
+      '<div class="guide-card-art guide-collectible-art guide-icon-' + escapeHtml(item.imageKey || item.type) + '">' + (collectibleImage(item) || iconMarkup(item.imageKey || item.type)) + '<span>' + escapeHtml(item.idLabel || item.type.toLocaleUpperCase('ru')) + '</span></div>' +
       '<div class="guide-card-body"><div class="guide-card-kicker">' + escapeHtml(typeLabel) + ' · ' + escapeHtml(item.category || '') + '</div>' +
-      '<h3>' + escapeHtml(item.name) + '</h3><p>' + escapeHtml(item.bonus || item.effect || '') + '</p>' +
+      '<h3>' + escapeHtml(item.name) + '</h3><p>' + escapeHtml(item.description || item.bonus || item.effect || '') + '</p>' +
       '<div class="guide-card-location"><span>⌖</span>' + escapeHtml(item.location || 'Место уточняется') + '</div>' +
       '<div class="guide-card-footer"><span>' + escapeHtml(commandStatus) + '</span><span>ОТКРЫТЬ ↗</span></div></div></a>';
   };
@@ -280,7 +280,8 @@
         return;
       }
       appRoot.innerHTML = isCollectibles ? collectibleDetail(item) : companionDetail(item);
-      if (!isCollectibles) wireCompanionImages(appRoot);
+      if (isCollectibles) wireCollectibleImages(appRoot);
+     else wireCompanionImages(appRoot);
       return;
     }
     renderList(db,page);
