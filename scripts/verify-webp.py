@@ -6,8 +6,11 @@ from xml.etree import ElementTree as ET
 from PIL import Image
 ROOT=Path(__file__).resolve().parents[1]
 db=json.loads((ROOT/"data/db.json").read_text(encoding="utf-8"))
+guide=json.loads((ROOT/"data/guide-data.json").read_text(encoding="utf-8"))
 manifest=json.loads((ROOT/"data/image-sources.json").read_text(encoding="utf-8"))
-expected={"weapons":159,"armor":232,"ammo":36}
+expected={"weapons":159,"armor":232,"ammo":36,"companions":17}
+catalog_names={kind:{item["name"] for item in db[kind]} for kind in ("weapons","armor","ammo")}
+catalog_names["companions"]={item.get("originalName") or item["name"] for item in guide.get("companions",[])}
 rows=manifest.get("assets",[])
 counts={kind:sum(1 for row in rows if row.get("type")==kind) for kind in expected}
 errors=[]
@@ -15,7 +18,7 @@ if counts != expected: errors.append(f"Catalog coverage counts differ: {counts},
 keys=[row.get("type","")+":"+row.get("name","") for row in rows]
 if len(keys)!=len(set(keys)): errors.append("Duplicate type/name rows in image manifest")
 for kind in expected:
-    db_names={item["name"] for item in db[kind]}
+    db_names=catalog_names[kind]
     manifest_names={row["name"] for row in rows if row.get("type")==kind}
     if db_names!=manifest_names: errors.append(f"{kind}: missing={sorted(db_names-manifest_names)[:12]}, extra={sorted(manifest_names-db_names)[:12]}")
 webp=svg=remote=0
