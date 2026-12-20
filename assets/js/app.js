@@ -39,7 +39,7 @@ function escapeHtml(value) {
 function getRoute() {
   const raw = (window.location.hash || '#home').slice(1).split('/').filter(Boolean);
   const page = raw[0] || 'home';
-  const supported = ['home', 'cheats', 'map', 'weapons', 'armor', 'ammo', 'collectibles', 'companions'];
+  const supported = ['home', 'cheats', 'map', 'weapons', 'armor', 'ammo', 'collectibles', 'companions', 'bats'];
   if (!supported.includes(page)) return { page: 'home', itemId: null };
   return { page, itemId: raw[1] || null };
 }
@@ -202,6 +202,7 @@ function renderHome() {
         <a class="category-card" href="#ammo"><span class="cat-count">${state.db.ammo.length} ПРЕДМ.</span><span class="cat-icon">▤</span><h3>Боеприпасы</h3><p>Патроны, топливо и ядерные блоки</p></a>
         <a class="category-card" href="#collectibles"><span class="cat-count">${(state.db.collectibles || []).length} НАХОДОК</span><span class="cat-icon">✦</span><h3>Коллекция</h3><p>Пупсы, журналы, комиксы и игры для Пип-Боя</p></a>
         <a class="category-card" href="#companions"><span class="cat-count">${(state.db.companions || []).length} СПУТНИКОВ</span><span class="cat-icon">♙</span><h3>Компаньоны</h3><p>Места встречи, предпочтения, отношения и задания</p></a>
+        <a class="category-card" href="#bats"><span class="cat-count">14 TXT</span><span class="cat-icon">⌁</span><h3>BAT / TXT файлы</h3><p>Материалы, патроны, медикаменты и прокачка персонажа</p></a>
       </div>
 
       <div class="section-row"><h2 class="section-title">ОФИЦИАЛЬНЫЕ ДОПОЛНЕНИЯ</h2><span class="section-aside">6 / 6 В БАЗЕ</span></div>
@@ -426,6 +427,9 @@ function render() {
     renderHome();
   } else if (state.route.page === 'cheats') {
     renderCheats();
+  } else if (state.route.page === 'bats') {
+    if (typeof window.F4_RENDER_CONSOLE_BATCHES === 'function') window.F4_RENDER_CONSOLE_BATCHES();
+    else app.innerHTML = '<div class="page-wrap"><div class="empty-state"><div><strong>Раздел BAT / TXT не загрузился</strong><span>Обнови страницу.</span></div></div></div>';
   } else if (state.route.page === 'map') {
     if (typeof window.F4_RENDER_INTERACTIVE_MAP === 'function') window.F4_RENDER_INTERACTIVE_MAP(state.db, state.route.itemId);
     else app.innerHTML = '<div class="page-wrap"><div class="empty-state"><div><strong>Карта не загрузилась</strong><span>Обнови страницу или открой каталог.</span></div></div></div>';

@@ -1,0 +1,7 @@
+player.additem 000F742E 20
+player.additem 000330F8 20
+player.additem 000EF24D 20
+player.additem 000FAFEB 20
+player.additem 000E0043 20
+player.additem 0009DCC4 20
+player.additem 00033102 20

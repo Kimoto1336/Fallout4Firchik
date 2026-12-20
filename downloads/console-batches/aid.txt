@@ -1,0 +1,9 @@
+player.additem 00023736 25
+player.additem 00023742 15
+player.additem 00024057 15
+player.additem 00033779 10
+player.additem 0003377D 10
+player.additem 000366C5 10
+player.additem 0003377B 10
+player.additem 0004F4A6 5
+player.additem 0004835F 5

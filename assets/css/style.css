@@ -1108,3 +1108,39 @@ button { color: inherit; }
   left:50%;
   transform:translate(-50%,-50%);
 }
+
+
+/* Downloadable Fallout 4 console batch files. */
+.batch-page .page-heading { align-items:flex-start; }
+.batch-install-panel { margin:18px 0 22px; border:1px solid rgba(213,173,105,.22); background:rgba(14,24,20,.82); }
+.batch-install-steps { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:0; }
+.batch-step { display:grid; grid-template-columns:30px minmax(0,1fr); gap:10px; padding:16px; border-right:1px solid rgba(213,173,105,.12); }
+.batch-step:last-child { border-right:0; }
+.batch-step>b { color:#d9b46f; font:600 12px var(--mono); }
+.batch-step strong { color:#e8dcc2; font-size:12px; }
+.batch-step p { margin:6px 0 0; color:#aeb7a8; font-size:11px; line-height:1.7; }
+.batch-step code,.batch-console-example code { color:#e4c88f; font:500 11px var(--mono); }
+.batch-console-example { display:flex; align-items:center; gap:12px; padding:10px 14px; border-top:1px solid rgba(213,173,105,.14); background:rgba(7,14,11,.65); }
+.batch-console-example>span { color:#87988b; font:500 8px var(--mono); letter-spacing:.12em; }
+.batch-console-example>code { margin-right:auto; }
+.batch-section { margin-top:26px; }
+.batch-section .section-row { align-items:flex-end; }
+.batch-section .section-title { margin:0; }
+.batch-section-intro { margin:6px 0 13px; color:#aeb7a8; font-size:11px; line-height:1.65; }
+.batch-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:11px; }
+.batch-card { display:flex; flex-direction:column; min-width:0; padding:15px; border:1px solid rgba(213,173,105,.2); border-radius:4px; background:linear-gradient(145deg,rgba(21,35,28,.94),rgba(11,19,16,.96)); }
+.batch-card-top { display:flex; align-items:center; justify-content:space-between; gap:10px; margin-bottom:10px; }
+.batch-file-ext { padding:3px 6px; border:1px solid rgba(133,187,165,.3); border-radius:2px; color:#9bc7b1; font:600 8px var(--mono); letter-spacing:.08em; }
+.batch-file-name { overflow:hidden; color:#788b7d; font:500 9px var(--mono); text-overflow:ellipsis; white-space:nowrap; }
+.batch-card h3 { margin:0; color:#e7dcc4; font-size:13px; font-weight:600; }
+.batch-card p { flex:1; margin:7px 0 14px; color:#aeb7a8; font-size:11px; line-height:1.65; }
+.batch-card-actions { display:flex; align-items:stretch; flex-wrap:wrap; gap:7px; }
+.batch-download { display:inline-flex; align-items:center; justify-content:center; min-height:34px; padding:8px 10px; font:600 8px var(--mono); letter-spacing:.07em; text-decoration:none; }
+.batch-run-copy { min-height:34px; max-width:100%; padding:7px 9px; font:500 8px var(--mono); white-space:normal; overflow-wrap:anywhere; }
+.batch-sources { margin-top:28px; }
+.batch-sources>p { color:#aeb7a8; font-size:11px; line-height:1.7; }
+.batch-source-links { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:7px 18px; margin:12px 0; }
+.batch-source-links a { color:#d6bb82; font-size:10px; line-height:1.55; text-decoration:none; }
+.batch-source-links a:hover { color:#f0dba8; text-decoration:underline; }
+@media(max-width:850px) { .batch-install-steps { grid-template-columns:1fr; } .batch-step { border-right:0; border-bottom:1px solid rgba(213,173,105,.12); } .batch-step:last-child { border-bottom:0; } }
+@media(max-width:650px) { .batch-grid,.batch-source-links { grid-template-columns:1fr; } .batch-console-example { flex-wrap:wrap; } .batch-console-example>span { width:100%; } }

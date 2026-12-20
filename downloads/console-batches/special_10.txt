@@ -1,0 +1,7 @@
+player.setav strength 10
+player.setav perception 10
+player.setav endurance 10
+player.setav charisma 10
+player.setav intelligence 10
+player.setav agility 10
+player.setav luck 10

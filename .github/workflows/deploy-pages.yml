@@ -52,16 +52,19 @@ jobs:
           node --check assets/js/card-image-fix.js
           node --check assets/js/interactive-map.js
           node --check assets/js/guide-catalogs.js
+          node --check assets/js/console-batches.js
+          python scripts/validate-console-batches.py
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
 
       - name: Assemble static website
         run: |
-          mkdir -p dist/assets dist/data
+          mkdir -p dist/assets dist/data dist/downloads
           cp index.html dist/
           cp -R assets/. dist/assets/
           cp data/db.json data/image-sources.json data/guide-data.json dist/data/
+          cp -R downloads/console-batches dist/downloads/
           touch dist/.nojekyll
           test -s dist/index.html
           test -s dist/assets/js/app.js
@@ -71,6 +74,9 @@ jobs:
           test -s dist/assets/js/card-image-fix.js
           test -s dist/assets/js/interactive-map.js
           test -s dist/assets/js/guide-catalogs.js
+          test -s dist/assets/js/console-batches.js
+          test -s dist/downloads/console-batches/materials.txt
+          test -s dist/downloads/console-batches/ammo.txt
           test -s dist/assets/js/catalog-localization.js
           test -s dist/assets/js/source-footer.js
           test -s dist/assets/css/readability.css
