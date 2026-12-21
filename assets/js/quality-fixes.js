@@ -47,6 +47,111 @@
     return `<svg viewBox="0 0 96 96" role="presentation" focusable="false"><g fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">${path}</g></svg>`;
   };
 
+  // Resolve every weapon's ammo from the shared catalog; special IDs are kept in a
+  // separate, text-only reference table so no unverified artwork is introduced.
+  let ammoIndexDb, ammoIndex;
+  function ammoLookup(db = state.db) {
+    if (ammoIndexDb !== db) {
+      ammoIndexDb = db;
+      ammoIndex = new Map([...(db.ammo || []).map(item => [item.id, {item, catalog:true}]), ...(db.ammoExtras || []).map(item => [item.id, {item, catalog:false}])]);
+    }
+    return ammoIndex;
+  }
+  const ammoName = item => item.nameRu || ru('ammo', item);
+  function ammoOptions(item, db = state.db) {
+    const profile = item.ammoProfile || {};
+    const lookup = ammoLookup(db);
+    const resolve = (options = []) => options.flatMap(option => {
+      const row = lookup.get(option.id);
+      return row ? [{...row, condition:option.condition}] : [];
+    });
+    return {primary:resolve(profile.primary), alternatives:resolve(profile.alternatives)};
+  }
+  function ammoSummary(item, db = state.db) {
+    const profile = item.ammoProfile || {};
+    if (profile.label) return profile.label;
+    const {primary} = ammoOptions(item,db);
+    return primary.map(row=>ammoName(row.item)).join(' / ') || 'Не установлено';
+  }
+  function ammoSearch(item, db = state.db) {
+    const {primary,alternatives} = ammoOptions(item,db);
+    return [ammoSummary(item,db), ...[...primary,...alternatives].flatMap(({item,condition})=>[ammoName(item),item.name,item.itemId,condition])].join(' ');
+  }
+  function ammoCommand(id, qty) {
+    return /^[0-9A-F]{8}$/.test(String(id)) && id !== '00000000' && !id.startsWith('FF') && /^\d+$/.test(String(qty)) && Number(qty)>=1 && Number(qty)<=99999
+      ? 'player.additem '+id+' '+Number(qty) : null;
+  }
+  function weaponAmmoCard(item) {
+    const profile = item.ammoProfile || {};
+    const {primary,alternatives} = ammoOptions(item);
+    const single = primary.length === 1 && primary[0].item.itemId;
+    return '<div class="item-ammo-line"><strong>Боеприпасы:</strong> '+escapeHtml(ammoSummary(item))+
+      (single ? '<small>Form ID: <code>'+escapeHtml(single)+'</code>'+(alternatives.length?' · есть варианты':'')+'</small>' : primary.length ? '<small>Все коды в карточке</small>' : '')+'</div>';
+  }
+  function ammoCodeRow({item,catalog,condition}, quantity) {
+    const command=ammoCommand(item.itemId,quantity);
+    const title=ammoName(item), source=escapeHtml(item.sourceUrl || 'https://falloutcheats.com/items/ammunition');
+    return '<div class="ammo-code-entry" data-ammo-id="'+escapeHtml(item.itemId || '')+'"><div class="ammo-code-heading"><div><strong>'+
+      (catalog?'<a class="inline-link" href="#ammo/'+encodeURIComponent(item.id)+'">'+escapeHtml(title)+' ↗</a>':escapeHtml(title))+
+      '</strong><small>'+escapeHtml(condition || item.name)+'</small></div><span class="ammo-form-id">'+escapeHtml(item.idLabel || item.itemId || 'ID не указан')+'</span></div>'+
+      (command?'<div class="command-row"><code class="command-code" data-ammo-command>'+escapeHtml(command)+'</code><button class="copy-button" type="button" data-ammo-copy data-copy="'+escapeHtml(command)+'" aria-label="Копировать код: '+escapeHtml(title)+'">КОПИРОВАТЬ</button></div>':'<p class="command-help">Нет подтверждённого кода.</p>')+
+      (item.dlc?'<p class="command-help">DLC: '+escapeHtml(window.dlcLabel(item))+' · стандартный префикс '+escapeHtml(item.dlcPrefix || item.itemId?.slice(0,2))+'; при другом порядке загрузки проверь Form ID в игре: <code>help &quot;'+escapeHtml(item.name)+'&quot; 4</code>.</p>':'')+
+      (item.note?'<p class="command-help">'+escapeHtml(item.note)+'</p>':'')+
+      '<p class="ammo-source"><a class="inline-link" href="'+source+'" target="_blank" rel="noopener noreferrer">Источник Form ID ↗</a>'+
+      (item.verificationUrl?' · <a class="inline-link" href="'+escapeHtml(item.verificationUrl)+'" target="_blank" rel="noopener noreferrer">Сведения о предмете ↗</a>':'')+'</p></div>';
+  }
+  function renderAmmoPanel({title,profile,primary=[],alternatives=[],intro,defaultQty=100}) {
+    const mode=profile?.mode || 'ammo';
+    const sources = [...new Set([profile?.sourceUrl,profile?.variantSourceUrl].filter(Boolean))];
+    const note = [intro,profile?.note].filter(Boolean).map(text=>'<p class="command-help">'+escapeHtml(text)+'</p>').join('');
+    return '<section class="data-panel weapon-ammo-panel" data-ammo-panel><div class="panel-heading"><span>'+escapeHtml(title)+'</span><span>PC · КОНСОЛЬ</span></div><div class="command-panel">'+
+      (mode !== 'ammo' ? '<p class="ammo-summary">'+escapeHtml(profile.label)+'</p>'+note : note+
+        '<div class="ammo-qty-row"><label>Количество для всех команд <input data-ammo-quantity type="number" min="1" max="99999" step="1" value="'+defaultQty+'" inputmode="numeric"></label><small data-ammo-status role="status">Измени число, затем скопируй нужную команду.</small></div>'+
+        (primary.length?'<h3 class="ammo-section-title">Штатные / подходящие боеприпасы</h3>'+primary.map(row=>ammoCodeRow(row,defaultQty)).join(''):'')+
+        (alternatives.length?'<h3 class="ammo-section-title">Только после изменения игровой модификации</h3>'+alternatives.map(row=>ammoCodeRow(row,defaultQty)).join(''):'')+
+        (!primary.length&&!alternatives.length?'<p class="command-help">Нет подтверждённых вариантов.</p>':'')+
+        '<p class="command-help">Перед вводом консольной команды сделай отдельное сохранение. Веса и ограничения режима «Выживание» учитывай самостоятельно.</p>')+
+      (sources.length?'<p class="ammo-source">Совместимость: '+sources.map((url,i)=>'<a class="inline-link" href="'+escapeHtml(url)+'" target="_blank" rel="noopener noreferrer">источник '+(i+1)+' ↗</a>').join(' · ')+'</p>':'')+'</div></section>';
+  }
+  function renderWeaponAmmo(item) {
+    const profile=item.ammoProfile || {mode:'none',label:'Не установлено',note:'Совместимость не подтверждена.'};
+    return renderAmmoPanel({title:'БОЕПРИПАСЫ / КОДЫ ВЫДАЧИ',profile,...ammoOptions(item)});
+  }
+  function renderSpecialAmmo(type) {
+    const db=state.db;
+    const groups={
+      'syringer-ammo':db.weapons.find(item=>item.id==='syringer'),
+      'junk':db.weapons.find(item=>item.id==='junk-jet')
+    };
+    const weapon=groups[type];
+    return weapon ? renderAmmoPanel({title:'ПОДХОДЯЩИЕ ПРЕДМЕТЫ / КОДЫ ВЫДАЧИ',profile:weapon.ammoProfile,...ammoOptions(weapon)}) : '';
+  }
+  function renderExtraAmmo() {
+    const rows=(state.db.ammoExtras || []).map(item=>({item,catalog:false,condition:item.name}));
+    return rows.length?'<details class="ammo-extra-disclosure"><summary>Специальные боеприпасы и дополнительные коды ('+rows.length+')</summary>'+
+      renderAmmoPanel({title:'СПЕЦИАЛЬНЫЕ БОЕПРИПАСЫ',primary:rows,intro:'Дополнительные коды для шприцемёта, Жаждоутолителя, Кислотного пистолета, Nuka-Nuke и примера хлама. Записи без отдельных иллюстраций.'})+'</details>':'';
+  }
+  function bindAmmoQuantity(root) {
+    root.querySelectorAll('[data-ammo-panel]').forEach(panel=>{
+      const input=panel.querySelector('[data-ammo-quantity]');
+      if(!input)return;
+      input.addEventListener('input',()=>{
+        const valid=/^\d+$/.test(input.value)&&Number(input.value)>=1&&Number(input.value)<=99999;
+        panel.querySelector('[data-ammo-status]').textContent=valid?'Количество в командах обновлено.':'Введи целое число от 1 до 99999.';
+        input.setAttribute('aria-invalid',String(!valid));
+        panel.querySelectorAll('[data-ammo-id]').forEach(row=>{
+          const code=row.querySelector('[data-ammo-command]'), button=row.querySelector('[data-ammo-copy]');
+          if(!code||!button)return;
+          const command=ammoCommand(row.dataset.ammoId,input.value);
+          code.textContent=command||'Укажи допустимое количество';
+          button.disabled=!command;
+          button.dataset.copy=command||'';
+        });
+      });
+    });
+  }
+  window.F4_WEAPON_AMMO = {ammoOptions,ammoSummary,ammoSearch,ammoCommand,renderWeaponAmmo,renderExtraAmmo,bindAmmoQuantity};
+
   window.cardTemplate = (type, item) => {
     const category = categoryLabel(type, item);
     const code = item.idLabel || 'ID уточняется';
@@ -60,6 +165,7 @@
         <div class="item-card-body">
           <div class="item-card-title">${item.questReward ? '<span class="quest-star" title="Квестовый предмет">*</span>' : ''}<span>${escapeHtml(title)}</span></div>
           <div class="item-card-meta"><span>${escapeHtml(category)}</span><span>${escapeHtml(window.dlcLabel(item))}</span></div>
+          ${type === 'weapons' ? weaponAmmoCard(item) : ''}
           <div class="item-card-code ${item.dlc ? 'dlc-code' : ''}">${escapeHtml(code)}</div>
         </div>
       </a>`;
@@ -182,7 +288,7 @@
       if (stats.magazine != null) rows.push(['Магазин', stats.magazine]);
       if (stats.range != null) rows.push(['Дальность', stats.range]);
       if (stats.accuracy != null) rows.push(['Точность', stats.accuracy]);
-      if (stats.ammo) rows.push(['Боеприпас', (window.F4_TRANSLATE_NAME && window.F4_TRANSLATE_NAME('ammo', {name: stats.ammo})) || names.ammo?.[stats.ammo] || stats.ammo]);
+      rows.push(['Боеприпасы', ammoSummary(item)]);
       if (stats.weight != null) rows.push(['Вес', stats.weight]);
       if (stats.value != null) rows.push(['Стоимость', stats.value]);
     } else if (type === 'armor') {
@@ -197,10 +303,6 @@
     }
 
     let relationship = '';
-    if (type === 'weapons' && item.ammoLinkId) {
-      const linked = state.db.ammo.find((ammo) => ammo.id === item.ammoLinkId);
-      if (linked) relationship = `<div class="command-help">Боеприпас: <a class="inline-link" href="#ammo/${encodeURIComponent(linked.id)}">${escapeHtml(ru('ammo', linked))} ↗</a></div>`;
-    }
     if (type === 'armor' && item.requiresAmmoId) {
       const core = state.db.ammo.find((ammo) => ammo.id === item.requiresAmmoId);
       if (core) relationship = `<div class="command-help">Питание силовой брони: <a class="inline-link" href="#ammo/${encodeURIComponent(core.id)}">${escapeHtml(ru('ammo', core))} · ${escapeHtml(core.idLabel)} ↗</a></div>`;
@@ -243,10 +345,12 @@
                 <p class="command-help">${escapeHtml(window.commandHelp(item))}</p><a class="button" href="#bats/${encodeURIComponent(type+':'+item.id)}">Добавить в генератор TXT</a>${relationship}
               </div>
             </section>
+            ${type === 'weapons' ? renderWeaponAmmo(item) : type === 'ammo' ? renderSpecialAmmo(item.id) : ''}
             <div class="source-line">Источник ID: <a href="${escapeHtml(item.sourceUrl || '#')}" target="_blank" rel="noopener noreferrer">открыть справочник ↗</a>${stats.source ? ` · Характеристики: <a href="${escapeHtml(stats.source)}" target="_blank" rel="noopener noreferrer">источник ↗</a>` : ''}</div>
           </div>
         </div>
       </div>`;
+    bindAmmoQuantity(app);
     observeImages(app);
   };
 

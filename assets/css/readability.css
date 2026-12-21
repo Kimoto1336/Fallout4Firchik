@@ -245,3 +245,30 @@ body {
   .detail-visual { min-height: 265px; max-height: none; }
   .detail-visual[data-local-image-type="armor"] { aspect-ratio: 4 / 5; }
 }
+
+/* Weapon ammunition compatibility and copyable console commands. */
+.item-ammo-line { color:var(--text); font-size:12px; line-height:1.55; overflow-wrap:anywhere; padding-top:6px; border-top:1px solid var(--line); }
+.item-ammo-line strong { color:var(--amber); font-weight:600; }
+.item-ammo-line small { display:block; font-size:10px; color:var(--muted); line-height:1.45; }
+.item-ammo-line code { color:var(--amber); }
+.weapon-ammo-panel .command-panel { display:grid; gap:9px; }
+.weapon-ammo-panel .command-help { margin:4px 0; }
+.ammo-summary { color:var(--amber); font-weight:600; margin:0; }
+.ammo-qty-row { display:flex; flex-wrap:wrap; gap:8px 14px; align-items:center; padding:10px; border:1px solid var(--line); border-radius:6px; }
+.ammo-qty-row label { display:flex; flex-wrap:wrap; align-items:center; gap:9px; color:var(--text); font-size:13px; }
+.ammo-qty-row input { width:100px; max-width:100%; min-height:40px; padding:8px 10px; color:var(--text); background:#101a16; border:1px solid var(--line-strong); border-radius:6px; font:500 14px var(--mono); }
+.ammo-qty-row input[aria-invalid=true] { border-color:#e3917c; }
+.ammo-qty-row input:focus-visible { outline:2px solid var(--amber); outline-offset:2px; }
+.ammo-qty-row small { color:var(--muted); font-size:12px; line-height:1.5; }
+.ammo-section-title { color:var(--amber); font-size:14px; line-height:1.5; margin:8px 0 0; }
+.ammo-code-entry { border:1px solid var(--line); border-radius:7px; padding:11px; background:rgba(10,16,12,.32); min-width:0; }
+.ammo-code-heading { display:flex; align-items:flex-start; flex-wrap:wrap; gap:8px; justify-content:space-between; margin-bottom:8px; }
+.ammo-code-heading strong { display:block; color:var(--text); font-size:14px; overflow-wrap:anywhere; }
+.ammo-code-heading small { display:block; color:var(--muted); font-size:12px; margin-top:3px; overflow-wrap:anywhere; }
+.ammo-form-id { color:var(--amber); font:500 12px var(--mono); overflow-wrap:anywhere; }
+.ammo-source { margin:4px 0 0; color:var(--muted); font-size:11px; line-height:1.6; overflow-wrap:anywhere; }
+.weapon-ammo-panel .copy-button:disabled { opacity:.5; cursor:not-allowed; }
+.ammo-extra-disclosure { margin:20px 0; }
+.ammo-extra-disclosure > summary { cursor:pointer; padding:15px; color:var(--amber); background:rgba(213,173,105,.07); border:1px solid var(--line-strong); border-radius:7px; font-weight:600; }
+.ammo-extra-disclosure > .data-panel { margin-top:10px; }
+@media(max-width:480px) { .ammo-code-entry { padding:9px; } .ammo-code-heading { gap:6px; } .ammo-qty-row { align-items:flex-start; flex-direction:column; } }

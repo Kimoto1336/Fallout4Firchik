@@ -91,6 +91,44 @@ def validate(db, guide, manifest):
         for item in db[key]:
             if item.get(field) and item[field] not in ammo:
                 fail(f'{key}/{item["id"]}: broken {field}')
+    # Every weapon must declare whether it uses reusable ammo, consumes itself,
+    # or needs none. Also validate the special text-only reference table.
+    extra_ammo = db.get('ammoExtras', [])
+    extra_ids = [i['id'] for i in extra_ammo]
+    if len(extra_ids) != len(set(extra_ids)) or ammo.intersection(extra_ids):
+        fail('Duplicate ammunition reference ID')
+    ammo_records = {i['id']: i for i in db['ammo'] + extra_ammo}
+    for item in extra_ammo:
+        if not re.fullmatch(r'[a-z0-9][a-z0-9-]*', item['id']) or not item.get('nameRu'):
+            fail(f'Invalid extra ammo name/ID: {item["id"]}')
+        if not re.fullmatch(r'[0-9A-F]{8}', item.get('itemId', '')) or item['itemId'] == '00000000' or item['itemId'].startswith('FF'):
+            fail(f'Invalid extra ammo Form ID: {item["id"]}')
+        if urlparse(item.get('sourceUrl', '')).scheme != 'https':
+            fail(f'Missing ammo source: {item["id"]}')
+    non_ranged = {'melee_one', 'melee_two', 'unarmed'}
+    consumable = {'grenade', 'mine'}
+    for weapon in db['weapons']:
+        profile = weapon.get('ammoProfile', {})
+        mode = profile.get('mode')
+        expected = 'none' if weapon['weaponClass'] in non_ranged else 'self' if weapon['weaponClass'] in consumable else 'ammo'
+        if mode != expected:
+            fail(f'Weapon ammo mode mismatch: {weapon["id"]}')
+        primary = profile.get('primary', [])
+        alternatives = profile.get('alternatives', [])
+        if mode == 'ammo' and (not primary or urlparse(profile.get('sourceUrl', '')).scheme != 'https'):
+            fail(f'Missing ammo data/source: {weapon["id"]}')
+        if mode != 'ammo' and (primary or alternatives or not profile.get('note')):
+            fail(f'Incorrect ammo options on non-ammo weapon: {weapon["id"]}')
+        seen = set()
+        for option in primary + alternatives:
+            aid = option['id']
+            if aid in seen or aid not in ammo_records or not option.get('condition'):
+                fail(f'Invalid/duplicate ammo option: {weapon["id"]}/{aid}')
+            seen.add(aid)
+            form_id = ammo_records[aid].get('itemId') or ''
+            if not re.fullmatch(r'[0-9A-F]{8}', form_id) or form_id == '00000000' or form_id.startswith('FF'):
+                fail(f'Unconfirmed ammo command: {weapon["id"]}/{aid}')
+    print(f'WEAPON_AMMO_OK: {len(db["weapons"])} profiles; {len(extra_ammo)} supplemental codes')
     rows = {(row['type'],row['name']): row for row in manifest['assets']}
     for key in ('collectibles','companions'):
         for item in guide[key]:

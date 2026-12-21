@@ -243,6 +243,7 @@ function renderCatalog(type) {
       </div>
       <div class="item-grid" id="item-grid" aria-live="polite"></div>
       <div class="more-row" id="more-row"></div>
+      ${type === 'ammo' ? window.F4_WEAPON_AMMO.renderExtraAmmo() : ''}
       ${type === 'weapons' ? '<div class="note-strip"><span class="note-symbol">*</span><div>Звёздочкой отмечены уникальные предметы, связанные с квестами. Подробность и название задания указаны в карточке предмета.</div></div>' : ''}
       ${type === 'armor' ? '<div class="note-strip"><span class="note-symbol">*</span><div>Звёздочкой отмечены квестовые награды и предметы, которые добываются в ходе заданий.</div></div><div class="note-strip"><span class="note-symbol">i</span><div>Ядерный блок нужен для питания надетой силовой брони, а не для каждой отдельной детали как расходник. Ссылка на блок в карточке — быстрый переход к его ID и команде выдачи.</div></div>' : ''}
       ${type === 'ammo' ? '<div class="note-strip"><span class="note-symbol">i</span><div>Включён ядерный блок: он не является обычным патроном, но используется силовой бронёй и поэтому вынесен сюда как отдельная связанная запись.</div></div>' : ''}
@@ -261,6 +262,7 @@ function renderCatalog(type) {
   filter.addEventListener('change', () => { state.category = filter.value; state.visibleCount = PAGE_SIZE; updateCatalog(type); });
   dlcFilter.addEventListener('change', () => { state.dlc = dlcFilter.value; state.visibleCount = PAGE_SIZE; updateCatalog(type); });
   sort.addEventListener('change', () => { state.sort = sort.value; state.visibleCount = PAGE_SIZE; updateCatalog(type); });
+  window.F4_WEAPON_AMMO.bindAmmoQuantity(app);
   updateCatalog(type);
 }
 
@@ -273,7 +275,7 @@ function catalogIndex(type) {
       const name = window.displayName(type, item);
       const category = categoryLabel(type,item);
       const dlc = window.dlcLabel(item);
-      return { item, name, category, dlc, search: normalizeSearch([name,item.name,item.idLabel,category,dlc,item.dlcName,item.description].join(' ')) };
+      return { item, name, category, dlc, search: normalizeSearch([name,item.name,item.idLabel,category,dlc,item.dlcName,item.description,type === 'weapons' ? window.F4_WEAPON_AMMO.ammoSearch(item) : ''].join(' ')) };
     });
     const byName = (a,b) => a.name.localeCompare(b.name, 'ru');
     state.index.set(type, { name: rows.sort(byName), quest: [...rows].sort((a,b) => Number(Boolean(b.item.questReward))-Number(Boolean(a.item.questReward)) || byName(a,b)), id: [...rows].sort((a,b) => (a.item.idLabel || '').localeCompare(b.item.idLabel || '') || byName(a,b)) });

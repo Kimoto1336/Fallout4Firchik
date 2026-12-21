@@ -41,6 +41,7 @@ jobs:
           node scripts/validate-performance.cjs
           node scripts/test-runtime.cjs
           node scripts/test-player-tools.cjs
+          node scripts/test-weapon-ammo.cjs
       - name: Assemble versioned website
         run: python scripts/build-site.py
       - name: Upload Pages artifact

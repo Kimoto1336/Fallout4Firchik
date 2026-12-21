@@ -11,7 +11,8 @@
       "Базовые характеристики не масштабируются автоматически с уровнем персонажа: итог зависит от модификаций, перков, варианта предмета и легендарных эффектов.",
       "Неизвестные или спорные Form ID не превращаются в команды выдачи.",
       "Это бесплатный неофициальный справочник для ознакомления; проект не связан с Bethesda Softworks, ZeniMax Media или внешними сайтами-источниками.",
-      "Ссылки на источники собраны в футере из data/db.json и data/image-sources.json. Права и разрешения на конкретные изображения зависят от условий соответствующего файла и сайта."
+      "Ссылки на источники собраны в футере из data/db.json и data/image-sources.json. Права и разрешения на конкретные изображения зависят от условий соответствующего файла и сайта.",
+      "Совместимость боеприпасов указана для оружия исходной игры и официальных DLC: альтернативы требуют соответствующей установленной игровой модификации. Специальные коды хранятся в ammoExtras."
     ],
     "officialDlc": [
       {
@@ -209,7 +210,17 @@
       },
       "ammoLinkId": "44-round",
       "command": "player.additem 000CE97D [количество]",
-      "weaponClass": "pistol"
+      "weaponClass": "pistol",
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "44-round",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons"
+      }
     },
     {
       "id": "eddie-s-peace",
@@ -242,6 +253,17 @@
         "note": "В убежище Эдди Уинтера под станцией; доступ связан с делом Ника Валентайна.",
         "source": "https://primagames.com/eguides/fallout-4-eguide/map/zone-18-neighborhood-south-boston/primary-locations/1803-andrew-station",
         "precision": "район"
+      },
+      "ammoLinkId": "44-round",
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "44-round",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons"
       }
     },
     {
@@ -274,6 +296,17 @@
         "note": "Сними с тела Келлога после финального боя внутри комплекса.",
         "source": "https://primagames.com/eguides/fallout-4-eguide/inv/unique-weapons",
         "precision": "район"
+      },
+      "ammoLinkId": "44-round",
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "44-round",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons"
       }
     },
     {
@@ -288,7 +321,18 @@
       "imageQuery": "The Gainer Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
       "command": "player.additem 00225AE7 [количество]",
-      "weaponClass": "pistol"
+      "weaponClass": "pistol",
+      "ammoLinkId": "44-round",
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "44-round",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons"
+      }
     },
     {
       "id": "10mm-pistol",
@@ -312,7 +356,17 @@
       },
       "ammoLinkId": "10mm",
       "command": "player.additem 00004822 [количество]",
-      "weaponClass": "pistol"
+      "weaponClass": "pistol",
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "10mm",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons"
+      }
     },
     {
       "id": "wastelander-s-friend",
@@ -326,7 +380,18 @@
       "imageQuery": "Wastelander's Friend Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
       "command": "player.additem 001F61E6 [количество]",
-      "weaponClass": "pistol"
+      "weaponClass": "pistol",
+      "ammoLinkId": "10mm",
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "10mm",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons"
+      }
     },
     {
       "id": "deliverer",
@@ -358,6 +423,17 @@
         "note": "В ходе «Тонкой работы» обыщи тело погибшего агента в штаб-квартире Подземки.",
         "source": "https://www.gosunoob.com/fallout-4/best-unique-weapons-in-fo4/",
         "precision": "район"
+      },
+      "ammoLinkId": "10mm",
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "10mm",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons"
       }
     },
     {
@@ -373,7 +449,19 @@
       "sourceUrl": "https://falloutcheats.com/items/weapon",
       "idWarning": "В исходной таблице указан нулевой Form ID 00000000; это не следует копировать как рабочую команду.",
       "command": null,
-      "weaponClass": "pistol"
+      "weaponClass": "pistol",
+      "ammoLinkId": "10mm",
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "10mm",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons",
+        "note": "Игровое оружие Creation Club использует обычные 10-мм патроны; Form ID самого пистолета зависит от установки."
+      }
     },
     {
       "id": "flare-gun",
@@ -387,7 +475,18 @@
       "imageQuery": "Flare Gun Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
       "command": "player.additem 001025AC [количество]",
-      "weaponClass": "pistol"
+      "weaponClass": "pistol",
+      "ammoLinkId": "flare",
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "flare",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons"
+      }
     },
     {
       "id": "western-revolver",
@@ -405,7 +504,18 @@
       "dlcSuffix": "0415B3",
       "idWarning": "Стандартный Form ID для чистой установки со всеми официальными DLC: 060415B3. Если установлен Creation Club или моды, меняющие порядок плагинов, проверь точный код в игре: help \"Western Revolver\" 4.",
       "command": "player.additem 060415B3 [количество]",
-      "weaponClass": "pistol"
+      "weaponClass": "pistol",
+      "ammoLinkId": "44-round",
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "44-round",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons"
+      }
     },
     {
       "id": "assault-rifle",
@@ -425,7 +535,17 @@
       },
       "ammoLinkId": "5-56mm",
       "command": "player.additem 0000463F [количество]",
-      "weaponClass": "rifle"
+      "weaponClass": "rifle",
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "5-56mm",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons"
+      }
     },
     {
       "id": "december-s-child",
@@ -448,7 +568,19 @@
       "artworkReferenceCreator": "U.S. Army",
       "artworkReferenceLicense": "Public domain — работа федерального правительства США",
       "artworkReferencePage": "https://commons.wikimedia.org/wiki/File:Rifle_M21_2.jpg",
-      "weaponClass": "rifle"
+      "weaponClass": "rifle",
+      "ammoLinkId": "5-56mm",
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "5-56mm",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://www.gamerguides.com/fallout-4/database/weapons/rifles/decembers-child",
+        "note": "У этой уникальной винтовки штатный калибр 5,56 мм, а не .45 обычной боевой винтовки."
+      }
     },
     {
       "id": "overseer-s-guardian",
@@ -469,7 +601,28 @@
       "idWarning": "Исправленный Form ID уникального варианта Overseer's Guardian. Код 000DF42E относится к обычной Combat Rifle.",
       "ammoLinkId": "45-round",
       "command": "player.additem 001F61E7 [количество]",
-      "weaponClass": "rifle"
+      "weaponClass": "rifle",
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "45-round",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons",
+        "alternatives": [
+          {
+            "id": "38-round",
+            "condition": "После смены калибра на .38"
+          },
+          {
+            "id": "308-round",
+            "condition": "После смены калибра на .308"
+          }
+        ],
+        "variantSourceUrl": "https://nukesdragons.com/fallout-4/db/weapons/combat-rifle"
+      }
     },
     {
       "id": "combat-rifle",
@@ -489,7 +642,28 @@
       },
       "ammoLinkId": "45-round",
       "command": "player.additem 000DF42E [количество]",
-      "weaponClass": "rifle"
+      "weaponClass": "rifle",
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "45-round",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons",
+        "alternatives": [
+          {
+            "id": "38-round",
+            "condition": "После смены калибра на .38"
+          },
+          {
+            "id": "308-round",
+            "condition": "После смены калибра на .308"
+          }
+        ],
+        "variantSourceUrl": "https://nukesdragons.com/fallout-4/db/weapons/combat-rifle"
+      }
     },
     {
       "id": "gauss-rifle",
@@ -509,7 +683,17 @@
       },
       "ammoLinkId": "2mm-ec",
       "command": "player.additem 000D1EB0 [количество]",
-      "weaponClass": "rifle"
+      "weaponClass": "rifle",
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "2mm-ec",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons"
+      }
     },
     {
       "id": "the-last-minute",
@@ -541,6 +725,17 @@
         "note": "После задания «Старые пушки» Ронни Шоу продаёт винтовку в арсенале Замка.",
         "source": "https://primagames.com/eguides/fallout-4-eguide/inv/unique-weapons",
         "precision": "район"
+      },
+      "ammoLinkId": "2mm-ec",
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "2mm-ec",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons"
       }
     },
     {
@@ -559,7 +754,18 @@
       "dlcSuffix": "033B60",
       "idWarning": "Стандартный Form ID для чистой установки со всеми официальными DLC: 06033B60. Если установлен Creation Club или моды, меняющие порядок плагинов, проверь точный код в игре: help \"Handmade Rifle\" 4.",
       "command": "player.additem 06033B60 [количество]",
-      "weaponClass": "rifle"
+      "weaponClass": "rifle",
+      "ammoLinkId": "7-62mm",
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "7-62mm",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons"
+      }
     },
     {
       "id": "hunting-rifle",
@@ -584,7 +790,28 @@
       "artworkReferenceCreator": "U.S. Army",
       "artworkReferenceLicense": "Public domain — работа федерального правительства США",
       "artworkReferencePage": "https://commons.wikimedia.org/wiki/File:Rifle_M21_2.jpg",
-      "weaponClass": "rifle"
+      "weaponClass": "rifle",
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "308-round",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons",
+        "alternatives": [
+          {
+            "id": "38-round",
+            "condition": "После смены калибра на .38"
+          },
+          {
+            "id": "50-caliber",
+            "condition": "После смены калибра на .50"
+          }
+        ],
+        "variantSourceUrl": "https://nukesdragons.com/fallout-4/db/weapons/hunting-rifle"
+      }
     },
     {
       "id": "reba",
@@ -612,6 +839,28 @@
         "note": "Оружие Барни Рука; можно забрать у него, в том числе с тела.",
         "source": "https://www.pcgamer.com/fallout-4-reba-ii-where-to-find/",
         "precision": "район"
+      },
+      "ammoLinkId": "308-round",
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "308-round",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons",
+        "alternatives": [
+          {
+            "id": "38-round",
+            "condition": "После смены калибра на .38"
+          },
+          {
+            "id": "50-caliber",
+            "condition": "После смены калибра на .50"
+          }
+        ],
+        "variantSourceUrl": "https://nukesdragons.com/fallout-4/db/weapons/reba"
       }
     },
     {
@@ -644,6 +893,28 @@
         "note": "После активации пяти турелей Барни открывает оружейную комнату в подвале; винтовка лежит внутри.",
         "source": "https://primagames.com/eguides/fallout-4-eguide/map/zone-4-coastal-commonwealth/primary-locations/408-rook-family-house-salem-township",
         "precision": "район"
+      },
+      "ammoLinkId": "308-round",
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "308-round",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons",
+        "alternatives": [
+          {
+            "id": "38-round",
+            "condition": "После смены калибра на .38"
+          },
+          {
+            "id": "50-caliber",
+            "condition": "После смены калибра на .50"
+          }
+        ],
+        "variantSourceUrl": "https://nukesdragons.com/fallout-4/db/weapons/reba-ii"
       }
     },
     {
@@ -658,7 +929,29 @@
       "imageQuery": "Tinker Tom Special Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
       "command": "player.additem 001F2675 [количество]",
-      "weaponClass": "rifle"
+      "weaponClass": "rifle",
+      "ammoLinkId": "308-round",
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "308-round",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons",
+        "alternatives": [
+          {
+            "id": "38-round",
+            "condition": "После смены калибра на .38"
+          },
+          {
+            "id": "50-caliber",
+            "condition": "После смены калибра на .50"
+          }
+        ],
+        "variantSourceUrl": "https://nukesdragons.com/fallout-4/db/weapons/tinker-tom-special"
+      }
     },
     {
       "id": "lever-action-rifle",
@@ -676,7 +969,18 @@
       "dlcSuffix": "02C8B0",
       "idWarning": "Стандартный Form ID для чистой установки со всеми официальными DLC: 0302C8B0. Если установлен Creation Club или моды, меняющие порядок плагинов, проверь точный код в игре: help \"Lever-action Rifle\" 4.",
       "command": "player.additem 0302C8B0 [количество]",
-      "weaponClass": "rifle"
+      "weaponClass": "rifle",
+      "ammoLinkId": "45-70",
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "45-70",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons"
+      }
     },
     {
       "id": "lucky-eddy",
@@ -694,7 +998,18 @@
       "dlcSuffix": "045675",
       "idWarning": "Стандартный Form ID для чистой установки со всеми официальными DLC: 03045675. Если установлен Creation Club или моды, меняющие порядок плагинов, проверь точный код в игре: help \"Lucky Eddy\" 4.",
       "command": "player.additem 03045675 [количество]",
-      "weaponClass": "rifle"
+      "weaponClass": "rifle",
+      "ammoLinkId": "45-70",
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "45-70",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons"
+      }
     },
     {
       "id": "old-reliable",
@@ -712,7 +1027,18 @@
       "dlcSuffix": "05158F",
       "idWarning": "Стандартный Form ID для чистой установки со всеми официальными DLC: 0305158F. Если установлен Creation Club или моды, меняющие порядок плагинов, проверь точный код в игре: help \"Old Reliable\" 4.",
       "command": "player.additem 0305158F [количество]",
-      "weaponClass": "rifle"
+      "weaponClass": "rifle",
+      "ammoLinkId": "45-70",
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "45-70",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons"
+      }
     },
     {
       "id": "radium-rifle",
@@ -730,7 +1056,18 @@
       "dlcSuffix": "025FC4",
       "idWarning": "Стандартный Form ID для чистой установки со всеми официальными DLC: 03025FC4. Если установлен Creation Club или моды, меняющие порядок плагинов, проверь точный код в игре: help \"Radium Rifle\" 4.",
       "command": "player.additem 03025FC4 [количество]",
-      "weaponClass": "rifle"
+      "weaponClass": "rifle",
+      "ammoLinkId": "45-round",
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "45-round",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons"
+      }
     },
     {
       "id": "kiloton-radium-rifle",
@@ -748,7 +1085,18 @@
       "dlcSuffix": "05158E",
       "idWarning": "Стандартный Form ID для чистой установки со всеми официальными DLC: 0305158E. Если установлен Creation Club или моды, меняющие порядок плагинов, проверь точный код в игре: help \"Kiloton Radium Rifle\" 4.",
       "command": "player.additem 0305158E [количество]",
-      "weaponClass": "rifle"
+      "weaponClass": "rifle",
+      "ammoLinkId": "45-round",
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "45-round",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons"
+      }
     },
     {
       "id": "radical-conversion",
@@ -766,7 +1114,18 @@
       "dlcSuffix": "045673",
       "idWarning": "Стандартный Form ID для чистой установки со всеми официальными DLC: 03045673. Если установлен Creation Club или моды, меняющие порядок плагинов, проверь точный код в игре: help \"Radical Conversion\" 4.",
       "command": "player.additem 03045673 [количество]",
-      "weaponClass": "rifle"
+      "weaponClass": "rifle",
+      "ammoLinkId": "45-round",
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "45-round",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons"
+      }
     },
     {
       "id": "railway-rifle",
@@ -786,7 +1145,17 @@
       },
       "ammoLinkId": "railway-spike",
       "command": "player.additem 000FE268 [количество]",
-      "weaponClass": "rifle"
+      "weaponClass": "rifle",
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "railway-spike",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons"
+      }
     },
     {
       "id": "submachine-gun",
@@ -806,7 +1175,17 @@
       },
       "ammoLinkId": "45-round",
       "command": "player.additem 0015B043 [количество]",
-      "weaponClass": "smg"
+      "weaponClass": "smg",
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "45-round",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons"
+      }
     },
     {
       "id": "silver-submachine-gun",
@@ -822,24 +1201,35 @@
       "questName": "The Silver Shroud",
       "command": "player.additem 001B28F7 [количество]",
       "questNameRu": "Серебряный Плащ",
-      "questOnly": false,
+      "questOnly": true,
       "questStart": "Чтобы начать цепочку, послушай радио «Серебряный Плащ» и поговори с Кентом Коннолли в Убежище памяти в Добрососедстве.",
-      "questCondition": "Важно: запись «Silver Submachine Gun» — это реквизитная копия, а не функциональное боевое оружие. Она лежит за декорацией студии на верхнем этаже Hubris Comics. Сам реквизит можно подобрать без завершения задания.",
+      "questCondition": "Принеси Кенту Коннолли реквизит Silver Submachine Gun Prop из Hubris Comics по заданию «Серебряный Плащ». Кент выдаёт функциональный серебряный пистолет-пулемёт, который использует патроны .45.",
       "questSources": [
-        "https://www.gamepressure.com/fallout4/hubris-comics/z58337",
-        "https://www.gamerguides.com/fallout-4/guide/walkthrough/exploring-north-east-of-diamond-city/curtain-call/fallout-4/pdf"
+        "https://www.gamerguides.com/fallout-4/database/weapons/smgs/silver-submachine-gun",
+        "https://primagames.com/eguides/fallout-4-eguide/radio/appendix-iv-unique-or-exceptional-items"
       ],
-      "itemNote": "Реквизитный пистолет-пулемёт в Hubris Comics; не является функциональным огнестрельным оружием.",
+      "itemNote": "Это функциональное оружие (001B28F7), а не реквизит Silver Submachine Gun Prop (0008BB31).",
       "questNameOriginal": "The Silver Shroud",
       "weaponClass": "smg",
       "locationMap": {
         "region": "commonwealth",
-        "x": 56,
-        "y": 51,
-        "label": "Hubris Comics",
-        "note": "Реквизитная копия за декорациями студии на верхнем этаже, а не функциональное оружие.",
-        "source": "https://www.gamepressure.com/fallout4/hubris-comics/z58337",
+        "x": 57,
+        "y": 56,
+        "label": "Добрососедство",
+        "note": "Кент Коннолли выдаёт оружие после передачи реквизита из Hubris Comics.",
+        "source": "https://www.gamerguides.com/fallout-4/database/weapons/smgs/silver-submachine-gun",
         "precision": "район"
+      },
+      "ammoLinkId": "45-round",
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "45-round",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://www.gamerguides.com/fallout-4/database/weapons/smgs/silver-submachine-gun"
       }
     },
     {
@@ -854,7 +1244,18 @@
       "imageQuery": "Spray N' Pray Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
       "command": "player.additem 00165181 [количество]",
-      "weaponClass": "smg"
+      "weaponClass": "smg",
+      "ammoLinkId": "45-round",
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "45-round",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons"
+      }
     },
     {
       "id": "syringer",
@@ -877,6 +1278,51 @@
         "note": "Награда за задание «Дыра в стене»; проверь у доктора Форсайта.",
         "source": "https://game-maps.com/fallout4/fallout-4-unique-items",
         "precision": "район"
+      },
+      "ammoLinkId": "syringer-ammo",
+      "ammoProfile": {
+        "mode": "ammo",
+        "label": "Шприцы (9 видов)",
+        "primary": [
+          {
+            "id": "berserk-syringe",
+            "condition": "Выбери нужный тип шприца"
+          },
+          {
+            "id": "bleed-out-syringe",
+            "condition": "Выбери нужный тип шприца"
+          },
+          {
+            "id": "bloatfly-larva-syringe",
+            "condition": "Выбери нужный тип шприца"
+          },
+          {
+            "id": "endangerol-syringe",
+            "condition": "Выбери нужный тип шприца"
+          },
+          {
+            "id": "lock-joint-syringe",
+            "condition": "Выбери нужный тип шприца"
+          },
+          {
+            "id": "mind-cloud-syringe",
+            "condition": "Выбери нужный тип шприца"
+          },
+          {
+            "id": "pax-syringe",
+            "condition": "Выбери нужный тип шприца"
+          },
+          {
+            "id": "radscorpion-venom-syringe",
+            "condition": "Выбери нужный тип шприца"
+          },
+          {
+            "id": "yellow-belly-syringe",
+            "condition": "Выбери нужный тип шприца"
+          }
+        ],
+        "sourceUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=553879714",
+        "note": "Каждый вид шприца имеет свой Form ID; единого кода шприцев нет."
       }
     },
     {
@@ -897,7 +1343,17 @@
       },
       "ammoLinkId": "shotgun-shell",
       "command": "player.additem 0014831C [количество]",
-      "weaponClass": "shotgun"
+      "weaponClass": "shotgun",
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "shotgun-shell",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons"
+      }
     },
     {
       "id": "justice",
@@ -911,7 +1367,18 @@
       "imageQuery": "Justice Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
       "command": "player.additem 001F61E4 [количество]",
-      "weaponClass": "shotgun"
+      "weaponClass": "shotgun",
+      "ammoLinkId": "shotgun-shell",
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "shotgun-shell",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons"
+      }
     },
     {
       "id": "le-fusil-terribles",
@@ -934,6 +1401,17 @@
         "note": "В каюте капитана на верхней части затонувшего корабля.",
         "source": "https://game-maps.com/fallout4/fallout-4-unique-items",
         "precision": "район"
+      },
+      "ammoLinkId": "shotgun-shell",
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "shotgun-shell",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons"
       }
     },
     {
@@ -954,7 +1432,17 @@
       },
       "ammoLinkId": "shotgun-shell",
       "command": "player.additem 00092217 [количество]",
-      "weaponClass": "shotgun"
+      "weaponClass": "shotgun",
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "shotgun-shell",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons"
+      }
     },
     {
       "id": "pipe-bolt-action",
@@ -975,7 +1463,28 @@
       "ammoLinkId": "308-round",
       "command": "player.additem 0014831A [количество]",
       "weaponClass": "rifle",
-      "weaponClassNote": "Указана стандартная конфигурация винтовки. При замене приклада на пистолетную рукоять соответствующая версия оружия становится пистолетом; у автоматической версии действуют правила для автоматического оружия."
+      "weaponClassNote": "Указана стандартная конфигурация винтовки. При замене приклада на пистолетную рукоять соответствующая версия оружия становится пистолетом; у автоматической версии действуют правила для автоматического оружия.",
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "308-round",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons",
+        "alternatives": [
+          {
+            "id": "38-round",
+            "condition": "После смены калибра на .38"
+          },
+          {
+            "id": "50-caliber",
+            "condition": "После смены калибра на .50"
+          }
+        ],
+        "variantSourceUrl": "https://nukesdragons.com/fallout-4/db/weapons/pipe-bolt-action"
+      }
     },
     {
       "id": "pipe-gun",
@@ -996,7 +1505,24 @@
       "ammoLinkId": "38-round",
       "command": "player.additem 00024F55 [количество]",
       "weaponClass": "rifle",
-      "weaponClassNote": "Указана стандартная конфигурация винтовки. При замене приклада на пистолетную рукоять соответствующая версия оружия становится пистолетом; у автоматической версии действуют правила для автоматического оружия."
+      "weaponClassNote": "Указана стандартная конфигурация винтовки. При замене приклада на пистолетную рукоять соответствующая версия оружия становится пистолетом; у автоматической версии действуют правила для автоматического оружия.",
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "38-round",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons",
+        "alternatives": [
+          {
+            "id": "45-round",
+            "condition": "После смены калибра на .45"
+          }
+        ],
+        "variantSourceUrl": "https://nukesdragons.com/fallout-4/db/weapons/pipe"
+      }
     },
     {
       "id": "pipe-revolver",
@@ -1017,7 +1543,28 @@
       "ammoLinkId": "45-round",
       "command": "player.additem 0014831B [количество]",
       "weaponClass": "rifle",
-      "weaponClassNote": "Указана стандартная конфигурация винтовки. При замене приклада на пистолетную рукоять соответствующая версия оружия становится пистолетом; у автоматической версии действуют правила для автоматического оружия."
+      "weaponClassNote": "Указана стандартная конфигурация винтовки. При замене приклада на пистолетную рукоять соответствующая версия оружия становится пистолетом; у автоматической версии действуют правила для автоматического оружия.",
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "45-round",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons",
+        "alternatives": [
+          {
+            "id": "38-round",
+            "condition": "После смены калибра на .38"
+          },
+          {
+            "id": "308-round",
+            "condition": "После смены калибра на .308"
+          }
+        ],
+        "variantSourceUrl": "https://nukesdragons.com/fallout-4/db/weapons/pipe-revolver"
+      }
     },
     {
       "id": "fat-man",
@@ -1037,7 +1584,28 @@
       },
       "ammoLinkId": "mini-nuke",
       "command": "player.additem 000BD56F [количество]",
-      "weaponClass": "heavy"
+      "weaponClass": "heavy",
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "mini-nuke",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons",
+        "alternatives": [
+          {
+            "id": "modified-bowling-ball",
+            "condition": "С модификацией для шаров (Far Harbor)"
+          },
+          {
+            "id": "nuka-nuke",
+            "condition": "С модификацией Nuka-Nuke (Nuka-World)"
+          }
+        ],
+        "variantSourceUrl": "https://nukesdragons.com/fallout-4/db/weapons/fat-man"
+      }
     },
     {
       "id": "big-boy",
@@ -1051,7 +1619,29 @@
       "imageQuery": "Big Boy Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
       "command": "player.additem 0021A53E [количество]",
-      "weaponClass": "heavy"
+      "weaponClass": "heavy",
+      "ammoLinkId": "mini-nuke",
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "mini-nuke",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons",
+        "alternatives": [
+          {
+            "id": "modified-bowling-ball",
+            "condition": "С модификацией для шаров (Far Harbor)"
+          },
+          {
+            "id": "nuka-nuke",
+            "condition": "С модификацией Nuka-Nuke (Nuka-World)"
+          }
+        ],
+        "variantSourceUrl": "https://nukesdragons.com/fallout-4/db/weapons/fat-man"
+      }
     },
     {
       "id": "the-striker",
@@ -1069,7 +1659,29 @@
       "dlcSuffix": "031702",
       "idWarning": "Стандартный Form ID для чистой установки со всеми официальными DLC: 03031702. Если установлен Creation Club или моды, меняющие порядок плагинов, проверь точный код в игре: help \"The Striker\" 4.",
       "command": "player.additem 03031702 [количество]",
-      "weaponClass": "heavy"
+      "weaponClass": "heavy",
+      "ammoLinkId": "modified-bowling-ball",
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "modified-bowling-ball",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons",
+        "alternatives": [
+          {
+            "id": "mini-nuke",
+            "condition": "При возврате обычного пускового устройства «Толстяка»"
+          },
+          {
+            "id": "nuka-nuke",
+            "condition": "С модификацией Nuka-Nuke (Nuka-World)"
+          }
+        ],
+        "variantSourceUrl": "https://nukesdragons.com/fallout-4/db/weapons/the-striker"
+      }
     },
     {
       "id": "nuka-nuke-launcher",
@@ -1106,6 +1718,27 @@
         "note": "Откроется после «Кэппи в стоге сена», если в финале отключить систему жизнеобеспечения Брэдбертона.",
         "source": "https://primagames.com/eguides/fallout-4-eguide/dlc-nuka-world/nuka-world-side-quests/cappy-in-a-haystack",
         "precision": "район"
+      },
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "nuka-nuke",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons",
+        "alternatives": [
+          {
+            "id": "mini-nuke",
+            "condition": "При возврате обычного пускового устройства «Толстяка»"
+          },
+          {
+            "id": "modified-bowling-ball",
+            "condition": "С модификацией для шаров (Far Harbor)"
+          }
+        ],
+        "variantSourceUrl": "https://nukesdragons.com/fallout-4/db/weapons/nuka-nuke-launcher"
       }
     },
     {
@@ -1126,7 +1759,17 @@
       },
       "ammoLinkId": "flamer-fuel",
       "command": "player.additem 000E5881 [количество]",
-      "weaponClass": "heavy"
+      "weaponClass": "heavy",
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "flamer-fuel",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons"
+      }
     },
     {
       "id": "sergeant-ash",
@@ -1144,7 +1787,18 @@
       "dlcSuffix": "051599",
       "idWarning": "Стандартный Form ID для чистой установки со всеми официальными DLC: 03051599. Если установлен Creation Club или моды, меняющие порядок плагинов, проверь точный код в игре: help \"Sergeant Ash\" 4.",
       "command": "player.additem 03051599 [количество]",
-      "weaponClass": "heavy"
+      "weaponClass": "heavy",
+      "ammoLinkId": "flamer-fuel",
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "flamer-fuel",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons"
+      }
     },
     {
       "id": "harpoon-gun",
@@ -1162,7 +1816,19 @@
       "dlcSuffix": "010B81",
       "idWarning": "Стандартный Form ID для чистой установки со всеми официальными DLC: 03010B81. Если установлен Creation Club или моды, меняющие порядок плагинов, проверь точный код в игре: help \"Harpoon Gun\" 4.",
       "command": "player.additem 03010B81 [количество]",
-      "weaponClass": "heavy"
+      "weaponClass": "heavy",
+      "ammoLinkId": "harpoon",
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "harpoon",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons",
+        "note": "Варианты гарпуна с разными модификациями используют тот же игровой гарпун."
+      }
     },
     {
       "id": "admiral-s-friend",
@@ -1185,7 +1851,19 @@
       "artworkReferenceCreator": "Allocer",
       "artworkReferenceLicense": "CC BY-SA 3.0",
       "artworkReferencePage": "https://commons.wikimedia.org/wiki/File:Harpoon_missile_profile_view_drawing.svg",
-      "weaponClass": "heavy"
+      "weaponClass": "heavy",
+      "ammoLinkId": "harpoon",
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "harpoon",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons",
+        "note": "Варианты гарпуна с разными модификациями используют тот же игровой гарпун."
+      }
     },
     {
       "id": "skipper-s-last-stand",
@@ -1225,6 +1903,18 @@
         "precision": "динамическая",
         "note": "Shipbreaker появляется в динамической точке острова. Настройся на радиосигнал и следуй за его усилением; фиксированного места появления нет.",
         "source": "https://www.gameskinny.com/tips/starting-far-harbors-secret-shipbreaker-quest/"
+      },
+      "ammoLinkId": "harpoon",
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "harpoon",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons",
+        "note": "Варианты гарпуна с разными модификациями используют тот же игровой гарпун."
       }
     },
     {
@@ -1248,7 +1938,19 @@
       "artworkReferenceCreator": "Allocer",
       "artworkReferenceLicense": "CC BY-SA 3.0",
       "artworkReferencePage": "https://commons.wikimedia.org/wiki/File:Harpoon_missile_profile_view_drawing.svg",
-      "weaponClass": "heavy"
+      "weaponClass": "heavy",
+      "ammoLinkId": "harpoon",
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "harpoon",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons",
+        "note": "Варианты гарпуна с разными модификациями используют тот же игровой гарпун."
+      }
     },
     {
       "id": "junk-jet",
@@ -1266,7 +1968,6 @@
         "ammo": "Junk",
         "source": "https://eip.gg/fallout4/guides/weapons-guide/"
       },
-      "ammoLinkId": "junk",
       "command": "player.additem 000E942B [количество]",
       "weaponClass": "heavy",
       "locationMap": {
@@ -1277,6 +1978,19 @@
         "note": "Находится внутри комплекса; ищи во время зачистки ArcJet Systems.",
         "source": "https://game-maps.com/fallout4/fallout-4-unique-items",
         "precision": "район"
+      },
+      "ammoLinkId": "junk",
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "pre-war-money",
+            "condition": "Пример пригодного для загрузки хлама"
+          }
+        ],
+        "sourceUrl": "https://fallout-wiki.com/Argent_d%27avant-guerre_%28Fallout_4%29",
+        "label": "Хлам (например, довоенные деньги)",
+        "note": "В Мусорную пушку загружаются обычные предметы хлама, единого патрона нет. Вместо внутреннего служебного кода приведён пример реального предмета."
       }
     },
     {
@@ -1297,7 +2011,17 @@
       },
       "ammoLinkId": "5mm",
       "command": "player.additem 0001F669 [количество]",
-      "weaponClass": "heavy"
+      "weaponClass": "heavy",
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "5mm",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons"
+      }
     },
     {
       "id": "ashmaker",
@@ -1329,6 +2053,17 @@
         "note": "Награда в финале «Большой копки» при поддержке Фаренгейт; при другом исходе оружие можно снять с её тела.",
         "source": "https://www.gosunoob.com/fallout-4/best-unique-weapons-in-fo4/",
         "precision": "район"
+      },
+      "ammoLinkId": "5mm",
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "5mm",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons"
       }
     },
     {
@@ -1349,7 +2084,17 @@
       },
       "ammoLinkId": "missile",
       "command": "player.additem 0003F6F8 [количество]",
-      "weaponClass": "heavy"
+      "weaponClass": "heavy",
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "missile",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons"
+      }
     },
     {
       "id": "partystarter",
@@ -1363,7 +2108,18 @@
       "imageQuery": "Partystarter Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
       "command": "player.additem 001F61E5 [количество]",
-      "weaponClass": "heavy"
+      "weaponClass": "heavy",
+      "ammoLinkId": "missile",
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "missile",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons"
+      }
     },
     {
       "id": "death-from-above",
@@ -1377,7 +2133,18 @@
       "imageQuery": "Death From Above Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
       "command": "player.additem 00225969 [количество]",
-      "weaponClass": "heavy"
+      "weaponClass": "heavy",
+      "ammoLinkId": "missile",
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "missile",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons"
+      }
     },
     {
       "id": "broadsider",
@@ -1416,6 +2183,16 @@
         "note": "После завершения задания на стороне роботов вернись к Айронсайдсу за наградой.",
         "source": "https://primagames.com/eguides/fallout-4-eguide/inv/unique-weapons",
         "precision": "район"
+      },
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "cannonball",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons"
       }
     },
     {
@@ -1431,7 +2208,18 @@
       "sourceUrl": "https://falloutcheats.com/items/weapon",
       "command": "player.additem 001633CC [количество]",
       "weaponClass": "rifle",
-      "weaponClassNote": "Указана стандартная конфигурация винтовки. При замене приклада на пистолетную рукоять соответствующая версия становится пистолетом; тип оружия и применимые перки зависят от установленных модификаций."
+      "weaponClassNote": "Указана стандартная конфигурация винтовки. При замене приклада на пистолетную рукоять соответствующая версия становится пистолетом; тип оружия и применимые перки зависят от установленных модификаций.",
+      "ammoLinkId": "fusion-cell",
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "fusion-cell",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons"
+      }
     },
     {
       "id": "virgil-s-rifle",
@@ -1445,7 +2233,18 @@
       "imageQuery": "Virgil's Rifle Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
       "command": "player.additem 00225ABA [количество]",
-      "weaponClass": "rifle"
+      "weaponClass": "rifle",
+      "ammoLinkId": "fusion-cell",
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "fusion-cell",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons"
+      }
     },
     {
       "id": "laser-musket",
@@ -1459,7 +2258,18 @@
       "imageQuery": "Laser Musket Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
       "command": "player.additem 0001DACF [количество]",
-      "weaponClass": "rifle"
+      "weaponClass": "rifle",
+      "ammoLinkId": "fusion-cell",
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "fusion-cell",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons"
+      }
     },
     {
       "id": "laser-gun",
@@ -1474,7 +2284,18 @@
       "sourceUrl": "https://falloutcheats.com/items/weapon",
       "command": "player.additem 0009983B [количество]",
       "weaponClass": "rifle",
-      "weaponClassNote": "Указана стандартная конфигурация винтовки. При замене приклада на пистолетную рукоять соответствующая версия становится пистолетом; тип оружия и применимые перки зависят от установленных модификаций."
+      "weaponClassNote": "Указана стандартная конфигурация винтовки. При замене приклада на пистолетную рукоять соответствующая версия становится пистолетом; тип оружия и применимые перки зависят от установленных модификаций.",
+      "ammoLinkId": "fusion-cell",
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "fusion-cell",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons"
+      }
     },
     {
       "id": "old-faithful",
@@ -1488,7 +2309,18 @@
       "imageQuery": "Old Faithful Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
       "command": "player.additem 001F61E2 [количество]",
-      "weaponClass": "pistol"
+      "weaponClass": "pistol",
+      "ammoLinkId": "fusion-cell",
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "fusion-cell",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons"
+      }
     },
     {
       "id": "survivor-s-special",
@@ -1502,7 +2334,18 @@
       "imageQuery": "Survivor's Special Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
       "command": "player.additem 00225ABC [количество]",
-      "weaponClass": "pistol"
+      "weaponClass": "pistol",
+      "ammoLinkId": "fusion-cell",
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "fusion-cell",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons"
+      }
     },
     {
       "id": "good-intentions",
@@ -1525,6 +2368,17 @@
         "note": "Сними оружие с Клинта на верхнем уровне эстакады.",
         "source": "https://game-maps.com/fallout4/fallout-4-unique-items",
         "precision": "район"
+      },
+      "ammoLinkId": "fusion-cell",
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "fusion-cell",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons"
       }
     },
     {
@@ -1548,6 +2402,17 @@
         "note": "Секретная лаборатория банка; вход открывается через терминалы и скрытый сейф.",
         "source": "https://game-maps.com/fallout4/fallout-4-unique-items",
         "precision": "район"
+      },
+      "ammoLinkId": "fusion-cell",
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "fusion-cell",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons"
       }
     },
     {
@@ -1580,6 +2445,17 @@
         "note": "Награда Данса после завершения «К оружию»; метка показывает комплекс, где проходит задание.",
         "source": "https://game-maps.com/fallout4/fallout-4-unique-items",
         "precision": "район"
+      },
+      "ammoLinkId": "fusion-cell",
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "fusion-cell",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons"
       }
     },
     {
@@ -1603,7 +2479,18 @@
         "https://www.gamerguides.com/fallout-4/guide/walkthrough/the-institute/the-nuclear-option"
       ],
       "questNameOriginal": "Сюжетная линия / награда Шона",
-      "weaponClass": "rifle"
+      "weaponClass": "rifle",
+      "ammoLinkId": "fusion-cell",
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "fusion-cell",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons"
+      }
     },
     {
       "id": "gatling-laser",
@@ -1617,7 +2504,18 @@
       "imageQuery": "Gatling Laser Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
       "command": "player.additem 000E27BC [количество]",
-      "weaponClass": "heavy"
+      "weaponClass": "heavy",
+      "ammoLinkId": "fusion-core",
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "fusion-core",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons"
+      }
     },
     {
       "id": "final-judgment",
@@ -1661,6 +2559,16 @@
         "note": "Снимается с тела Старейшины Максона на враждебной сюжетной ветке против Братства Стали.",
         "source": "https://www.gamerguides.com/fallout-4/database/weapons/energy/final-judgment",
         "precision": "район"
+      },
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "fusion-core",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons"
       }
     },
     {
@@ -1703,6 +2611,18 @@
         "note": "После открытия территорий проходи «Безнравственный бой»; Изгой-рыцарь в одном из поздних боёв роняет оружие.",
         "source": "https://www.gamerguides.com/fallout-4/database/weapons/energy/aeternus/",
         "precision": "район"
+      },
+      "ammoLinkId": "fusion-core",
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "fusion-core",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons",
+        "note": "Для первого запуска нужно иметь ядерный блок; особый эффект оружия меняет обычный расход блоков."
       }
     },
     {
@@ -1718,7 +2638,18 @@
       "sourceUrl": "https://falloutcheats.com/items/weapon",
       "command": "player.additem 00100AE9 [количество]",
       "weaponClass": "rifle",
-      "weaponClassNote": "Указана стандартная конфигурация винтовки. При замене приклада на пистолетную рукоять соответствующая версия становится пистолетом; тип оружия и применимые перки зависят от установленных модификаций."
+      "weaponClassNote": "Указана стандартная конфигурация винтовки. При замене приклада на пистолетную рукоять соответствующая версия становится пистолетом; тип оружия и применимые перки зависят от установленных модификаций.",
+      "ammoLinkId": "plasma-cartridge",
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "plasma-cartridge",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons"
+      }
     },
     {
       "id": "experiment-18-a",
@@ -1732,7 +2663,18 @@
       "imageQuery": "Experiment 18-A Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
       "command": "player.additem 001F61E9 [количество]",
-      "weaponClass": "pistol"
+      "weaponClass": "pistol",
+      "ammoLinkId": "plasma-cartridge",
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "plasma-cartridge",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons"
+      }
     },
     {
       "id": "sentinel-s-plasmacaster",
@@ -1746,7 +2688,18 @@
       "imageQuery": "Sentinel's Plasmacaster Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
       "command": "player.additem 00225967 [количество]",
-      "weaponClass": "rifle"
+      "weaponClass": "rifle",
+      "ammoLinkId": "plasma-cartridge",
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "plasma-cartridge",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons"
+      }
     },
     {
       "id": "alien-blaster-pistol",
@@ -1760,7 +2713,25 @@
       "imageQuery": "Alien Blaster Pistol Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
       "command": "player.additem 000FF995 [количество]",
-      "weaponClass": "pistol"
+      "weaponClass": "pistol",
+      "ammoLinkId": "alien-blaster-round",
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "alien-blaster-round",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons",
+        "alternatives": [
+          {
+            "id": "fusion-cell",
+            "condition": "После установки модификации на ядерные батареи"
+          }
+        ],
+        "variantSourceUrl": "https://nukesdragons.com/fallout-4/db/weapons/alien-blaster"
+      }
     },
     {
       "id": "hub-s-alien-blaster",
@@ -1797,6 +2768,24 @@
         "note": "Дара Хаббелл выдаёт бластер за продвижение по заданию «Путешествие к звёздам».",
         "source": "https://primagames.com/eguides/fallout-4-eguide/dlc-nuka-world/nuka-world-side-quests/trip-to-the-stars",
         "precision": "район"
+      },
+      "ammoLinkId": "alien-blaster-round",
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "alien-blaster-round",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons",
+        "alternatives": [
+          {
+            "id": "fusion-cell",
+            "condition": "После установки модификации на ядерные батареи"
+          }
+        ],
+        "variantSourceUrl": "https://nukesdragons.com/fallout-4/db/weapons/alien-blaster"
       }
     },
     {
@@ -1820,6 +2809,17 @@
         "note": "Витрина с замком уровня «Мастер» в зоне выхода из Убежища 111.",
         "source": "https://game-maps.com/fallout4/fallout-4-unique-items",
         "precision": "район"
+      },
+      "ammoLinkId": "cryo-cell",
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "cryo-cell",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons"
       }
     },
     {
@@ -1856,6 +2856,33 @@
         "note": "Подбери во время прохождения испытаний до финальной схватки с Колтером.",
         "source": "https://www.neoseeker.com/fallout-4/walkthrough/Nuka_World_Armor_and_Weapons",
         "precision": "район"
+      },
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "squirt-of-water",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://afktrack.afkmods.com/index.php?a=issues&c=50010&i=21281",
+        "alternatives": [
+          {
+            "id": "weaponized-nuka-cola",
+            "condition": "Модификация под обычную Ядер-Колу"
+          },
+          {
+            "id": "weaponized-nuka-cherry",
+            "condition": "Модификация под Вишнёвую Ядер-Колу"
+          },
+          {
+            "id": "weaponized-nuka-quantum",
+            "condition": "Модификация под Квантовую Ядер-Колу"
+          }
+        ],
+        "variantSourceUrl": "https://www.gamerguides.com/fallout-4/database/ammo/ammo/weaponized-nuka-cola-ammo",
+        "label": "Вода / специальные заряды Ядер-Колы",
+        "note": "В штатном водяном режиме запас скрытой воды пополняется при получении оружия. После смены модификации нужен соответствующий специальный заряд."
       }
     },
     {
@@ -1874,7 +2901,18 @@
       "dlcSuffix": "0100B7",
       "idWarning": "Стандартный Form ID для чистой установки со всеми официальными DLC: 010100B7. Если установлен Creation Club или моды, меняющие порядок плагинов, проверь точный код в игре: help \"Salvaged Assaultron Head\" 4.",
       "command": "player.additem 010100B7 [количество]",
-      "weaponClass": "pistol"
+      "weaponClass": "pistol",
+      "ammoLinkId": "fusion-cell",
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "fusion-cell",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons"
+      }
     },
     {
       "id": "tesla-rifle",
@@ -1892,7 +2930,18 @@
       "dlcSuffix": "003E07",
       "idWarning": "Стандартный Form ID для чистой установки со всеми официальными DLC: 01003E07. Если установлен Creation Club или моды, меняющие порядок плагинов, проверь точный код в игре: help \"Tesla Rifle\" 4.",
       "command": "player.additem 01003E07 [количество]",
-      "weaponClass": "rifle"
+      "weaponClass": "rifle",
+      "ammoLinkId": "fusion-cell",
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "fusion-cell",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons"
+      }
     },
     {
       "id": "gamma-gun",
@@ -1906,7 +2955,18 @@
       "imageQuery": "Gamma Gun Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
       "command": "player.additem 000DDB7C [количество]",
-      "weaponClass": "pistol"
+      "weaponClass": "pistol",
+      "ammoLinkId": "gamma-round",
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "gamma-round",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons"
+      }
     },
     {
       "id": "lorenzo-s-artifact-gun",
@@ -1938,6 +2998,17 @@
         "note": "После выбора стороны Джека и гибели Лоренцо вернись к Джеку примерно через неделю игрового времени.",
         "source": "https://www.gamesradar.com/fallout-4-legendary-unique-weapons-armour-guide/",
         "precision": "район"
+      },
+      "ammoLinkId": "gamma-round",
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "gamma-round",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons"
       }
     },
     {
@@ -1952,7 +3023,18 @@
       "imageQuery": "Zeta Gun Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
       "command": "player.additem 002266FC [количество]",
-      "weaponClass": "pistol"
+      "weaponClass": "pistol",
+      "ammoLinkId": "gamma-round",
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "gamma-round",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons"
+      }
     },
     {
       "id": "acid-soaker",
@@ -1970,7 +3052,17 @@
       "dlcSuffix": "007BC6",
       "idWarning": "Стандартный Form ID для чистой установки со всеми официальными DLC: 06007BC6. Если установлен Creation Club или моды, меняющие порядок плагинов, проверь точный код в игре: help \"Acid Soaker\" 4.",
       "command": "player.additem 06007BC6 [количество]",
-      "weaponClass": "pistol"
+      "weaponClass": "pistol",
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "acid-concentrate",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons"
+      }
     },
     {
       "id": "baseball-grenade",
@@ -1984,7 +3076,12 @@
       "imageQuery": "Baseball Grenade Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
       "command": "player.additem 00107BD6 [количество]",
-      "weaponClass": "grenade"
+      "weaponClass": "grenade",
+      "ammoProfile": {
+        "mode": "self",
+        "label": "Расходуется сам предмет",
+        "note": "Отдельный боеприпас не нужен: добавляй саму гранату, мину, маяк или ловушку командой в разделе «Получить предмет»."
+      }
     },
     {
       "id": "cryogenic-grenade",
@@ -1998,7 +3095,12 @@
       "imageQuery": "Cryogenic Grenade Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
       "command": "player.additem 000FF21D [количество]",
-      "weaponClass": "grenade"
+      "weaponClass": "grenade",
+      "ammoProfile": {
+        "mode": "self",
+        "label": "Расходуется сам предмет",
+        "note": "Отдельный боеприпас не нужен: добавляй саму гранату, мину, маяк или ловушку командой в разделе «Получить предмет»."
+      }
     },
     {
       "id": "fragmentation-grenade",
@@ -2012,7 +3114,12 @@
       "imageQuery": "Fragmentation Grenade Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
       "command": "player.additem 000EEBED [количество]",
-      "weaponClass": "grenade"
+      "weaponClass": "grenade",
+      "ammoProfile": {
+        "mode": "self",
+        "label": "Расходуется сам предмет",
+        "note": "Отдельный боеприпас не нужен: добавляй саму гранату, мину, маяк или ловушку командой в разделе «Получить предмет»."
+      }
     },
     {
       "id": "fragmentation-grenade-mirv",
@@ -2030,7 +3137,12 @@
       "dlcSuffix": "033905",
       "idWarning": "Стандартный Form ID для чистой установки со всеми официальными DLC: 06033905. Если установлен Creation Club или моды, меняющие порядок плагинов, проверь точный код в игре: help \"Fragmentation Grenade MIRV\" 4.",
       "command": "player.additem 06033905 [количество]",
-      "weaponClass": "grenade"
+      "weaponClass": "grenade",
+      "ammoProfile": {
+        "mode": "self",
+        "label": "Расходуется сам предмет",
+        "note": "Отдельный боеприпас не нужен: добавляй саму гранату, мину, маяк или ловушку командой в разделе «Получить предмет»."
+      }
     },
     {
       "id": "smart-fragmentation-grenade",
@@ -2048,7 +3160,12 @@
       "dlcSuffix": "0346FC",
       "idWarning": "Стандартный Form ID для чистой установки со всеми официальными DLC: 060346FC. Если установлен Creation Club или моды, меняющие порядок плагинов, проверь точный код в игре: help \"Smart Fragmentation Grenade\" 4.",
       "command": "player.additem 060346FC [количество]",
-      "weaponClass": "grenade"
+      "weaponClass": "grenade",
+      "ammoProfile": {
+        "mode": "self",
+        "label": "Расходуется сам предмет",
+        "note": "Отдельный боеприпас не нужен: добавляй саму гранату, мину, маяк или ловушку командой в разделе «Получить предмет»."
+      }
     },
     {
       "id": "hallucigen-gas-grenade",
@@ -2062,7 +3179,12 @@
       "imageQuery": "Hallucigen Gas Grenade Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
       "command": "player.additem 000E98E5 [количество]",
-      "weaponClass": "grenade"
+      "weaponClass": "grenade",
+      "ammoProfile": {
+        "mode": "self",
+        "label": "Расходуется сам предмет",
+        "note": "Отдельный боеприпас не нужен: добавляй саму гранату, мину, маяк или ловушку командой в разделе «Получить предмет»."
+      }
     },
     {
       "id": "fury-grenade",
@@ -2085,7 +3207,12 @@
       "artworkReferenceCreator": "quinet",
       "artworkReferenceLicense": "CC BY 2.0",
       "artworkReferencePage": "https://commons.wikimedia.org/wiki/File:Hand_grenade.jpg",
-      "weaponClass": "grenade"
+      "weaponClass": "grenade",
+      "ammoProfile": {
+        "mode": "self",
+        "label": "Расходуется сам предмет",
+        "note": "Отдельный боеприпас не нужен: добавляй саму гранату, мину, маяк или ловушку командой в разделе «Получить предмет»."
+      }
     },
     {
       "id": "persuasion-grenade",
@@ -2108,7 +3235,12 @@
       "artworkReferenceCreator": "quinet",
       "artworkReferenceLicense": "CC BY 2.0",
       "artworkReferencePage": "https://commons.wikimedia.org/wiki/File:Hand_grenade.jpg",
-      "weaponClass": "grenade"
+      "weaponClass": "grenade",
+      "ammoProfile": {
+        "mode": "self",
+        "label": "Расходуется сам предмет",
+        "note": "Отдельный боеприпас не нужен: добавляй саму гранату, мину, маяк или ловушку командой в разделе «Получить предмет»."
+      }
     },
     {
       "id": "predator-grenade",
@@ -2131,7 +3263,12 @@
       "artworkReferenceCreator": "quinet",
       "artworkReferenceLicense": "CC BY 2.0",
       "artworkReferencePage": "https://commons.wikimedia.org/wiki/File:Hand_grenade.jpg",
-      "weaponClass": "grenade"
+      "weaponClass": "grenade",
+      "ammoProfile": {
+        "mode": "self",
+        "label": "Расходуется сам предмет",
+        "note": "Отдельный боеприпас не нужен: добавляй саму гранату, мину, маяк или ловушку командой в разделе «Получить предмет»."
+      }
     },
     {
       "id": "homing-beacon",
@@ -2163,6 +3300,11 @@
         "note": "Маяки выдаёт капитан Чжао после поручения; метка показывает положение подлодки в гавани.",
         "source": "https://www.gamepressure.com/fallout4/here-there-be-monsters-the-shamrock-taphouse/z68329",
         "precision": "район"
+      },
+      "ammoProfile": {
+        "mode": "self",
+        "label": "Расходуется сам предмет",
+        "note": "Отдельный боеприпас не нужен: добавляй саму гранату, мину, маяк или ловушку командой в разделе «Получить предмет»."
       }
     },
     {
@@ -2177,7 +3319,12 @@
       "imageQuery": "Institute EM Pulse Grenade Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
       "command": "player.additem 0018325E [количество]",
-      "weaponClass": "grenade"
+      "weaponClass": "grenade",
+      "ammoProfile": {
+        "mode": "self",
+        "label": "Расходуется сам предмет",
+        "note": "Отдельный боеприпас не нужен: добавляй саму гранату, мину, маяк или ловушку командой в разделе «Получить предмет»."
+      }
     },
     {
       "id": "molotov-cocktail",
@@ -2191,7 +3338,12 @@
       "imageQuery": "Molotov Cocktail Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
       "command": "player.additem 0010C3C6 [количество]",
-      "weaponClass": "grenade"
+      "weaponClass": "grenade",
+      "ammoProfile": {
+        "mode": "self",
+        "label": "Расходуется сам предмет",
+        "note": "Отдельный боеприпас не нужен: добавляй саму гранату, мину, маяк или ловушку командой в разделе «Получить предмет»."
+      }
     },
     {
       "id": "nuka-grenade",
@@ -2205,7 +3357,12 @@
       "imageQuery": "Nuka Grenade Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
       "command": "player.additem 000E5750 [количество]",
-      "weaponClass": "grenade"
+      "weaponClass": "grenade",
+      "ammoProfile": {
+        "mode": "self",
+        "label": "Расходуется сам предмет",
+        "note": "Отдельный боеприпас не нужен: добавляй саму гранату, мину, маяк или ловушку командой в разделе «Получить предмет»."
+      }
     },
     {
       "id": "nuka-cherry-grenade",
@@ -2223,7 +3380,12 @@
       "dlcSuffix": "040CDD",
       "idWarning": "Стандартный Form ID для чистой установки со всеми официальными DLC: 06040CDD. Если установлен Creation Club или моды, меняющие порядок плагинов, проверь точный код в игре: help \"Nuka Cherry Grenade\" 4.",
       "command": "player.additem 06040CDD [количество]",
-      "weaponClass": "grenade"
+      "weaponClass": "grenade",
+      "ammoProfile": {
+        "mode": "self",
+        "label": "Расходуется сам предмет",
+        "note": "Отдельный боеприпас не нужен: добавляй саму гранату, мину, маяк или ловушку командой в разделе «Получить предмет»."
+      }
     },
     {
       "id": "nuka-quantum-grenade",
@@ -2241,7 +3403,12 @@
       "dlcSuffix": "040CDE",
       "idWarning": "Стандартный Form ID для чистой установки со всеми официальными DLC: 06040CDE. Если установлен Creation Club или моды, меняющие порядок плагинов, проверь точный код в игре: help \"Nuka Quantum Grenade\" 4.",
       "command": "player.additem 06040CDE [количество]",
-      "weaponClass": "grenade"
+      "weaponClass": "grenade",
+      "ammoProfile": {
+        "mode": "self",
+        "label": "Расходуется сам предмет",
+        "note": "Отдельный боеприпас не нужен: добавляй саму гранату, мину, маяк или ловушку командой в разделе «Получить предмет»."
+      }
     },
     {
       "id": "plasma-grenade",
@@ -2255,7 +3422,12 @@
       "imageQuery": "Plasma Grenade Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
       "command": "player.additem 0010A33D [количество]",
-      "weaponClass": "grenade"
+      "weaponClass": "grenade",
+      "ammoProfile": {
+        "mode": "self",
+        "label": "Расходуется сам предмет",
+        "note": "Отдельный боеприпас не нужен: добавляй саму гранату, мину, маяк или ловушку командой в разделе «Получить предмет»."
+      }
     },
     {
       "id": "pulse-grenade",
@@ -2269,7 +3441,12 @@
       "imageQuery": "Pulse Grenade Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
       "command": "player.additem 000FF21F [количество]",
-      "weaponClass": "grenade"
+      "weaponClass": "grenade",
+      "ammoProfile": {
+        "mode": "self",
+        "label": "Расходуется сам предмет",
+        "note": "Отдельный боеприпас не нужен: добавляй саму гранату, мину, маяк или ловушку командой в разделе «Получить предмет»."
+      }
     },
     {
       "id": "bottlecap-mine",
@@ -2283,7 +3460,12 @@
       "imageQuery": "Bottlecap Mine Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
       "command": "player.additem 0010771F [количество]",
-      "weaponClass": "mine"
+      "weaponClass": "mine",
+      "ammoProfile": {
+        "mode": "self",
+        "label": "Расходуется сам предмет",
+        "note": "Отдельный боеприпас не нужен: добавляй саму гранату, мину, маяк или ловушку командой в разделе «Получить предмет»."
+      }
     },
     {
       "id": "cryo-mine",
@@ -2297,7 +3479,12 @@
       "imageQuery": "Cryo Mine Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
       "command": "player.additem 0010C669 [количество]",
-      "weaponClass": "mine"
+      "weaponClass": "mine",
+      "ammoProfile": {
+        "mode": "self",
+        "label": "Расходуется сам предмет",
+        "note": "Отдельный боеприпас не нужен: добавляй саму гранату, мину, маяк или ловушку командой в разделе «Получить предмет»."
+      }
     },
     {
       "id": "fragmentation-mine",
@@ -2311,7 +3498,12 @@
       "imageQuery": "Fragmentation Mine Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
       "command": "player.additem 000E56C2 [количество]",
-      "weaponClass": "mine"
+      "weaponClass": "mine",
+      "ammoProfile": {
+        "mode": "self",
+        "label": "Расходуется сам предмет",
+        "note": "Отдельный боеприпас не нужен: добавляй саму гранату, мину, маяк или ловушку командой в разделе «Получить предмет»."
+      }
     },
     {
       "id": "nuke-mine",
@@ -2325,7 +3517,12 @@
       "imageQuery": "Nuke Mine Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
       "command": "player.additem 0010A340 [количество]",
-      "weaponClass": "mine"
+      "weaponClass": "mine",
+      "ammoProfile": {
+        "mode": "self",
+        "label": "Расходуется сам предмет",
+        "note": "Отдельный боеприпас не нужен: добавляй саму гранату, мину, маяк или ловушку командой в разделе «Получить предмет»."
+      }
     },
     {
       "id": "plasma-mine",
@@ -2339,7 +3536,12 @@
       "imageQuery": "Plasma Mine Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
       "command": "player.additem 0010A342 [количество]",
-      "weaponClass": "mine"
+      "weaponClass": "mine",
+      "ammoProfile": {
+        "mode": "self",
+        "label": "Расходуется сам предмет",
+        "note": "Отдельный боеприпас не нужен: добавляй саму гранату, мину, маяк или ловушку командой в разделе «Получить предмет»."
+      }
     },
     {
       "id": "pulse-mine",
@@ -2353,7 +3555,12 @@
       "imageQuery": "Pulse Mine Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
       "command": "player.additem 0010A344 [количество]",
-      "weaponClass": "mine"
+      "weaponClass": "mine",
+      "ammoProfile": {
+        "mode": "self",
+        "label": "Расходуется сам предмет",
+        "note": "Отдельный боеприпас не нужен: добавляй саму гранату, мину, маяк или ловушку командой в разделе «Получить предмет»."
+      }
     },
     {
       "id": "artillery-smoke-grenade",
@@ -2367,7 +3574,12 @@
       "imageQuery": "Artillery Smoke Grenade Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
       "command": "player.additem 0012E2CA [количество]",
-      "weaponClass": "grenade"
+      "weaponClass": "grenade",
+      "ammoProfile": {
+        "mode": "self",
+        "label": "Расходуется сам предмет",
+        "note": "Отдельный боеприпас не нужен: добавляй саму гранату, мину, маяк или ловушку командой в разделе «Получить предмет»."
+      }
     },
     {
       "id": "institute-beacon",
@@ -2381,7 +3593,12 @@
       "imageQuery": "Institute Beacon Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
       "command": "player.additem 00174F8F [количество]",
-      "weaponClass": "grenade"
+      "weaponClass": "grenade",
+      "ammoProfile": {
+        "mode": "self",
+        "label": "Расходуется сам предмет",
+        "note": "Отдельный боеприпас не нужен: добавляй саму гранату, мину, маяк или ловушку командой в разделе «Получить предмет»."
+      }
     },
     {
       "id": "synth-relay-grenade",
@@ -2395,7 +3612,12 @@
       "imageQuery": "Synth Relay Grenade Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
       "command": "player.additem 000589F2 [количество]",
-      "weaponClass": "grenade"
+      "weaponClass": "grenade",
+      "ammoProfile": {
+        "mode": "self",
+        "label": "Расходуется сам предмет",
+        "note": "Отдельный боеприпас не нужен: добавляй саму гранату, мину, маяк или ловушку командой в разделе «Получить предмет»."
+      }
     },
     {
       "id": "vertibird-signal-grenade",
@@ -2409,7 +3631,12 @@
       "imageQuery": "Vertibird Signal Grenade Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
       "command": "player.additem 00056917 [количество]",
-      "weaponClass": "grenade"
+      "weaponClass": "grenade",
+      "ammoProfile": {
+        "mode": "self",
+        "label": "Расходуется сам предмет",
+        "note": "Отдельный боеприпас не нужен: добавляй саму гранату, мину, маяк или ловушку командой в разделе «Получить предмет»."
+      }
     },
     {
       "id": "bear-trap",
@@ -2427,7 +3654,12 @@
       "dlcSuffix": "054072",
       "idWarning": "Стандартный Form ID для чистой установки со всеми официальными DLC: 03054072. Если установлен Creation Club или моды, меняющие порядок плагинов, проверь точный код в игре: help \"Bear Trap\" 4.",
       "command": "player.additem 03054072 [количество]",
-      "weaponClass": "mine"
+      "weaponClass": "mine",
+      "ammoProfile": {
+        "mode": "self",
+        "label": "Расходуется сам предмет",
+        "note": "Отдельный боеприпас не нужен: добавляй саму гранату, мину, маяк или ловушку командой в разделе «Получить предмет»."
+      }
     },
     {
       "id": "bleeding-bear-trap",
@@ -2445,7 +3677,12 @@
       "dlcSuffix": "0540F7",
       "idWarning": "Стандартный Form ID для чистой установки со всеми официальными DLC: 030540F7. Если установлен Creation Club или моды, меняющие порядок плагинов, проверь точный код в игре: help \"Bleeding Bear Trap\" 4.",
       "command": "player.additem 030540F7 [количество]",
-      "weaponClass": "mine"
+      "weaponClass": "mine",
+      "ammoProfile": {
+        "mode": "self",
+        "label": "Расходуется сам предмет",
+        "note": "Отдельный боеприпас не нужен: добавляй саму гранату, мину, маяк или ловушку командой в разделе «Получить предмет»."
+      }
     },
     {
       "id": "caltrops",
@@ -2463,7 +3700,12 @@
       "dlcSuffix": "05406E",
       "idWarning": "Стандартный Form ID для чистой установки со всеми официальными DLC: 0305406E. Если установлен Creation Club или моды, меняющие порядок плагинов, проверь точный код в игре: help \"Caltrops\" 4.",
       "command": "player.additem 0305406E [количество]",
-      "weaponClass": "mine"
+      "weaponClass": "mine",
+      "ammoProfile": {
+        "mode": "self",
+        "label": "Расходуется сам предмет",
+        "note": "Отдельный боеприпас не нужен: добавляй саму гранату, мину, маяк или ловушку командой в разделе «Получить предмет»."
+      }
     },
     {
       "id": "poisoned-caltrops",
@@ -2481,7 +3723,12 @@
       "dlcSuffix": "0540ED",
       "idWarning": "Стандартный Form ID для чистой установки со всеми официальными DLC: 030540ED. Если установлен Creation Club или моды, меняющие порядок плагинов, проверь точный код в игре: help \"Poisoned Caltrops\" 4.",
       "command": "player.additem 030540ED [количество]",
-      "weaponClass": "mine"
+      "weaponClass": "mine",
+      "ammoProfile": {
+        "mode": "self",
+        "label": "Расходуется сам предмет",
+        "note": "Отдельный боеприпас не нужен: добавляй саму гранату, мину, маяк или ловушку командой в разделе «Получить предмет»."
+      }
     },
     {
       "id": "assaultron-blade",
@@ -2499,7 +3746,12 @@
       "dlcSuffix": "008B8E",
       "idWarning": "Стандартный Form ID для чистой установки со всеми официальными DLC: 01008B8E. Если установлен Creation Club или моды, меняющие порядок плагинов, проверь точный код в игре: help \"Assaultron Blade\" 4.",
       "command": "player.additem 01008B8E [количество]",
-      "weaponClass": "melee_one"
+      "weaponClass": "melee_one",
+      "ammoProfile": {
+        "mode": "none",
+        "label": "Не требуются",
+        "note": "Оружие ближнего боя не использует патроны."
+      }
     },
     {
       "id": "sword-of-wonders",
@@ -2517,7 +3769,12 @@
       "dlcSuffix": "050DD3",
       "idWarning": "Стандартный Form ID для чистой установки со всеми официальными DLC: 06050DD3. Если установлен Creation Club или моды, меняющие порядок плагинов, проверь точный код в игре: help \"Sword of Wonders\" 4.",
       "command": "player.additem 06050DD3 [количество]",
-      "weaponClass": "melee_one"
+      "weaponClass": "melee_one",
+      "ammoProfile": {
+        "mode": "none",
+        "label": "Не требуются",
+        "note": "Оружие ближнего боя не использует патроны."
+      }
     },
     {
       "id": "zao-s-sword",
@@ -2549,6 +3806,11 @@
         "note": "Меч выдаёт капитан Чжао после трёх успешных проверок убеждения.",
         "source": "https://www.gamepressure.com/fallout4/here-there-be-monsters-the-shamrock-taphouse/z68329",
         "precision": "район"
+      },
+      "ammoProfile": {
+        "mode": "none",
+        "label": "Не требуются",
+        "note": "Оружие ближнего боя не использует патроны."
       }
     },
     {
@@ -2563,7 +3825,12 @@
       "imageQuery": "Combat Knife Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
       "command": "player.additem 000913CA [количество]",
-      "weaponClass": "melee_one"
+      "weaponClass": "melee_one",
+      "ammoProfile": {
+        "mode": "none",
+        "label": "Не требуются",
+        "note": "Оружие ближнего боя не использует патроны."
+      }
     },
     {
       "id": "pickman-s-blade",
@@ -2595,6 +3862,11 @@
         "note": "Открой тайник Пикмана; его можно пощадить.",
         "source": "https://game-maps.com/fallout4/fallout-4-unique-items",
         "precision": "район"
+      },
+      "ammoProfile": {
+        "mode": "none",
+        "label": "Не требуются",
+        "note": "Оружие ближнего боя не использует патроны."
       }
     },
     {
@@ -2613,7 +3885,12 @@
       "dlcSuffix": "01AABC",
       "idWarning": "Стандартный Form ID для чистой установки со всеми официальными DLC: 0601AABC. Если установлен Creation Club или моды, меняющие порядок плагинов, проверь точный код в игре: help \"Disciples Blade\" 4.",
       "command": "player.additem 0601AABC [количество]",
-      "weaponClass": "melee_one"
+      "weaponClass": "melee_one",
+      "ammoProfile": {
+        "mode": "none",
+        "label": "Не требуются",
+        "note": "Оружие ближнего боя не использует патроны."
+      }
     },
     {
       "id": "throatslicer",
@@ -2631,7 +3908,12 @@
       "dlcSuffix": "04E422",
       "idWarning": "Стандартный Form ID для чистой установки со всеми официальными DLC: 0604E422. Если установлен Creation Club или моды, меняющие порядок плагинов, проверь точный код в игре: help \"Throatslicer\" 4.",
       "command": "player.additem 0604E422 [количество]",
-      "weaponClass": "melee_one"
+      "weaponClass": "melee_one",
+      "ammoProfile": {
+        "mode": "none",
+        "label": "Не требуются",
+        "note": "Оружие ближнего боя не использует патроны."
+      }
     },
     {
       "id": "grognak-s-axe",
@@ -2654,6 +3936,11 @@
         "note": "В стеклянной витрине на верхнем этаже магазина комиксов.",
         "source": "https://game-maps.com/fallout4/fallout-4-unique-items",
         "precision": "район"
+      },
+      "ammoProfile": {
+        "mode": "none",
+        "label": "Не требуются",
+        "note": "Оружие ближнего боя не использует патроны."
       }
     },
     {
@@ -2668,7 +3955,12 @@
       "imageQuery": "Machete Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
       "command": "player.additem 00033FE0 [количество]",
-      "weaponClass": "melee_one"
+      "weaponClass": "melee_one",
+      "ammoProfile": {
+        "mode": "none",
+        "label": "Не требуются",
+        "note": "Оружие ближнего боя не использует патроны."
+      }
     },
     {
       "id": "kremvh-s-tooth",
@@ -2691,6 +3983,11 @@
         "note": "На самом дне карьера, в затопленной части подземелья.",
         "source": "https://game-maps.com/fallout4/fallout-4-unique-items",
         "precision": "район"
+      },
+      "ammoProfile": {
+        "mode": "none",
+        "label": "Не требуются",
+        "note": "Оружие ближнего боя не использует патроны."
       }
     },
     {
@@ -2709,7 +4006,12 @@
       "dlcSuffix": "0020F8",
       "idWarning": "Стандартный Form ID для чистой установки со всеми официальными DLC: 010020F8. Если установлен Creation Club или моды, меняющие порядок плагинов, проверь точный код в игре: help \"Mr. Handy Buzz Blade\" 4.",
       "command": "player.additem 010020F8 [количество]",
-      "weaponClass": "melee_two"
+      "weaponClass": "melee_two",
+      "ammoProfile": {
+        "mode": "none",
+        "label": "Не требуются",
+        "note": "Оружие ближнего боя не использует патроны."
+      }
     },
     {
       "id": "revolutionary-sword",
@@ -2723,7 +4025,12 @@
       "imageQuery": "Revolutionary Sword Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
       "command": "player.additem 00143AB5 [количество]",
-      "weaponClass": "melee_one"
+      "weaponClass": "melee_one",
+      "ammoProfile": {
+        "mode": "none",
+        "label": "Не требуются",
+        "note": "Оружие ближнего боя не использует патроны."
+      }
     },
     {
       "id": "shem-drowne-sword",
@@ -2755,6 +4062,11 @@
         "note": "В могиле Шема Драуна на кладбище в центре Бостона.",
         "source": "https://www.neoseeker.com/fallout-4/faqs/1726293-a.html",
         "precision": "район"
+      },
+      "ammoProfile": {
+        "mode": "none",
+        "label": "Не требуются",
+        "note": "Оружие ближнего боя не использует патроны."
       }
     },
     {
@@ -2769,7 +4081,12 @@
       "imageQuery": "Reckoning Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
       "command": "player.additem 000FA2F6 [количество]",
-      "weaponClass": "melee_one"
+      "weaponClass": "melee_one",
+      "ammoProfile": {
+        "mode": "none",
+        "label": "Не требуются",
+        "note": "Оружие ближнего боя не использует патроны."
+      }
     },
     {
       "id": "the-harvester",
@@ -2787,7 +4104,12 @@
       "dlcSuffix": "04FA7E",
       "idWarning": "Стандартный Form ID для чистой установки со всеми официальными DLC: 0304FA7E. Если установлен Creation Club или моды, меняющие порядок плагинов, проверь точный код в игре: help \"The Harvester\" 4.",
       "command": "player.additem 0304FA7E [количество]",
-      "weaponClass": "melee_one"
+      "weaponClass": "melee_one",
+      "ammoProfile": {
+        "mode": "none",
+        "label": "Не требуются",
+        "note": "Оружие ближнего боя не использует патроны."
+      }
     },
     {
       "id": "shishkebab",
@@ -2810,6 +4132,11 @@
         "note": "Связан со Слэгом и заданием «Из огня да в полымя»; меч можно передать Финчу и получить как награду.",
         "source": "https://game-maps.com/fallout4/fallout-4-unique-items",
         "precision": "район"
+      },
+      "ammoProfile": {
+        "mode": "none",
+        "label": "Не требуются",
+        "note": "Оружие ближнего боя не использует патроны."
       }
     },
     {
@@ -2824,7 +4151,12 @@
       "imageQuery": "Switchblade Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
       "command": "player.additem 000FDC81 [количество]",
-      "weaponClass": "melee_one"
+      "weaponClass": "melee_one",
+      "ammoProfile": {
+        "mode": "none",
+        "label": "Не требуются",
+        "note": "Оружие ближнего боя не использует патроны."
+      }
     },
     {
       "id": "baseball-bat",
@@ -2838,7 +4170,12 @@
       "imageQuery": "Baseball Bat Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
       "command": "player.additem 0008E736 [количество]",
-      "weaponClass": "melee_two"
+      "weaponClass": "melee_two",
+      "ammoProfile": {
+        "mode": "none",
+        "label": "Не требуются",
+        "note": "Оружие ближнего боя не использует патроны."
+      }
     },
     {
       "id": "2076-world-series-baseball-bat",
@@ -2852,7 +4189,12 @@
       "imageQuery": "2076 World Series Baseball Bat Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
       "command": "player.additem 000E9A43 [количество]",
-      "weaponClass": "melee_two"
+      "weaponClass": "melee_two",
+      "ammoProfile": {
+        "mode": "none",
+        "label": "Не требуются",
+        "note": "Оружие ближнего боя не использует патроны."
+      }
     },
     {
       "id": "cito-s-shiny-slugger",
@@ -2888,6 +4230,11 @@
         "note": "Награда Цито после помощи его семье и зачистки угроз в Safari Adventure.",
         "source": "https://fallout.wiki/wiki/Safari_Adventure",
         "precision": "район"
+      },
+      "ammoProfile": {
+        "mode": "none",
+        "label": "Не требуются",
+        "note": "Оружие ближнего боя не использует патроны."
       }
     },
     {
@@ -2906,7 +4253,12 @@
       "dlcSuffix": "04923C",
       "idWarning": "Стандартный Form ID для чистой установки со всеми официальными DLC: 0304923C. Если установлен Creation Club или моды, меняющие порядок плагинов, проверь точный код в игре: help \"Fencebuster\" 4.",
       "command": "player.additem 0304923C [количество]",
-      "weaponClass": "melee_two"
+      "weaponClass": "melee_two",
+      "ammoProfile": {
+        "mode": "none",
+        "label": "Не требуются",
+        "note": "Оружие ближнего боя не использует патроны."
+      }
     },
     {
       "id": "rockville-slugger",
@@ -2920,7 +4272,12 @@
       "imageQuery": "Rockville Slugger Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
       "command": "player.additem 001F2674 [количество]",
-      "weaponClass": "melee_two"
+      "weaponClass": "melee_two",
+      "ammoProfile": {
+        "mode": "none",
+        "label": "Не требуются",
+        "note": "Оружие ближнего боя не использует патроны."
+      }
     },
     {
       "id": "board",
@@ -2934,7 +4291,12 @@
       "imageQuery": "Board Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
       "command": "player.additem 0005C250 [количество]",
-      "weaponClass": "melee_one"
+      "weaponClass": "melee_one",
+      "ammoProfile": {
+        "mode": "none",
+        "label": "Не требуются",
+        "note": "Оружие ближнего боя не использует патроны."
+      }
     },
     {
       "id": "commie-whacker",
@@ -2952,7 +4314,12 @@
       "dlcSuffix": "052926",
       "idWarning": "Стандартный Form ID для чистой установки со всеми официальными DLC: 06052926. Если установлен Creation Club или моды, меняющие порядок плагинов, проверь точный код в игре: help \"Commie Whacker\" 4.",
       "command": "player.additem 06052926 [количество]",
-      "weaponClass": "melee_one"
+      "weaponClass": "melee_one",
+      "ammoProfile": {
+        "mode": "none",
+        "label": "Не требуются",
+        "note": "Оружие ближнего боя не использует патроны."
+      }
     },
     {
       "id": "lead-pipe",
@@ -2966,7 +4333,12 @@
       "imageQuery": "Lead Pipe Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
       "command": "player.additem 000FC9C3 [количество]",
-      "weaponClass": "melee_one"
+      "weaponClass": "melee_one",
+      "ammoProfile": {
+        "mode": "none",
+        "label": "Не требуются",
+        "note": "Оружие ближнего боя не использует патроны."
+      }
     },
     {
       "id": "pipe-wrench",
@@ -2980,7 +4352,12 @@
       "imageQuery": "Pipe Wrench Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
       "command": "player.additem 000D83BF [количество]",
-      "weaponClass": "melee_one"
+      "weaponClass": "melee_one",
+      "ammoProfile": {
+        "mode": "none",
+        "label": "Не требуются",
+        "note": "Оружие ближнего боя не использует патроны."
+      }
     },
     {
       "id": "big-jim",
@@ -3003,6 +4380,11 @@
         "note": "Подвал сувенирного магазина; вход через дренажную трубу.",
         "source": "https://game-maps.com/fallout4/fallout-4-unique-items",
         "precision": "район"
+      },
+      "ammoProfile": {
+        "mode": "none",
+        "label": "Не требуются",
+        "note": "Оружие ближнего боя не использует патроны."
       }
     },
     {
@@ -3021,7 +4403,12 @@
       "dlcSuffix": "009582",
       "idWarning": "Стандартный Form ID для чистой установки со всеми официальными DLC: 03009582. Если установлен Creation Club или моды, меняющие порядок плагинов, проверь точный код в игре: help \"Pole Hook\" 4.",
       "command": "player.additem 03009582 [количество]",
-      "weaponClass": "melee_two"
+      "weaponClass": "melee_two",
+      "ammoProfile": {
+        "mode": "none",
+        "label": "Не требуются",
+        "note": "Оружие ближнего боя не использует патроны."
+      }
     },
     {
       "id": "bloodletter",
@@ -3058,6 +4445,11 @@
         "note": "Уничтожь главаря трапперов в маяке, затем вернись к Кэсси Далтон за наградой.",
         "source": "https://www.supercheats.com/fallout-4-far-harbor/walkthrough/blood-tide",
         "precision": "район"
+      },
+      "ammoProfile": {
+        "mode": "none",
+        "label": "Не требуются",
+        "note": "Оружие ближнего боя не использует патроны."
       }
     },
     {
@@ -3076,7 +4468,12 @@
       "dlcSuffix": "05158D",
       "idWarning": "Стандартный Form ID для чистой установки со всеми официальными DLC: 0305158D. Если установлен Creation Club или моды, меняющие порядок плагинов, проверь точный код в игре: help \"The Fish Catcher\" 4.",
       "command": "player.additem 0305158D [количество]",
-      "weaponClass": "melee_two"
+      "weaponClass": "melee_two",
+      "ammoProfile": {
+        "mode": "none",
+        "label": "Не требуются",
+        "note": "Оружие ближнего боя не использует патроны."
+      }
     },
     {
       "id": "pool-cue",
@@ -3090,7 +4487,12 @@
       "imageQuery": "Pool Cue Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
       "command": "player.additem 000FA3E8 [количество]",
-      "weaponClass": "melee_two"
+      "weaponClass": "melee_two",
+      "ammoProfile": {
+        "mode": "none",
+        "label": "Не требуются",
+        "note": "Оружие ближнего боя не использует патроны."
+      }
     },
     {
       "id": "rolling-pin",
@@ -3104,7 +4506,12 @@
       "imageQuery": "Rolling Pin Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
       "command": "player.additem 00142FAB [количество]",
-      "weaponClass": "melee_one"
+      "weaponClass": "melee_one",
+      "ammoProfile": {
+        "mode": "none",
+        "label": "Не требуются",
+        "note": "Оружие ближнего боя не использует патроны."
+      }
     },
     {
       "id": "security-baton",
@@ -3118,7 +4525,12 @@
       "imageQuery": "Security Baton Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
       "command": "player.additem 0008C14D [количество]",
-      "weaponClass": "melee_one"
+      "weaponClass": "melee_one",
+      "ammoProfile": {
+        "mode": "none",
+        "label": "Не требуются",
+        "note": "Оружие ближнего боя не использует патроны."
+      }
     },
     {
       "id": "sledgehammer",
@@ -3132,7 +4544,12 @@
       "imageQuery": "Sledgehammer Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
       "command": "player.additem 000E7AB9 [количество]",
-      "weaponClass": "melee_two"
+      "weaponClass": "melee_two",
+      "ammoProfile": {
+        "mode": "none",
+        "label": "Не требуются",
+        "note": "Оружие ближнего боя не использует патроны."
+      }
     },
     {
       "id": "super-sledge",
@@ -3146,7 +4563,12 @@
       "imageQuery": "Super Sledge Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
       "command": "player.additem 000FF964 [количество]",
-      "weaponClass": "melee_two"
+      "weaponClass": "melee_two",
+      "ammoProfile": {
+        "mode": "none",
+        "label": "Не требуются",
+        "note": "Оружие ближнего боя не использует патроны."
+      }
     },
     {
       "id": "atom-s-judgement",
@@ -3182,6 +4604,11 @@
         "note": "Район поиска Гвинет в задании «Еретик»; оружие выдаёт Рихтер после завершения поручения.",
         "source": "https://www.gamerguides.com/fallout-4/guide/dlc/far-harbor/what-atom-requires/",
         "precision": "район"
+      },
+      "ammoProfile": {
+        "mode": "none",
+        "label": "Не требуются",
+        "note": "Оружие ближнего боя не использует патроны."
       }
     },
     {
@@ -3196,7 +4623,12 @@
       "imageQuery": "Swatter Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
       "command": "player.additem 00061721 [количество]",
-      "weaponClass": "melee_two"
+      "weaponClass": "melee_two",
+      "ammoProfile": {
+        "mode": "none",
+        "label": "Не требуются",
+        "note": "Оружие ближнего боя не использует патроны."
+      }
     },
     {
       "id": "tire-iron",
@@ -3210,7 +4642,12 @@
       "imageQuery": "Tire Iron Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
       "command": "player.additem 00185D25 [количество]",
-      "weaponClass": "melee_one"
+      "weaponClass": "melee_one",
+      "ammoProfile": {
+        "mode": "none",
+        "label": "Не требуются",
+        "note": "Оружие ближнего боя не использует патроны."
+      }
     },
     {
       "id": "walking-cane",
@@ -3224,7 +4661,12 @@
       "imageQuery": "Walking Cane Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
       "command": "player.additem 000FDC7D [количество]",
-      "weaponClass": "melee_one"
+      "weaponClass": "melee_one",
+      "ammoProfile": {
+        "mode": "none",
+        "label": "Не требуются",
+        "note": "Оружие ближнего боя не использует патроны."
+      }
     },
     {
       "id": "boxing-glove",
@@ -3238,7 +4680,12 @@
       "imageQuery": "Boxing Glove Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
       "command": "player.additem 0016498F [количество]",
-      "weaponClass": "unarmed"
+      "weaponClass": "unarmed",
+      "ammoProfile": {
+        "mode": "none",
+        "label": "Не требуются",
+        "note": "Оружие ближнего боя не использует патроны."
+      }
     },
     {
       "id": "deathclaw-gauntlet",
@@ -3270,6 +4717,11 @@
         "note": "Перчатка лежит в гнезде. Помести туда чистое яйцо до сдачи его Уэллингему.",
         "source": "https://www.gamerguides.com/fallout-4/database/side-quests/secondary-quests/the-devils-due",
         "precision": "район"
+      },
+      "ammoProfile": {
+        "mode": "none",
+        "label": "Не требуются",
+        "note": "Оружие ближнего боя не использует патроны."
       }
     },
     {
@@ -3284,7 +4736,12 @@
       "imageQuery": "Knuckles Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
       "command": "player.additem 0005524B [количество]",
-      "weaponClass": "unarmed"
+      "weaponClass": "unarmed",
+      "ammoProfile": {
+        "mode": "none",
+        "label": "Не требуются",
+        "note": "Оружие ближнего боя не использует патроны."
+      }
     },
     {
       "id": "meat-hook",
@@ -3302,7 +4759,12 @@
       "dlcSuffix": "04B5F4",
       "idWarning": "Стандартный Form ID для чистой установки со всеми официальными DLC: 0304B5F4. Если установлен Creation Club или моды, меняющие порядок плагинов, проверь точный код в игре: help \"Meat Hook\" 4.",
       "command": "player.additem 0304B5F4 [количество]",
-      "weaponClass": "unarmed"
+      "weaponClass": "unarmed",
+      "ammoProfile": {
+        "mode": "none",
+        "label": "Не требуются",
+        "note": "Оружие ближнего боя не использует патроны."
+      }
     },
     {
       "id": "butcher-s-hook",
@@ -3320,7 +4782,12 @@
       "dlcSuffix": "05158C",
       "idWarning": "Стандартный Form ID для чистой установки со всеми официальными DLC: 0305158C. Если установлен Creation Club или моды, меняющие порядок плагинов, проверь точный код в игре: help \"Butcher's Hook\" 4.",
       "command": "player.additem 0305158C [количество]",
-      "weaponClass": "unarmed"
+      "weaponClass": "unarmed",
+      "ammoProfile": {
+        "mode": "none",
+        "label": "Не требуются",
+        "note": "Оружие ближнего боя не использует патроны."
+      }
     },
     {
       "id": "power-fist",
@@ -3334,7 +4801,12 @@
       "imageQuery": "Power Fist Fallout 4",
       "sourceUrl": "https://falloutcheats.com/items/weapon",
       "command": "player.additem 0011B336 [количество]",
-      "weaponClass": "unarmed"
+      "weaponClass": "unarmed",
+      "ammoProfile": {
+        "mode": "none",
+        "label": "Не требуются",
+        "note": "Оружие ближнего боя не использует патроны."
+      }
     },
     {
       "id": "the-problem-solver",
@@ -3381,6 +4853,16 @@
         "note": "Во время первой встречи с Мейсоном выбирай жёсткие ответы и пройди красную проверку харизмы.",
         "source": "https://www.gamerguides.com/fallout-4/database/weapons/rifles/the-problem-solver/",
         "precision": "район"
+      },
+      "ammoProfile": {
+        "mode": "ammo",
+        "primary": [
+          {
+            "id": "7-62mm",
+            "condition": "Штатный боеприпас"
+          }
+        ],
+        "sourceUrl": "https://nukesdragons.com/fallout-4/db/weapons"
       }
     }
   ],
@@ -7674,14 +9156,15 @@
       "id": "junk",
       "name": "Junk",
       "category": "ammo",
-      "itemId": "000E942C",
-      "idLabel": "000E942C",
+      "itemId": null,
+      "idLabel": "Предметы хлама",
       "dlc": false,
       "ammoType": "особые",
-      "description": "Предметы хлама для Junk Jet; игровой набор не имеет одного фиксированного боеприпаса.",
+      "description": "Мусорная пушка использует предметы хлама из инвентаря. Служебный код 000E942C не является универсальной выдачей загружаемого хлама; пример рабочего предмета — довоенные деньги 00059B02.",
       "imageQuery": null,
       "sourceUrl": "https://falloutcheats.com/items/ammunition",
-      "command": "player.additem 000E942C [количество]"
+      "command": null,
+      "idWarning": "Используй код реального предмета хлама, показанный в справочнике совместимых боеприпасов."
     },
     {
       "id": "syringer-ammo",
@@ -7979,6 +9462,229 @@
     {
       "label": "Archives de Vault-Tec — Fallout 4 ammunition artwork category",
       "url": "https://fallout-wiki.com/Catégorie:Munition_de_Fallout_4"
+    },
+    {
+      "label": "Nukes & Dragons — оружие и варианты боеприпасов",
+      "url": "https://nukesdragons.com/fallout-4/db/weapons"
+    },
+    {
+      "label": "Gamer Guides — оружие, боеприпасы, уникальные варианты",
+      "url": "https://www.gamerguides.com/fallout-4/database/ammo/ammo/"
+    },
+    {
+      "label": "Steam Community — Form ID специальных боеприпасов и шприцев",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1920615645"
+    },
+    {
+      "label": "Steam Community — полный перечень шприцев",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=553879714"
+    },
+    {
+      "label": "Unofficial Fallout 4 Patch — скрытый водяной боеприпас",
+      "url": "https://afktrack.afkmods.com/index.php?a=issues&c=50010&i=21281"
+    }
+  ],
+  "ammoExtras": [
+    {
+      "id": "berserk-syringe",
+      "name": "Berserk Syringe",
+      "nameRu": "Шприц «Берсерк»",
+      "category": "ammo",
+      "itemId": "00058AE9",
+      "idLabel": "00058AE9",
+      "dlc": false,
+      "sourceUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=553879714",
+      "verificationUrl": "https://falloutitems.com/"
+    },
+    {
+      "id": "bleed-out-syringe",
+      "name": "Bleed Out Syringe",
+      "nameRu": "Шприц «Кровотечение»",
+      "category": "ammo",
+      "itemId": "00058AEB",
+      "idLabel": "00058AEB",
+      "dlc": false,
+      "sourceUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=553879714",
+      "verificationUrl": "https://falloutitems.com/"
+    },
+    {
+      "id": "bloatfly-larva-syringe",
+      "name": "Bloatfly Larva Syringe",
+      "nameRu": "Шприц с личинкой дутня",
+      "category": "ammo",
+      "itemId": "000375BB",
+      "idLabel": "000375BB",
+      "dlc": false,
+      "sourceUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=553879714",
+      "verificationUrl": "https://falloutitems.com/"
+    },
+    {
+      "id": "endangerol-syringe",
+      "name": "Endangerol Syringe",
+      "nameRu": "Шприц «Эндангерол»",
+      "category": "ammo",
+      "itemId": "00058AF2",
+      "idLabel": "00058AF2",
+      "dlc": false,
+      "sourceUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=553879714",
+      "verificationUrl": "https://falloutitems.com/"
+    },
+    {
+      "id": "lock-joint-syringe",
+      "name": "Lock Joint Syringe",
+      "nameRu": "Парализующий шприц",
+      "category": "ammo",
+      "itemId": "00058AF4",
+      "idLabel": "00058AF4",
+      "dlc": false,
+      "sourceUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=553879714",
+      "verificationUrl": "https://falloutitems.com/"
+    },
+    {
+      "id": "mind-cloud-syringe",
+      "name": "Mind Cloud Syringe",
+      "nameRu": "Шприц «Помутнение разума»",
+      "category": "ammo",
+      "itemId": "00058AF5",
+      "idLabel": "00058AF5",
+      "dlc": false,
+      "sourceUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=553879714",
+      "verificationUrl": "https://falloutitems.com/"
+    },
+    {
+      "id": "pax-syringe",
+      "name": "Pax Syringe",
+      "nameRu": "Шприц «Миротворец»",
+      "category": "ammo",
+      "itemId": "00058AF7",
+      "idLabel": "00058AF7",
+      "dlc": false,
+      "sourceUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=553879714",
+      "verificationUrl": "https://falloutitems.com/"
+    },
+    {
+      "id": "radscorpion-venom-syringe",
+      "name": "Radscorpion Venom Syringe",
+      "nameRu": "Шприц с ядом радскорпиона",
+      "category": "ammo",
+      "itemId": "00058B0C",
+      "idLabel": "00058B0C",
+      "dlc": false,
+      "sourceUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=553879714",
+      "verificationUrl": "https://falloutitems.com/"
+    },
+    {
+      "id": "yellow-belly-syringe",
+      "name": "Yellow Belly Syringe",
+      "nameRu": "Шприц «Трусость»",
+      "category": "ammo",
+      "itemId": "00058B0E",
+      "idLabel": "00058B0E",
+      "dlc": false,
+      "sourceUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=553879714",
+      "verificationUrl": "https://falloutitems.com/"
+    },
+    {
+      "id": "nuka-nuke",
+      "name": "Nuka-Nuke",
+      "nameRu": "Ядер-Кола-заряд (Nuka-Nuke)",
+      "category": "ammo",
+      "itemId": "0601B039",
+      "idLabel": "0601B039",
+      "dlc": true,
+      "sourceUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1920615645",
+      "verificationUrl": "https://fallout-wiki.com/Atelier_de_chimie_%28Fallout_4%29",
+      "dlcName": "Nuka-World",
+      "dlcPrefix": "06",
+      "dlcSuffix": "01B039",
+      "idWarning": "Префикс 06 соответствует стандартному порядку официальных DLC. Если твой порядок загрузки отличается, замени первые две цифры на индекс Nuka-World."
+    },
+    {
+      "id": "acid-concentrate",
+      "name": "Acid Concentrate",
+      "nameRu": "Концентрат кислоты",
+      "category": "ammo",
+      "itemId": "06030076",
+      "idLabel": "06030076",
+      "dlc": true,
+      "sourceUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1920615645",
+      "verificationUrl": "https://fallout-wiki.com/Atelier_de_chimie_%28Fallout_4%29",
+      "dlcName": "Nuka-World",
+      "dlcPrefix": "06",
+      "dlcSuffix": "030076",
+      "idWarning": "Префикс 06 соответствует стандартному порядку официальных DLC. Если твой порядок загрузки отличается, замени первые две цифры на индекс Nuka-World."
+    },
+    {
+      "id": "weaponized-nuka-cola",
+      "name": "Weaponized Nuka-Cola Ammo",
+      "nameRu": "Боеприпас Ядер-Колы",
+      "category": "ammo",
+      "itemId": "0602BDC2",
+      "idLabel": "0602BDC2",
+      "dlc": true,
+      "sourceUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1920615645",
+      "verificationUrl": "https://www.gamerguides.com/fallout-4/database/ammo/ammo/weaponized-nuka-cola-ammo",
+      "dlcName": "Nuka-World",
+      "dlcPrefix": "06",
+      "dlcSuffix": "02BDC2",
+      "idWarning": "Префикс 06 соответствует стандартному порядку официальных DLC. Если твой порядок загрузки отличается, замени первые две цифры на индекс Nuka-World."
+    },
+    {
+      "id": "weaponized-nuka-cherry",
+      "name": "Weaponized Nuka-Cherry Ammo",
+      "nameRu": "Боеприпас Вишнёвой Ядер-Колы",
+      "category": "ammo",
+      "itemId": "0600A6C9",
+      "idLabel": "0600A6C9",
+      "dlc": true,
+      "sourceUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1920615645",
+      "verificationUrl": "https://www.gamerguides.com/fallout-4/database/ammo/ammo/weaponized-nuka-cherry-ammo",
+      "dlcName": "Nuka-World",
+      "dlcPrefix": "06",
+      "dlcSuffix": "00A6C9",
+      "idWarning": "Префикс 06 соответствует стандартному порядку официальных DLC. Если твой порядок загрузки отличается, замени первые две цифры на индекс Nuka-World."
+    },
+    {
+      "id": "weaponized-nuka-quantum",
+      "name": "Weaponized Nuka-Cola Quantum Ammo",
+      "nameRu": "Боеприпас Квантовой Ядер-Колы",
+      "category": "ammo",
+      "itemId": "0600A6C6",
+      "idLabel": "0600A6C6",
+      "dlc": true,
+      "sourceUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1920615645",
+      "verificationUrl": "https://www.gamerguides.com/fallout-4/database/ammo/ammo/weaponized-nuka-cola-quantum-ammo",
+      "dlcName": "Nuka-World",
+      "dlcPrefix": "06",
+      "dlcSuffix": "00A6C6",
+      "idWarning": "Префикс 06 соответствует стандартному порядку официальных DLC. Если твой порядок загрузки отличается, замени первые две цифры на индекс Nuka-World."
+    },
+    {
+      "id": "squirt-of-water",
+      "name": "Squirt of Water",
+      "nameRu": "Вода для водяного пистолета",
+      "category": "ammo",
+      "itemId": "0604C0E4",
+      "idLabel": "0604C0E4",
+      "dlc": true,
+      "sourceUrl": "https://afktrack.afkmods.com/index.php?a=issues&c=50010&i=21281",
+      "dlcName": "Nuka-World",
+      "dlcPrefix": "06",
+      "dlcSuffix": "04C0E4",
+      "idWarning": "Префикс 06 соответствует стандартному порядку официальных DLC. Если твой порядок загрузки отличается, замени первые две цифры на индекс Nuka-World.",
+      "note": "Скрытый игровой боеприпас, пополняется при получении обычного Жаждоутолителя; вручную добавлять обычно не нужно. В режиме «Выживание» может влиять на вес."
+    },
+    {
+      "id": "pre-war-money",
+      "name": "Pre-War Money",
+      "nameRu": "Довоенные деньги (пример хлама)",
+      "category": "ammo",
+      "itemId": "00059B02",
+      "idLabel": "00059B02",
+      "dlc": false,
+      "sourceUrl": "https://fallout-wiki.com/Argent_d%27avant-guerre_%28Fallout_4%29",
+      "verificationUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1920615645",
+      "note": "Это предмет хлама, не стандартный патрон; после добавления загрузи его в Мусорную пушку через игровое меню."
     }
   ]
 }
