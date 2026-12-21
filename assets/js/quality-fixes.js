@@ -240,7 +240,7 @@
               <div class="panel-heading"><span>КОНСОЛЬ / ПОЛУЧИТЬ ПРЕДМЕТ</span><span>ТОЛЬКО ПК</span></div>
               <div class="command-panel">
                 <div class="command-row"><code class="command-code">${escapeHtml(command || 'Form ID не указан')}</code>${command ? `<button class="copy-button" type="button" data-copy="${escapeHtml(command)}">КОПИРОВАТЬ</button>` : ''}</div>
-                <p class="command-help">${escapeHtml(window.commandHelp(item))}</p>${relationship}
+                <p class="command-help">${escapeHtml(window.commandHelp(item))}</p><a class="button" href="#bats/${encodeURIComponent(type+':'+item.id)}">Добавить в генератор TXT</a>${relationship}
               </div>
             </section>
             <div class="source-line">Источник ID: <a href="${escapeHtml(item.sourceUrl || '#')}" target="_blank" rel="noopener noreferrer">открыть справочник ↗</a>${stats.source ? ` · Характеристики: <a href="${escapeHtml(stats.source)}" target="_blank" rel="noopener noreferrer">источник ↗</a>` : ''}</div>

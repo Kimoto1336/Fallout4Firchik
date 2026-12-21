@@ -40,6 +40,7 @@ jobs:
           node scripts/validate-localization.cjs
           node scripts/validate-performance.cjs
           node scripts/test-runtime.cjs
+          node scripts/test-player-tools.cjs
       - name: Assemble versioned website
         run: python scripts/build-site.py
       - name: Upload Pages artifact

@@ -131,7 +131,7 @@ def main():
     shutil.copytree(ROOT/'assets',DIST/'assets')
     shutil.copytree(ROOT/'downloads',DIST/'downloads')
     (DIST/'data').mkdir()
-    for name, value in [('db.json',db),('guide-data.json',guide),('image-sources.json',manifest)]:
+    for name, value in [('db.json',db),('guide-data.json',guide),('image-sources.json',manifest),('builds.json',read('builds.json')),('settlements.json',read('settlements.json')),('factions.json',read('factions.json'))]:
         (DIST/'data'/name).write_text(compact(value),encoding='utf-8')
     for section in ('weapons','armor','ammo'):
         fields = ('type','name','local','source_page','reference_image_url','reference_source_page','reference_creator','reference_license','reference_note','source_reference_pages') + DISPLAY_FIELDS

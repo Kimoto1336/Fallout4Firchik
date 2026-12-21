@@ -46,7 +46,7 @@ function escapeHtml(value) {
 function getRoute() {
   const raw = (window.location.hash || '#home').slice(1).split('/').filter(Boolean);
   const page = raw[0] || 'home';
-  const supported = ['home', 'cheats', 'map', 'weapons', 'armor', 'ammo', 'collectibles', 'companions', 'bats'];
+  const supported = ['home', 'cheats', 'map', 'weapons', 'armor', 'ammo', 'collectibles', 'companions', 'bats', 'builds', 'settlements', 'factions'];
   if (!supported.includes(page)) return { page: 'home', itemId: null };
   return { page, itemId: raw[1] || null };
 }
@@ -204,6 +204,9 @@ function renderHome() {
         <a class="category-card" href="#ammo"><span class="cat-count">${ammo} ПРЕДМ.</span><span class="cat-icon">▤</span><h3>Боеприпасы</h3><p>Патроны, топливо и ядерные блоки</p></a>
         <a class="category-card" href="#collectibles"><span class="cat-count">${collectibles} НАХОДОК</span><span class="cat-icon">✦</span><h3>Коллекция</h3><p>Пупсы, журналы, комиксы и игры для Пип-Боя</p></a>
         <a class="category-card" href="#companions"><span class="cat-count">${companions} СПУТНИКОВ</span><span class="cat-icon">♙</span><h3>Компаньоны</h3><p>Места встречи, предпочтения, отношения и задания</p></a>
+        <a class="category-card" href="#builds"><span class="cat-icon">✚</span><h3>Билды персонажей</h3><p>SPECIAL, перки и испытания для новичков и ветеранов</p></a>
+        <a class="category-card" href="#settlements"><span class="cat-icon">⌂</span><h3>Калькулятор поселений</h3><p>Потребности жителей и список материалов</p></a>
+        <a class="category-card" href="#factions"><span class="cat-icon">⚑</span><h3>Фракции и задания</h3><p>Вступление, награды, развилки и скрытие спойлеров</p></a>
         <a class="category-card" href="#bats"><span class="cat-count">${bats} TXT</span><span class="cat-icon">⌁</span><h3>BAT / TXT файлы</h3><p>Материалы, патроны, медикаменты и прокачка персонажа</p></a>
       </div>
 
@@ -333,7 +336,7 @@ function updateCheats(query) {
     </article>`).join('') || '<div class="empty-state"><div><strong>Команда не найдена</strong><span>Попробуй другое название или часть синтаксиса.</span></div></div>';
 }
 
-const sectionScripts = { map: 'interactive-map.js', collectibles: 'guide-catalogs.js', companions: 'guide-catalogs.js', bats: 'console-batches.js' };
+const sectionScripts = { map: 'interactive-map.js', collectibles: 'guide-catalogs.js', companions: 'guide-catalogs.js', bats: 'console-batches.js', builds: 'player-tools.js', settlements: 'player-tools.js', factions: 'player-tools.js' };
 const scriptRequests = new Map();
 function loadSectionScript(file) {
   if (!file) return Promise.resolve();
@@ -359,16 +362,26 @@ async function render() {
   closeMobileMenu();
   updateNavigation();
   const isGuide = route.page === 'collectibles' || route.page === 'companions';
-  const needsDb = ['weapons','armor','ammo','map','cheats'].includes(route.page);
+  const needsDb = ['weapons','armor','ammo','map','cheats','bats'].includes(route.page);
   if ((needsDb && !state.db) || (isGuide && !state.guide) || (sectionScripts[route.page] && !scriptRequests.has(sectionScripts[route.page]))) {
     app.innerHTML = '<div class="loading-state"><div class="loader"></div><p>ЗАГРУЗКА РАЗДЕЛА…</p></div>';
   }
   try {
-    await Promise.all([needsDb ? window.F4_LOAD_DB() : null, isGuide ? window.F4_LOAD_GUIDE() : null, loadSectionScript(sectionScripts[route.page])]);
+    await Promise.all([needsDb ? window.F4_LOAD_DB() : null, isGuide ? window.F4_LOAD_GUIDE() : null, loadSectionScript(sectionScripts[route.page]), route.page === 'bats' ? loadSectionScript('player-tools.js') : null]);
     if (renderId !== state.renderId) return;
     if (route.page === 'home') window.renderHome();
     else if (route.page === 'cheats') renderCheats();
-    else if (route.page === 'bats') window.F4_RENDER_CONSOLE_BATCHES();
+    else if (['builds','settlements','factions'].includes(route.page)) {
+      const data = await window.F4_PLAYER_TOOLS.load(route.page);
+      if (renderId !== state.renderId) return;
+      if (route.page === 'builds') window.F4_PLAYER_TOOLS.renderBuilds(data);
+      else if (route.page === 'settlements') window.F4_PLAYER_TOOLS.renderSettlements(data);
+      else window.F4_PLAYER_TOOLS.renderFactions(data);
+    }
+    else if (route.page === 'bats') {
+      window.F4_RENDER_CONSOLE_BATCHES();
+      window.F4_PLAYER_TOOLS.renderBatchGenerator(state.db,decodeId(route.itemId||''));
+    }
     else if (route.page === 'map') state.mapCleanup = window.F4_RENDER_INTERACTIVE_MAP(state.db, route.itemId);
     else if (isGuide) window.F4_RENDER_GUIDE_CATALOG(state.guide, route.page, route.itemId);
     else if (route.itemId) window.renderDetail(route.page, decodeId(route.itemId));

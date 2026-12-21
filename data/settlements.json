@@ -1,0 +1,36 @@
+{
+  "sources":{
+    "workshop":{"name":"Prima Games — предметы мастерской","url":"https://primagames.com/eguides/fallout-4-eguide/data/workshops/the-workshop-items"},
+    "management":{"name":"Prima Games — управление поселениями","url":"https://primagames.com/eguides/fallout-4-eguide/data/workshops/managing-settlements"},
+    "power":{"name":"Gamer Guides — генераторы","url":"https://www.gamerguides.com/fallout-4/guide/workshop-settlements/workshop-items/power/generators"},
+    "defense":{"name":"Gamer Guides — турели","url":"https://www.gamerguides.com/fallout-4/guide/workshop-settlements/workshop-items/defense/turrets"},
+    "food":{"name":"Carl’s Fallout 4 Guide — фермерство","url":"https://www.carls-fallout-4-guide.com/settlements/"},
+    "risk":{"name":"EIP Gaming — риск нападений","url":"https://eip.gg/fallout4/guides/settlement-defense/"}
+  },
+  "recipes":{
+    "crop":{
+      "mutfruit":{"name":"Мутфрукт","output":1,"power":0,"cost":{"Мутфрукт":1},"note":"Нужна земля и назначенный фермер"},
+      "corn":{"name":"Кукуруза","output":0.5,"power":0,"cost":{"Кукуруза":1},"note":"Нужна земля и назначенный фермер"},
+      "tato":{"name":"Тато","output":0.5,"power":0,"cost":{"Тато":1},"note":"Нужна земля и назначенный фермер"}
+    },
+    "water":{
+      "pump":{"name":"Ручной насос","output":3,"power":0,"cost":{"Бетон":1,"Сталь":4,"Шестерёнки":1},"note":"Земля; электричество не требуется"},
+      "purifier":{"name":"Очиститель воды","output":10,"power":2,"cost":{"Масло":2,"Керамика":2,"Резина":5,"Медь":2,"Сталь":10,"Ткань":2},"note":"Водоём; 2 электричества"},
+      "industrial":{"name":"Промышленный очиститель","output":40,"power":5,"cost":{"Масло":4,"Керамика":2,"Резина":10,"Медь":4,"Сталь":20,"Ткань":4,"Винты":6},"note":"Водоём; 5 электричества; Наука! 1"}
+    },
+    "bed":{
+      "bed":{"name":"Кровать","output":1,"power":0,"cost":{"Сталь":4,"Ткань":5},"note":"Поставь под крышей"},
+      "bag":{"name":"Спальный мешок","output":1,"power":0,"cost":{"Ткань":3},"note":"Поставь под крышей"}
+    },
+    "generator":{
+      "small":{"name":"Малый генератор","output":3,"power":0,"cost":{"Шестерёнки":2,"Сталь":4,"Резина":2,"Медь":2,"Керамика":1},"note":"3 электричества"},
+      "medium":{"name":"Средний генератор","output":5,"power":0,"cost":{"Винты":3,"Шестерёнки":3,"Сталь":7,"Резина":3,"Медь":3,"Керамика":1},"note":"5 электричества"},
+      "large":{"name":"Большой генератор","output":10,"power":0,"cost":{"Шестерёнки":6,"Винты":5,"Резина":4,"Медь":10,"Алюминий":12,"Ядерный материал":3},"note":"10 электричества; Наука! 1"}
+    },
+    "turret":{
+      "machine":{"name":"Пулемётная турель","output":5,"power":0,"cost":{"Сталь":8,"Электросхемы":1,"Шестерёнки":2,"Масло":2},"note":"Не требует электричества и работника"},
+      "heavy":{"name":"Тяжёлая пулемётная турель","output":8,"power":0,"cost":{"Сталь":10,"Электросхемы":2,"Шестерёнки":2,"Масло":4},"note":"Фанатик оружия 1; без электропитания"},
+      "laser":{"name":"Лазерная турель","output":8,"power":2,"cost":{"Алюминий":5,"Электросхемы":3,"Винты":3,"Оптоволокно":4,"Шестерёнки":2,"Ядерный материал":2,"Сталь":5,"Стекло":3},"note":"Наука! 1; 2 электричества"}
+    }
+  }
+}
