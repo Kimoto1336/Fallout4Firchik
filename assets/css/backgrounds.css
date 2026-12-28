@@ -1,0 +1,101 @@
+body[data-background="home"] { --wasteland-bg: url('../images/backgrounds/home.webp'); --banner-position: 50% 49%; }
+body[data-background="cheats"] { --wasteland-bg: url('../images/backgrounds/cheats.webp'); --banner-position: 50% 44%; }
+body[data-background="map"] { --wasteland-bg: url('../images/backgrounds/map.webp'); --banner-position: 50% 55%; }
+body[data-background="weapons"] { --wasteland-bg: url('../images/backgrounds/weapons.webp'); --banner-position: 50% 41%; }
+body[data-background="armor"] { --wasteland-bg: url('../images/backgrounds/armor.webp'); --banner-position: 50% 36%; }
+body[data-background="ammo"] { --wasteland-bg: url('../images/backgrounds/ammo.webp'); --banner-position: 50% 43%; }
+body[data-background="collectibles"] { --wasteland-bg: url('../images/backgrounds/collectibles.webp'); --banner-position: 50% 40%; }
+body[data-background="companions"] { --wasteland-bg: url('../images/backgrounds/companions.webp'); --banner-position: 50% 48%; }
+body[data-background="bats"] { --wasteland-bg: url('../images/backgrounds/bats.webp'); --banner-position: 50% 51%; }
+body[data-background="builds"] { --wasteland-bg: url('../images/backgrounds/builds.webp'); --banner-position: 50% 37%; }
+body[data-background="settlements"] { --wasteland-bg: url('../images/backgrounds/settlements.webp'); --banner-position: 50% 49%; }
+body[data-background="factions"] { --wasteland-bg: url('../images/backgrounds/factions.webp'); --banner-position: 50% 47%; }
+
+body[data-background] {
+  isolation: isolate;
+}
+
+body[data-background]::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-color: var(--bg);
+  background-image: linear-gradient(90deg, rgba(10,17,13,.92), rgba(10,17,13,.83) 45%, rgba(10,17,13,.72)), var(--wasteland-bg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+body[data-background] .sidebar,
+body[data-background] .site-footer {
+  background: rgba(15,23,18,.90);
+}
+
+body[data-background] .page-heading,
+body[data-background] .hero {
+  background-color: var(--panel-solid);
+  background-image: linear-gradient(90deg, rgba(14,22,17,.96) 1%, rgba(14,22,17,.86) 53%, rgba(14,22,17,.36) 100%), var(--wasteland-bg);
+  background-position: center, var(--banner-position, center);
+  background-size: cover;
+  background-repeat: no-repeat;
+  border: 1px solid var(--line-strong);
+  border-radius: 12px;
+}
+
+body[data-background] .page-heading {
+  min-height: 180px;
+  padding: clamp(20px,3vw,34px);
+  align-items: center;
+}
+
+body[data-background] .page-heading p,
+body[data-background] .hero p {
+  color: #d3dbcd;
+}
+
+body[data-background] .page-heading .eyebrow,
+body[data-background] .heading-meta,
+body[data-background] .result-count,
+body[data-background] .section-aside,
+body[data-background] .item-card-meta,
+body[data-background] .category-card p {
+  color: #b6c1b2;
+}
+
+body[data-background] .hero-art {
+  opacity: .48;
+}
+
+body[data-background] .sources-caveat a {
+  color: var(--amber);
+  text-decoration: underline;
+}
+
+@media (max-width: 650px) {
+  body[data-background]::before {
+    background-image: linear-gradient(rgba(10,17,13,.81), rgba(10,17,13,.90)), var(--wasteland-bg);
+  }
+
+  body[data-background] .sidebar {
+    background: rgba(16,23,19,.98);
+  }
+
+  body[data-background] .page-heading,
+  body[data-background] .hero {
+    background-image: linear-gradient(100deg, rgba(14,22,17,.91), rgba(14,22,17,.69)), var(--wasteland-bg);
+  }
+
+  body[data-background] .page-heading {
+    min-height: 150px;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 20px;
+  }
+
+  body[data-background] .hero-art {
+    opacity: .19;
+    pointer-events: none;
+  }
+}

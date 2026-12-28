@@ -361,6 +361,7 @@ async function render() {
   if (state.imageObserver) { state.imageObserver.disconnect(); state.imageObserver = null; }
   if (state.mapCleanup) { state.mapCleanup(); state.mapCleanup = null; }
   const route = state.route = getRoute();
+  document.body.setAttribute('data-background', route.page);
   closeMobileMenu();
   updateNavigation();
   const isGuide = route.page === 'collectibles' || route.page === 'companions';

@@ -63,3 +63,28 @@ if errors:
     print(*errors[:60],sep="\n",file=sys.stderr)
     sys.exit(1)
 if webp+svg != len(rows): sys.exit("Not every record has a local illustration")
+
+# Route backgrounds are decorative, local, bounded-size WebP assets.
+import re
+background_css = (ROOT / 'assets/css/backgrounds.css').read_text(encoding='utf-8')
+router = (ROOT / 'assets/js/app.js').read_text(encoding='utf-8')
+routes = set(re.findall(r"'([a-z]+)'", re.search(r'const supported = \[(.*?)\];', router).group(1)))
+backgrounds = dict(re.findall(r'body\[data-background="([a-z]+)"\]\s*\{[^}]*?url\(\x27\.\./images/backgrounds/([a-z]+\.webp)\x27\)', background_css))
+if set(backgrounds) != routes or len(set(backgrounds.values())) != len(routes):
+    sys.exit('Every supported route must have one unique background')
+if "document.body.setAttribute('data-background', route.page)" not in router:
+    sys.exit('Missing route background switching')
+if 'assets/css/backgrounds.css' not in (ROOT / 'index.html').read_text(encoding='utf-8'):
+    sys.exit('Background stylesheet is not linked')
+total = 0
+for route, filename in backgrounds.items():
+    path = ROOT / 'assets/images/backgrounds' / filename
+    with Image.open(path) as im:
+        im.load()
+        if im.format != 'WEBP' or im.width < 1000 or im.height < 500 or im.width > 1400:
+            sys.exit(f'{route}: invalid background format or size')
+    size = path.stat().st_size
+    if size > 130 * 1024:
+        sys.exit(f'{route}: background exceeds 130 KiB')
+    total += size
+print(f'BACKGROUNDS_OK: {len(backgrounds)} local WebP; {total} bytes total')

@@ -8,13 +8,21 @@ const withArtwork = data => ({...data, assets:data.assets.map(x=>({...x,...overr
 const nodes = new Map();
 const eventListeners = new Map();
 const createNode = () => ({innerHTML:'',textContent:'',classList:{remove(){},toggle(){}},setAttribute(){},addEventListener(){},querySelectorAll(){return []}});
-const ctx = { console, AbortController, setTimeout, clearTimeout, location:{hash:'#home'}, scrollTo(){}, addEventListener(){}, document:{readyState:'loading',querySelector(){return {content:'test-version'}},querySelectorAll(){return []},getElementById(id){if(!nodes.has(id))nodes.set(id,createNode()); return nodes.get(id);},addEventListener(name,cb){eventListeners.set(name,cb);}}, fetch: async url => { calls.push(url); const path=url.split('?')[0]; const data=path.includes('art-')?{assets:withArtwork(JSON.parse(fs.readFileSync('data/image-sources.json'))).assets.filter(x=>path.includes(x.type))}:path.includes('image-sources.json')?withArtwork(JSON.parse(fs.readFileSync(path))):JSON.parse(fs.readFileSync(path));return {ok:true,json:async()=>data}; } };
+const ctx = { console, AbortController, setTimeout, clearTimeout, location:{hash:'#home'}, scrollTo(){}, addEventListener(){}, document:{readyState:'loading',body:{attributes:{},setAttribute(name,value){this.attributes[name]=value;}},querySelector(){return {content:'test-version'}},querySelectorAll(){return []},getElementById(id){if(!nodes.has(id))nodes.set(id,createNode()); return nodes.get(id);},addEventListener(name,cb){eventListeners.set(name,cb);}}, fetch: async url => { calls.push(url); const path=url.split('?')[0]; const data=path.includes('art-')?{assets:withArtwork(JSON.parse(fs.readFileSync('data/image-sources.json'))).assets.filter(x=>path.includes(x.type))}:path.includes('image-sources.json')?withArtwork(JSON.parse(fs.readFileSync(path))):JSON.parse(fs.readFileSync(path));return {ok:true,json:async()=>data}; } };
 ctx.window=ctx;
 vm.createContext(ctx);
 for(const path of ['data/site-meta.js','assets/js/ru-names.js','assets/js/catalog-localization.js','assets/js/app.js','assets/js/quality-fixes.js']) vm.runInContext(fs.readFileSync(path,'utf8'),ctx,{filename:path});
 (async()=>{
   await eventListeners.get('DOMContentLoaded')();
   assert.match(nodes.get('app').innerHTML,/Добро пожаловать/);
+  assert.equal(ctx.document.body.attributes['data-background'],'home');
+  for(const page of ['home','cheats','map','weapons','armor','ammo','collectibles','companions','bats','builds','settlements','factions']) {
+    ctx.location.hash='#'+page+'/some-item';
+    assert.equal(vm.runInContext('getRoute().page',ctx),page);
+  }
+  ctx.location.hash='#unknown';
+  assert.equal(vm.runInContext('getRoute().page',ctx),'home');
+  ctx.location.hash='#home';
   assert.match(nodes.get('app').innerHTML,/#map/);
   assert.equal(calls.length,0,'home must not fetch any data');
   assert.equal(ctx.F4_LOAD_DB(),ctx.F4_LOAD_DB(),'shared database request');
