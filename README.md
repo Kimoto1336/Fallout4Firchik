@@ -253,3 +253,7 @@ node scripts/validate-localization.cjs
 | `settlements.webp` | Постройки поселения | Welcome Home |
 | `factions.webp` | Даймонд-сити | Галерея, Screenshots |
 | `bats.webp` | Выживший с Псиной у разрушенной дороги | Галерея, Wallpapers |
+
+### Эмблема сайта
+
+Авторский знак Wasteland Database — номер 4 в кольце механизма, в зелёно-янтарной палитре интерфейса. Шапка всех разделов и favicon используют один векторный файл `assets/favicon.svg`; PNG 32×32 служит резервным favicon, PNG 180×180 — иконкой на домашнем экране Apple. При сборке адреса иконок версионируются для обновления кэша.

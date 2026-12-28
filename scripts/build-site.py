@@ -184,7 +184,7 @@ def main():
         if path.is_file(): digest.update(str(path.relative_to(DIST)).encode()); digest.update(path.read_bytes())
     version = digest.hexdigest()[:12]
     html = html.replace('name="site-version" content="dev"',f'name="site-version" content="{version}"')
-    html = re.sub(r'((?:src|href)="\./[^"?]+\.(?:css|js))"',r'\1?v='+version+'"',html)
+    html = re.sub(r'((?:src|href)="\./[^"?]+\.(?:css|js|svg|png))"',r'\1?v='+version+'"',html)
     (DIST/'index.html').write_text(html,encoding='utf-8')
     (DIST/'.nojekyll').touch()
     LocalLinks().feed(html)

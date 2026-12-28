@@ -88,3 +88,21 @@ for route, filename in backgrounds.items():
         sys.exit(f'{route}: background exceeds 130 KiB')
     total += size
 print(f'BACKGROUNDS_OK: {len(backgrounds)} local WebP; {total} bytes total')
+
+# Header and browser use the same original emblem; raster sizes are fallbacks.
+index_html = (ROOT / 'index.html').read_text(encoding='utf-8')
+if '<img class="brand-mark" src="./assets/favicon.svg"' not in index_html or '<link rel="icon" href="./assets/favicon.svg"' not in index_html:
+    sys.exit('Header and favicon must use the same SVG mark')
+if '<span class="brand-mark">' in index_html:
+    sys.exit('Obsolete text-based brand mark')
+icon = ET.parse(ROOT / 'assets/favicon.svg').getroot()
+if icon.tag.split('}')[-1] != 'svg' or icon.get('viewBox') != '0 0 64 64':
+    sys.exit('Invalid SVG favicon')
+for filename, size in [('favicon.png', 32), ('apple-touch-icon.png', 180)]:
+    with Image.open(ROOT / 'assets' / filename) as im:
+        im.load()
+        if im.format != 'PNG' or im.size != (size, size):
+            sys.exit(f'Invalid raster icon: {filename}')
+    if f'./assets/{filename}' not in index_html:
+        sys.exit(f'Unlinked raster icon: {filename}')
+print('FAVICON_OK: shared SVG mark, 32px favicon and 180px touch icon')
