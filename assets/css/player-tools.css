@@ -73,3 +73,21 @@
 .pt-cart-row code { color:var(--amber); overflow-wrap:anywhere; }
 .pt-generator textarea { font-family:var(--mono); resize:vertical; line-height:1.55; }
 @media(max-width:680px) { .pt-batch-picker { grid-template-columns:minmax(0,1fr); } .pt-cart-row { grid-template-columns:minmax(0,1fr) minmax(0,1fr); } .pt-cart-row > div { grid-column:1 / -1; } }
+.all-item-guide ol { padding-left:22px; line-height:1.75; }
+.all-item-guide li { margin:8px 0; overflow-wrap:anywhere; }
+.all-item-guide code,.all-item-row code { font-family:var(--mono); color:var(--amber); overflow-wrap:anywhere; white-space:normal; }
+.all-item-guide a,.all-item-row a { color:var(--amber); text-decoration:underline; text-underline-offset:3px; }
+.all-item-toolbar { grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr)); }
+.all-item-toolbar label:first-child { grid-column:1 / -1; }
+.all-item-summary { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px; margin:14px 0; }
+.all-item-results { display:grid; gap:8px; }
+.all-item-row { display:grid; grid-template-columns:minmax(0,1.3fr) minmax(0,.65fr) minmax(0,1fr); gap:18px; align-items:start; background:rgba(22,35,28,.91); padding:15px; border:1px solid var(--line); border-radius:8px; }
+.all-item-row > div { min-width:0; display:flex; flex-direction:column; align-items:flex-start; gap:6px; overflow-wrap:anywhere; }
+.all-item-row strong { color:var(--text); font-size:1.05rem; }
+.all-item-row small { color:var(--muted); line-height:1.5; }
+.all-item-row p { margin:0; color:var(--text); line-height:1.5; font-size:.9em; }
+.all-item-row .button { min-height:38px; white-space:normal; text-align:center; }
+.all-item-more { margin:18px auto; display:flex; width:100%; }
+.all-item-more[hidden] { display:none; }
+@media(max-width:850px) { .all-item-row { grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:12px; } .all-item-name { grid-column:1 / -1; } }
+@media(max-width:480px) { .all-item-row { grid-template-columns:minmax(0,1fr); } .all-item-toolbar { grid-template-columns:minmax(0,1fr); } }

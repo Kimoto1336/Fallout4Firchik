@@ -46,7 +46,7 @@ function escapeHtml(value) {
 function getRoute() {
   const raw = (window.location.hash || '#home').slice(1).split('/').filter(Boolean);
   const page = raw[0] || 'home';
-  const supported = ['home', 'cheats', 'map', 'weapons', 'armor', 'ammo', 'collectibles', 'companions', 'bats', 'builds', 'settlements', 'factions'];
+  const supported = ['home', 'cheats', 'map', 'items', 'weapons', 'armor', 'ammo', 'collectibles', 'companions', 'bats', 'builds', 'settlements', 'factions'];
   if (!supported.includes(page)) return { page: 'home', itemId: null };
   return { page, itemId: raw[1] || null };
 }
@@ -185,7 +185,7 @@ function renderHome() {
           <h1>Добро пожаловать<br>в <em>Содружество.</em></h1>
           <p>Твой русскоязычный справочник Fallout 4: оружие, броня, коллекционные находки, компаньоны, карты и консольные команды.</p>
           <div class="hero-actions">
-            <a class="button button-primary" href="#weapons">Открыть каталог оружия <span>↗</span></a>
+            <a class="button button-primary" href="#items">Открыть все предметы <span>↗</span></a>
             <a class="button" href="#cheats">Команды консоли <span>⌘</span></a>
           </div>
         </div>
@@ -199,6 +199,7 @@ function renderHome() {
       <div class="category-grid">
         <a class="category-card" href="#cheats"><span class="cat-count">${commands} КОМАНД</span><span class="cat-icon">⌘</span><h3>Чит-коды</h3><p>Команды и консольные функции</p></a>
         <a class="category-card" href="#map"><span class="cat-count">${map} МЕСТ</span><span class="cat-icon">⌖</span><h3>Интерактивная карта</h3><p>Регионы и места находок</p></a>
+        <a class="category-card" href="#items"><span class="cat-icon">▦</span><h3>Все предметы</h3><p>Единый каталог Form ID, ресурсов и команд</p></a>
         <a class="category-card" href="#weapons"><span class="cat-count">${weapons} ПРЕДМ.</span><span class="cat-icon">⌁</span><h3>Оружие</h3><p>Стволы, энергетика и ближний бой</p></a>
         <a class="category-card" href="#armor"><span class="cat-count">${armor} ПРЕДМ.</span><span class="cat-icon">◈</span><h3>Броня</h3><p>Защита, одежда и силовые рамы</p></a>
         <a class="category-card" href="#ammo"><span class="cat-count">${ammo} ПРЕДМ.</span><span class="cat-icon">▤</span><h3>Боеприпасы</h3><p>Патроны, топливо и ядерные блоки</p></a>
@@ -338,7 +339,7 @@ function updateCheats(query) {
     </article>`).join('') || '<div class="empty-state"><div><strong>Команда не найдена</strong><span>Попробуй другое название или часть синтаксиса.</span></div></div>';
 }
 
-const sectionScripts = { map: 'interactive-map.js', collectibles: 'guide-catalogs.js', companions: 'guide-catalogs.js', bats: 'console-batches.js', builds: 'player-tools.js', settlements: 'player-tools.js', factions: 'player-tools.js' };
+const sectionScripts = { items: 'all-items.js', map: 'interactive-map.js', collectibles: 'guide-catalogs.js', companions: 'guide-catalogs.js', bats: 'console-batches.js', builds: 'player-tools.js', settlements: 'player-tools.js', factions: 'player-tools.js' };
 const scriptRequests = new Map();
 function loadSectionScript(file) {
   if (!file) return Promise.resolve();
@@ -365,12 +366,13 @@ async function render() {
   closeMobileMenu();
   updateNavigation();
   const isGuide = route.page === 'collectibles' || route.page === 'companions';
-  const needsDb = ['weapons','armor','ammo','map','cheats','bats'].includes(route.page);
-  if ((needsDb && !state.db) || (isGuide && !state.guide) || (sectionScripts[route.page] && !scriptRequests.has(sectionScripts[route.page]))) {
+  const needsGuide = isGuide || route.page === 'items';
+  const needsDb = ['items','weapons','armor','ammo','map','cheats','bats'].includes(route.page);
+  if ((needsDb && !state.db) || (needsGuide && !state.guide) || (sectionScripts[route.page] && !scriptRequests.has(sectionScripts[route.page]))) {
     app.innerHTML = '<div class="loading-state"><div class="loader"></div><p>ЗАГРУЗКА РАЗДЕЛА…</p></div>';
   }
   try {
-    await Promise.all([needsDb ? window.F4_LOAD_DB() : null, isGuide ? window.F4_LOAD_GUIDE() : null, loadSectionScript(sectionScripts[route.page]), route.page === 'bats' ? loadSectionScript('player-tools.js') : null]);
+    await Promise.all([needsDb ? window.F4_LOAD_DB() : null, needsGuide ? window.F4_LOAD_GUIDE() : null, loadSectionScript(sectionScripts[route.page]), route.page === 'bats' ? loadSectionScript('player-tools.js') : null]);
     if (renderId !== state.renderId) return;
     if (route.page === 'home') window.renderHome();
     else if (route.page === 'cheats') renderCheats();
@@ -380,6 +382,11 @@ async function render() {
       if (route.page === 'builds') window.F4_PLAYER_TOOLS.renderBuilds(data);
       else if (route.page === 'settlements') window.F4_PLAYER_TOOLS.renderSettlements(data);
       else window.F4_PLAYER_TOOLS.renderFactions(data);
+    }
+    else if (route.page === 'items') {
+      const data = await window.F4_ALL_ITEMS.load();
+      if (renderId !== state.renderId) return;
+      window.F4_ALL_ITEMS.render(state.db,state.guide,data);
     }
     else if (route.page === 'bats') {
       window.F4_RENDER_CONSOLE_BATCHES();

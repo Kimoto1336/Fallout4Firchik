@@ -16,7 +16,7 @@ for(const path of ['data/site-meta.js','assets/js/ru-names.js','assets/js/catalo
   await eventListeners.get('DOMContentLoaded')();
   assert.match(nodes.get('app').innerHTML,/Добро пожаловать/);
   assert.equal(ctx.document.body.attributes['data-background'],'home');
-  for(const page of ['home','cheats','map','weapons','armor','ammo','collectibles','companions','bats','builds','settlements','factions']) {
+  for(const page of ['home','cheats','map','items','weapons','armor','ammo','collectibles','companions','bats','builds','settlements','factions']) {
     ctx.location.hash='#'+page+'/some-item';
     assert.equal(vm.runInContext('getRoute().page',ctx),page);
   }
@@ -80,6 +80,27 @@ for(const path of ['data/site-meta.js','assets/js/ru-names.js','assets/js/catalo
   const failed = makeCard('Hunting Rifle','weapons'); await ctx.loadImageInto(failed);
   assert.equal(failed.children[1].textContent,'СХЕМА');
   assert.match(loadedPaths.at(-1),/\.svg\?v=test-version$/);
+  vm.runInContext(fs.readFileSync('assets/js/all-items.js','utf8'),ctx);
+  const items = ctx.F4_ALL_ITEMS;
+  assert.equal(items.load(),items.load(),'shared all-items request');
+  const sourceData = await items.load();
+  assert.ok(calls.at(-1).includes('all-items.json?v=test-version'));
+  assert.ok(sourceData.records.length >= 2700);
+  assert.ok(sourceData.records.every(r=>r.length===4 && r[1] && (!r[2] || /^(?:[0-9A-F]{8}|XX[0-9A-F]{6})$/.test(r[2]))));
+  const rows = items.combine(await ctx.F4_LOAD_DB(),await ctx.F4_LOAD_GUIDE(),sourceData);
+  assert.ok(rows.length >= 2800);
+  assert.ok(items.filter(rows,'00023736','consumable','Base','fixed').some(x=>x.name==='Стимулятор'));
+  assert.ok(items.filter(rows,'сталь','material','all','all').some(x=>x.code==='000731A4'));
+  assert.ok(items.filter(rows,'10mm Pistol','weapon','all','detail').some(x=>x.link==='#weapons/10mm-pistol'));
+  assert.ok(items.filter(rows,'','key','all','all').length>=200);
+  assert.ok(items.filter(rows,'','magazine','all','detail').length>=100);
+  const mod = rows.find(x=>x.code?.startsWith('XX'));
+  assert.ok(mod);
+  assert.match(items.rowHtml(mod,25),/Копировать поиск/);
+  assert.doesNotMatch(items.rowHtml(mod,25),/player\.additem/);
+  const steel = rows.find(x=>x.code==='000731A4');
+  assert.match(items.rowHtml(steel,25),/player\.additem 000731A4 25/);
+  console.log('ALL_ITEMS_OK:',rows.length,'records;',rows.filter(x=>x.link).length,'linked detailed cards;',rows.filter(x=>!x.code).length,'without a known ID');
   assert.doesNotThrow(()=>vm.runInContext("decodeId('%broken')", ctx));
   console.log('RUNTIME_OK: zero eager data requests, shared lazy loading, bilingual search, credited artwork with local fallback, malformed hash safety');
 })().catch(e=>{console.error(e);process.exitCode=1});

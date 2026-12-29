@@ -1,3 +1,4 @@
+body[data-background="items"] { --wasteland-bg: url('../images/backgrounds/items.webp'); --banner-position: 50% 49%; }
 body[data-background="home"] { --wasteland-bg: url('../images/backgrounds/home.webp'); --banner-position: 50% 49%; }
 body[data-background="cheats"] { --wasteland-bg: url('../images/backgrounds/cheats.webp'); --banner-position: 50% 44%; }
 body[data-background="map"] { --wasteland-bg: url('../images/backgrounds/map.webp'); --banner-position: 50% 55%; }
