@@ -187,7 +187,7 @@
       '<div class="guide-card-body"><div class="guide-card-kicker">' + escapeHtml(sourceNames[item.type] || 'Компаньон') + ' · ' + escapeHtml(item.dlc || '') + '</div>' +
       '<h3>' + escapeHtml(item.name) + '</h3><p>' + escapeHtml(item.perk || 'Особого перка отношений нет.') + '</p>' +
       '<div class="guide-card-location"><span>⌖</span>' + escapeHtml(item.location || 'Место встречи уточняется') + '</div>' +
-      '<div class="guide-card-footer"><span>' + escapeHtml(item.affinity && item.affinity.includes('Не использует') || item.affinity && item.affinity.includes('Нет стандартной') ? 'БЕЗ ШКАЛЫ БЛИЗОСТИ' : 'ЕСТЬ СИСТЕМА ОТНОШЕНИЙ') + '</span><span>ПРОФИЛЬ ↗</span></div></div></a>';
+      '<div class="guide-card-footer"><span>' + escapeHtml(['dogmeat','ada','automatron'].includes(item.id) ? 'БЕЗ ШКАЛЫ БЛИЗОСТИ' : 'ЕСТЬ СИСТЕМА ОТНОШЕНИЙ') + '</span><span>ПРОФИЛЬ ↗</span></div></div></a>';
   };
 
   const renderList = (db, page) => {

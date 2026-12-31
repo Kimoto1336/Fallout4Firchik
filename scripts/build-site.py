@@ -176,8 +176,6 @@ def main():
         rows = [{key: row[key] for key in fields if row.get(key)} for row in manifest['assets'] if row['type']==section]
         (DIST/'data'/f'art-{section}.json').write_text(compact({'assets':rows}),encoding='utf-8')
     (DIST/'data'/'site-meta.js').write_text(meta,encoding='utf-8')
-    for obsolete in ('card-image-fix.js','translation-refinements.js'):
-        (DIST/'assets/js'/obsolete).unlink(missing_ok=True)
     html = (ROOT/'index.html').read_text(encoding='utf-8')
     digest = hashlib.sha256(html.encode())
     for path in sorted(DIST.rglob('*')):

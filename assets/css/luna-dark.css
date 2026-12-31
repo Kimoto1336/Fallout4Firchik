@@ -99,3 +99,7 @@
   :root[data-theme="dark"] .luna-heading-body { background-image:var(--night-banner-mobile),var(--wasteland-bg); }
   :root[data-theme="dark"] body[data-background] .hero-art { background-image:linear-gradient(90deg,#222d3e22,#10264755),var(--wasteland-bg); }
 }
+
+.language-toggle.button { flex:none; min-width:36px; padding:5px 8px; cursor:pointer; font-weight:bold; }
+@media(max-width:700px) { .language-toggle.button { width:42px; min-height:42px; padding:0; } .topbar-right { gap:3px; } }
+@media(max-width:380px) { .language-toggle.button { width:30px; min-width:30px; min-height:40px; } .brand-copy strong { font-size:9px; } }

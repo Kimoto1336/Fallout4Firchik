@@ -4,7 +4,13 @@ const DATA_URL = './data/db.json';
 const GUIDE_DATA_URL = './data/guide-data.json';
 const meta = window.F4_SITE_META;
 window.F4_SITE_VERSION = document.querySelector('meta[name=site-version]')?.content || 'dev';
-window.F4_ASSET_URL = (path) => window.F4_SITE_VERSION === 'dev' ? path : path + (path.includes('?') ? '&' : '?') + 'v=' + encodeURIComponent(window.F4_SITE_VERSION);
+window.F4_ASSET_URL = (path) => {
+  if (document.documentElement?.lang === 'en') {
+    path = path.replace(/^\.\/assets\/js\/(?!en\/)(?!ui-language\.js$)/, './assets/js/en/')
+      .replace(/^\.\/data\/(?!en\/)(?!all-items\.json$)/, './data/en/');
+  }
+  return window.F4_SITE_VERSION === 'dev' ? path : path + (path.includes('?') ? '&' : '?') + 'v=' + encodeURIComponent(window.F4_SITE_VERSION);
+};
 const PAGE_SIZE = 24;
 
 const state = {
@@ -215,7 +221,7 @@ function renderHome() {
 
       <div class="section-row"><h2 class="section-title">БЫСТРАЯ ПАМЯТКА</h2><span class="section-aside">ПЕРЕД ИСПОЛЬЗОВАНИЕМ</span></div>
       <div class="note-strip"><span class="note-symbol">i</span><div><strong>Важно:</strong> команды консоли работают в PC-версии. Перед изменением мира или инвентаря создай отдельное сохранение. Для официальных DLC указан стандартный полный Form ID. Если установлены Creation Club или моды, проверь точный код командой help "название" 4.</div></div>
-      <div class="note-strip"><span class="note-symbol">✳</span><div>Изображения предметов подтягиваются при просмотре из открытого Fallout Wiki. Если сторонний источник недоступен, карточка покажет лаконичную заглушку — каталог и коды продолжат работать.</div></div>
+      <div class="note-strip"><span class="note-symbol">✳</span><div>Изображения загружаются только при совпадении с предметом. Если точной картинки нет или источник недоступен, остаётся встроенная иконка категории.</div></div>
     </div>`;
 }
 

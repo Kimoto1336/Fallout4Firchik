@@ -5,7 +5,6 @@ const read = (path) => fs.readFileSync(path, 'utf8');
 const app = read('assets/js/app.js');
 const localization = read('assets/js/catalog-localization.js');
 const ruNames = read('assets/js/ru-names.js');
-const refinements = read('assets/js/translation-refinements.js');
 const quality = read('assets/js/quality-fixes.js');
 const footer = read('assets/js/source-footer.js');
 const html = read('index.html');
