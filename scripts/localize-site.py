@@ -28,6 +28,11 @@ UI = json.loads(UI_PATH.read_text(encoding='utf-8'))
 dictionary = dict(UI)
 if CACHE.exists():
     dictionary.update(json.loads(CACHE.read_text(encoding='utf-8')))
+# Versioned translations take precedence over transient model cache.
+for path in sorted((ROOT/'data/locales').glob('en-data-*.json')):
+    dictionary.update(json.loads(path.read_text(encoding='utf-8')))
+review = ROOT/'data/locales/en-review.json'
+if review.exists(): dictionary.update(json.loads(review.read_text(encoding='utf-8')))
 dictionary.update(UI)
 pending = set()
 fallbacks = set()
@@ -218,6 +223,7 @@ def main():
     html=html.replace('aria-label="Switch to English" title="Switch to English" lang="en">EN','aria-label="Switch to Russian" title="Switch to Russian" lang="ru">RU')
     html=re.sub(r'(?<=src=")\./assets/js/(?!ui-language\.js)', './assets/js/en/',html)
     html=html.replace('./data/site-meta.js','./data/en/site-meta.js')
+    html=html.replace('<div id="sources-list"', '<p class="sources-caveat">English descriptions include machine translation. For precise game terminology, check the linked reference or Russian edition.</p><div id="sources-list"',1)
     # Version localized assets independently so a changed translation cannot
     # leave cached English files while the Russian edition is unchanged.
     dig=hashlib.sha256(html.encode())
@@ -231,7 +237,7 @@ def main():
     print(f'ENGLISH_BUILD_OK UI={len(UI)} data_cache={len(dictionary)-len(UI)} untranslated={len(fallbacks)} version={version}')
     if fallbacks and not args.preview:
         # Keep the original text if an unsafe numeric translation was detected.
-        print(f'WARNING: {len(fallbacks)} original text entries retained to preserve game data.')
+        raise SystemExit(f'English translation review needed: {len(fallbacks)} original text entries retained to preserve game data.')
     if args.preview: print('LOCAL PREVIEW ONLY: untranslated catalogue data is possible.')
 
 if __name__=='__main__':main()

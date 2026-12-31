@@ -35,6 +35,7 @@ jobs:
           python -m pip install --disable-pip-version-check Pillow
           python scripts/verify-webp.py
           python scripts/audit-artwork.py
+          python scripts/audit-unused.py
           python scripts/validate-console-batches.py
           for file in assets/js/*.js data/site-meta.js; do node --check "$file"; done
           node scripts/validate-localization.cjs
@@ -48,7 +49,7 @@ jobs:
         uses: actions/cache@v4
         with:
           path: .i18n-cache
-          key: en-catalog-v1-${{ hashFiles('data/*.json', 'data/locales/en-ui.json', 'scripts/localize-site.py') }}
+          key: en-catalog-v1-${{ hashFiles('data/*.json', 'data/locales/*.json', 'scripts/localize-site.py') }}
           restore-keys: |
             en-catalog-v1-
       - name: Generate the English edition
