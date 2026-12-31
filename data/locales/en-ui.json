@@ -782,5 +782,12 @@
   "Изображение соответствующего предмета в игровом справочнике Fallout 4.": "Image of the corresponding item in a Fallout 4 game reference.",
   "На локальной иллюстрации представлена похожая игровая модель, не обязательно точный вариант.": "The local illustration shows a similar in-game model, not necessarily the exact variant.",
   "Оригинальная схематичная иллюстрация Fallout4Firchik; не скриншот, не игровая модель и не официальный арт.": "Original Fallout4Firchik schematic; not a screenshot, game model or official artwork.",
-  "Изображение персонажа из Fallout 4; исходная страница файла указана отдельно.": "Fallout 4 character image; the original file page is linked separately."
+  "Изображение персонажа из Fallout 4; исходная страница файла указана отдельно.": "Fallout 4 character image; the original file page is linked separately.",
+  "Изменить выбор": "Change preference",
+  "Спойлеры скрыты.": "Spoilers are hidden.",
+  "Предупреждение больше не показывается.": "The warning will not be shown again.",
+  "Предупреждение о спойлерах": "Spoiler warning",
+  "Вы уверены? Спойлеры могут повлиять на общее впечатление от игры.": "Are you sure? Spoilers may affect your overall experience of the game.",
+  "Да": "Yes",
+  "Нет": "No"
 }

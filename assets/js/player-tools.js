@@ -65,8 +65,49 @@
     };
     form.addEventListener('submit',e=>e.preventDefault()); form.addEventListener('input',refresh); form.addEventListener('change',refresh); form.addEventListener('reset',()=>setTimeout(refresh,0)); refresh();
   }
+  const spoilerPreferenceKey='f4-spoiler-preference-v1';
+  let spoilerPreference='';
+  function readSpoilerPreference() {
+    try {
+      const value=localStorage.getItem(spoilerPreferenceKey);
+      spoilerPreference=value==='yes'||value==='no'?value:'';
+    } catch {}
+    return spoilerPreference;
+  }
+  function saveSpoilerPreference(value) {
+    spoilerPreference=value;
+    try { localStorage.setItem(spoilerPreferenceKey,value); } catch {}
+  }
+  function bindSpoilerPreference(spoilers,refresh) {
+    const get=id=>document.getElementById('pt-spoiler-'+id);
+    const dialog=get('dialog'), preference=get('preference'), change=get('change'), status=get('status');
+    let choice=readSpoilerPreference();
+    const update=()=>{
+      spoilers.disabled=choice==='no';
+      preference.hidden=!choice;
+      status.textContent=choice==='no'?'Спойлеры скрыты.':'Предупреждение больше не показывается.';
+    };
+    const decide=value=>{
+      choice=value; saveSpoilerPreference(value);
+      spoilers.checked=value==='yes';
+      dialog.close(); update(); refresh();
+      (value==='no'?change:spoilers).focus();
+    };
+    get('yes').addEventListener('click',()=>decide('yes'));
+    get('no').addEventListener('click',()=>decide('no'));
+    change.addEventListener('click',()=>dialog.showModal());
+    spoilers.addEventListener('change',()=>{
+      if(spoilers.checked&&choice!=='yes'){
+        spoilers.checked=false; refresh();
+        if(choice!=='no')dialog.showModal();
+        return;
+      }
+      refresh();
+    });
+    update();
+  }
   function renderFactions(data) {
-    app().innerHTML=page('Фракции и задания','Четыре основные фракции Fallout 4: вступление, награды, ключевые задания и развилки основной истории.', '<div class="pt-note"><b>Режим без спойлеров включён по умолчанию.</b> Можно познакомиться со всеми четырьмя фракциями, прежде чем выбрать свой путь. Здесь собраны ключевые, а не все повторяемые задания; русские названия дополнены английскими для поиска в разных локализациях.</div><div class="pt-toolbar"><label>Поиск по фракциям и заданиям<input id="pt-faction-search" type="search" placeholder="Например, Минитмены"></label><label>Фракция<select id="pt-faction-filter"><option value="all">Все фракции</option>'+data.factions.map(f=>'<option value="'+esc(f.id)+'">'+esc(f.name)+'</option>').join('')+'</select></label></div><label class="pt-spoiler-toggle"><input type="checkbox" id="pt-spoilers"> <span>Показать сюжетные спойлеры, точки невозврата и концовки</span></label><p class="pt-muted" id="pt-faction-count" role="status"></p><div id="pt-faction-list"></div>');
+    app().innerHTML=page('Фракции и задания','Четыре основные фракции Fallout 4: вступление, награды, ключевые задания и развилки основной истории.', '<div class="pt-note"><b>Режим без спойлеров включён по умолчанию.</b> Можно познакомиться со всеми четырьмя фракциями, прежде чем выбрать свой путь. Здесь собраны ключевые, а не все повторяемые задания; русские названия дополнены английскими для поиска в разных локализациях.</div><div class="pt-toolbar"><label>Поиск по фракциям и заданиям<input id="pt-faction-search" type="search" placeholder="Например, Минитмены"></label><label>Фракция<select id="pt-faction-filter"><option value="all">Все фракции</option>'+data.factions.map(f=>'<option value="'+esc(f.id)+'">'+esc(f.name)+'</option>').join('')+'</select></label></div><label class="pt-spoiler-toggle"><input type="checkbox" id="pt-spoilers"> <span>Показать сюжетные спойлеры, точки невозврата и концовки</span></label><div id="pt-spoiler-preference" class="pt-spoiler-preference" hidden><span id="pt-spoiler-status" class="pt-muted"></span><button type="button" class="button" id="pt-spoiler-change">Изменить выбор</button></div><dialog class="pt-spoiler-dialog" id="pt-spoiler-dialog" aria-labelledby="pt-spoiler-title" aria-describedby="pt-spoiler-message"><div class="luna-titlebar" id="pt-spoiler-title">Предупреждение о спойлерах</div><div class="pt-spoiler-dialog-body"><span class="pt-spoiler-warning" aria-hidden="true">!</span><p id="pt-spoiler-message">Вы уверены? Спойлеры могут повлиять на общее впечатление от игры.</p></div><div class="pt-spoiler-dialog-actions"><button type="button" class="button button-primary" id="pt-spoiler-yes">Да</button><button type="button" class="button" id="pt-spoiler-no" autofocus>Нет</button></div></dialog><p class="pt-muted" id="pt-faction-count" role="status"></p><div id="pt-faction-list"></div>');
     const q=document.getElementById('pt-faction-search'), f=document.getElementById('pt-faction-filter'), spoilers=document.getElementById('pt-spoilers'), target=document.getElementById('pt-faction-list');
     const refresh=()=>{
       const reveal=spoilers.checked, term=norm(q.value);
@@ -78,7 +119,7 @@
       document.getElementById('pt-faction-count').textContent='Фракций: '+rows.length+' · заданий: '+rows.reduce((n,x)=>n+x.quests.length,0);
       target.innerHTML=(reveal&&!term&&f.value==='all'?'<section class="pt-panel pt-ending-overview"><h2>Сравнение концовок</h2><p>Перед каждой точкой невозврата лучше сделать отдельное сохранение.</p>'+data.factions.map(x=>'<p><b>'+esc(x.name)+':</b> '+esc(x.ending)+'</p>').join('')+'</section>':'')+rows.map(x=>'<section class="pt-panel pt-faction"><div class="pt-card-top"><h2>'+esc(x.name)+'</h2><span class="pt-muted">'+esc(x.english)+'</span></div><p>'+esc(x.goal)+'</p><p><b>Как вступить:</b> '+esc(x.join)+'</p><p><b>Награды и возможности:</b> '+esc(x.rewards)+'</p>'+(reveal?'<div class="pt-note"><b>Концовка:</b> '+esc(x.ending)+'</div>':'')+'<h3>Ключевые задания</h3>'+x.quests.map(y=>'<details class="pt-quest"><summary><span>'+esc(y.name)+' <small>'+esc(y.english)+'</small></span>'+(y.lock?'<span class="pt-tag pt-challenge">Точка невозврата</span>':'')+'</summary><div><p><b>Условия:</b> '+esc(y.start)+'</p><p><b>Цель:</b> '+esc(y.goal)+'</p><p><b>Награда:</b> '+esc(y.reward)+'</p><p><b>Последствия:</b> '+esc(y.effect)+'</p></div></details>').join('')+(!x.quests.length?'<p class="pt-muted">Нет заданий по запросу.</p>':'')+(!reveal?'<p class="pt-muted">Поздние сюжетные задания и финалы скрыты.</p>':'')+sourceLinks(data.sources,x.sources.filter(id=>reveal||!['endings','routes','tactical','institute','bunker'].includes(id)))+(reveal?'':'<p class="pt-muted">Источники могут содержать сюжетные детали; ссылки на явно спойлерные материалы скрыты.</p>')+'</section>').join('')+(!rows.length?'<p class="pt-note">Ничего не найдено. Проверь фильтр и запрос.</p>':'');
     };
-    q.addEventListener('input',refresh); f.addEventListener('change',refresh); spoilers.addEventListener('change',refresh); refresh();
+    q.addEventListener('input',refresh); f.addEventListener('change',refresh); bindSpoilerPreference(spoilers,refresh); refresh();
   }
   const batchCategories={weapons:'Оружие',armor:'Броня',ammo:'Боеприпасы'};
   const validFormId=id=>/^[0-9A-F]{8}$/.test(String(id))&&id!=='00000000'&&!id.startsWith('FF');

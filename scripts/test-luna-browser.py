@@ -6,6 +6,7 @@ from threading import Thread
 from playwright.sync_api import sync_playwright, expect
 import re
 import shutil
+from spoiler_browser import check_spoilers
 
 root = Path(__file__).resolve().parents[1]
 server = ThreadingHTTPServer(("127.0.0.1", 0), partial(SimpleHTTPRequestHandler, directory=root / "dist"))
@@ -81,10 +82,7 @@ try:
                     page.locator("#pt-set-form button[type=reset]").click()
                     expect(field).not_to_have_value("23")
                 elif route == "factions":
-                    page.locator("#pt-spoilers").check()
-                    expect(page.locator(".pt-ending-overview")).to_be_visible()
-                    page.locator("#pt-spoilers").uncheck()
-                    expect(page.locator(".pt-ending-overview")).to_have_count(0)
+                    check_spoilers(page, "ru")
                 elif route == "bats":
                     expect(page.locator("#pt-batch-download")).to_be_disabled()
                     page.locator("#pt-batch-search").fill("00004822")
