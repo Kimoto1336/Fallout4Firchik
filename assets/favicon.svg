@@ -1,10 +1,35 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect x="1" y="1" width="62" height="62" rx="12" fill="#15241c" stroke="#71836c" stroke-width="2"/>
-  <g fill="#9caf8d">
-    <path d="M27 5h10v9H27zM27 50h10v9H27zM5 27h9v10H5zM50 27h9v10h-9z"/>
-    <path d="M27 5h10v9H27zM27 50h10v9H27zM5 27h9v10H5zM50 27h9v10h-9z" transform="rotate(45 32 32)"/>
-    <circle cx="32" cy="32" r="22"/>
+  <defs>
+    <linearGradient id="shell" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop stop-color="#b2deff"/>
+      <stop offset=".14" stop-color="#579aef"/>
+      <stop offset=".48" stop-color="#2569d2"/>
+      <stop offset=".52" stop-color="#2053b3"/>
+      <stop offset="1" stop-color="#123675"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop stop-color="#fff5c3"/>
+      <stop offset=".38" stop-color="#f9d56d"/>
+      <stop offset=".52" stop-color="#dda543"/>
+      <stop offset="1" stop-color="#b87520"/>
+    </linearGradient>
+    <linearGradient id="core" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop stop-color="#204d9b"/>
+      <stop offset="1" stop-color="#122b59"/>
+    </linearGradient>
+  </defs>
+  <rect x="1.5" y="1.5" width="61" height="61" rx="12" fill="url(#shell)" stroke="#173c85" stroke-width="2"/>
+  <rect x="4" y="4" width="56" height="56" rx="10" fill="none" stroke="#c8e8ff" stroke-opacity=".65"/>
+  <path d="M10 10 Q10 6 16 6 H48 Q53 6 54 11" fill="none" stroke="#f4fbff" stroke-width="2" stroke-linecap="round" opacity=".8"/>
+  <g transform="translate(0 1)" fill="#11264c" stroke="#11264c" stroke-width="1.7">
+    <circle cx="32" cy="32" r="22"/><path d="M27 6h10v12H27zM27 46h10v12H27zM6 27h12v10H6zM46 27h12v10H46z"/>
+    <path d="M27 6h10v12H27zM27 46h10v12H27zM6 27h12v10H6zM46 27h12v10H46z" transform="rotate(45 32 32)"/>
   </g>
-  <circle cx="32" cy="32" r="17.5" fill="#15241c" stroke="#52684f" stroke-width="1.5"/>
-  <path d="M32.5 18 20 34.5V41h15v7h7v-7h5v-6h-5V18Zm2.5 9.5V35h-6Z" fill="#f1c778" fill-rule="evenodd" transform="translate(2.4 3.2) scale(.9)"/>
+  <g fill="url(#gold)">
+    <circle cx="32" cy="31" r="21"/>
+    <path d="M27 6h10v12H27zM27 44h10v12H27zM7 26h12v10H7zM45 26h12v10H45z"/>
+    <path d="M27 6h10v12H27zM27 44h10v12H27zM7 26h12v10H7zM45 26h12v10H45z" transform="rotate(45 32 31)"/>
+  </g>
+  <circle cx="32" cy="31" r="16.5" fill="url(#core)" stroke="#fff1b9" stroke-width="1.5"/>
+  <path d="M35 17 20 34v6h15v7h7v-7h4v-6h-4V17Zm0 10v7h-7Z" fill="#fff1b7" fill-rule="evenodd" stroke="#c48b35" stroke-width=".65" stroke-linejoin="round" transform="translate(6 6) scale(.8)"/>
 </svg>
