@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="448" height="32" viewBox="0 0 448 32">
+ <defs>
+  <linearGradient id="blue" x1="0%" y1="0%" x2="0%" y2="100%"><stop stop-color="#bce6ff"/><stop offset=".48" stop-color="#61a9ee"/><stop offset="1" stop-color="#2660b2"/></linearGradient>
+  <linearGradient id="gold" x1="0%" y1="0%" x2="0%" y2="100%"><stop stop-color="#fff5a6"/><stop offset=".5" stop-color="#ffd36c"/><stop offset="1" stop-color="#cf8a21"/></linearGradient>
+  <linearGradient id="green" x1="0%" y1="0%" x2="0%" y2="100%"><stop stop-color="#e1f4a1"/><stop offset=".45" stop-color="#92c752"/><stop offset="1" stop-color="#467c2a"/></linearGradient>
+  <linearGradient id="silver" x1="0%" y1="0%" x2="0%" y2="100%"><stop stop-color="#fff"/><stop offset=".5" stop-color="#d5e0ee"/><stop offset="1" stop-color="#8f9eae"/></linearGradient>
+  <linearGradient id="orange" x1="0%" y1="0%" x2="0%" y2="100%"><stop stop-color="#ffe2aa"/><stop offset=".5" stop-color="#f6af55"/><stop offset="1" stop-color="#c36525"/></linearGradient>
+  <linearGradient id="red" x1="0%" y1="0%" x2="0%" y2="100%"><stop stop-color="#ffd1bc"/><stop offset=".5" stop-color="#df6752"/><stop offset="1" stop-color="#aa3424"/></linearGradient>
+ </defs>
+ <!-- Archive home -->
+ <g stroke-linejoin="round" stroke-linecap="round" stroke-width="1.1"><path fill="url(#gold)" stroke="#93601f" d="M7 14L16 5 25 14V27H7Z"/><path fill="url(#blue)" stroke="#214b86" d="M3 15L16 3 29 15 26 18 16 9 6 18Z"/><path fill="url(#silver)" stroke="#7b6e52" d="M13 18H20V27H13Z"/><path d="M9 15h4v4H9Z" fill="#d8efff" stroke="#396b9c"/></g>
+ <!-- Console -->
+ <g transform="translate(32)" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.1"><rect x="3" y="6" width="26" height="20" rx="3" fill="url(#blue)" stroke="#224c83"/><path fill="#193e50" stroke="#183848" d="M6 10H26V22H6Z"/><path d="m9 13 4 3-4 3m7 0h6" fill="none" stroke="#c3ef9b" stroke-width="2"/><path d="M7 8h17" stroke="#f1f8ff"/></g>
+ <!-- Folded paper map -->
+ <g transform="translate(64)" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.1"><path d="M3 7l9-3 9 3 8-3v22l-8 3-9-3-9 3Z" fill="url(#green)" stroke="#527b3e"/><path d="M12 4v22m9-19v22" stroke="#eff0c4"/><path d="M5 21c7-8 9 1 17-11" fill="none" stroke="#f8f2d5" stroke-width="2"/><path d="M17 11c0-7 11-7 11 0 0 3-5.5 9-5.5 9s-5.5-6-5.5-9" fill="url(#red)" stroke="#913525"/><circle cx="22.5" cy="10" r="2" fill="#fff4dd" stroke="none"/></g>
+ <!-- Inventory crate -->
+ <g transform="translate(96)" stroke-linejoin="round" stroke-width="1.1"><path d="M4 10l12-6 12 6v15l-12 4-12-4Z" fill="url(#gold)" stroke="#946124"/><path d="m4 10 12 6 12-6M16 16v13" fill="none" stroke="#946124"/><path d="m10 7 12 6v6l-4 2v-6L6 9" fill="url(#silver)" stroke="#94845c"/><path d="m6 22 7 2v2l-7-2Z" fill="#fff7d3" stroke="#ab7f40"/></g>
+ <!-- Weapon catalogue (abstract side profile) -->
+ <g transform="translate(128)" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.1"><path d="M3 8H23L29 10V14H18L17 18H13L11 27H6L8 16H3Z" fill="url(#silver)" stroke="#45566a"/><path d="M4 9H23v5H4Z" fill="url(#blue)" stroke="#3b5f8c"/><path d="M8 19h5l-2 8H6Z" fill="url(#orange)" stroke="#83513b"/><path d="M4 10h15" stroke="#fff"/><path d="M14 16h4l-1 5h-3" fill="none" stroke="#45566a"/></g>
+ <!-- Armor shield -->
+ <g transform="translate(160)" stroke-linejoin="round" stroke-width="1.1"><path d="M16 3l12 5-2 11Q23 26 16 29 9 26 6 19L4 8Z" fill="url(#blue)" stroke="#244d94"/><path d="M16 7l8 3-2 9Q20 23 16 25 10 21 9 17L8 10Z" fill="url(#silver)" stroke="#5174a0"/><path d="M16 10v12M11 16h10" stroke="#3165b4" stroke-width="2"/></g>
+ <!-- Ammunition -->
+ <g transform="translate(192)" stroke-linejoin="round" stroke-width="1.1"><path d="M5 14 9 4l4 10v12H5Z" fill="url(#gold)" stroke="#946124"/><path d="M18 11 22 2l4 9v15h-8Z" fill="url(#orange)" stroke="#995b24"/><path d="M5 15h8v8H5ZM18 12h8v11h-8Z" fill="url(#gold)" stroke="#946124"/><path d="M6 25h6m7 0h6" stroke="#fff4c0" stroke-width="2"/></g>
+ <!-- Collectibles -->
+ <g transform="translate(224)" stroke-linejoin="round" stroke-width="1.1"><path d="M4 7h20l4 4v17H4Z" fill="url(#blue)" stroke="#2f5794"/><path d="M7 9h15v16H7Z" fill="#f3f6fe" stroke="#8ba4c4"/><path d="m16 10 2.2 4.5 5 .8-3.6 3.5.8 5-4.4-2.4-4.4 2.4.8-5-3.6-3.5 5-.8Z" fill="url(#gold)" stroke="#a16f25"/></g>
+ <!-- Companions -->
+ <g transform="translate(256)" stroke-linejoin="round" stroke-width="1.1"><path d="M3 27v-5q0-7 8-7t8 7v5Z" fill="url(#green)" stroke="#4a7834"/><circle cx="11" cy="10" r="6" fill="url(#gold)" stroke="#ac783b"/><path d="M14 28v-6q0-7 8-7t8 7v6Z" fill="url(#blue)" stroke="#345f95"/><circle cx="22" cy="10" r="6" fill="url(#orange)" stroke="#9e643b"/><path d="M18 8q3-4 7-2" stroke="#ffedc8" fill="none"/></g>
+ <!-- Build planner -->
+ <g transform="translate(288)" stroke-linejoin="round" stroke-width="1.1"><rect x="4" y="5" width="24" height="23" rx="3" fill="url(#silver)" stroke="#6b8196"/><path d="M8 23v-6h4v6ZM14 23V12h4v11ZM20 23V8h4v15Z" fill="url(#green)" stroke="#4c7f34"/><path d="m8 13 7-5 4 1 6-5" fill="none" stroke="#2370be" stroke-width="2"/></g>
+ <!-- Settlement -->
+ <g transform="translate(320)" stroke-linejoin="round" stroke-width="1.1"><path d="M4 13l9-8 9 8v14H4Z" fill="url(#gold)" stroke="#986328"/><path d="M2 14l11-11 11 11" fill="none" stroke="#a25225" stroke-width="3"/><path d="M9 19h7v8H9Z" fill="url(#blue)" stroke="#355e98"/><path d="M22 8h7v19h-7Z" fill="url(#silver)" stroke="#617c91"/><path d="M23 15h5m-5 4h5m-5 4h5" stroke="#426b99"/></g>
+ <!-- Faction flag -->
+ <g transform="translate(352)" stroke-linejoin="round" stroke-width="1.1"><path d="M6 28V4" stroke="#5a6472" stroke-width="3"/><path d="M8 5c8-5 12 6 20 1v15c-8 5-12-6-20-1Z" fill="url(#red)" stroke="#934028"/><path d="M16 10l2 3 4 1-3 2 1 4-4-2-3 2 1-4-3-2 4-1Z" fill="url(#gold)" stroke="#a16e28"/><path d="M3 28h9" stroke="#5a6472" stroke-width="3"/></g>
+ <!-- TXT document -->
+ <g transform="translate(384)" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.1"><path d="M6 3h14l7 7v19H6Z" fill="url(#silver)" stroke="#58789e"/><path d="M20 3v7h7" fill="#fff" stroke="#58789e"/><path d="M10 14h12m-12 4h12m-12 4h9" stroke="#587ab0" stroke-width="1.8"/><path d="m19 25 4 4 7-8" fill="none" stroke="#50852a" stroke-width="2.6"/></g>
+ <!-- Repository external -->
+ <g transform="translate(416)" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.1"><path d="M4 8h19v20H4Z" fill="url(#silver)" stroke="#527099"/><path d="M7 12h11v11H7Z" fill="url(#blue)" stroke="#285c9b"/><path d="M15 4h14v14h-5V12l-9 9-4-4 9-9h-5Z" fill="url(#green)" stroke="#48792b"/></g>
+</svg>

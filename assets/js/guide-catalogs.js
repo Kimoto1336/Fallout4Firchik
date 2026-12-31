@@ -205,7 +205,7 @@
     const dlcOptions = ['<option value="all">Все игры и дополнения</option>', ...[...new Set(records.map(x => x.addon || x.dlc || 'Базовая игра'))].sort((a,b)=>addonLabel(a).localeCompare(addonLabel(b),'ru')).map(x=>'<option value="'+escapeHtml(x)+'">'+escapeHtml(addonLabel(x))+'</option>')].join('');
     appRoot.innerHTML =
       '<div class="page-wrap guide-page">' +
-      '<div class="page-heading"><div><div class="eyebrow">АРХИВ / ' + (isCollectibles ? '06' : '07') + '</div><h1>' + title + '</h1><p>' + intro + '</p></div><div class="heading-meta"><strong>' + records.length + '</strong><span>·</span><span>' + (isCollectibles ? 'КОЛЛЕКЦИОННЫХ ЗАПИСЕЙ' : 'ПРОФИЛЕЙ') + '</span></div></div><div class="rule"></div>' +
+      headerBlock('АРХИВ / ' + (isCollectibles ? '06' : '07'), title, intro, records.length + (isCollectibles ? ' КОЛЛЕКЦИОННЫХ ЗАПИСЕЙ' : ' ПРОФИЛЕЙ')) +
       '<div class="toolbar guide-toolbar"><label class="search-box">' + searchSvg + '<input class="search-input" id="guide-search" type="search" placeholder="' + (isCollectibles ? 'Поиск по названию, серии или месту…' : 'Поиск по имени, локации или заданию…') + '" autocomplete="off" aria-label="Поиск по справочнику"></label>' +
       '<select class="filter-select" id="guide-kind" aria-label="Фильтр по типу">' + kindOptions + '</select>' +
       '<select class="filter-select" id="guide-dlc" aria-label="Фильтр по дополнению">' + dlcOptions + '</select><div class="result-count" id="guide-count"></div></div>' +

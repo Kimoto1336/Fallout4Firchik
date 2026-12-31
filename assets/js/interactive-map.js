@@ -45,9 +45,7 @@
 
     root.innerHTML =
       '<div class="page-wrap">' +
-        '<div class="page-heading"><div><div class="eyebrow">АРХИВ / 05</div><h1>Интерактивная карта</h1><p>Выбери регион, найди предмет и посмотри, где он находится. Карту можно приближать и перетаскивать; подпись района появляется при выборе метки.</p></div>' +
-        '<div class="heading-meta"><strong>' + allItems.length + '</strong><span>·</span><span>МЕСТ НАХОДОК</span></div></div>' +
-        '<div class="rule"></div>' +
+        headerBlock('АРХИВ / 05','Интерактивная карта','Выбери регион, найди предмет и посмотри, где он находится. Карту можно приближать и перетаскивать; подпись района появляется при выборе метки.',allItems.length + ' МЕСТ НАХОДОК') +
         '<div class="map-filter-toolbar">' +
           '<label class="map-filter-field">ПОИСК ПО МЕСТУ ИЛИ ПРЕДМЕТУ<input id="map-search" type="search" placeholder="Например, Криолятор или Форт-Хаген…" autocomplete="off"></label>' +
           '<label class="map-filter-field">ТИП ПРЕДМЕТА<select id="map-type"><option value="all">Оружие и броня</option><option value="weapons">Только оружие</option><option value="armor">Только броня</option></select></label>' +

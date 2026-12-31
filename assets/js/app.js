@@ -163,12 +163,11 @@ function searchIcon() {
 function headerBlock(eyebrow, title, description, countText = '') {
   return `
     <div class="page-heading">
-      <div>
-        <div class="eyebrow">${escapeHtml(eyebrow)}</div>
-        <h1>${escapeHtml(title)}</h1>
-        <p>${escapeHtml(description)}</p>
+      <div class="luna-titlebar"><h1>${escapeHtml(title)}</h1></div>
+      <div class="luna-heading-body">
+        <div><div class="eyebrow">${escapeHtml(eyebrow)}</div><p>${escapeHtml(description)}</p></div>
+        ${countText ? `<div class="heading-meta"><strong>${escapeHtml(countText)}</strong></div>` : ''}
       </div>
-      ${countText ? `<div class="heading-meta"><strong>${escapeHtml(countText)}</strong></div>` : ''}
     </div>
     <div class="rule"></div>`;
 }
@@ -180,8 +179,8 @@ function renderHome() {
   app.innerHTML = `
     <div class="page-wrap">
       <section class="hero">
+        <div class="luna-titlebar hero-kicker">ПОЛЕВОЙ СПРАВОЧНИК · СОСТОЯНИЕ: АКТИВЕН</div>
         <div class="hero-copy">
-          <div class="hero-kicker">ПОЛЕВОЙ СПРАВОЧНИК · СОСТОЯНИЕ: АКТИВЕН</div>
           <h1>Добро пожаловать<br>в <em>Содружество.</em></h1>
           <p>Твой русскоязычный справочник Fallout 4: оружие, броня, коллекционные находки, компаньоны, карты и консольные команды.</p>
           <div class="hero-actions">
@@ -197,18 +196,18 @@ function renderHome() {
 
       <div class="section-row"><h2 class="section-title">РАЗДЕЛЫ АРХИВА</h2><span class="section-aside">${count} ПРЕДМЕТОВ И ПРОФИЛЕЙ</span></div>
       <div class="category-grid">
-        <a class="category-card" href="#cheats"><span class="cat-count">${commands} КОМАНД</span><span class="cat-icon">⌘</span><h3>Чит-коды</h3><p>Команды и консольные функции</p></a>
-        <a class="category-card" href="#map"><span class="cat-count">${map} МЕСТ</span><span class="cat-icon">⌖</span><h3>Интерактивная карта</h3><p>Регионы и места находок</p></a>
-        <a class="category-card" href="#items"><span class="cat-icon">▦</span><h3>Все предметы</h3><p>Единый каталог Form ID, ресурсов и команд</p></a>
-        <a class="category-card" href="#weapons"><span class="cat-count">${weapons} ПРЕДМ.</span><span class="cat-icon">⌁</span><h3>Оружие</h3><p>Стволы, энергетика и ближний бой</p></a>
-        <a class="category-card" href="#armor"><span class="cat-count">${armor} ПРЕДМ.</span><span class="cat-icon">◈</span><h3>Броня</h3><p>Защита, одежда и силовые рамы</p></a>
-        <a class="category-card" href="#ammo"><span class="cat-count">${ammo} ПРЕДМ.</span><span class="cat-icon">▤</span><h3>Боеприпасы</h3><p>Патроны, топливо и ядерные блоки</p></a>
-        <a class="category-card" href="#collectibles"><span class="cat-count">${collectibles} НАХОДОК</span><span class="cat-icon">✦</span><h3>Коллекция</h3><p>Пупсы, журналы, комиксы и игры для Пип-Боя</p></a>
-        <a class="category-card" href="#companions"><span class="cat-count">${companions} СПУТНИКОВ</span><span class="cat-icon">♙</span><h3>Компаньоны</h3><p>Места встречи, предпочтения, отношения и задания</p></a>
-        <a class="category-card" href="#builds"><span class="cat-icon">✚</span><h3>Билды персонажей</h3><p>SPECIAL, перки и испытания для новичков и ветеранов</p></a>
-        <a class="category-card" href="#settlements"><span class="cat-icon">⌂</span><h3>Калькулятор поселений</h3><p>Потребности жителей и список материалов</p></a>
-        <a class="category-card" href="#factions"><span class="cat-icon">⚑</span><h3>Фракции и задания</h3><p>Вступление, награды, развилки и скрытие спойлеров</p></a>
-        <a class="category-card" href="#bats"><span class="cat-count">${bats} TXT</span><span class="cat-icon">⌁</span><h3>BAT / TXT файлы</h3><p>Материалы, патроны, медикаменты и прокачка персонажа</p></a>
+        <a class="category-card" href="#cheats"><span class="cat-count">${commands} КОМАНД</span><span class="cat-icon" aria-hidden="true"></span><h3>Чит-коды</h3><p>Команды и консольные функции</p></a>
+        <a class="category-card" href="#map"><span class="cat-count">${map} МЕСТ</span><span class="cat-icon" aria-hidden="true"></span><h3>Интерактивная карта</h3><p>Регионы и места находок</p></a>
+        <a class="category-card" href="#items"><span class="cat-icon" aria-hidden="true"></span><h3>Все предметы</h3><p>Единый каталог Form ID, ресурсов и команд</p></a>
+        <a class="category-card" href="#weapons"><span class="cat-count">${weapons} ПРЕДМ.</span><span class="cat-icon" aria-hidden="true"></span><h3>Оружие</h3><p>Стволы, энергетика и ближний бой</p></a>
+        <a class="category-card" href="#armor"><span class="cat-count">${armor} ПРЕДМ.</span><span class="cat-icon" aria-hidden="true"></span><h3>Броня</h3><p>Защита, одежда и силовые рамы</p></a>
+        <a class="category-card" href="#ammo"><span class="cat-count">${ammo} ПРЕДМ.</span><span class="cat-icon" aria-hidden="true"></span><h3>Боеприпасы</h3><p>Патроны, топливо и ядерные блоки</p></a>
+        <a class="category-card" href="#collectibles"><span class="cat-count">${collectibles} НАХОДОК</span><span class="cat-icon" aria-hidden="true"></span><h3>Коллекция</h3><p>Пупсы, журналы, комиксы и игры для Пип-Боя</p></a>
+        <a class="category-card" href="#companions"><span class="cat-count">${companions} СПУТНИКОВ</span><span class="cat-icon" aria-hidden="true"></span><h3>Компаньоны</h3><p>Места встречи, предпочтения, отношения и задания</p></a>
+        <a class="category-card" href="#builds"><span class="cat-icon" aria-hidden="true"></span><h3>Билды персонажей</h3><p>SPECIAL, перки и испытания для новичков и ветеранов</p></a>
+        <a class="category-card" href="#settlements"><span class="cat-icon" aria-hidden="true"></span><h3>Калькулятор поселений</h3><p>Потребности жителей и список материалов</p></a>
+        <a class="category-card" href="#factions"><span class="cat-icon" aria-hidden="true"></span><h3>Фракции и задания</h3><p>Вступление, награды, развилки и скрытие спойлеров</p></a>
+        <a class="category-card" href="#bats"><span class="cat-count">${bats} TXT</span><span class="cat-icon" aria-hidden="true"></span><h3>BAT / TXT файлы</h3><p>Материалы, патроны, медикаменты и прокачка персонажа</p></a>
       </div>
 
       <div class="section-row"><h2 class="section-title">ОФИЦИАЛЬНЫЕ ДОПОЛНЕНИЯ</h2><span class="section-aside">6 / 6 В БАЗЕ</span></div>

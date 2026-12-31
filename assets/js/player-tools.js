@@ -13,7 +13,7 @@
   }
   const link = (url, name) => '<a href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(name)+' ↗</a>';
   const sourceLinks = (sources, ids=Object.keys(sources)) => !ids.length?'':'<div class="pt-sources"><strong>Источники:</strong> '+ids.map(id=>link(sources[id].url,sources[id].name)).join(' · ')+'</div>';
-  const page = (heading, intro, content) => '<div class="page-wrap pt-page"><div class="page-heading"><div><h1>'+esc(heading)+'</h1><p>'+esc(intro)+'</p></div></div><div class="rule"></div>'+content+'</div>';
+  const page = (heading, intro, content) => '<div class="page-wrap pt-page"><div class="page-heading"><div class="luna-titlebar"><h1>'+esc(heading)+'</h1></div><div class="luna-heading-body"><div><p>'+esc(intro)+'</p></div></div></div><div class="rule"></div>'+content+'</div>';
   const app = () => document.getElementById('app');
   function gearLinks(items) {
     return items.map(([type,id,name])=>'<a class="pt-chip" href="#'+esc(type)+'/'+esc(encodeURIComponent(id))+'">'+esc(name)+' ↗</a>').join('');
